@@ -1389,7 +1389,7 @@
         "TVs up to 42 inches can be checked in as part of your allowance.",
         "E-cigarettes go in your cabin bag only and can't be used on board. Briefcases with built-in lithium batteries are not allowed.",
         "On flights to London Heathrow and New York JFK, you must be able to switch on your laptop, tablet and phone at security, so charge them before you fly.",
-        "Kuwait Airways' pages give no watt-hour limit for power banks (read 28 Nov 2026). Keep yours in the cabin bag and under 100 Wh, the usual airline limit.",
+        "Power banks: Kuwait Airways publishes no watt-hour limit. Its conditions of carriage only point to the ICAO and IATA dangerous goods rules, and its baggage pages ban briefcases with built-in lithium batteries (read 29 Nov 2026). Under those rules a power bank of up to 100 Wh goes in your cabin bag, never in a checked bag.",
         "Money, jewellery and valuables are at your own risk in checked bags, so carry them with you."
       ],
       "sources": [
@@ -1500,7 +1500,7 @@
         }
       ],
       "carry_note": "Kuwait Airways counts Zamzam water (see our [Umrah packing list](../guides/umrah-packing-list.html)) and TVs within your piece allowance. Its pages give no power bank limit, so follow our [power bank rules](can-i-carry/power-bank.html). Bringing gifts or food home? See [sweets and home food](can-i-carry/sweets-and-home-food.html) and India's [customs allowance](customs.html).",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "seo_title": "Kuwait Airways baggage allowance: 2 x 23 kg, 7 kg cabin",
       "gulf_compare": {
         "cheapest": "Zero Bag: none (Saver 1 x 32 kg)",
@@ -1524,7 +1524,7 @@
         "detail": "Economy allows one cabin bag up to 7 kg, with length, width and height adding up to no more than 115 cm. Singapore Airlines gives no single size, so a 55 x 35 x 25 cm trolley (115 cm) fits, but a 55 x 40 x 23 cm one (118 cm) doesn't. Bags that are too big are taken at check-in or the gate and put in the hold. Business and First get two 7 kg pieces."
       },
       "personal": {
-        "summary": "One extra item free: a handbag, camera bag, document bag or laptop bag up to 40 x 30 x 10 cm, a coat or an umbrella. An item over 80 cm in total counts as your cabin bag"
+        "summary": "One extra item free: a handbag, camera bag, document bag or laptop bag up to 40 x 30 x 10 cm, a coat or an umbrella. If you fly with a baby, the extra item can instead be the baby's things and food for the flight, up to 6 kg in total. An item over 80 cm in total counts as your cabin bag"
       },
       "checkin": [
         {
@@ -1605,9 +1605,9 @@
       "excess": {
         "summary": "Buy extra baggage in Manage Booking at least 6 hours before departure; booking 48 hours or more ahead saves 25%, and the airport rate is the full price",
         "points": [
-          "Full rates (tickets issued from 16 Nov 2026): USD 20 a kg between India and Singapore, USD 35 to Japan and China, USD 40 to Australia and other Band 3 places, USD 45 to Europe.",
+          "Full rates (tickets issued from 16 Nov 2026), per kg from India: USD 20 to Singapore, USD 30 to Malaysia, Thailand, Indonesia and the rest of Band 1, USD 35 to Japan, China and Korea (Band 2), USD 40 to Australia, the Middle East and other Band 3 places, USD 45 to Europe and Africa (Band 4). India itself is in Band 3 (read 29 Nov 2026).",
           "Discounts: 25% off 48 hours or more before, 10% off from 48 to 6 hours before. KrisFlyer members get 30% and 15%. Inside 6 hours or at the airport, you pay the full rate.",
-          "You can buy up to 100 kg per flight. Routes to the USA and Canada charge per piece instead.",
+          "Bought ahead online, extra baggage comes in blocks of 5 kg, up to 100 kg per flight. At the airport it is charged per 1 kg. Routes to the USA and Canada charge per piece instead.",
           "On one ticket with Scoot, you can prebuy extra baggage for the Scoot part at a discount too."
         ]
       },
@@ -1664,10 +1664,14 @@
         {
           "q": "How much do Singapore Airlines charge for extra baggage from India?",
           "a": "USD 20 a kg between India and Singapore at the full rate, and more to farther places. Buy in Manage Booking 48 hours or more ahead for 25% off."
+        },
+        {
+          "q": "Does Singapore Airlines sell extra baggage per kg or in blocks?",
+          "a": "Both. Bought online in Manage Booking (at least 6 hours before), it comes in 5 kg blocks at a discount. At the airport you pay the full rate for each kg."
         }
       ],
       "carry_note": "Singapore Airlines keeps [power banks](can-i-carry/power-bank.html) in the seat pocket or under the seat, never in the overhead bin. Durians are banned, and strong-smelling [pickle](can-i-carry/pickle.html) or [spices](can-i-carry/spices-and-masala.html) may be refused, so pack them sealed. What Singapore lets you bring in is on our [sweets and home food](can-i-carry/sweets-and-home-food.html) page, and what to pack is on our [Singapore packing list](../guides/singapore-packing-list.html).",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "seo_title": "Singapore Airlines baggage allowance from India: 25-30 kg"
     },
     {
@@ -3163,7 +3167,7 @@
       "scope": "international",
       "region": "Europe",
       "hub": "Istanbul (IST)",
-      "checked": "2026-11-16",
+      "checked": "2026-11-29",
       "official_url": "https://www.turkishairlines.com/en-in/any-questions/carry-on-baggage/",
       "cabin": {
         "pieces": 1,
@@ -3203,6 +3207,7 @@
         ]
       },
       "notes": [
+        "Power banks: at most two, each up to 100 Wh (or 2 g lithium metal), in the cabin only. Keep them under the seat in front or in the seat pocket, not the overhead bin. You can't charge them or use them to charge anything during the flight. Power banks over 100 Wh are banned (read on Turkish Airlines' restrictions page, 29 Nov 2026).",
         "Liquids in checked baggage: no more than 5 litres in total, in sealed containers of up to 1 litre each, packed so they can't leak. Leaky cardboard or tin boxes, sacks and plastic bags aren't accepted.",
         "Some airports don't let transit passengers carry liquids over 100 ml through transfer security, even sealed duty-free. Check your connecting airport's rules.",
         "Travellers on different bookings (PNRs) can't combine their checked allowances."
@@ -3215,6 +3220,10 @@
         {
           "label": "Turkish Airlines checked baggage",
           "url": "https://www.turkishairlines.com/en-in/any-questions/checked-baggage/"
+        },
+        {
+          "label": "Turkish Airlines restricted items",
+          "url": "https://www.turkishairlines.com/en-in/any-questions/restrictions/"
         },
         {
           "label": "Turkish Airlines fare rules",
@@ -3262,6 +3271,10 @@
         {
           "q": "How much does an oversized bag cost on Turkish Airlines?",
           "a": "USD 110 for a bag of 158 to 292 cm on flights to or from Türkiye, and USD 150 on trips that only connect in Istanbul. Bags over 292 cm aren't accepted."
+        },
+        {
+          "q": "Can I carry a power bank on Turkish Airlines?",
+          "a": "Yes, up to two, each 100 Wh or less, in your cabin bag only. They go under the seat or in the seat pocket and can't be used or charged on board. Anything over 100 Wh is not allowed."
         }
       ]
     },
@@ -3368,7 +3381,7 @@
           "India to Amsterdam: ₹7,900 for 3 kg and ₹26,400 for 10 kg prepaid; Istanbul ₹9,900 for 3 kg. At the airport in Europe: ₹3,000 a kg.",
           "Coming back, the airport rate is in local money: AED 80 a kg from Dubai, SGD 35 from Singapore, THB 860 from Bangkok, GBP 30 from Manchester.",
           "A third bag: ₹3,000 prebooked or ₹3,400 at the airport on Gulf flights; ₹2,000 / ₹2,400 to most of Asia and Istanbul; ₹2,500 / ₹3,000 to Europe.",
-          "Buy prepaid baggage up to 2 hours before an international flight. Two IndiGo pages say 1 hour, so don't leave it to the last moment."
+          "Buy prepaid baggage up to 2 hours before an international flight (1 hour before a domestic one), as IndiGo's excess baggage terms say. IndiGo's pages don't always agree on this, so buy early and check the time shown when you book."
         ]
       },
       "sections": [
@@ -3378,13 +3391,14 @@
             "The cabin bag is the same: 7 kg and 55 x 35 x 25 cm including wheels, plus a 3 kg personal item. A bag that flies with you to Goa flies to Dubai.",
             "Checked baggage is much bigger: 30 kg to the Gulf against 15 kg on domestic flights. If you connect from a domestic to an international IndiGo flight on one booking, the international allowance is shown on your ticket.",
             "Lite fares have no checked bag at all abroad, and the add-on is a flat ₹3,500 for 20 kg, the same online and at the airport.",
-            "IndiGo's cabin bag is 35 cm wide. Gulf carriers allow wider bags (Kuwait Airways 46 cm, Saudia 45 cm), so a bag that fits them may be too wide for IndiGo."
+            "IndiGo's cabin bag is 35 cm wide. Gulf carriers allow wider bags (Kuwait Airways 46 cm, Saudia 45 cm), so a bag that fits them may be too wide for IndiGo.",
+            "IndiGo's own pages sometimes give different times and fees for the same thing. We use its detailed fees table and baggage terms (read 29 Nov 2026), but check the figure shown when you book."
           ]
         },
         {
           "h": "Sports gear, musical instruments and big items",
           "items": [
-            "Golf sets, bicycles, surfboards, TVs over 99 cm and anything over 158 cm are special baggage: ₹4,000 on international flights (₹3,500 if you prebook sports equipment). Older IndiGo pages still say ₹2,500.",
+            "Golf sets, bicycles, surfboards, TVs over 99 cm and anything over 158 cm are special baggage: ₹4,000 at the airport on international flights (₹3,500 if you prebook sports equipment). The ₹2,500 you may see on IndiGo's pages is the domestic fee (both read on the fees and special baggage pages, 29 Nov 2026).",
             "Musical instruments go free. A soft-case guitar can come in the cabin; others must be checked. A cello or sitar needs its own seat."
           ]
         },
@@ -3392,7 +3406,7 @@
           "h": "Check-in times and web check-in",
           "items": [
             "International check-in counters close 75 minutes before departure and the gate closes 25 minutes before. IndiGo asks you to reach the airport 4 hours early.",
-            "Web check-in for international flights opens 24 hours before departure and closes 75 minutes before. You still need to show your passport and visa at the counter.",
+            "Web check-in for international flights opens 24 hours before departure and closes 75 minutes before. The 48 hours at the top of IndiGo's web check-in page is for domestic flights. You still need to show your passport and visa at the counter.",
             "Codeshare flights with partner airlines can't be checked in on the web."
           ]
         },
@@ -3427,7 +3441,7 @@
         }
       ],
       "carry_note": "IndiGo's [power bank](can-i-carry/power-bank.html) limit (160 Wh) is higher than most foreign airlines' 100 Wh, but the bank must stay in your cabin bag. Up to 5 litres of [alcohol](can-i-carry/alcohol.html) can go in checked bags. For food on the way back, see [sweets and home food](can-i-carry/sweets-and-home-food.html) and [pickle](can-i-carry/pickle.html), and check what India's [customs](customs.html) allows duty-free.",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "seo_title": "IndiGo international baggage allowance: 30 kg, 7 kg cabin"
     },
     {

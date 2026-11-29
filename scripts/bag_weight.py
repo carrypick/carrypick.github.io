@@ -111,7 +111,7 @@ def load(B):
         return None
     intl = B.load_airlines(B.INTL_AIRLINES_FILE)
     extra = B.load_extra_baggage(dom)
-    fees = {x["slug"]: dict(x, checked=extra["checked"]) for x in extra["airlines"]} if extra else {}
+    fees = {x["slug"]: dict(x, checked=x.get("checked") or extra["checked"]) for x in extra["airlines"]} if extra else {}
     out = [airline_record(a, "domestic", fees.get(a["slug"]), dom["checked"]) for a in dom["airlines"]]
     if intl:
         out += [airline_record(a, "international", None, intl["checked"]) for a in intl["airlines"]]
@@ -232,7 +232,8 @@ def build(B, cfg, deals, pages, lastmod):
     opts = lambda rs: "".join('<option value="%s">%s</option>' % (e(r["slug"]), e(r["name"])) for r in rs)
     rough = "".join("<li>%s: about %s kg empty</li>" % (e(name), B.num(kg)) for name, kg in BAG_TYPES)
     dom_checked = max(r["checked"] for r in dom)
-    fee_checked = max(r["fees"]["checked"] for r in dom if r.get("fees"))
+    fee_dates = sorted(r["fees"]["checked"] for r in dom if r.get("fees"))
+    fee_checked = B.fmt_date(fee_dates[-1]) if fee_dates[0] == fee_dates[-1] else "between %s and %s" % (B.fmt_date(fee_dates[0]), B.fmt_date(fee_dates[-1]))
     inner = f"""<nav class="crumbs"><a href="../index.html">Home</a><span>/</span>Excess baggage calculator</nav>
       <h1>{e(title)}</h1>
       <p class="muted small">A free tool. {n} airlines. Updated {B.fmt_date(UPDATED)}</p>"""
@@ -264,7 +265,7 @@ def build(B, cfg, deals, pages, lastmod):
 </form>
 <noscript><p class="small">The calculator needs JavaScript. The tables below show the same allowances and fees.</p></noscript>
 <script type="application/json" id="bw-data">{data}</script>
-<p class="checked">Allowances checked on each airline's site between {B.fmt_date(min(r["checked"] for r in rows))} and {B.fmt_date(max(r["checked"] for r in rows))}; domestic excess fees checked {B.fmt_date(fee_checked)}. Fees change often, and the price shown when you pay is final.</p>
+<p class="checked">Allowances checked on each airline's site between {B.fmt_date(min(r["checked"] for r in rows))} and {B.fmt_date(max(r["checked"] for r in rows))}; domestic excess fees checked {fee_checked} (each airline's own date is in the tables below). Fees change often, and the price shown when you pay is final.</p>
 <h2>How to calculate excess baggage</h2>
 <ol>
 <li><strong>Find your free allowance.</strong> It is on your ticket or in Manage Booking, for example "15 kg, 1 piece". Cheap fares such as IndiGo Lite and Air India Express Xpress Lite include no checked bag at all.</li>
