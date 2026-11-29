@@ -1,12 +1,21 @@
 ---
-seo_title: Wallet and belt guide: leather types, RFID, belt sizes
-title: Wallets and belts: how to choose one, for yourself or as a gift
-description: Full grain, top grain, genuine or PU leather? How many card slots you need, what RFID blocking does, how to pick a belt size from your waist, and wallet and belt gift picks for men and women.
+seo_title: How to choose a wallet for men and women, and a belt size
+title: How to choose a wallet and a belt, for yourself or as a gift
+description: How to choose a wallet for men or women: bifold, trifold, card holder or zip-around, which fits Indian notes and cards, full grain vs genuine vs PU leather? How many card slots you need, what RFID blocking does, how to pick a belt size from your waist, and wallet and belt gift picks for men and women.
 date: 2026-11-20
+updated: 2026-11-29
 category: wallets-belts
 photo: gift-box
 ---
 A wallet and a belt are two of the easiest gifts to get right: everyone uses them every day. They're also easy to get wrong if the wallet is too thick for a pocket or the belt is too short. Here's what to check, from the leather to the size.
+
+## Quick answer: how to choose a wallet
+
+1. **Pick the type for where you carry it.** A slim bifold for a trouser pocket, a card holder if you carry little cash, a zip-around or long wallet for a handbag.
+2. **Count your cards.** 6 to 10 slots suit most people. More slots make the wallet thick.
+3. **Check the leather word.** Full grain lasts longest, then top grain, then genuine leather. PU or vegan leather isn't leather.
+4. **Make sure notes fit.** A ₹500 note is 15 cm long, so a bifold must open to at least about 15.5 cm for notes to sit flat.
+5. **RFID blocking is optional.** Nice for trips abroad, not a must.
 
 [[toppicks:Our quick picks|See all the picks|#our-wallet-picks]]
 [[top:B079TN3GCD|Best slim wallet|Top grain leather, 10 card slots and a coin pocket, only 2 cm thick and 150 g.]]
@@ -26,6 +35,20 @@ Listings use these words a lot. From best to cheapest:
 | PU, vegan or faux leather | Not leather: a plastic coating on fabric. Light and cheap, but it can peel after a year or two. |
 
 Leather and PU both work for gifts. If the person cares about animal products, PU (vegan) is the kind choice.
+
+## Wallet types compared
+
+| Type | Closed size (usual) | Notes | Best for |
+|---|---|---|---|
+| Slim bifold | About 11 x 9 cm, 1.5–2 cm thick | Lie flat when open, folded once when closed | Men, a front or back trouser pocket |
+| Trifold | About 10 x 8 cm, thicker | Folded twice | More cards in a short wallet |
+| Card holder | About 10 x 7 cm, under 1 cm | Folded, or none | Few cards and UPI on the phone |
+| Zip-around or long wallet | About 19–20 x 10 cm | Flat, not folded | Women, a handbag, coins and receipts |
+| Travel wallet | Passport size or bigger | Flat, often with a forex card slot | Trips abroad; see [passport holders](passport-holder.html) |
+
+The sizes are typical of the listings we read, not a standard. Every Indian card (debit, credit, PAN, driving licence) is the same bank card size, 85.6 x 54 mm (ISO/IEC 7810 ID-1), so any card slot fits them.
+
+**Indian banknote sizes (RBI):** ₹10 is 63 x 123 mm, ₹20 is 63 x 129 mm, ₹50 is 66 x 135 mm, ₹100 is 66 x 142 mm, ₹200 is 66 x 146 mm and ₹500 is 66 x 150 mm. A wallet that holds a ₹500 note flat holds them all.
 
 ## How to choose a wallet
 
@@ -89,6 +112,18 @@ Looking for more gift ideas? The [gift finder](../tools/gift-finder.html#for=him
 
 ## Questions
 
+### How do I choose a wallet for men?
+
+Choose a slim bifold or a card holder that fits your front pocket, with 6 to 10 card slots, in full grain or top grain leather. A coin pocket helps in India. Avoid very thick wallets with many zips: they get bulky when full and are uncomfortable to sit on.
+
+### How do I choose a wallet for women?
+
+A zip-around or long wallet suits a handbag: notes lie flat, and coins and receipts stay in. Look for 8 to 12 card slots, a zip coin pocket and a phone pocket if you want to carry it on its own. For a small sling or a night out, a card holder is enough.
+
+### How do I know a leather wallet is good quality?
+
+Check that it says full grain or top grain leather, that the stitching is even with no loose threads, and that the edges are smooth and painted or burnished, not peeling. A listing that only says "leather" or "PU" usually means a lower grade.
+
 ### Is a wallet a good gift?
 
 Yes. Almost everyone uses one every day, and it doesn't need an exact size like clothes. A wallet in a gift box is easy to give to a colleague, boss, husband or father.
@@ -111,4 +146,4 @@ Buy your trouser waist size in inches, or one size up if you wear it over thick 
 
 ## Sources
 
-Product details (leather type, card slots, size, weight, waist range and buckle) from each Amazon.in listing, read on 20 Nov 2026. The leather grades are the standard terms used by leather makers; listings don't always use them the same way.
+Product details (leather type, card slots, size, weight, waist range and buckle) from each Amazon.in listing, read on 20 Nov 2026. The leather grades are the standard terms used by leather makers; listings don't always use them the same way. Banknote sizes from the Reserve Bank of India's note pages (for example [₹100](https://www.rbi.org.in/cw/rupees-one-hundred.aspx), [₹200](https://www.rbi.org.in/cw/rupees-two-hundred.aspx) and [₹500](https://paisaboltahai.rbi.org.in/rupees-five-hundred.aspx)), and the card size from ISO/IEC 7810 (ID-1), checked on 29 Nov 2026.

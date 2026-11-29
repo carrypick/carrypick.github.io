@@ -1,12 +1,21 @@
 ---
-seo_title: Best power bank for flights in India, and a travel adapter
+seo_title: Power bank for travel: which size flights allow, plus an adapter
 title: Power banks for flights and travel adapters: how to choose
 description: Which power bank is allowed on Indian flights (10,000 and 20,000 mAh are fine), how to read mAh and Wh, plug types for Thailand, Dubai, Bali, Singapore, the UK, the US and more, and adapter and power bank picks.
 date: 2026-11-20
+updated: 2026-11-29
 category: travel-tech
 photo: plane-window
 ---
 Two small things cause big trouble on trips: a power bank taken out of your check-in bag at the airport, and a phone charger that won't fit the socket in your hotel abroad. This guide covers both: what the airlines allow, how to read the label, and which plugs each country uses. Our [travel tech picks](../category/travel-tech.html) have more power banks, chargers and adapters.
+
+## Quick answer
+
+- **The best power bank for travel is 10,000 or 20,000 mAh.** Both are under 100 Wh (about 37 and 74 Wh), the limit almost every airline allows without asking.
+- **Cabin bag only, never check-in.** This is the rule on every airline in India and almost everywhere else.
+- **You can't use it on board on Indian airlines.** DGCA's circular 01/2025 bans using or charging a power bank during the flight. Japan (from 24 April 2026), Emirates and Singapore Airlines have the same rule.
+- **Two per person** is the usual limit. Emirates and Etihad allow only one.
+- **Flying to China?** On flights within mainland China, the power bank must carry the **3C (CCC)** mark.
 
 [[toppicks:Our quick picks|See all the picks|#our-power-bank-picks]]
 [[top:B0D73W5Q39|Best for most flights|10,000 mAh (about 37 Wh), 22.5 W and 3 output ports. Under the limit on every Indian airline.]]
@@ -20,6 +29,7 @@ Two small things cause big trouble on trips: a power bank taken out of your chec
 - **Up to 100 Wh** on Air India and Akasa Air. IndiGo's list allows up to 160 Wh.
 - **The rating must be printed on it,** says IndiGo's list. If the label has worn off, take a different one.
 - **Two spare batteries per person** on Air India and Akasa Air, and a power bank counts as one.
+- **No use or charging in flight.** DGCA's Dangerous Goods Advisory Circular 01/2025 bans using a power bank to charge a phone, or charging the power bank from the seat, on all Indian airlines. Keep it in the seat pocket or on you, not in the overhead bin.
 
 Most power banks in India are sold by mAh, not Wh. Work it out like this: **Wh = mAh x 3.7 ÷ 1,000**.
 
@@ -133,6 +143,18 @@ Yes, in your cabin bag. 20,000 mAh is about 74 Wh, which is under the 100 Wh lim
 
 No. IndiGo, Air India and Akasa Air don't allow power banks in check-in bags. Take it out before you drop your bag, or it may be pulled out at security.
 
+### Can I use a power bank on the plane?
+
+Not on Indian airlines: DGCA's circular 01/2025 bans using or charging one during the flight. Emirates, Singapore Airlines, Etihad, the Lufthansa Group and Japanese flights ban it too. Some airlines, like Qatar Airways and American, still allow it with conditions. Charge your phone before you board.
+
+### What are the power bank rules for travel to Japan?
+
+Since 24 April 2026, Japan's transport ministry (MLIT) allows **no more than 2 power banks** per passenger on flights in and out of Japan, and you **can't use them or charge them** from the seat on board. Skymark also says they can't go in the overhead bin. A 10,000 or 20,000 mAh power bank is fine in your cabin bag. See our [Japan packing list](japan-packing-list.html).
+
+### What are the power bank rules for travel to China?
+
+Since 28 June 2025, China's aviation regulator (CAAC) doesn't allow power banks **without the 3C (CCC) mark**, with an unclear mark, or from a recalled batch on flights within mainland China. Most power banks sold in India don't carry the 3C mark, so if you'll take a domestic flight in China, plan to buy one there or go without.
+
 ### Which travel adapter do I need for Thailand, Dubai or the UK?
 
 Thailand uses types A, B, C and O, so a two-pin Indian charger often fits, but a three-pin plug won't. Dubai and the UK use type G (three square pins), so you need an adapter. A universal adapter covers all three.
@@ -147,4 +169,4 @@ Yes. Nepal uses the same round-pin plugs as India (types C, D and M) at 230 V, s
 
 ## Sources
 
-Checked on 20 Nov 2026: airline rules from our [power bank page](../baggage/can-i-carry/power-bank.html) (IndiGo, Air India and Akasa Air, checked 10 Nov 2026), and plug types and voltages from Wikipedia's [mains electricity by country](https://en.wikipedia.org/wiki/Mains_electricity_by_country) table. The IEC's world plugs guide and the CIA World Factbook, the sources travel sites used to quote, were both retired in 2026. Product details from each Amazon.in listing, read on 20 Nov 2026.
+Checked on 20 Nov 2026: airline rules from our [power bank page](../baggage/can-i-carry/power-bank.html) (IndiGo, Air India and Akasa Air, checked 10 Nov 2026) and [power bank rules on flights worldwide](power-bank-rules-on-flights.html) (DGCA circular 01/2025, Emirates, Singapore Airlines and others). Checked on 29 Nov 2026: Japan's 24 April 2026 rule on [Skymark's cabin baggage page](https://smart.skymark.co.jp/en/baggage/cabin.html), which quotes the MLIT notice; China's 3C rule in the [Beijing government's notice of 28 June 2025](https://english.beijing.gov.cn/latest/news/202506/t20250628_4131163.html). and plug types and voltages from Wikipedia's [mains electricity by country](https://en.wikipedia.org/wiki/Mains_electricity_by_country) table. The IEC's world plugs guide and the CIA World Factbook, the sources travel sites used to quote, were both retired in 2026. Product details from each Amazon.in listing, read on 20 Nov 2026.

@@ -1,12 +1,20 @@
 ---
-seo_title: Perfume gift sets in India: EDP vs EDT, attar, travel sizes
-title: Perfume gift sets for men and women: EDP vs EDT, attar and travel sizes
-description: How to choose a perfume or a perfume gift set in India: EDP, EDT, deo and attar in plain words, how long each lasts on skin, 20 ml travel sizes and the 100 ml cabin rule, and gift tips for him and her.
+seo_title: How to choose perfume: EDP vs EDT, attar and gift sets
+title: How to choose perfume for men and women: EDP vs EDT, attar and gift sets
+description: How to choose perfume that suits you, for yourself or as a gift: EDP, EDT, deo and attar in plain words, how long each lasts on skin, 20 ml travel sizes and the 100 ml cabin rule, and gift tips for him and her.
 date: 2026-11-20
+updated: 2026-11-29
 category: perfumes
 photo: perfume-bottle
 ---
 Perfume is one of the easiest gifts in India, and one of the easiest to get wrong. The words on the box (EDP, EDT, deo, body perfume) tell you how strong it is and how long it lasts. Here's what they mean in plain words, plus which sizes you can take on a flight.
+
+## Quick answer: how to choose perfume
+
+1. **Choose the strength.** EDP (eau de parfum) lasts longest and suits evenings and gifts. EDT (eau de toilette) is lighter, for the office and hot days. Attar is oil with no alcohol.
+2. **Choose a scent family.** Fresh, citrus and aqua for daytime and summer; woody, oud, rose and vanilla for evenings and winter.
+3. **Test on your skin, not the paper strip.** Spray one wrist and wait 30 minutes to an hour: the smell changes as it dries, and it smells different on each person.
+4. **Not sure? Start small.** A 20 ml bottle or a set of four lets you try scents before buying a big bottle. Small bottles also fit the 100 ml cabin rule.
 
 [[toppicks:Our quick picks|See all the picks|#perfume-gift-sets-for-men]]
 [[top:B09231NL5H|Gift set for men|Four 20 ml eau de parfum sprays from Bella Vita, so he can try four scents instead of one.]]
@@ -131,6 +139,18 @@ Four 5 ml roll-on attars from Ajmal, with no alcohol (as listed): Dubai Oud, Blu
 More gift ideas: the [gift finder](../tools/gift-finder.html) sorts our picks by who the gift is for and the occasion, from birthdays and weddings to the office Secret Santa.
 
 ## Questions
+
+### How do I choose a perfume that suits me?
+
+Test it on your own skin and smell it again after 30 minutes to an hour, when the first burst has gone. Skin, sweat and the weather change how a perfume smells, so one that smells great on a friend may not on you. Try two scents at most at a time, one on each wrist, or your nose gets confused.
+
+### How do I choose perfume online without smelling it?
+
+Read the scent notes on the listing (for example citrus, woody, oud, rose, vanilla) and compare them with a perfume you already like. Buy a small 20 ml bottle or a gift set of four first, and check the return rules on the Amazon page before you buy, as they differ for perfumes.
+
+### Which perfume lasts longest?
+
+Parfum and EDP usually last longest, because they have the most perfume oil. Heavy notes like oud, amber, vanilla and woods also last longer than citrus and fresh notes. Spray on clean, moisturised skin after a bath to make any perfume last longer.
 
 ### Which is better, EDP or EDT?
 
