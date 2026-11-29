@@ -1,5 +1,5 @@
 {
- "_note": "Sources shown on each hi/can-i-carry/<slug>.html page, kept here so edits to the English page's sources do not change the Hindi page. Frozen 28 Nov 2026 from the live Hindi pages.",
+ "_note": "Sources shown on each hi/can-i-carry/<slug>.html page, kept here so edits to the English page's sources do not change the Hindi page. Frozen 29 Nov 2026 from the live Hindi pages.",
  "pages": {
   "alcohol": [
    {
@@ -59,6 +59,46 @@
    {
     "label": "Airports Authority of India",
     "url": "https://www.aai.aero/en/node/92938"
+   },
+   {
+    "label": "IndiGo dangerous goods table, effective 28 Apr to 31 Dec 2026 (PDF, read 28 Nov 2026)",
+    "url": "https://www.goindigo.in/content/dam/s6web/in/en/assets/static-pages/baggage/IndiGo-DGR-Table.pdf"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules, read 28 Nov 2026)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "Indian Customs: Baggage Rules, 2026",
+    "url": "https://taxinformation.cbic.gov.in/view-pdf/1010571/ENG/Notifications"
+   },
+   {
+    "label": "UAE government portal: customs clearance (read 28 Nov 2026)",
+    "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance"
+   },
+   {
+    "label": "GOV.UK: personal items in hand luggage (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/hand-luggage-restrictions/personal-items"
+   },
+   {
+    "label": "GOV.UK: bringing goods into Great Britain (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain"
+   },
+   {
+    "label": "TSA: what can I bring? (read 28 Nov 2026)",
+    "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/all-list"
+   },
+   {
+    "label": "Singapore Customs: duty-free concession and GST relief (read 28 Nov 2026)",
+    "url": "https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/"
+   },
+   {
+    "label": "Singapore Customs: controlled and prohibited goods (read 28 Nov 2026)",
+    "url": "https://www.customs.gov.sg/doing-business/import-operations/import-procedures/controlled-and-prohibited-goods-for-imports/"
+   },
+   {
+    "label": "GCC Unified Guide for Customs Procedures, 2025, used by Saudi Arabia (PDF, read 28 Nov 2026)",
+    "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/PDF/Unified-guide-for-customs-procedures-at-first-point-of-entry-EN-2025.pdf"
    }
   ],
   "coconut": [
@@ -77,6 +117,34 @@
    {
     "label": "Kannur Airport security list (based on BCAS rules)",
     "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "IndiGo dangerous goods table, effective 28 Apr to 31 Dec 2026 (PDF, read 28 Nov 2026)",
+    "url": "https://www.goindigo.in/content/dam/s6web/in/en/assets/static-pages/baggage/IndiGo-DGR-Table.pdf"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules, read 28 Nov 2026)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "GOV.UK: fruit, vegetables, nuts and seeds (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-food-into-great-britain/fruit-vegetables-nuts-seeds"
+   },
+   {
+    "label": "US CBP: prohibited and restricted items (read 28 Nov 2026)",
+    "url": "https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items"
+   },
+   {
+    "label": "Singapore Food Agency: food allowed for travellers (read 28 Nov 2026)",
+    "url": "https://www.sfa.gov.sg/bringing-food-for-private-consumption-from-overseas/list-of-food---food-products-allowed"
+   },
+   {
+    "label": "GCC Unified Guide for Customs Procedures, 2025, used by Saudi Arabia (PDF, read 28 Nov 2026)",
+    "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/PDF/Unified-guide-for-customs-procedures-at-first-point-of-entry-EN-2025.pdf"
+   },
+   {
+    "label": "Dubai Customs passenger guide, 2025 (PDF, read 16 Nov 2026)",
+    "url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf"
    }
   ],
   "dry-fruits": [
@@ -91,6 +159,42 @@
    {
     "label": "Kannur Airport security list (based on BCAS rules)",
     "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "Akasa Air conditions of carriage (read 28 Nov 2026)",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules, read 28 Nov 2026)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "GOV.UK: fruit, vegetables, nuts and seeds (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-food-into-great-britain/fruit-vegetables-nuts-seeds"
+   },
+   {
+    "label": "GOV.UK: bringing food into Great Britain (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-food-animals-plants-into-uk"
+   },
+   {
+    "label": "US CBP: prohibited and restricted items (read 28 Nov 2026)",
+    "url": "https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items"
+   },
+   {
+    "label": "Singapore Food Agency: food allowed for travellers (read 28 Nov 2026)",
+    "url": "https://www.sfa.gov.sg/bringing-food-for-private-consumption-from-overseas/list-of-food---food-products-allowed"
+   },
+   {
+    "label": "GCC Unified Guide for Customs Procedures, 2025, used by Saudi Arabia (PDF, read 28 Nov 2026)",
+    "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/PDF/Unified-guide-for-customs-procedures-at-first-point-of-entry-EN-2025.pdf"
+   },
+   {
+    "label": "Dubai Customs passenger guide, 2025 (PDF, read 16 Nov 2026)",
+    "url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf"
+   },
+   {
+    "label": "TSA: nuts (read 28 Nov 2026)",
+    "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/nuts"
    }
   ],
   "ghee": [
@@ -135,6 +239,22 @@
    {
     "label": "SpiceJet terms",
     "url": "https://corporate.spicejet.com/tnc.aspx"
+   },
+   {
+    "label": "IndiGo dangerous goods table, effective 28 Apr to 31 Dec 2026 (PDF, read 28 Nov 2026)",
+    "url": "https://www.goindigo.in/content/dam/s6web/in/en/assets/static-pages/baggage/IndiGo-DGR-Table.pdf"
+   },
+   {
+    "label": "Akasa Air conditions of carriage (read 28 Nov 2026)",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "GOV.UK: electronic devices in hand luggage (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/hand-luggage-restrictions/electronic-devices-and-electrical-items"
+   },
+   {
+    "label": "TSA: what can I bring? (read 28 Nov 2026)",
+    "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/all-list"
    }
   ],
   "laptop": [
@@ -157,6 +277,30 @@
    {
     "label": "Kannur Airport security list (based on BCAS rules)",
     "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "IndiGo dangerous goods table, effective 28 Apr to 31 Dec 2026 (PDF, read 28 Nov 2026)",
+    "url": "https://www.goindigo.in/content/dam/s6web/in/en/assets/static-pages/baggage/IndiGo-DGR-Table.pdf"
+   },
+   {
+    "label": "GOV.UK: electronic devices in hand luggage (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/hand-luggage-restrictions/electronic-devices-and-electrical-items"
+   },
+   {
+    "label": "TSA: laptops (read 28 Nov 2026)",
+    "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/laptops"
+   },
+   {
+    "label": "Indian Customs: Baggage Rules, 2026",
+    "url": "https://taxinformation.cbic.gov.in/view-pdf/1010571/ENG/Notifications"
+   },
+   {
+    "label": "UAE government portal: customs clearance (read 28 Nov 2026)",
+    "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance"
+   },
+   {
+    "label": "GCC Unified Guide for Customs Procedures, 2025, used by Saudi Arabia (PDF, read 28 Nov 2026)",
+    "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/PDF/Unified-guide-for-customs-procedures-at-first-point-of-entry-EN-2025.pdf"
    }
   ],
   "liquids": [
@@ -175,6 +319,22 @@
    {
     "label": "Airports Authority of India",
     "url": "https://www.aai.aero/en/node/92938"
+   },
+   {
+    "label": "Akasa Air conditions of carriage (read 28 Nov 2026)",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "IndiGo dangerous goods table, effective 28 Apr to 31 Dec 2026 (PDF, read 28 Nov 2026)",
+    "url": "https://www.goindigo.in/content/dam/s6web/in/en/assets/static-pages/baggage/IndiGo-DGR-Table.pdf"
+   },
+   {
+    "label": "GOV.UK: liquids in hand luggage (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/hand-luggage-restrictions/liquids"
+   },
+   {
+    "label": "TSA liquids, aerosols and gels rule (read 28 Nov 2026)",
+    "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule"
    }
   ],
   "medicines": [
@@ -223,6 +383,26 @@
    {
     "label": "Kannur Airport security list (based on BCAS rules)",
     "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules, read 28 Nov 2026)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "Akasa Air conditions of carriage (read 28 Nov 2026)",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "GOV.UK: personal items in hand luggage (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/hand-luggage-restrictions/personal-items"
+   },
+   {
+    "label": "TSA: nail clippers (read 28 Nov 2026)",
+    "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/nail-clippers"
+   },
+   {
+    "label": "TSA: scissors (read 28 Nov 2026)",
+    "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/scissors"
    }
   ],
   "perfume": [
@@ -245,6 +425,38 @@
    {
     "label": "SpiceJet baggage FAQ",
     "url": "https://corporate.spicejet.com/airtravelbaggagefaq.aspx"
+   },
+   {
+    "label": "IndiGo dangerous goods table, effective 28 Apr to 31 Dec 2026 (PDF, read 28 Nov 2026)",
+    "url": "https://www.goindigo.in/content/dam/s6web/in/en/assets/static-pages/baggage/IndiGo-DGR-Table.pdf"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules, read 28 Nov 2026)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "UAE government portal: customs clearance (read 28 Nov 2026)",
+    "url": "https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance"
+   },
+   {
+    "label": "GOV.UK: liquids in hand luggage (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/hand-luggage-restrictions/liquids"
+   },
+   {
+    "label": "GOV.UK: bringing goods into Great Britain (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain"
+   },
+   {
+    "label": "TSA: perfume (read 28 Nov 2026)",
+    "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/perfume"
+   },
+   {
+    "label": "Singapore Customs: duty-free concession and GST relief (read 28 Nov 2026)",
+    "url": "https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/"
+   },
+   {
+    "label": "GCC Unified Guide for Customs Procedures, 2025, used by Saudi Arabia (PDF, read 28 Nov 2026)",
+    "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/PDF/Unified-guide-for-customs-procedures-at-first-point-of-entry-EN-2025.pdf"
    }
   ],
   "pickle": [
@@ -259,6 +471,38 @@
    {
     "label": "Akasa Air conditions of carriage",
     "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Akasa Air conditions of carriage (read 28 Nov 2026)",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules, read 28 Nov 2026)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "GOV.UK: bringing food into Great Britain (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-food-animals-plants-into-uk"
+   },
+   {
+    "label": "US CBP: prohibited and restricted items (read 28 Nov 2026)",
+    "url": "https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items"
+   },
+   {
+    "label": "Singapore Food Agency: food allowed for travellers (read 28 Nov 2026)",
+    "url": "https://www.sfa.gov.sg/bringing-food-for-private-consumption-from-overseas/list-of-food---food-products-allowed"
+   },
+   {
+    "label": "GCC Unified Guide for Customs Procedures, 2025, used by Saudi Arabia (PDF, read 28 Nov 2026)",
+    "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/PDF/Unified-guide-for-customs-procedures-at-first-point-of-entry-EN-2025.pdf"
+   },
+   {
+    "label": "Dubai Customs passenger guide, 2025 (PDF, read 16 Nov 2026)",
+    "url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf"
+   },
+   {
+    "label": "GOV.UK: meat, dairy, fish and animal products (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-food-into-great-britain/meat-dairy-fish-animal-products"
    }
   ],
   "power-bank": [
@@ -333,6 +577,42 @@
    {
     "label": "Kannur Airport security list (based on BCAS rules)",
     "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "Akasa Air conditions of carriage (read 28 Nov 2026)",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules, read 28 Nov 2026)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "GOV.UK: bringing food into Great Britain (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-food-animals-plants-into-uk"
+   },
+   {
+    "label": "GOV.UK: fruit, vegetables, nuts and seeds (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-food-into-great-britain/fruit-vegetables-nuts-seeds"
+   },
+   {
+    "label": "US CBP: prohibited and restricted items (read 28 Nov 2026)",
+    "url": "https://www.cbp.gov/travel/us-citizens/know-before-you-go/prohibited-and-restricted-items"
+   },
+   {
+    "label": "Singapore Food Agency: food allowed for travellers (read 28 Nov 2026)",
+    "url": "https://www.sfa.gov.sg/bringing-food-for-private-consumption-from-overseas/list-of-food---food-products-allowed"
+   },
+   {
+    "label": "GCC Unified Guide for Customs Procedures, 2025, used by Saudi Arabia (PDF, read 28 Nov 2026)",
+    "url": "https://www.adcustoms.gov.ae/-/media/Project/ADCustom/ADCustom/PDF/Unified-guide-for-customs-procedures-at-first-point-of-entry-EN-2025.pdf"
+   },
+   {
+    "label": "Dubai Customs passenger guide, 2025 (PDF, read 16 Nov 2026)",
+    "url": "https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf"
+   },
+   {
+    "label": "TSA: spices, dry (read 28 Nov 2026)",
+    "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/spices-dry"
    }
   ],
   "sweets-and-home-food": [
