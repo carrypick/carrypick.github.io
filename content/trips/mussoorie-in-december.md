@@ -3,6 +3,7 @@ seo_title: Mussoorie in December 2026: snow chances, Winterline, plan
 title: Mussoorie in December: weather, snow, the Winterline and what to wear
 description: Plan Mussoorie for December or December end: IMD temperatures, the real chances of snow, the Winterline sunsets, a 2-day and 3-day plan with Mall Road, Gun Hill, Landour, George Everest's house and Dhanaulti, getting there from Delhi and Dehradun, New Year traffic, and what to wear.
 date: 2026-11-24
+updated: 2026-11-29
 place: Mussoorie
 photo: mussoorie-hills
 best: Mar–Jun and Sep–Nov; Dec–Jan are cold and clear
@@ -11,6 +12,13 @@ feature_until: 2027-01-31
 glance: Weather in December=About 13 °C by day and 5 °C at night (IMD averages) | January=Colder: about 10 °C and 3 °C | Snow=Possible but not certain. Most recent first snows came in January | Winterline=A band of colour on the horizon at sunset, from mid-October to mid-January (Uttarakhand Tourism) | Height=About 2,000 m; Lal Tibba is the highest point | Get there=Train or fly to Dehradun, then 38 km up the hill | Emergency=112, tourism helpline 1364
 ---
 Mussoorie in December is cold, sunny and clear, with long views of the snow peaks and the famous "Winterline" at sunset. Snow is possible but not certain. This guide covers the weather, the chances of snow, a simple 2-day and 3-day plan, getting there from Delhi and Dehradun, New Year traffic, and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- No snow in Mussoorie so far this season, as far as we could find. On 29 November, IMD showed Mussoorie nights about 4 °C warmer than normal, with clear or partly cloudy skies up to 5 December.
+- Not announced yet as of 29 Nov 2026: dates for the Winterline Carnival 2026. Recent editions ran in the last week of December. Check with the Dehradun district before you plan around it.
+- Not announced yet as of 29 Nov 2026: a Christmas and New Year traffic plan for Mussoorie. Check Dehradun Police updates before you drive.
+- Driving from another state? Since February 2026, Uttarakhand takes a green cess from out-of-state cars through FASTag at its borders. Two-wheelers and electric, CNG and hybrid cars are exempt (Patrika, 11 Feb 2026).
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -76,7 +84,7 @@ From the Dehradun district website:
 
 - **By train:** the nearest station is Dehradun, about 36 km away. Trains from Delhi include the Shatabdi Express, Jan Shatabdi Express, Doon Express and Dehradun AC Express. A Vande Bharat also runs from Delhi's Anand Vihar to Dehradun. Check times on [NTES](https://enquiry.indianrail.gov.in/mntes/) or IRCTC.
 - **By air:** the nearest airport is Jolly Grant, about 20 km from Dehradun city, with direct flights from Delhi and Mumbai.
-- **By road:** Mussoorie is 38 km from Dehradun. The district site says the drive from Delhi to Dehradun takes about 4 hours.
+- **By road:** Mussoorie is 38 km from Dehradun. The district site says the drive from Delhi to Dehradun takes about 4 hours. Cars from other states pay Uttarakhand's green cess through FASTag at the border, so keep your FASTag topped up.
 - **By bus:** buses for Mussoorie leave from the Mussoorie bus station at Dehradun railway station.
 
 Flying? See the [cabin bag rules for Indian airlines](../baggage/index.html). Going by train? Check the [Indian Railways luggage rules](../baggage/train-luggage-rules.html).
@@ -87,7 +95,7 @@ Flying? See the [cabin bag rules for Indian airlines](../baggage/index.html). Go
 
 - **Book early.** Mussoorie is one of the most popular New Year trips from Delhi.
 - **This year Christmas is on a Friday,** and so is New Year's Day (1 January 2027), so both are long weekends.
-- **The Winterline Carnival:** Mussoorie holds a winter carnival at the end of December. The 2025 edition ran from 24 to 29 December (news reports). The 2026 dates had not been announced when we checked.
+- **The Winterline Carnival:** Mussoorie holds a winter carnival at the end of December. The 2025 edition ran from 24 to 29 December (news reports). The 2026 dates had not been announced when we checked on 29 November 2026.
 - **Expect diversions.** On busy days, news reports say Dehradun Police send traffic via Kimadi and Hathipaon, with parking at King Craig and taxis or shuttles into town. (Not an official notice: check Dehradun Police updates before you drive.)
 - **Carry your hotel booking** on your phone.
 
@@ -178,4 +186,4 @@ A thermal, a sweater and a warm, windproof jacket, plus a woollen cap and gloves
 
 ## Sources
 
-Checked on 24 Nov 2026: Uttarakhand Tourism on [Mussoorie](https://uttarakhandtourism.gov.in/destination/mussoorie), the Dehradun district pages on [Mussoorie](https://dehradun.nic.in/tourist-place/mussoorie/) and [how to reach](https://dehradun.nic.in/how-to-reach/), Incredible India on [Sir George Everest's house](https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/sir-george-everests-house), IMD's 1971–2000 normals for Mussoorie (as tabled on [Wikipedia's Mussoorie page](https://en.wikipedia.org/wiki/Mussoorie), which cites IMD), the [Uttarakhand State Disaster Management Authority](https://usdma.uk.gov.in/), [Tourist Care Uttarakhand](https://registrationandtouristcare.uk.gov.in/dashboard.php) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Not confirmed on an official page: Mussoorie's exact height, the January 2026 snow report, the Winterline Carnival dates, the Surkanda Devi ropeway, Kempty Falls' winter flow, and the traffic plan. Weather, roads and rules change, so check before you travel.
+Checked on 24 Nov 2026: Uttarakhand Tourism on [Mussoorie](https://uttarakhandtourism.gov.in/destination/mussoorie), the Dehradun district pages on [Mussoorie](https://dehradun.nic.in/tourist-place/mussoorie/) and [how to reach](https://dehradun.nic.in/how-to-reach/), Incredible India on [Sir George Everest's house](https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/sir-george-everests-house), IMD's 1971–2000 normals for Mussoorie (as tabled on [Wikipedia's Mussoorie page](https://en.wikipedia.org/wiki/Mussoorie), which cites IMD), the [Uttarakhand State Disaster Management Authority](https://usdma.uk.gov.in/), [Tourist Care Uttarakhand](https://registrationandtouristcare.uk.gov.in/dashboard.php) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Not confirmed on an official page: Mussoorie's exact height, the January 2026 snow report, the Winterline Carnival dates, the Surkanda Devi ropeway, Kempty Falls' winter flow, and the traffic plan. Checked on 29 Nov 2026: [IMD Mussoorie forecast](https://city.imd.gov.in/citywx/city_weather_test_try_warnings.php?id=42112), and news reports on the green cess ([Patrika, 11 Feb 2026](https://www.patrika.com/en/dehradun-2/green-cess-to-be-levied-on-vehicles-entering-uttarakhand-collection-system-operational-at-11-locations-20340570)). Weather, roads and rules change, so check before you travel.

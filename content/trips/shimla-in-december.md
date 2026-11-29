@@ -3,14 +3,22 @@ seo_title: Shimla in December 2026: snowfall chances, weather, toy train
 title: Shimla in December and January: snow, weather and what to wear
 description: Plan Shimla for December or January: IMD temperatures, when snow usually comes, the Kalka–Shimla toy train, Kufri and Narkanda, the ice rink and winter carnival, snow roads, and what to wear.
 date: 2026-11-16
+updated: 2026-11-29
 place: Shimla
 best: Dec–Feb; snow likelier in Jan–Feb
 photo: shimla-snow
 packing: hills
 feature_until: 2027-01-31
-glance: Weather in December=About 12 °C by day and 4 °C at night (IMD averages) | January=Colder: about 9 °C by day and 2 °C at night | Snow=Usually from late December to early March. More likely in January and February than in December | White Christmas=Rain or snow fell on 9 of 40 Christmas Days (IMD, 1971–2010) | Height=About 2,205 m | Train=Toy train from Kalka, a UNESCO World Heritage railway | Airports=Chandigarh (IXC) has the most flights. Shimla's small airport at Jubbarhatti is 23 km away | Emergency=112
+glance: Weather in December=About 12 °C by day and 4 °C at night (IMD averages) | January=Colder: about 9 °C by day and 2 °C at night | Snow=Usually from late December to early March. More likely in January and February than in December | White Christmas=Rain or snow fell on 9 of 40 Christmas Days (IMD, 1971–2010) | Height=About 2,205 m | Train=Toy train from Kalka, a UNESCO World Heritage railway. Stopped since late August 2026 after track damage; check before you book | Airports=Chandigarh (IXC) has the most flights. Shimla's small airport at Jubbarhatti is 23 km away | Emergency=112
 ---
 Shimla in December is cold and mostly dry, with sunny days and nights close to freezing. Many people go hoping for snow at Christmas or New Year. Snow can come in late December, but in Shimla it is much more likely in January and February. This guide covers the weather, the real chances of snow, how to get there, the toy train, winter roads and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- The Kalka–Shimla toy train is not running. Monsoon damage to the track in Solan district stopped it in late August 2026, and railway officials said it might resume around January (ANI report, 27 Oct 2026). Check NTES before you book.
+- No snow in Shimla town or Kufri so far this season, as far as we could find. On 29 November, IMD showed Shimla 3–4 °C warmer than normal, with no rain or snow forecast up to 5 December.
+- Winter carnival: in December 2025 the state approved holding it every year from 24 December to 1 January (Inshorts, 19 Dec 2025). Not announced yet as of 29 Nov 2026: the 2026 programme.
+- Not announced yet as of 29 Nov 2026: the start of the ice skating season. Last year it began on 4 December 2025, and it depends on cold, clear nights.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -50,7 +58,7 @@ So if snow matters most, plan for January or February, keep your dates flexible,
 ## Getting to Shimla
 
 - **By air:** Chandigarh (IXC) is the nearest big airport, about 120 km from Shimla by road. Shimla's own airport at Jubbarhatti is 23 km from the city, but the Shimla district says it works only some of the time, depending on the season and weather. Alliance Air's Delhi flights have stopped and restarted several times; in January 2026 the state agreed to pay to keep them running every day. Check the current schedule before you plan around it, and expect delays in bad weather.
-- **By train:** take a train from Delhi to Kalka, then the toy train up to Shimla (see below). The overnight Kalka Mail from Delhi reaches Kalka early in the morning, in time for the first toy trains.
+- **By train:** take a train from Delhi to Kalka, then the toy train up to Shimla (see below; it was not running in late 2026). The overnight Kalka Mail from Delhi reaches Kalka early in the morning, in time for the first toy trains.
 - **By road:** Shimla is about 350 km from Delhi. Himachal Pradesh Tourism says ordinary and luxury buses run regularly from Delhi and Chandigarh, and many people take an overnight Volvo.
 
 Going by train? Check the [Indian Railways luggage rules](../baggage/train-luggage-rules.html). Flying? See the [cabin bag rules for Indian airlines](../baggage/index.html) and [what you can carry on a flight](../baggage/can-i-carry.html).
@@ -59,7 +67,7 @@ Going by train? Check the [Indian Railways luggage rules](../baggage/train-lugga
 
 ### The Kalka–Shimla toy train
 
-The narrow-gauge line from Kalka to Shimla was built between 1898 and 1903 and has more than 100 tunnels. It is a UNESCO World Heritage Site, as one of the Mountain Railways of India. The 96 km ride takes about 5 to 6 hours, and several trains run each way every day, including the Himalayan Queen, the Shivalik Express and a Vistadome coach. Book early for the holidays, because seats fill up fast, and carry a warm layer: the coaches get cold as the train climbs.
+The narrow-gauge line from Kalka to Shimla was built between 1898 and 1903 and has more than 100 tunnels. It is a UNESCO World Heritage Site, as one of the Mountain Railways of India. The 96 km ride takes about 5 to 6 hours, and in normal times several trains run each way every day, including the Himalayan Queen, the Shivalik Express and a Vistadome coach. **This winter, check first:** news reports in October 2026 said the line had been shut since late August after monsoon damage in Solan district, and might reopen around January. Until it does, take a bus or taxi from Kalka or Chandigarh. When it runs, book early for the holidays, because seats fill up fast, and carry a warm layer: the coaches get cold as the train climbs.
 
 ## Getting around Shimla
 
@@ -71,7 +79,7 @@ The narrow-gauge line from Kalka to Shimla was built between 1898 and 1903 and h
 
 - **The Ridge and Christ Church.** The Ridge is Shimla's open square, with clear views of snow peaks on fine days. The neo-Gothic Christ Church stands on it and is decorated for Christmas.
 - **Ice skating.** Shimla's open-air rink, below the Ridge near Lakkar Bazaar, freezes naturally on cold nights. It has been running since 1920. Last winter's sessions began on 4 December 2025. Skating depends on the cold, so there are fewer sessions in warm winters.
-- **Shimla Winter Carnival.** Last year the Shimla Municipal Corporation held a winter carnival on the Ridge from 24 December 2025 into the first days of January, with music and cultural shows. Dates for this winter haven't been announced yet.
+- **Shimla Winter Carnival.** Last year the Shimla Municipal Corporation held a winter carnival on the Ridge from 24 December 2025 into the first days of January, with music and cultural shows. The state then approved holding it every year from 24 December to 1 January, but this winter's programme hadn't been announced by 29 November 2026.
 - **Jakhoo Temple.** Shimla's highest point, at 2,445 m, with a temple to Lord Hanuman.
 - **Viceregal Lodge.** The 1888 stone building where the Viceroys lived, now the Indian Institute of Advanced Study. Parts of it are open to visitors.
 - **Kufri, Fagu and Narkanda for snow.** These are the closest places to find snow. Narkanda, near Hatu Peak, has slopes for skiing when there's enough snow.
@@ -156,7 +164,7 @@ Shimla is easier to reach, with the toy train from Kalka and good roads from Cha
 
 ### Does the toy train run in winter?
 
-Yes, the Kalka–Shimla toy train runs all year. Book early for Christmas and New Year, and expect delays after heavy snow.
+Normally yes, all year. But news reports in October 2026 said it had been stopped since late August 2026 after monsoon damage to the track, and might resume around January 2027. Check NTES or IRCTC before you plan around it. When it runs, book early for Christmas and New Year.
 
 ## Related guides
 
@@ -165,4 +173,4 @@ Yes, the Kalka–Shimla toy train runs all year. Book early for Christmas and Ne
 
 ## Sources
 
-Checked on 16 Nov 2026: [IMD Shimla December extremes and averages](https://mausam.imd.gov.in/shimla/mcdata/shimla_dec.pdf) and [January](https://mausam.imd.gov.in/shimla/mcdata/shimla_jan.pdf) (1971–2000 averages), [IMD's climate of Shimla](https://mausam.imd.gov.in/shimla/mcdata/cli_shimla.pdf) (snowfall, Christmas weather), [Himachal Pradesh Tourism: Shimla](https://himachaltourism.gov.in/destination/shimla/), Shimla district's pages on [how to reach](https://hpshimla.nic.in/how-to-reach/) and [Kufri](https://hpshimla.nic.in/tourist-place/kufri/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: Shimla's first snow on 23 January 2026 ([All India Radio](https://www.newsonair.gov.in/himachal-witnesses-first-major-snowfall-of-the-season-cold-wave-intensifies/), [Deccan Chronicle](https://www.deccanchronicle.com/amp/nation/shimla-gets-first-snowfall-of-season-dry-spell-ends-1932163)), the 2025 winter carnival ([Tribune](https://www.tribuneindia.com/news/himachal/shimla-to-host-winter-carnival-from-december-24)), the ice rink's 2025 season ([Tribune](https://www.tribuneindia.com/news/himachal/get-ready-for-winter-adventure-shimlas-ice-skating-sessions-to-begin-from-december-4)), the Delhi–Shimla flight ([Tribune](https://www.tribuneindia.com/news/himachal/state-to-pay-32-cr-a-year-to-keep-shimla-flights-airborne/)) and roads after snow ([Tribune, January 2020](https://www.tribuneindia.com/news/vehicular-traffic-suspended-beyond-shimla-following-snow-29531), [Tribune, December 2020](https://www.tribuneindia.com/news/himachal/nh-5-opened-in-the-afternoon-after-snow-cleared-at-kufri-fagu-shilaru-narkanda-l-dry-weather-forec-190653)). Weather and roads change quickly in winter, so check before you travel.
+Checked on 16 Nov 2026: [IMD Shimla December extremes and averages](https://mausam.imd.gov.in/shimla/mcdata/shimla_dec.pdf) and [January](https://mausam.imd.gov.in/shimla/mcdata/shimla_jan.pdf) (1971–2000 averages), [IMD's climate of Shimla](https://mausam.imd.gov.in/shimla/mcdata/cli_shimla.pdf) (snowfall, Christmas weather), [Himachal Pradesh Tourism: Shimla](https://himachaltourism.gov.in/destination/shimla/), Shimla district's pages on [how to reach](https://hpshimla.nic.in/how-to-reach/) and [Kufri](https://hpshimla.nic.in/tourist-place/kufri/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: Shimla's first snow on 23 January 2026 ([All India Radio](https://www.newsonair.gov.in/himachal-witnesses-first-major-snowfall-of-the-season-cold-wave-intensifies/), [Deccan Chronicle](https://www.deccanchronicle.com/amp/nation/shimla-gets-first-snowfall-of-season-dry-spell-ends-1932163)), the 2025 winter carnival ([Tribune](https://www.tribuneindia.com/news/himachal/shimla-to-host-winter-carnival-from-december-24)), the ice rink's 2025 season ([Tribune](https://www.tribuneindia.com/news/himachal/get-ready-for-winter-adventure-shimlas-ice-skating-sessions-to-begin-from-december-4)), the Delhi–Shimla flight ([Tribune](https://www.tribuneindia.com/news/himachal/state-to-pay-32-cr-a-year-to-keep-shimla-flights-airborne/)) and roads after snow ([Tribune, January 2020](https://www.tribuneindia.com/news/vehicular-traffic-suspended-beyond-shimla-following-snow-29531), [Tribune, December 2020](https://www.tribuneindia.com/news/himachal/nh-5-opened-in-the-afternoon-after-snow-cleared-at-kufri-fagu-shilaru-narkanda-l-dry-weather-forec-190653)). Checked on 29 Nov 2026: [IMD Shimla forecast](https://city.imd.gov.in/citywx/city_weather_test_try_warnings.php?id=42083); news reports on the toy train ([ANI via Devdiscourse, 27 Oct 2026](https://www.devdiscourse.com/article/headlines/3998110-shimla-tourism-stakeholders-seek-early-restoration-of-toy-train-service-warn-of-protest), [ANI via NewKerala, 5 Sep 2026](https://www.newkerala.com/news/a/himachal-kalka-shimla-toy-train-partially-resumes-operations-tourists-526.htm)), November snow in Himachal's higher reaches only ([ANI via NewKerala, 13 Nov 2026](https://www.newkerala.com/news/a/imd-forecasts-snowfall-higher-reaches-himachal-over-next-275.htm)) and the yearly carnival dates ([Inshorts, 19 Dec 2025](https://inshorts.com/en/news/shimla-winter-carnival-to-light-up-holiday-season-every-year-1766118340096)). Weather and roads change quickly in winter, so check before you travel.

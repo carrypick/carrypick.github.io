@@ -3,6 +3,7 @@ seo_title: Auli in December 2026: snow, skiing, ropeway, how to reach
 title: Auli in December: snow, skiing, weather and what to wear
 description: Plan Auli for December or December end: will there be snow, when GMVN's ski courses start, IMD temperatures for Joshimath, the closed ropeway and the road up, a 3-day plan with Gorson Bugyal, getting there from Delhi and Rishikesh, and what to wear.
 date: 2026-11-24
+updated: 2026-11-29
 place: Auli
 photo: auli-snow
 best: Jan–Mar for snow and skiing; late Dec if you're lucky
@@ -11,6 +12,14 @@ feature_until: 2027-01-31
 glance: Weather in December=About 13 °C by day and 4 °C at night in Joshimath (IMD averages). Auli is higher and colder | Snow=Not certain in December. Official pages name January to March as the snow and ski season | Skiing=GMVN's 2025–26 ski courses ran from 8 January to 31 March, with no December batches | Ropeway=The Joshimath–Auli ropeway has been shut since January 2023. Go up by road | Height=About 2,500 to 3,050 m | Get there=Fly to Dehradun or take a train to Rishikesh, then a long drive via Joshimath (16 km below Auli) | Emergency=112, disaster 1070, tourism helpline 1364
 ---
 Auli is Uttarakhand's ski slope: open meadows and oak and deodar forest above Joshimath, with views of Nanda Devi. In December it's cold and quiet, but snow isn't certain: the official snow and ski season is January to March. This guide covers the weather, the chances of snow, skiing, the closed ropeway and the road up, a simple 3-day plan, getting there, and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Kedarnath had its first heavy snow in late October, and Badrinath got fresh snow in early and mid-November 2026 (DD India and ANI reports). We found no report of snow in Auli itself yet.
+- IMD's Joshimath forecast on 29 November: clear until 2 December, then rain and thunderstorms on 3–5 December, with nights down to about 2 °C. Auli is higher and colder, so watch the forecast that week.
+- The Joshimath–Auli ropeway is still closed. We found no reopening notice as of 29 Nov 2026. Go up by road.
+- Not announced yet as of 29 Nov 2026: GMVN's 2026–27 ski course dates. Its skiing page still shows the 2025–26 programme (January to March).
+- Not announced yet as of 29 Nov 2026: dates for the 2027 National Skiing Championship and Winter Carnival at Auli. Last year's began on 13 February 2026.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -194,4 +203,4 @@ Thermals, a thick fleece and a warm hooded jacket, plus a woollen cap, gloves an
 
 ## Sources
 
-Checked on 24 Nov 2026: Uttarakhand Tourism on [Auli](https://uttarakhandtourism.gov.in/destination/auli), GMVN's [skiing page](https://gmvnonline.com/skiing) (2025–26 ski course programme and Kuari Pass trek), the Chamoli district pages on [Auli](https://chamoli.gov.in/tourist-place/auli/) and [how to reach](https://chamoli.gov.in/how-to-reach/), IMD's 1971–2000 normals for Joshimath (as tabled on [Wikipedia's Joshimath page](https://en.wikipedia.org/wiki/Joshimath), which cites IMD), All India Radio on the [2026 National Skiing Championship](https://www.newsonair.gov.in/four-day-national-skiing-championship-and-winter-carnival-begins-at-auli), the [Uttarakhand State Disaster Management Authority](https://usdma.uk.gov.in/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Not confirmed on an official page: the ropeway's current status and the plans for a new one, December 2025's lack of snow, the January 2026 road closure, the chair lift for this winter and the Delhi–Auli distance. Weather, roads and rules change, so check before you travel.
+Checked on 24 Nov 2026: Uttarakhand Tourism on [Auli](https://uttarakhandtourism.gov.in/destination/auli), GMVN's [skiing page](https://gmvnonline.com/skiing) (2025–26 ski course programme and Kuari Pass trek), the Chamoli district pages on [Auli](https://chamoli.gov.in/tourist-place/auli/) and [how to reach](https://chamoli.gov.in/how-to-reach/), IMD's 1971–2000 normals for Joshimath (as tabled on [Wikipedia's Joshimath page](https://en.wikipedia.org/wiki/Joshimath), which cites IMD), All India Radio on the [2026 National Skiing Championship](https://www.newsonair.gov.in/four-day-national-skiing-championship-and-winter-carnival-begins-at-auli), the [Uttarakhand State Disaster Management Authority](https://usdma.uk.gov.in/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Not confirmed on an official page: the ropeway's current status and the plans for a new one, December 2025's lack of snow, the January 2026 road closure, the chair lift for this winter and the Delhi–Auli distance. Checked on 29 Nov 2026: [IMD Joshimath forecast](https://city.imd.gov.in/citywx/city_weather_test_try_warnings.php?id=42116) and GMVN's [skiing page](https://gmvnonline.com/skiing) (still the 2025–26 programme); news reports on this season's snow at Kedarnath and Badrinath ([DD India, 2 Nov 2026](https://ddindia.co.in/2026/11/fresh-snowfall-blankets-badrinath-temperatures-drop-sharply-in-uttarakhand/), [ANI via NewKerala, 15 Nov 2026](https://www.newkerala.com/news/a/temperatures-plummet-badrinath-as-fresh-snowfall-precedes-winter-765.htm)). Weather, roads and rules change, so check before you travel.
