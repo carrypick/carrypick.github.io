@@ -3,6 +3,7 @@ seo_title: Darjeeling in December 2026: weather, snow chances, toy train
 title: Darjeeling in December and January: weather, snow and what to wear
 description: Plan Darjeeling for December or January: IMD temperatures, the real chances of snowfall, Tiger Hill sunrise and its vehicle pass, toy train joy rides, Sandakphu snow, getting there from Bagdogra and NJP, and what to wear.
 date: 2026-11-16
+updated: 2026-11-29
 place: Darjeeling
 best: Oct–Dec for clear views; Jan is the coldest
 photo: darjeeling-toy-train
@@ -11,6 +12,14 @@ feature_until: 2027-01-31
 glance: Weather in December=About 14 °C by day and 4 °C at night (IMD averages) | January=Colder: about 11 °C by day and 2 °C at night | Rain=Very little: December is one of the driest months | Snow=Rare in Darjeeling town. Sandakphu, higher up, gets snow most winters | Height=About 2,100 m | Train=Toy train (Darjeeling Himalayan Railway), a UNESCO World Heritage Site | Get there=Fly to Bagdogra (IXB) or take a train to New Jalpaiguri (NJP), then go up by road | Emergency=112
 ---
 Darjeeling in December is cold, dry and clear. The days are sunny, the nights are close to freezing, and the views of Kanchenjunga are among the best of the year. Many people hope for snow, but snow in Darjeeling town is rare. This guide covers the weather, the real chances of snow, Tiger Hill at sunrise, the toy train, how to get there and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- The Ghum Winter Festival 2026 runs from 28 November to 6 December, organised by the Darjeeling Himalayan Railway, says a GKToday news report of 5 Nov 2026. It opens at Ghum station.
+- Joy rides from 1 October 2026: four diesel trips a day between Darjeeling and Ghum at ₹800 a trip, plus the Red Panda steam ride (₹1,530) and Mukta Dhara diesel ride (₹1,030) from Kurseong, says Outlook Traveller. Check on IRCTC that they still run on your date.
+- Not announced yet as of 29 Nov 2026: we found no railway notice on the full NJP–Darjeeling train (52541/52540) this winter. Check its status on IRCTC or NTES before you plan around it.
+- Not announced yet as of 29 Nov 2026: no new rule for the Tiger Hill vehicle pass. The pass system from 2019 is the latest we found, so ask your hotel or driver.
+- The Himalayan Mountaineering Institute's own website lists office hours of Monday to Saturday, 9:30 AM to 4:30 PM, closed on Sundays and government holidays. Travel sites disagree on the museum's closed day, so check at the gate.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -56,7 +65,7 @@ Going by train? Check the [Indian Railways luggage rules](../baggage/train-lugga
 
 The Darjeeling Himalayan Railway opened to Darjeeling in 1881. It is a narrow-gauge line, just 2 feet wide, and a UNESCO World Heritage Site since 1999, as one of the Mountain Railways of India.
 
-- **Joy rides are the easiest way to ride it.** From 1 October 2026 four diesel joy rides run between Darjeeling and Ghum. They leave Darjeeling at 9:20 AM and 11:25 AM, and Ghum at 10:25 AM and 12:30 PM. Steam rides also run on the line from Kurseong.
+- **Joy rides are the easiest way to ride it.** From 1 October 2026 four diesel joy rides run between Darjeeling and Ghum. They leave Darjeeling at 9:20 AM and 11:25 AM, and Ghum at 10:25 AM and 12:30 PM, and cost ₹800 a trip. From Kurseong, the Red Panda steam ride (₹1,530) leaves at 9 AM and the Mukta Dhara diesel ride (₹1,030) at 3:15 PM, both going to Mahanadi and back.
 - **Batasia Loop** is the famous spiral between Ghum and Darjeeling, with a war memorial and views of the peaks. Joy rides pass through it.
 - **Ghum** is India's highest railway station, at about 2,258 m.
 - **Book on IRCTC,** and book early for Christmas and New Year.
@@ -68,7 +77,7 @@ Going on to Bhutan? Indians need a passport or voter ID and pay a daily fee. See
 
 - **Tiger Hill sunrise.** At dawn, the Kanchenjunga peaks catch the first light before the hills below. On clear days you can also see the tops of Everest, Makalu and Lhotse far away. Jeeps leave Darjeeling at about 4 AM. Since September 2019 every vehicle needs a free pass from the Darjeeling traffic office, collected the day before, and the number of vehicles each day is limited. Your hotel or driver usually arranges it, but ask them early in peak season.
 - **Padmaja Naidu Himalayan Zoological Park.** Known for red pandas and snow leopards. In winter it is open from 8:30 AM to 4:00 PM. It is closed on Thursdays.
-- **Himalayan Mountaineering Institute,** next to the zoo, with a museum on Everest climbs. Check its closed day before you go.
+- **Himalayan Mountaineering Institute,** next to the zoo, with a museum on Everest climbs. Its office is closed on Sundays and government holidays, and travel sites disagree on the museum's closed day, so check before you go.
 - **Tea gardens.** Leaves are not picked from December to February, while the bushes rest. You can still walk the gardens and taste tea. The first flush (the first picking) starts around March.
 - **Chowrasta and the Mall** for walks and views, the Peace Pagoda, and Ghum Monastery.
 - **Day trips:** Mirik (a lake town) and Kalimpong are a few hours away by road.
@@ -82,7 +91,7 @@ Prefer a ready-made trip? Compare tour packages, and check what each one include
 
 - **Book early.** Darjeeling is busy from Christmas to New Year, and hotels near the Mall fill up first.
 - **Expect traffic on the hill roads,** especially between Ghum and Darjeeling. Leave early for Tiger Hill and the airport.
-- **Small festivals come and go.** The Ghum Festival around the toy train has been held from late November to early December in past years. Dates for this winter haven't been announced yet.
+- **Ghum Winter Festival.** The Darjeeling Himalayan Railway's festival around the toy train runs from 28 November to 6 December 2026, with events at Ghum, Sukna and on a heritage train between Kurseong and Darjeeling.
 
 ## Where to book your stay
 
@@ -163,3 +172,5 @@ Both are cold and mostly dry, and neither has snow for certain in December. Darj
 ## Sources
 
 Checked on 16 Nov 2026: IMD's 1991–2020 averages and records for Darjeeling (as tabled on [Wikipedia's Darjeeling page](https://en.wikipedia.org/wiki/Darjeeling), which cites IMD), [UNESCO: Mountain Railways of India](https://whc.unesco.org/en/list/944/), [Darjeeling district: Tiger Hill](https://darjeeling.gov.in/tourist-place/tiger-hill/), [Incredible India: Tiger Hill](https://www.incredibleindia.gov.in/en/west-bengal/darjeeling/tiger-hill) and [the zoo](https://www.incredibleindia.gov.in/en/west-bengal/darjeeling/padmaja-naidu-himalayan-zoological-park), the [Central Zoo Authority's zoo sheet](https://cza.nic.in/uploads/documents/zoos/information/hindi/325.pdf), [Darjeeling Police](https://darjeelingpolice.wb.gov.in/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: snow in town in 2018 ([Millennium Post](https://www.millenniumpost.in/kolkata/darjeeling-town-gives-locals-tourists-first-glimpse-of-snowfall-after-1-decade-333921)) and 2022 ([The Telegraph](https://www.telegraphindia.com/west-bengal/two-day-snowfall-drapes-darjeeling-town-delights-tourism-stakeholders/cid/1850705)), Tiger Hill snow in 2020 ([EastMojo](https://eastmojo.com/news/2020/02/26/photos-snowfall-wraps-darjeeling-in-white-blanket-tourists-enjoy/)), Sandakphu's first snow in February 2026 ([Sikkim Express](https://www.sikkimexpress.com/news-details/seasons-first-snowfall-at-sandakphu)) and tourists stranded in March 2026 ([News Arena India](https://newsarenaindia.com/states/unseasonal-snowfall-in-sandakphu-leaves-tourists-stranded/72795)), the 2026 joy rides ([Outlook Traveller](https://www.outlooktraveller.com/News/darjeelings-heritage-toy-train-gets-six-special-services-for-puja-season)), the 2024 landslide suspension ([Outlook India](https://www.outlookindia.com/traveller/famous-toy-train-service-from-new-jalpaiguri-to-darjeeling-resumes-after-four-months)), the Tiger Hill vehicle pass ([Millennium Post](https://www.millenniumpost.in/kolkata/check-on-vehicle-booking-to-tiger-hill-without-valid-passes-372350)) and winter tea dormancy ([Gaon Connection](https://www.gaonconnection.com/kisaanconnection/darjeeling-north-bengal-organic-tea-weather-climate-change-chemicals-pesticide-51919)). Sandakphu permit and guide rules: [Indiahikes](https://indiahikes.com/blog/sandakphu-trek-guide-diy). Weather and roads change quickly in winter, so check before you travel.
+
+Checked on 29 Nov 2026: the Ghum Winter Festival 2026 dates ([GKToday, 5 Nov 2026](https://www.gktoday.in/darjeeling-himalayan-railway-plans-nine-day-ghum-winter-festival-from-november-28-2026/)), joy ride fares and Kurseong timings ([Outlook Traveller](https://www.outlooktraveller.com/News/darjeelings-heritage-toy-train-gets-six-special-services-for-puja-season), [NewKerala, 26 Aug 2026](https://www.newkerala.com/news/a/darjeeling-himalayan-railway-introduce-special-joyride-services-festival-564.htm)) and the [Himalayan Mountaineering Institute](https://www.hmidarjeeling.com/) website (office hours).

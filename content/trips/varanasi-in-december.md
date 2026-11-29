@@ -3,7 +3,7 @@ seo_title: Varanasi in December 2026: 2–3 day plan, fog, Ganga aarti
 title: Varanasi in December and January: weather, a 2–3 day trip plan and what to wear
 description: Plan Varanasi for December or January: IMD temperatures, winter fog and train delays, a 2-day and 3-day trip plan, Ganga aarti and Kashi Vishwanath timings, New Year crowds, the new ropeway, Sarnath, getting there and what to wear.
 date: 2026-11-17
-updated: 2026-11-18
+updated: 2026-11-29
 place: Varanasi
 photo: varanasi-ghats-boat
 best: Oct–Mar; Dec–Jan are the coldest
@@ -12,6 +12,14 @@ feature_until: 2027-01-31
 glance: Weather in December=About 24 °C by day and 10 °C at night (IMD averages) | January=Colder: about 22 °C by day and 9 °C at night | Rain=Almost none in December | Fog=Dense fog is common from late December to January. It delays trains and flights | How long=2 days for the ghats, the temple and Sarnath, 3 with a spare foggy morning | Evening aarti=Dashashwamedh Ghat, around 6 PM in winter | Kashi Vishwanath=Opens 2:30 AM, closes 11 PM (temple trust) | Get there=Fly to Varanasi (VNS), or take a train to Varanasi Junction (BSB) | Emergency=112
 ---
 Varanasi in December and January is cool, dry and often foggy. Afternoons are sunny and pleasant for walking the ghats. Mornings and nights are cold, and the river breeze makes them feel colder. This guide covers the weather and fog, a simple 2-day and 3-day plan, the Ganga aarti, Kashi Vishwanath timings and New Year crowds, the new ropeway, how to get there and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Not open yet, as far as we could find on 29 Nov 2026: the Kashi ropeway from Varanasi Cantt to Godowlia. Second-phase trial runs were under way on 28 Oct 2026, and the city said services would begin soon, says a NewKerala (IANS) report. No opening date has been announced.
+- The ropeway fare is fixed at ₹50 for the full Cantt–Godowlia trip, and ₹40 with a smart pass, says The Print (25 Jun 2026), quoting the Varanasi Development Authority.
+- Fog cancellations for 2026–27 have started: Northern Railway has cancelled the weekly Jammu Tawi–Kathgodam trains from 10–12 January to early March 2027, says Business Today (17 Nov 2026). Not announced yet as of 29 Nov 2026: a full fog list for trains to and from Varanasi. Check NTES before you travel.
+- Dev Deepawali was on 24 November 2026, so it is over for this year.
+- Not announced yet as of 29 Nov 2026: an official winter time for the Dashashwamedh evening aarti. It follows sunset, so expect about 6 PM, and ask at your hotel.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -39,7 +47,7 @@ Long-term averages for Varanasi from the India Meteorological Department (IMD, 1
 ## Fog in Varanasi
 
 - **Dense fog is common in late December and January.** It is worst at night and early in the morning.
-- **Trains run late or get cancelled.** Every winter, Indian Railways cancels or cuts some trains in North India because of fog. In winter 2025–26, dozens of trains were cancelled from 1 December to 28 February, including some from Varanasi. Check your train status on the day, and keep spare time before a connecting flight.
+- **Trains run late or get cancelled.** Every winter, Indian Railways cancels or cuts some trains in North India because of fog. In winter 2025–26, dozens of trains were cancelled from 1 December to 28 February, including some from Varanasi. For 2026–27, the first cancellations were announced in November 2026. Check your train status on the day, and keep spare time before a connecting flight.
 - **Flights can be delayed or diverted.** Fog often delays flights into Varanasi in the morning. If you can, choose an afternoon flight and keep a free day before anything important.
 - **Morning boat rides may see little.** On foggy mornings you may not see the far bank. Sunrise views are better on clear days, so keep a spare morning if the boat ride matters to you.
 
@@ -90,7 +98,7 @@ Add a third day:
 - **By air:** Lal Bahadur Shastri International Airport (VNS) is at Babatpur, about 26 km from the city. A cab takes about an hour.
 - **By train:** the main stations are Varanasi Junction (BSB) and Banaras (BSBS). Pt. Deen Dayal Upadhyaya Junction (DDU, once Mughalsarai) is across the river. Vande Bharat trains run between New Delhi and Varanasi in about 8 hours. Check running days on IRCTC.
 - **Inside the old city:** the lanes near the ghats are too narrow for cars. Walk, or take an e-rickshaw to Godowlia and walk from there.
-- **The new Kashi ropeway** will link Varanasi Cantt station with Godowlia Chowk, 3.75 km in about 16 minutes. Trial runs began in September 2026. News reports in November said it may open by the end of the month, with a fare of about ₹50. Check that it is open before you plan around it.
+- **The new Kashi ropeway** will link Varanasi Cantt station with Godowlia Chowk, 3.75 km in about 16 minutes. Trial runs began in September 2026, and second-phase trials were still going on in late October. The fare for the full trip is fixed at ₹50. As of 29 Nov 2026 we found no opening date, so check that it is open before you plan around it.
 
 Going by train? Check the [Indian Railways luggage rules](../baggage/train-luggage-rules.html). Flying? See the [cabin bag rules for Indian airlines](../baggage/index.html) and [what you can carry on a flight](../baggage/can-i-carry.html). Taking Ganga water or sweets home? See [can I carry sweets and home food](../baggage/can-i-carry/sweets-and-home-food.html) and the [liquids rule](../baggage/can-i-carry/liquids.html).
 
@@ -102,7 +110,7 @@ Going by train? Check the [Indian Railways luggage rules](../baggage/train-lugga
 - **Walk the ghats** from Assi to Dashashwamedh in the afternoon sun. Manikarnika, the main cremation ghat, is a short walk further on. Don't take photos of cremations.
 - **Sarnath,** about 10 km away, where the Buddha gave his first sermon. The Sarnath Museum is open from 10 AM to 5 PM and is **closed on Fridays**.
 - **The old lanes** for food, Banarasi silk and brassware. Go in the afternoon, when it's warm.
-- **Dev Deepawali is on 24 November 2026,** when lakhs of lamps light the ghats. It falls before most December trips, so plan for late November if you want to see it.
+- **Dev Deepawali was on 24 November 2026,** when lakhs of lamps lit the ghats. It falls before most December trips, so plan for late November next year if you want to see it.
 
 ## Where to book your stay
 
@@ -187,3 +195,5 @@ Both have a famous Ganga aarti. Varanasi is about the ghats, the old city and it
 ## Sources
 
 Checked on 17 and 18 Nov 2026: IMD's 1991–2020 averages and records for Varanasi (as tabled on [Wikipedia's Varanasi page](https://en.wikipedia.org/wiki/Varanasi), which cites IMD), [Incredible India: Sarnath Museum](https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi/sarnath-museum) and [Dev Deepawali](https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/illuminating-the-eternal-spirit-of-kashi), the [Ministry of Tourism helpline](https://tourism.gov.in/sites/default/files/2026-02/Ministry%20of%20Tourism%20has%20set%20up%20a%2024x7%20Multi-Lingual%20Tourist%20Helpline.pdf), [Shri Kashi Vishwanath temple](https://www.shrikashivishwanath.org/) and its [daily rituals and aarti times](https://shrikashivishwanath.org/general/rituals) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: winter fog train cancellations in 2025–26 ([NewsPoint](https://www.newspointapp.com/english/india/10-trains-cancelled-till-february-end-check-the-complete-list/articleshow/125999207.cms)), the New Year darshan changes ([Free Press Journal](https://www.freepressjournal.in/india/kashi-vishwanath-temple-suspends-sparsh-and-protocol-darshan-till-january-3-amid-new-year-devotee-rush)) and crowds ([India TV](https://www.indiatvnews.com/news/india/devotees-throng-kashi-ayodhya-and-other-religious-sites-to-mark-the-beginning-of-new-year-2026-2026-01-01-1024029), [NewsDrum](https://www.newsdrum.in/national/massive-pilgrim-surge-across-up-on-new-year-10964201)), the ropeway ([Wikipedia: Kashi ropeway](https://en.wikipedia.org/wiki/Kashi_ropeway), [The Print](https://theprint.in/india/varanasi-ropeway-fare-fixed-at-rs-50-for-cantonment-godowlia-route/2969019/)), Dev Deepawali 2026 ([Free Press Journal](https://www.freepressjournal.in/lifestyle/dev-deepavali-2026-varanasi-to-glow-with-lakhs-of-diyas-on-november-24-all-you-need-to-know)) and the Delhi–Varanasi Vande Bharat ([Wikipedia](https://en.wikipedia.org/wiki/Varanasi%E2%80%93New_Delhi_Vande_Bharat_Express)). Aarti times come from local travel sites and vary with sunset. Weather and timings change, so check before you travel.
+
+Checked on 29 Nov 2026: ropeway trials ([NewKerala/IANS, 28 Oct 2026](https://www.newkerala.com/news/a/uttar-pradesh-second-phase-trial-runs-underway-kashi-urban-528.htm)) and fare ([The Print, 25 Jun 2026](https://theprint.in/india/varanasi-ropeway-fare-fixed-at-rs-50-for-cantonment-godowlia-route/2969019/)), the first 2026–27 fog cancellations ([Business Today, 17 Nov 2026](https://www.businesstoday.in/india/story/northern-railway-cancels-jammu-tawi-kathgodam-weekly-trains-for-winter-567997-2026-11-17)) and train status on [NTES](https://enquiry.indianrail.gov.in/).

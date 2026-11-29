@@ -3,6 +3,7 @@ seo_title: Hampi in December 2026: weather, tickets and a 2-day plan
 title: Hampi in December: weather, monuments, a 2-day plan and what to wear
 description: Plan Hampi for December or December end: IMD temperatures, the monument hours and where to buy the ASI ticket, the Virupaksha temple timings, a simple 2-day plan with the stone chariot, Hemakuta and Matanga hills, getting there from Bengaluru by the overnight train or a flight, and what to wear.
 date: 2026-11-24
+updated: 2026-11-29
 place: Hampi
 photo: hampi-stone-chariot
 best: Oct–Feb, says Karnataka Tourism
@@ -11,6 +12,13 @@ feature_until: 2027-02-28
 glance: Weather in December=About 30 °C by day and 16 °C at night (IMD averages for Ballari, nearby), almost no rain | Best time=October to February, says Karnataka Tourism | Monuments=Open sunrise to sunset; an ASI entry ticket is needed | Virupaksha temple=6 AM to 12 noon and 4:30 to 9 PM | Get there=Train to Hosapete Junction (about 13 km); Bengaluru is about 340 km | Emergency=112; police 100; Karnataka Tourism Police 94485 88866
 ---
 Hampi in December is warm and dry by day, with cool mornings: the best time to walk among the ruins of Vijayanagara, the 14th to 16th century capital that UNESCO listed in 1986. This guide covers the weather, monument hours and tickets, a simple 2-day plan, getting there from Bengaluru, and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Hampi Utsav is not held in December. Karnataka Tourism's page still lists the last edition as 13–15 February 2026.
+- At that festival, the Chief Minister said Hampi Utsav would be held every year from 3 to 5 November (The Hans India). We found no report that a November 2026 edition took place.
+- Not announced yet as of 29 Nov 2026: the dates of the next Hampi Utsav. Check Karnataka Tourism before you plan around it.
+- Christmas (25 December 2026) and New Year's Day (1 January 2027) are both Fridays, so expect two long weekends and full overnight trains from Bengaluru.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -82,7 +90,7 @@ Flying? See the [cabin bag rules for Indian airlines](../baggage/index.html). Go
 
 - **This year Christmas is on a Friday,** and so is New Year's Day (1 January 2027), so both are long weekends. Expect more visitors at Virupaksha and the Vittala temple.
 - **Book trains and stays early.** Overnight trains from Bengaluru fill up before long weekends.
-- **Hampi Utsav isn't in December.** Karnataka Tourism's page still shows 13–15 February 2026, and news reports say it may move to early November. We couldn't confirm 2027 dates.
+- **Hampi Utsav isn't in December.** Karnataka Tourism's page still shows 13–15 February 2026. The Chief Minister said in February 2026 that it would move to 3–5 November every year, but we found no report of a November 2026 edition, and the next dates aren't announced yet.
 
 Prefer a ready-made trip? Compare tour packages, and check what each one includes before you book:
 
@@ -164,4 +172,4 @@ Light cotton clothes that cover your shoulders and knees, a cap and sunscreen, a
 
 ## Sources
 
-Checked on 24 Nov 2026: Karnataka Tourism on [Hampi](https://karnatakatourism.org/en/destinations/hampi/), [Hampi Utsav](https://karnatakatourism.org/en/events/hampi-utsav/), its [travel tips](https://karnatakatourism.org/travel-tips/) and its [advisory with the helpline](https://karnatakatourism.org/en/news/official-advisory-karnataka-tourism-department); the Archaeological Survey of India on the [Hampi World Heritage site](https://asi.nic.in/pages/WorldHeritageHampi), [ticketed monuments](https://asi.nic.in/pages/ticketed-monuments) and the [Hampi Circle](https://asi.nic.in/pages/Hampi-Circle); Incredible India (Ministry of Tourism) on the [Virupaksha temple](https://www.incredibleindia.gov.in/en/karnataka/hampi/virupaksha-temple) and the [Archaeological Museum](https://www.incredibleindia.gov.in/en/karnataka/hampi/archaeological-museum); the Vijayanagara district site on [how to reach](https://vijayanagara.nic.in/en/how-to-reac/), the [stone chariot](https://vijayanagara.nic.in/en/tourist-place/stone-chariot-hampi/), [Virupaksha](https://vijayanagara.nic.in/en/tourist-place/virupaksha-temple/), [Matanga hill](https://vijayanagara.nic.in/en/tourist-place/matanga-parvata-hampi/) and [tourism](https://vijayanagara.nic.in/en/tourism/); IMD's 1981–2010 normals for Ballari (as tabled on [Wikipedia's Ballari page](https://en.wikipedia.org/wiki/Bellary), which cites IMD); and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Not confirmed on an official page: which monuments one ticket covers, whether Hampi can be booked online, the museum's Friday closure, the battery vehicles to Vittala, the drone ban, rules for the river crossing to Anegundi, Hampi Utsav 2027 dates, and train timings. Weather, timings and rules change, so check before you travel.
+Checked on 24 Nov 2026: Karnataka Tourism on [Hampi](https://karnatakatourism.org/en/destinations/hampi/), [Hampi Utsav](https://karnatakatourism.org/en/events/hampi-utsav/), its [travel tips](https://karnatakatourism.org/travel-tips/) and its [advisory with the helpline](https://karnatakatourism.org/en/news/official-advisory-karnataka-tourism-department); the Archaeological Survey of India on the [Hampi World Heritage site](https://asi.nic.in/pages/WorldHeritageHampi), [ticketed monuments](https://asi.nic.in/pages/ticketed-monuments) and the [Hampi Circle](https://asi.nic.in/pages/Hampi-Circle); Incredible India (Ministry of Tourism) on the [Virupaksha temple](https://www.incredibleindia.gov.in/en/karnataka/hampi/virupaksha-temple) and the [Archaeological Museum](https://www.incredibleindia.gov.in/en/karnataka/hampi/archaeological-museum); the Vijayanagara district site on [how to reach](https://vijayanagara.nic.in/en/how-to-reac/), the [stone chariot](https://vijayanagara.nic.in/en/tourist-place/stone-chariot-hampi/), [Virupaksha](https://vijayanagara.nic.in/en/tourist-place/virupaksha-temple/), [Matanga hill](https://vijayanagara.nic.in/en/tourist-place/matanga-parvata-hampi/) and [tourism](https://vijayanagara.nic.in/en/tourism/); IMD's 1981–2010 normals for Ballari (as tabled on [Wikipedia's Ballari page](https://en.wikipedia.org/wiki/Bellary), which cites IMD); and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Checked 29 Nov 2026: Karnataka Tourism's [Hampi Utsav page](https://karnatakatourism.org/en/events/hampi-utsav/) and the plan to move the festival to November ([The Hans India](https://assets.thehansindia.com/karnataka/hampi-festival-to-be-held-annually-from-november-35-1048640), [Deccan Chronicle](https://www.deccanchronicle.com/southern-states/karnataka/hampi-utsav-to-return-to-november-schedule-from-this-year-chief-minister-1937101)). Not confirmed on an official page: which monuments one ticket covers, whether Hampi can be booked online, the museum's Friday closure, the battery vehicles to Vittala, the drone ban, rules for the river crossing to Anegundi, Hampi Utsav 2027 dates, and train timings. Weather, timings and rules change, so check before you travel.

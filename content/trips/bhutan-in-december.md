@@ -3,6 +3,7 @@ seo_title: Bhutan in December 2026: weather, snow, festivals, itinerary
 title: Bhutan in December and January: weather, snow, festivals and a trip plan
 description: Plan Bhutan for December or January from India: temperatures in Paro, Thimphu and Punakha, the chances of snow, the Dochula festival on 13 December, National Day, black-necked cranes, a 6-day plan, flights and the road via Phuentsholing, SDF and what to wear.
 date: 2026-11-20
+updated: 2026-11-29
 place: Bhutan
 best: Oct–Dec for clear skies; Dec–Feb is winter
 photo: bhutan-dochula
@@ -11,6 +12,13 @@ feature_until: 2027-01-31
 glance: Weather in December=Sunny days of about 15–20 °C; nights about 0 °C in Paro and below 0 °C in Thimphu | January=The coldest month: nights about −1 to −2 °C in Paro and Thimphu | Snow=Possible on the high passes (Dochula, Chele La), not certain in the towns | Festivals=Druk Wangyel Tshechu at Dochula on 13 December; National Day on 17 December | Documents for Indians=Passport (6 months valid) or original voter ID; no visa | Daily fee (SDF)=Nu 1,200 (₹1,200) per person per night for Indians | Get there=Fly to Paro, or fly to Bagdogra and go by road to Phuentsholing | Emergency=Police 113, ambulance 112
 ---
 Bhutan in December is cold, dry and sunny. The skies are mostly clear and the mountain views are good. Nights in Paro and Thimphu fall to about 0 °C or below, but the days are often warm enough for a sweater. This guide covers the weather, the real chances of snow, the December festivals, a simple 6-day plan, how to get there from India and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- The Druk Wangyel Tshechu at Dochula is on Sunday, 13 December 2026, in the tentative 2026 festival list published with Bhutan's Department of Tourism.
+- National Day is on Thursday, 17 December 2026. Not announced yet as of 29 Nov 2026: where the main celebration will be held this year.
+- The SDF for Indians is still Nu 1,200 per person per night (Nu 600 for children aged 6 to 11), says the Department of Tourism. Its FAQ also lists a 24-hour SDF waiver, from 2 June 2026, for visitors who stay inside the border zones of Samtse, Phuentsholing, Gelephu and Samdrup Jongkhar.
+- Drukair flies Paro–Gaya–Paro this winter season, to 27 March 2027, with changing frequencies, and Bhutan Airlines flies Bangkok–Gaya–Paro on Wednesdays and Saturdays from 28 October 2026, says Swarajya (12 Oct 2026).
 
 Packing for the trip? Use our [Bhutan packing list](../guides/bhutan-packing-list.html) for documents, cash rules and the Drukair bag limits. Still choosing? Compare places in [where to go in December and January](where-to-go-in-december-january.html). Going by road? See [Bhutan by road from India](bhutan-by-road.html) for the Phuentsholing permit and the route, and [Darjeeling in December](darjeeling-in-december.html) if you stop in north Bengal. Thinking of Nepal instead? See [Nepal in December](nepal-in-december.html) and our [Nepal packing list](../guides/nepal-packing-list.html).
 
@@ -109,7 +117,7 @@ Going by train to NJP? See the [Indian Railways luggage rules](../baggage/train-
 
 - **No visa for Indians.** Carry an Indian passport valid for at least 6 months, or your original voter ID card, plus passport-size photos. Aadhaar and driving licence aren't accepted for the permit.
 - **Children under 18** can use a passport or their original birth certificate, and must travel with a parent or guardian.
-- **SDF:** Nu 1,200 (₹1,200) per person per night for Indians. Children aged 6 to 11 pay Nu 600, and children under 6 pay nothing.
+- **SDF:** Nu 1,200 (₹1,200) per person per night for Indians. Children aged 6 to 11 pay Nu 600, and children under 6 pay nothing. Since 2 June 2026, a stay of up to 24 hours inside the border zones of Samtse, Phuentsholing, Gelephu and Samdrup Jongkhar needs no SDF (Department of Tourism FAQ, checked 29 Nov 2026).
 - **A guide** must go with you at all times, including if you come by road and go beyond the border towns, and is needed at dzongs and monuments (Department of Tourism FAQ, rechecked 21 Nov 2026).
 - **Indian rupees work.** The ngultrum is fixed 1:1 with the rupee. Carry notes of ₹500 or smaller: the Indian Embassy in Thimphu says you can carry up to ₹25,000 in such notes, and more only in ₹100 notes or smaller.
 
@@ -201,3 +209,5 @@ Yes. Your original voter ID card also works for the entry permit. Aadhaar and dr
 ## Sources
 
 Checked on 20 Nov 2026 (guide rule rechecked 21 Nov 2026): Bhutan Department of Tourism [FAQs](https://www.bhutan.travel/faqs) (SDF, guides, seasons, emergency numbers, certified hotels) and its [National Day article](https://bhutan.travel/journal/news/bhutan-celebrates-its-115th-national-day-on-december-17-2022); the [tentative 2026 festival dates](https://a.storyblok.com/f/171618/x/debcb7d3d9/tentative_festival_dates_2026.pdf) published with bhutan.travel; the [Embassy of India in Thimphu](https://indembthimphu.gov.in/pages/NDA5) (documents and Indian notes); Bhutan's [Department of Air Transport](https://www.doat.gov.bt/?p=504) (Paro daylight flights); [Drukair's winter routes](https://drukair.com.bt/special-winter-offers/); [RSPN](https://rspnbhutan.org/?p=18082) on the cranes; BBS on [snow at the passes](https://www.bbs.bt/snowfall-brings-traffic-along-some-passes-to-a-standstill) and [the first snowfall](https://www.bbs.bt/the-seasons-first-snowfall); [The Bhutanese](https://thebhutanese.bt/road-closures-and-blockages-going-up-over-time-due-to-climate-change-as-snow-blockages-come-down/) on snow road closures; NCHM averages as tabled on Wikipedia for [Paro](https://en.wikipedia.org/wiki/Paro,_Bhutan), [Thimphu](https://en.wikipedia.org/wiki/Thimphu), [Punakha](https://en.wikipedia.org/wiki/Punakha) and [Jakar](https://en.wikipedia.org/wiki/Jakar). Road times from Phuentsholing are travel-guide estimates. Weather, roads and festival dates change, so check before you travel.
+
+Checked on 29 Nov 2026: the Department of Tourism [FAQs](https://www.bhutan.travel/faqs) (SDF and the border-zone waiver), the [tentative 2026 festival dates](https://a.storyblok.com/f/171618/x/debcb7d3d9/tentative_festival_dates_2026.pdf) (Druk Wangyel Tshechu), and Gaya winter flights to Paro ([Swarajya, 12 Oct 2026](https://swarajyamag.com/news-brief/gaya-airport-restores-international-flights-for-winter-season-with-connections-to-bangkok-yangon-and-paro)).

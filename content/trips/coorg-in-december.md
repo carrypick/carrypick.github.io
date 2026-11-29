@@ -3,6 +3,7 @@ seo_title: Coorg in December 2026: weather, 2–3 day plan from Bangalore
 title: Coorg in December and January: weather, a 2–3 day plan and what to wear
 description: Plan Coorg (Kodagu) for December or December end: IMD temperatures, misty mornings but no snow, a 2-day and 3-day plan with Abbey Falls, Raja's Seat, Dubare and the Golden Temple, the trip from Bangalore, and what to wear.
 date: 2026-11-22
+updated: 2026-11-29
 place: Coorg
 photo: coorg-abbey-falls
 best: Oct–Mar; Dec–Jan are cool and dry
@@ -11,6 +12,12 @@ feature_until: 2027-01-31
 glance: Weather in December=About 25 °C by day and 13 °C at night (IMD averages for Madikeri) | January=Drier: about 26 °C and 12 °C | Snow=No. Expect misty mornings and cool nights | Height=Madikeri is about 1,170 m | How long=2 days for Madikeri and Kushalnagar, 3 with Talacauvery or Tadiandamol | Get there=No airport or railway in Kodagu: fly to Mysuru (about 121 km), Kannur (about 120 km) or Mangaluru (about 137 km); Bangalore is about 257 km by road | Emergency=112, police 100, ambulance 108
 ---
 Coorg (Kodagu) in December is cool, dry and green. Days are pleasant, nights are cool, and the mornings are often misty over the coffee estates. It doesn't snow. This guide covers the weather, a simple 2-day and 3-day plan, the trip from Bangalore, December end and New Year, and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Christmas (25 December 2026) and New Year's Day (1 January 2027) are both Fridays, so expect two long weekends, full homestays and traffic on the Mysuru road.
+- Homestays in Kodagu must be registered with the district. In February 2026 the Deputy Commissioner set 31 March 2026 as the deadline for new registrations and renewals (Kodagu First, from The Hindu, 10 Feb 2026). Ask your host if the homestay is registered.
+- Not announced yet as of 29 Nov 2026: an official date for Huttari, Kodagu's harvest festival, this year. Check locally before you plan around it.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -200,4 +207,4 @@ Coorg is milder, with coffee estates, waterfalls and homestays. Ooty is higher a
 
 ## Sources
 
-Checked on 22 Nov 2026: IMD's 1981–2010 averages and records for Madikeri (as tabled on [Wikipedia's Madikeri page](https://en.wikipedia.org/wiki/Madikeri), which cites IMD's climatological normals), Karnataka Tourism on [Coorg](https://karnatakatourism.org/en/destinations/coorg/), [Abbey Falls](https://karnatakatourism.org/en/experiences/abbey-falls-experience/), [Tadiandamol](https://karnatakatourism.org/en/attractions/tadiandamol/) and the [Golden Temple](https://www.karnatakatourism.org/tour-item/golden-temple/), the Kodagu district pages on [how to reach](https://kodagu.nic.in/en/how-to-reach/), [tourist places](https://kodagu.nic.in/en/tourist-places/), [tourism](https://kodagu.nic.in/en/tourism/) and [helplines](https://kodagu.nic.in/en/helpline/), [Aranya Vihaara](https://aranyavihaara.karnataka.gov.in/) (Karnataka Forest Department treks), [KSRTC](https://www.ksrtc.in/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). The coffee-picking season is general knowledge, not an official date. Weather, roads and rules change, so check before you travel.
+Checked on 22 Nov 2026: IMD's 1981–2010 averages and records for Madikeri (as tabled on [Wikipedia's Madikeri page](https://en.wikipedia.org/wiki/Madikeri), which cites IMD's climatological normals), Karnataka Tourism on [Coorg](https://karnatakatourism.org/en/destinations/coorg/), [Abbey Falls](https://karnatakatourism.org/en/experiences/abbey-falls-experience/), [Tadiandamol](https://karnatakatourism.org/en/attractions/tadiandamol/) and the [Golden Temple](https://www.karnatakatourism.org/tour-item/golden-temple/), the Kodagu district pages on [how to reach](https://kodagu.nic.in/en/how-to-reach/), [tourist places](https://kodagu.nic.in/en/tourist-places/), [tourism](https://kodagu.nic.in/en/tourism/) and [helplines](https://kodagu.nic.in/en/helpline/), [Aranya Vihaara](https://aranyavihaara.karnataka.gov.in/) (Karnataka Forest Department treks), [KSRTC](https://www.ksrtc.in/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Checked 29 Nov 2026: the homestay registration deadline ([Kodagu First](https://www.kodagufirst.in/?p=69811)). The coffee-picking season is general knowledge, not an official date. Weather, roads and rules change, so check before you travel.

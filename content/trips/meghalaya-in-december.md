@@ -3,6 +3,7 @@ seo_title: Meghalaya in December 2026: weather and a 4–5 day itinerary
 title: Meghalaya in December and January: weather, itinerary and what to wear
 description: Plan Meghalaya for December or December end: IMD temperatures for Shillong and Cherrapunji, the truth about snowfall, a 4-day and 5-day itinerary with Sohra, Dawki and Mawlynnong, Christmas in Shillong, guest registration, getting there from Guwahati and what to wear.
 date: 2026-11-22
+updated: 2026-11-29
 place: Meghalaya
 photo: meghalaya-umngot-river
 best: Oct–Apr; Dec–Jan are dry and clear, with cold nights
@@ -11,6 +12,14 @@ feature_until: 2027-01-31
 glance: Weather in December=Shillong about 16 °C by day and 7 °C at night (IMD averages) | January=Colder: about 15 °C and 6 °C | Rain=Very little: December is the driest month | Snow=No. Shillong has had hail and frosty nights, not snow | Daylight=Short: the sun sets around 4:30–4:40 PM | How long=4 days for Shillong, Sohra and Dawki–Mawlynnong, 5 with the double-decker root bridge | Get there=Fly to Guwahati (GAU), about 100 km (3 hours) from Shillong, or to Shillong (Umroi), 35 km away | Emergency=112, police 100
 ---
 Meghalaya in December is cool, dry and clear. The monsoon that makes Cherrapunji famous is long over, the rivers at Dawki run glass-clear, and Shillong is busy with Christmas lights. Nights are cold, and the days are short. This guide covers the weather, the truth about snowfall, a 4-day and 5-day itinerary, Christmas and New Year, the guest registration rule, getting there and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Winter Tales 2026 runs from 17 to 19 December at Ward's Lake, Shillong, says Meghalaya Tourism.
+- The Me·Gong Festival is on 4 and 5 December 2026 at the festival grounds in Rongalgre, East Garo Hills, says Meghalaya Tourism.
+- The Cherry Blossom Festival (20–21 November 2026, Bhoirymbong) is over for this year.
+- Going on to Nagaland? The 27th Hornbill Festival runs from 1 to 10 December 2026 at Kisama, near Kohima, says a GKToday news report.
+- Not announced yet as of 29 Nov 2026: we found no new 2026 rule or fee for Dawki boats or the living root bridges on Meghalaya Tourism's notices page. Fix boat fares on the spot, and check the notices page before you go.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -75,7 +84,7 @@ Add one day in Sohra for **Nongriat and the double-decker living root bridge.** 
 
 - **Christmas is Shillong's biggest festival.** Churches and streets are lit up, and Police Bazar and the cathedral areas are busy on Christmas Eve.
 - **Winter Tales at Ward's Lake** runs from 17 to 19 December 2026, according to Meghalaya Tourism, and starts the Christmas season.
-- **Me·Gong Festival in Tura** (Garo Hills) runs on 4 and 5 December 2026.
+- **Me·Gong Festival** runs on 4 and 5 December 2026 at the festival grounds in Rongalgre, East Garo Hills, according to Meghalaya Tourism.
 - **The Cherry Blossom Festival is over** for this year: it was on 20 and 21 November 2026.
 - **Book early.** This year Christmas is on a Friday, and so is New Year's Day (1 January 2027), so both are long weekends. Hotels, homestays and taxis in Shillong and Sohra fill up.
 - **Expect traffic** on the Guwahati–Shillong road and in Shillong around Christmas and New Year. Leave early.
@@ -199,3 +208,5 @@ Both are cool and clear. Darjeeling has Kanchenjunga views and the toy train, an
 ## Sources
 
 Checked on 22 Nov 2026: IMD's 1991–2020 averages and records for Shillong and Sohra (as tabled on Wikipedia's [Shillong](https://en.wikipedia.org/wiki/Shillong) and [Sohra](https://en.wikipedia.org/wiki/Sohra) pages, which cite IMD), Meghalaya Tourism on [how to reach](https://www.meghalayatourism.in/plan/how-to-reach/air-rail-road/), the [helicopter service](https://meghalayatourism.in/plan/how-to-reach/internal-connectivity/helicopter), [festivals and events](https://www.meghalayatourism.in/experiences/festivals-&-events/), [notices](https://www.meghalayatourism.in/notices/), [tips for international travellers](https://www.meghalayatourism.in/plan/how-to-reach/tips-for-international-travellers/), [Dawki](https://www.meghalayatourism.in/experiences/culture-&-lifestyle/local-life-&-leisure/heritage-walks/dawki-shnongpdeng-darang/), [Sohra](https://www.meghalayatourism.in/explore/destinations/by-interest/living-root-bridges/sohra-cherrapunji/) and [Mawlynnong](https://www.meghalayatourism.in/explore/destinations/by-region/khasi-hills/mawlynnong/), the [Meghalaya government helplines](https://meghalaya.gov.in/helpline), [All India Radio on visitor registration](https://www.newsonair.gov.in/meghalaya-govt-directs-mandatory-visitor-registration-after-murder-incident) (18 Jun 2025), [sunrise and sunset times](https://www.timeanddate.com/sun/india/shillong?month=12&year=2026) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: the December 2021 hailstorm ([ThePrint](https://theprint.in/environment/a-white-christmas-week-for-shillong-as-unusual-hailstorm-hits-meghalaya-capital/786292)) and the UNESCO Tentative List entry ([Deccan Herald](https://www.deccanherald.com/india/the-living-root-bridge-of-meghalaya-in-unescos-tentative-list-for-world-heritage-site-1096176.html)). The number of steps to Nongriat is approximate. Weather, roads and rules change, so check before you travel.
+
+Checked on 29 Nov 2026: Meghalaya Tourism's [Winter Tales 2026 page](https://www.meghalayatourism.in/experiences/festivals-&-events/winter-tales-2026/) and [festivals and events list](https://www.meghalayatourism.in/experiences/festivals-&-events/) (Me·Gong and Cherry Blossom dates and venues), its [notices page](https://www.meghalayatourism.in/notices/), and the Hornbill Festival 2026 dates ([GKToday](https://www.gktoday.in/nagaland-to-host-27th-hornbill-festival-in-december/)).
