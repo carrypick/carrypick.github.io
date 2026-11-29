@@ -3,6 +3,7 @@ seo_title: Travel adapter for Japan from India: type A plug, 100 V
 title: Which travel adapter do I need for Japan?
 description: Japan runs at 100 V everywhere, with 50 Hz in the east and 60 Hz in the west, says the Japan National Tourism Organization. Most sockets take two flat pins (type A). Indian plugs don't fit, and 230 V-only appliances need a transformer. What to pack, with two picks.
 date: 2026-11-23
+updated: 2026-11-29
 category: travel-tech
 subcategory: travel-adapters
 photo: mount-fuji-kawaguchiko
@@ -77,6 +78,10 @@ Not for 100-240V chargers. You do for 230 V-only appliances such as many Indian 
 ### Is Japan 50 Hz or 60 Hz?
 
 Both. Eastern Japan, including Tokyo, uses 50 Hz; western Japan, including Nagoya, Kyoto and Osaka, uses 60 Hz. Phone and laptop chargers don't mind.
+
+### Can I use the same adapter for Japan and South Korea?
+
+Not a single-plug one. Japan uses flat-pin type A at 100 V, and South Korea uses round-pin types C and F at 220 V. A universal adapter covers both. Our slide-out pick has plugs for both countries and USB-C ports for phones, but its own socket only takes US and Japan plugs. In South Korea, a thin two-pin Indian charger fits without an adapter. Check that your chargers say 100-240V, because Japan's 100 V is low. See the [adapters for 45 countries](travel-adapter-by-country.html) table.
 
 ### Does a US plug work in Japan?
 

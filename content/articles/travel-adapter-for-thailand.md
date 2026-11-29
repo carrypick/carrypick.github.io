@@ -1,8 +1,9 @@
 ---
-seo_title: Travel adapter for Thailand from India: do you need one?
-title: Do I need a travel adapter for Thailand?
+seo_title: Travel adapter for Thailand from India: plug type, 220 V
+title: Do I need a travel adapter for Thailand? Plug type, voltage and Indian chargers
 description: Thailand's sockets take flat US-style pins and thin round pins at 220 V, says the Tourism Authority of Thailand. A thin Indian two-pin charger usually fits; a three-pin Indian plug doesn't. What to pack from India, the USA, the UK or Australia.
 date: 2026-11-23
+updated: 2026-11-29
 category: travel-tech
 subcategory: travel-adapters
 photo: bangkok-wat-arun
@@ -38,6 +39,20 @@ We chose these by their listed specs. We haven't tested them, and we don't rank 
 - **Type O** is Thailand's own three-pin plug (two round pins and a round earth pin). A thin type C plug fits most type O sockets too.
 - **Some hotels and offices have three-pin outlets,** says the TAT. Beach huts and guest houses on the islands may have only one or two sockets, so a universal adapter with USB ports helps.
 
+## Thailand with Vietnam, Cambodia, Bali or Singapore
+
+Many trips from India add a second country. Here's what changes:
+
+| Country | Plugs | Voltage | Indian 2-pin fits? | Adapter that covers it |
+|---|---|---|---|---|
+| Thailand | A, B, C, O | 220 V | Yes, usually | Universal, or none for 2-pin chargers |
+| Vietnam | A, B, C, F | 220 V | Yes | Same as Thailand |
+| Cambodia | A, C, G | 230 V | Usually | Universal (some sockets are type G) |
+| Bali (Indonesia) | C, F | 230 V | Yes | European type C, or universal |
+| Singapore, Malaysia | G (C, M for some uses) | 230 V | No | Type G, or universal |
+
+From our [adapters for 45 countries](travel-adapter-by-country.html) table. For Thailand plus Singapore or Malaysia, take a universal adapter, or see [travel adapter for Singapore and Malaysia](travel-adapter-for-singapore.html).
+
 ## Phuket, Krabi and Bangkok
 
 The plugs are the same across the country. What changes is how many sockets you get: a city hotel in Bangkok usually has plenty, while a bungalow in Krabi or Koh Phi Phi may have one. Pack a [power bank](power-bank-and-travel-adapter-guide.html) for boat days. See our [Thailand packing list](thailand-packing-list.html) and [Thailand trip from India](../trips/thailand-trip-from-india.html) guide.
@@ -59,6 +74,14 @@ For phones and earbuds, USB-C ports, so you can leave the Indian charger at home
 ### Do I need an adapter for Thailand from India?
 
 Not for a thin two-pin phone charger: it usually fits. You do for a three-pin Indian plug, such as many laptop chargers and trimmers.
+
+### Is the Thailand plug type the same as India?
+
+Partly. Both countries use the thin two-pin type C plug, so most Indian phone chargers fit Thai sockets. India's three-pin plugs (types D and M) don't fit: Thailand's own three-pin plug is type O.
+
+### Do I need a different adapter for Thailand, Cambodia and Vietnam?
+
+One universal adapter covers all three. Thailand and Vietnam take thin two-pin and flat US-style pins. Cambodia also has some UK-style type G sockets, which a two-pin Indian charger won't fit.
 
 ### What is the voltage in Thailand?
 
