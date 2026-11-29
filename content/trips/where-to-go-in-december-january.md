@@ -3,7 +3,7 @@ seo_title: Where to go in India in December and January 2026–27
 title: Where to go in India in December and January: compare 41 winter trips
 description: Compare winter trips for December and January 2026–27 in one table: Goa, Manali, Jaipur, Kerala, Kashmir, Rajasthan, the hills, and trips abroad from Bhutan and Nepal to Dubai and Thailand. Weather, airport, crowds, and December or January.
 date: 2026-11-03
-updated: 2026-11-26
+updated: 2026-11-29
 place: India in winter
 best: Dec–Jan
 photo: traveller-sunset
@@ -11,6 +11,14 @@ priority: 1
 glance: For beaches and parties=[Goa](goa.html) | For clear sea and coral=[Andaman](andaman-in-december.html) | For snow=[Gulmarg](gulmarg-in-december.html), [Manali](manali.html), [Shimla](shimla-in-december.html) or [Auli](auli-in-december.html) (snow isn't guaranteed) | For a tiger safari=[Jim Corbett](jim-corbett-in-december.html) or [Ranthambore](ranthambore-in-december.html) | For ruins and temples=[Hampi](hampi-in-december.html) | For French streets by the sea=[Pondicherry](pondicherry-in-december.html) (December can be rainy) | For mountain views=[Darjeeling](darjeeling-in-december.html) | Abroad, without a visa=[Bhutan](bhutan-in-december.html), [Nepal](nepal-in-december.html) or [Thailand](thailand-trip-from-india.html) | For the Ganga, yoga and rafting=[Rishikesh](rishikesh-in-december.html) | For forts and palaces=[Jaipur](jaipur.html) or [Udaipur](udaipur.html) | For the desert=[Jaisalmer](jaisalmer-in-december.html) or the [Rann Utsav](rann-utsav-2026.html) | For backwaters and hills=[Kerala](kerala.html) | Book=As early as you can: Christmas to New Year is peak season everywhere
 ---
 **Short answer:** for beaches and New Year parties, go to [Goa](goa.html). For snow, go to [Gulmarg](gulmarg-in-december.html) or [Manali](manali.html), but plan for January or later, because December is often dry. For forts and palaces, [Jaipur](jaipur.html) or [Udaipur](udaipur.html). For backwaters and tea hills, [Kerala](kerala.html). Abroad without a visa: [Bhutan](bhutan-in-december.html), [Nepal](nepal-in-december.html) or [Thailand](thailand-trip-from-india.html). Christmas to New Year is peak season everywhere, so book as early as you can. The tables below compare every trip we cover; each name links to its full guide.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Rann Utsav 2026–27 is open until 7 March 2027. The official site lists full-moon nights of 22–24 December and 21–23 January. Indians can buy the White Rann permit online on the Gujarat government's site.
+- Jaisalmer's Desert Festival 2027 is on 18–20 February, says Rajasthan Tourism.
+- The Dubai Shopping Festival runs from 4 December 2026 to 17 January 2027, says Dubai's Department of Economy and Tourism.
+- Haridwar's Ardh Kumbh starts with the Makar Sankranti bath on 14 January 2027, the mela administration announced (ThePrint, 15 Apr 2026).
+- Not announced yet as of 29 Nov 2026: fog-season train cancellations in north India. We also found no official or dated report of snow in Manali town yet this season.
 
 ## Pick by what you want
 
@@ -49,7 +57,7 @@ glance: For beaches and parties=[Goa](goa.html) | For clear sea and coral=[Andam
 | [Jaipur](jaipur.html) | Forts, palaces, markets | Sunny days about 22–24 °C, cold nights about 8–9 °C | Jaipur (JAI) | Busy, especially 25 Dec to 1 Jan |
 | [Udaipur](udaipur.html) | Lakes, palaces, a crafts fair | Sunny days about 25–26 °C, cold nights about 7–8 °C | Udaipur (UDR) | Busy from Christmas to New Year, and during the Shilpgram Utsav (usually 21–30 Dec) |
 | [Jaisalmer](jaisalmer-in-december.html) | The golden fort, Sam dunes, desert camps | Sunny days about 24–25 °C, nights about 9–11 °C, colder in the desert | Jaisalmer (JSA) in winter, or Jodhpur | Busy from Christmas to New Year |
-| [Rann of Kutch](rann-utsav-2026.html) | The White Rann, Rann Utsav tent city, full-moon nights | Days about 27–29 °C, nights about 10–11 °C; almost no rain | Bhuj (BHJ) | Busiest at Christmas week and full moons (24 Dec, 22 Jan) |
+| [Rann of Kutch](rann-utsav-2026.html) | The White Rann, Rann Utsav tent city, full-moon nights | Days about 27–29 °C, nights about 10–11 °C; almost no rain | Bhuj (BHJ) | Busiest at Christmas week (18 Dec–2 Jan) and full moons (24 Dec, 22 Jan) |
 | [Gulmarg](gulmarg-in-december.html) | Snow, the gondola, skiing | Days about 0–4 °C, nights about −5 to −8 °C | Srinagar (SXR), then about 52 km by road | Very busy in the last week of December |
 | [Auli](auli-in-december.html) | Ski slopes and Nanda Devi views; snow surer from January | Joshimath about 13 °C by day, 4 °C at night; Auli colder | Dehradun (DED) or a train to Rishikesh, then a long drive via Joshimath | Quiet in December; busier in the January–March ski season |
 | [Nainital](nainital-in-december.html) | The lake, boating, Snow View | Days about 14 °C, nights about 4 °C | Pantnagar (PGH), or a train to Kathgodam (35 km) | Very busy at Christmas and New Year, with shuttle parking |
@@ -103,7 +111,7 @@ For most trips the weather is the same. These are the ones where the month matte
 | [Bhutan](bhutan-in-december.html) | Dochula festival on 13 December | Dry and cold |
 | [Sri Lanka](sri-lanka-trip-from-india.html) | Colombo about 175 mm of rain | Drier: about 58 mm |
 | [Bali](bali-trip-from-india.html) | Wet season | The wettest month. See [Bali in January](bali-in-january.html) |
-| [Dubai](dubai-trip-from-india.html) | Warm days, cool nights | The coolest month; the Shopping Festival runs until 17 January. See [Dubai in January](dubai-in-january.html) |
+| [Dubai](dubai-trip-from-india.html) | Warm days, cool nights; the Shopping Festival starts on 4 December | The coolest month; the Shopping Festival runs until 17 January. See [Dubai in January](dubai-in-january.html) |
 | [Vietnam](vietnam-trip-from-india.html) | Hanoi cool, the south dry | Busy trains from 23 January before Tet on 6 February 2027. See [Vietnam in January](vietnam-in-january.html) |
 
 More January guides: [Kashmir in January](kashmir-in-january.html) and [Thailand in January](thailand-in-january.html). Going later? See [where to go in February](where-to-go-in-february.html).
@@ -173,3 +181,7 @@ Each figure in these tables comes from the trip guide it links to, where you'll 
 ## Related guides
 
 - [Winter jackets for travel](../guides/winter-jacket-for-travel.html)
+
+## Sources
+
+Checked on 29 Nov 2026 for this season's update: [Gujarat Tourism: Rann Utsav](https://gujarattourism.com/fair-and-festival/rann-utsav.html), the Rann Utsav site's [special dates](https://rannutsav.net/special-dates), the [White Rann online permit site](https://rannpermit.gujarat.gov.in/), [Rajasthan Tourism: fairs and festivals](https://www.tourism.rajasthan.gov.in/fairs-and-festivals.html), the [Dubai Shopping Festival 2026–27 release](https://www.zawya.com/en/press-release/government-news/citywide-dubai-shopping-festival-returns-with-most-action-packed-season-yet-1650724) (Dubai Department of Economy and Tourism, on Zawya), and a news report on the [Haridwar Ardh Kumbh bathing dates](https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/) (ThePrint, 15 Apr 2026). Every other figure comes from the trip guide it links to.

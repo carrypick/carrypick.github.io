@@ -3,6 +3,7 @@ seo_title: Rann Utsav 2026–27: dates, packages and booking
 title: Rann Utsav 2026–27: dates, booking and a Rann of Kutch trip plan
 description: Rann Utsav 2026–27 runs from 1 November 2026 to 7 March 2027 at the Dhordo tent city. Official dates, full-moon nights, tents and how to book on the official site, the White Rann permit, IMD weather in December, a 2–3 day Kutch plan, getting to Bhuj, and what to wear.
 date: 2026-11-22
+updated: 2026-11-29
 place: Rann of Kutch
 best: Nov–Feb, and full-moon nights
 photo: white-rann
@@ -10,6 +11,13 @@ packing: weekend
 glance: Rann Utsav 2026–27=1 November 2026 to 7 March 2027, says Gujarat Tourism | Where=The tent city at Dhordo, Kutch, beside the White Rann | Full moon=24 December 2026 and 22 January 2027 | Weather in December=Bhuj about 29 °C by day and 11 °C at night (IMD averages). Almost no rain | Official booking=rannutsav.net (linked by Gujarat Tourism) | Get there=Fly or take a train to Bhuj, then about 81 km by road to Dhordo | Emergency=112
 ---
 Rann Utsav is Gujarat's winter festival on the edge of the White Rann of Kutch, a salt desert so flat and white that it seems to go on forever. A tent city at Dhordo village hosts visitors through the winter, with folk music, Kutchi crafts and walks on the salt at sunset and under the full moon. This guide covers the official 2026–27 dates, how booking works, the permit, the weather, a short Kutch plan, getting there and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Rann Utsav 2026–27 is open. It runs from 1 November 2026 to 7 March 2027 at Dhordo, say Gujarat Tourism and the official Rann Utsav site.
+- The official site lists full-moon nights of 22–24 December 2026, 21–23 January 2027 and 19–21 February 2027, and Christmas week as 18 December 2026 to 2 January 2027.
+- The White Rann permit can be bought online at [rannpermit.gujarat.gov.in](https://rannpermit.gujarat.gov.in/), a Gujarat government site. It lists ₹100 for people over 12, ₹50 for children aged 6 to 12, and free entry up to 5. It says online permits are only for Indian nationals.
+- The tent city is run by Evoke Experiences, says the official site. Book only on rannutsav.net, which Gujarat Tourism links to.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -23,7 +31,7 @@ Plan your budget with our [trip budget calculator](../tools/trip-budget-calculat
 - **Last date:** 7 March 2027.
 - **Where:** the tent city at Dhordo village in Kutch district, Gujarat, right next to the White Rann.
 
-Both Gujarat Tourism and the official Rann Utsav site give these dates (checked on 22 November 2026). The Ministry of Tourism's Incredible India site gives a shorter "Nov 2026 to Feb 2027", so if you plan for early March, confirm on the official site first.
+Both Gujarat Tourism and the official Rann Utsav site give these dates (checked again on 29 November 2026). The Ministry of Tourism's Incredible India site gives a shorter "Nov 2026 to Feb 2027", so if you plan for early March, confirm on the official site first.
 
 **Busiest dates:** the official site lists Christmas week, from 18 December 2026 to 2 January 2027, as a festive period, along with the full-moon dates below. Book these weeks early.
 
@@ -63,11 +71,13 @@ Long-term averages for Bhuj, the nearest city with an IMD station, from the Indi
 
 ## The White Rann permit
 
-Visitors going onto the White Rann near Dhordo have needed a permit, checked on the road at Bhirandiyara. We couldn't find a current official government page that explains how to get it, so:
+Visitors going onto the White Rann near Dhordo need a permit, checked on the road at Bhirandiyara.
 
-- **Ask your tent city or hotel** whether your package covers the permit, or where to get it.
+- **Online, for Indians:** buy it at [rannpermit.gujarat.gov.in](https://rannpermit.gujarat.gov.in/), a Gujarat government (gujarat.gov.in) site. On 29 November 2026 it listed ₹100 for each person over 12, ₹50 for children aged 6 to 12, and free entry for children up to 5. Vehicles were free. The main traveller uploads a photo ID.
+- **Foreign visitors:** the site says online permits are "only for Indian nationals". Ask your tent city or hotel how to get yours, and carry your passport and visa to the check post.
+- **At the check post:** you can also get the permit at Bhirandiyara, but online saves time in the queue.
 - **Carry original photo ID** for everyone in your group, and keep it handy at the check post.
-- **Be careful with "permit" websites.** An old online permit address mentioned in news reports from 2018 now goes to an unrelated website, so don't pay on a site you can't trace to the Gujarat government.
+- **Be careful with other "permit" websites.** An old address mentioned in news reports from 2018 now goes to an unrelated website. Pay only on the gujarat.gov.in site above.
 
 ## Rann of Kutch trip plan: 2 or 3 days
 
@@ -162,7 +172,7 @@ We don't show prices. The official booking site shows the current package prices
 
 ### Do I need a permit for the White Rann?
 
-Visitors have needed one, checked at Bhirandiyara on the road to the White Rann. We couldn't find a current official page about it, so ask your tent city or hotel, and carry original photo ID.
+Yes. It's checked at Bhirandiyara on the road to the White Rann. Indians can buy it online at rannpermit.gujarat.gov.in (₹100 for each person over 12 on 29 Nov 2026). Foreign visitors should ask their tent city or hotel. Carry original photo ID.
 
 ### How cold is the Rann of Kutch in December?
 
@@ -178,4 +188,4 @@ About 81 km, or about 1 hour 20 minutes by road to Dhordo, says Incredible India
 
 ## Sources
 
-Checked on 22 Nov 2026: [Gujarat Tourism: Rann Utsav](https://gujarattourism.com/fair-and-festival/rann-utsav.html), the official [Rann Utsav site](https://rannutsav.net/) and its [special dates](https://rannutsav.net/special-dates), [Incredible India: Rann Utsav guide](https://www.incredibleindia.gov.in/en/gujarat/kutch/rann-utsav-guide), IMD Bhuj averages and records for [December](https://city.imd.gov.in/citywx/extreme/DEC/bhuj2.htm) and [January](https://city.imd.gov.in/citywx/extreme/JAN/bhuj2.htm) (1981–2010), [Gujarat Tourism: Kalo Dungar](https://www.gujarattourism.com/kutch-zone/kutch/kalo-dungar.html), Kutch district pages on [Dholavira](https://kachchh.nic.in/tourist-place/dhola-vira/), [Prag Mahal](https://kachchh.nic.in/tourist-place/prag-mahal/) and [Smritivan](https://kachchh.nic.in/tourist-place/smritivan-earthquake-memorial-and-museum/), [UNESCO's decision on Dholavira](https://whc.unesco.org/en/decisions/7954), [Air India: flights from Bhuj](https://www.airindia.com/en-in/book-flights/flights-from-bhuj), [timeanddate: moon phases](https://www.timeanddate.com/moon/phases/india/bhuj) and [sunset in Bhuj](https://www.timeanddate.com/sun/india/bhuj?month=12&year=2026), and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: the Bhuj–Delhi Express ([All India Radio](https://www.newsonair.gov.in/)), the new Delhi–Bhuj flight and the 2018 permit website ([DeshGujarat](https://deshgujarat.com/)). Dates, trains and permits can change, so check the official sites before you go.
+Checked on 22 Nov 2026: [Gujarat Tourism: Rann Utsav](https://gujarattourism.com/fair-and-festival/rann-utsav.html), the official [Rann Utsav site](https://rannutsav.net/) and its [special dates](https://rannutsav.net/special-dates), [Incredible India: Rann Utsav guide](https://www.incredibleindia.gov.in/en/gujarat/kutch/rann-utsav-guide), IMD Bhuj averages and records for [December](https://city.imd.gov.in/citywx/extreme/DEC/bhuj2.htm) and [January](https://city.imd.gov.in/citywx/extreme/JAN/bhuj2.htm) (1981–2010), [Gujarat Tourism: Kalo Dungar](https://www.gujarattourism.com/kutch-zone/kutch/kalo-dungar.html), Kutch district pages on [Dholavira](https://kachchh.nic.in/tourist-place/dhola-vira/), [Prag Mahal](https://kachchh.nic.in/tourist-place/prag-mahal/) and [Smritivan](https://kachchh.nic.in/tourist-place/smritivan-earthquake-memorial-and-museum/), [UNESCO's decision on Dholavira](https://whc.unesco.org/en/decisions/7954), [Air India: flights from Bhuj](https://www.airindia.com/en-in/book-flights/flights-from-bhuj), [timeanddate: moon phases](https://www.timeanddate.com/moon/phases/india/bhuj) and [sunset in Bhuj](https://www.timeanddate.com/sun/india/bhuj?month=12&year=2026), and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: the Bhuj–Delhi Express ([All India Radio](https://www.newsonair.gov.in/)), the new Delhi–Bhuj flight and the 2018 permit website ([DeshGujarat](https://deshgujarat.com/)). Dates, trains and permits can change, so check the official sites before you go. Checked on 29 Nov 2026: [Gujarat Tourism: Rann Utsav](https://gujarattourism.com/fair-and-festival/rann-utsav.html) (dates), the Rann Utsav site's [special dates](https://rannutsav.net/special-dates) (full moons and Christmas week), and the Gujarat government's [White Rann online permit site](https://rannpermit.gujarat.gov.in/) (fees, ID, Indian nationals only).

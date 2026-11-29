@@ -3,6 +3,7 @@ seo_title: Jaisalmer in December 2026: temperature, desert camps, plan
 title: Jaisalmer in December: temperature, desert camps and a 2–3 day plan
 description: Plan Jaisalmer for December: IMD day and night temperatures, how cold the Sam dunes get, a 2-day and 3-day plan for the fort, havelis and a desert camp, Desert Festival 2027 dates, flights and trains, and what to wear.
 date: 2026-11-22
+updated: 2026-11-29
 place: Jaisalmer
 best: Nov–Feb
 photo: jaisalmer-sam-dunes
@@ -10,6 +11,13 @@ packing: weekend
 glance: Weather in December=Sunny days about 25 °C, cold nights about 10–11 °C (IMD averages) | January=About 24 °C by day and 9 °C at night | Rain=Almost none | Dunes=Sam, about 40 km away, for camel rides, sunset and desert camps | Desert Festival 2027=18–20 February, says Rajasthan Tourism | Fly to=Jaisalmer (JSA), winter flights from Delhi and Mumbai | Emergency=112
 ---
 Jaisalmer, the golden city of the Thar desert, is at its best in winter. December brings warm, sunny days for the fort and the havelis, clear skies over the Sam dunes, and cold, starry nights in the desert camps. This guide covers the temperature by day and night, a simple 2-day and 3-day plan, the dunes and camps, December crowds, getting there and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Desert Festival 2027 is on 18–20 February 2027, says Rajasthan Tourism's festivals calendar.
+- Other dates on the same calendar: Kumbhalgarh Festival 1–3 December 2026, Ranakpur Jawai Bandh Festival 21–22 December 2026, Mount Abu Winter Festival 29–31 December 2026, and Bikaner Camel Festival 9–10 January 2027.
+- Air India runs a daily Mumbai–Jaisalmer flight from 25 October 2026, besides its Delhi–Jaisalmer flights, says its winter press release.
+- Not announced yet as of 29 Nov 2026: any district order for the Sam dunes and camps this season. Ask your camp what applies on your dates.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -62,12 +70,13 @@ Add one of these:
 - **What to expect:** Incredible India lists camel and jeep safaris, quad biking, tent camps, folk programmes and stargazing at Sam. Plan around sunrise or sunset.
 - **Choose your camp carefully.** Read recent reviews, ask what the price includes (transfers, dinner, the camel ride, the show), and check that the tents have proper blankets and heating for December nights.
 - **Follow the local rules.** The district administration sometimes sets rules for the dunes, vehicles and camps in the busy season. Ask your camp or hotel what applies on your dates.
+- **Groups of friends:** last season, Patrika reported (2 December 2025) that most Sam resorts were taking bookings only from families and couples. This was the resorts' own policy, not a government order. If you're a group of friends, check with the camp before you pay.
 - **Camel rides:** agree the price and the length of the ride before you start. Wear closed shoes: sand gets hot by day and very cold at night.
 
 ## Desert Festival 2027 and December events
 
-- **Desert Festival 2027:** Rajasthan Tourism's festivals calendar lists it in Jaisalmer from **18 to 20 February 2027** (checked on 22 November 2026). The city gets very busy during the festival, so book early.
-- **In December:** there's no official festival in Jaisalmer itself. On the same calendar, Rajasthan Tourism lists the Kumbhalgarh Festival (1–3 December 2026) and the Ranakpur Jawai Bandh Festival (21–22 December 2026), near Udaipur. In January, the Bikaner Camel Festival is on 9–10 January 2027.
+- **Desert Festival 2027:** Rajasthan Tourism's festivals calendar lists it in Jaisalmer from **18 to 20 February 2027** (checked again on 29 November 2026). The city gets very busy during the festival, so book early.
+- **In December:** there's no official festival in Jaisalmer itself. On the same calendar, Rajasthan Tourism lists the Kumbhalgarh Festival (1–3 December 2026) and the Ranakpur Jawai Bandh Festival (21–22 December 2026), near Udaipur. Mount Abu's Winter Festival is on 29–31 December 2026. In January, the Bikaner Camel Festival is on 9–10 January 2027.
 
 ## Christmas and New Year crowds
 
@@ -172,4 +181,4 @@ No. The Vande Bharat from Delhi goes only to Jodhpur. Take a direct train from D
 
 ## Sources
 
-Checked on 22 Nov 2026: IMD Jaisalmer averages and records for [December](https://city.imd.gov.in/citywx/extreme/DEC/jaisalmer2.htm) and [January](https://city.imd.gov.in/citywx/extreme/JAN/jaisalmer2.htm) (1981–2010), [Rajasthan Tourism: fairs and festivals](https://www.tourism.rajasthan.gov.in/fairs-and-festivals.html), [Rajasthan Tourism: Jaisalmer](https://www.tourism.rajasthan.gov.in/jaisalmer.html), [Incredible India: Jaisalmer](https://www.incredibleindia.gov.in/en/rajasthan/jaisalmer) and [Sam sand dunes](https://www.incredibleindia.gov.in/en/rajasthan/jaisalmer/sam-sand-dunes), [Air India's winter routes press release](https://www.airindia.com/in/en/newsroom/press-release/Air-India-bolsters-winter-network-with-new-routes-to-Khajuraho-and-Jaisalmer.html), [timeanddate: sunrise and sunset in Jaisalmer](https://www.timeanddate.com/sun/india/jaisalmer?month=12&year=2026) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: foreigners' permits in Rajasthan's border districts ([Outlook India](https://www.outlookindia.com/national/centre-amends-rules-for-foreigners-travel-stay-in-rajasthan-border-districts-2)). Flights, trains and rules change, so check the official sites before you go.
+Checked on 22 Nov 2026: IMD Jaisalmer averages and records for [December](https://city.imd.gov.in/citywx/extreme/DEC/jaisalmer2.htm) and [January](https://city.imd.gov.in/citywx/extreme/JAN/jaisalmer2.htm) (1981–2010), [Rajasthan Tourism: fairs and festivals](https://www.tourism.rajasthan.gov.in/fairs-and-festivals.html), [Rajasthan Tourism: Jaisalmer](https://www.tourism.rajasthan.gov.in/jaisalmer.html), [Incredible India: Jaisalmer](https://www.incredibleindia.gov.in/en/rajasthan/jaisalmer) and [Sam sand dunes](https://www.incredibleindia.gov.in/en/rajasthan/jaisalmer/sam-sand-dunes), [Air India's winter routes press release](https://www.airindia.com/in/en/newsroom/press-release/Air-India-bolsters-winter-network-with-new-routes-to-Khajuraho-and-Jaisalmer.html), [timeanddate: sunrise and sunset in Jaisalmer](https://www.timeanddate.com/sun/india/jaisalmer?month=12&year=2026) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: foreigners' permits in Rajasthan's border districts ([Outlook India](https://www.outlookindia.com/national/centre-amends-rules-for-foreigners-travel-stay-in-rajasthan-border-districts-2)). Flights, trains and rules change, so check the official sites before you go. Checked on 29 Nov 2026: [Rajasthan Tourism: fairs and festivals](https://www.tourism.rajasthan.gov.in/fairs-and-festivals.html) (Desert Festival, Kumbhalgarh, Ranakpur, Mount Abu and Bikaner dates), [Air India's winter routes press release](https://www.airindia.com/in/en/newsroom/press-release/Air-India-bolsters-winter-network-with-new-routes-to-Khajuraho-and-Jaisalmer.html), and a news report on Sam resorts' booking policy ([Patrika, 2 Dec 2025](https://www.patrika.com/jaisalmer-news/entry-to-sam-sand-dunes-area-in-jaisalmer-will-now-be-limited-to-families-or-couples-20143132)).

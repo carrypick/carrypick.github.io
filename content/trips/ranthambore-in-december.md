@@ -3,6 +3,7 @@ seo_title: Ranthambore in December 2026: safari booking, zones, timings
 title: Ranthambore in December: safari booking, zones, timings and what to wear
 description: Plan a Ranthambore safari in December or December end: how to book on the official website the Forest Department links to, when booking opens, Tatkal and current booking, the 10 zones, winter safari timings, ID and refund rules, IMD temperatures, a 2-day plan with the fort and Trinetra Ganesh temple, getting there from Jaipur and Delhi, and what to wear.
 date: 2026-11-24
+updated: 2026-11-29
 place: Ranthambore
 photo: ranthambore-tiger
 best: Oct–Jun, when the park is open; Dec–Jan are cold
@@ -11,6 +12,13 @@ feature_until: 2027-02-28
 glance: Weather in December=About 25 °C by day and 10 °C at night (IMD averages for Sawai Madhopur) | Safari times, 1 Nov–31 Jan=7 to 10:30 AM and 2 to 5:35 PM | Book=Only on the official site the Rajasthan Forest Department links to, booking.forestrajasthan.com | Booking opens=1 Nov for January to March; Tatkal 7 days ahead | Zones=10, by 6-seat Gypsy or 20-seat Canter, with a guide | Get there=Train to Sawai Madhopur (park 14 km away); Jaipur airport about 166 km | Emergency=112; police 100; Ministry of Tourism 1363
 ---
 Ranthambore in December is cold in the morning, sunny by day and good for a tiger safari: the park is open, the forest is drier and thinner than after the monsoon, and the old fort stands over the lakes. This guide covers how to book the safari on the official site, the zones, the winter timings, the rules, the weather, a simple 2-day plan, getting there from Jaipur and Delhi, and what to wear.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- The Rajasthan Forest Department's safari page still links Ranthambore bookings to forestrajasthan.com (checked 29 Nov 2026). The old fmdss.forest.rajasthan.gov.in address now redirects to the Aaranyak portal, whose home page doesn't mention Ranthambore.
+- Safari fees went up by 10% from 1 April 2026, under a yearly rise the Forest Department follows, says Patrika (1 Apr 2026). The booking site shows the current price.
+- Sawai Madhopur police run a 24-hour tourist helpline, 07462-251251 (WhatsApp 9530437072), from 1 October, says Free Press Journal (23 Sep 2026). Police also warned about fake safari booking sites.
+- Not announced yet as of 29 Nov 2026: any zone closures for this season. We found no official notice or recent news of one. The reserve can close or change a zone at any time, so check your permit.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money.
 
@@ -40,7 +48,7 @@ Only have a weekend? Compare it with other [weekend getaways from Delhi](weekend
 - **Choose your zone** when you book. The reserve can change your zone or close a zone at any time.
 - **ID:** carry the same original ID (or DigiLocker ID) you entered when booking. If it doesn't match, the permit is treated as fake. The first person named must come on the safari. Bring two copies of the confirmation slip.
 - **Children under 5** don't need a ticket.
-- **Full payment** is taken when you book, and includes the guide and vehicle.
+- **Full payment** is taken when you book, and includes the guide and vehicle. Fees rise by 10% every 1 April, Patrika reported in April 2026.
 - **Refunds:** about 75% if you cancel a month or more ahead, 50% up to about 3 days before, and nothing in the last 3 days. Tatkal tickets can't be refunded, and there's no refund for bad weather.
 - **Help:** the reserve's booking office in Sawai Madhopur, +91 94614 12641.
 
@@ -170,6 +178,7 @@ From the reserve's terms:
 
 - **Emergency (police, fire, ambulance):** 112
 - **Police:** 100
+- **Sawai Madhopur police tourist helpline, 24 hours:** 07462-251251 (news report, Sep 2026)
 - **Ranthambore Tiger Reserve booking office:** +91 94614 12641
 - **Rajasthan Tourism, Tourist Reception Centre, Sawai Madhopur:** 07462-221333 (station counter 07462-220808)
 - **Ministry of Tourism helpline, 24 hours, many languages:** 1363 or 1800-11-1363
@@ -210,4 +219,4 @@ Warm layers for the morning: a thermal, a fleece, a windproof jacket, a cap and 
 
 ## Sources
 
-Checked on 24 Nov 2026: the Rajasthan Forest Department's [safari booking page](https://forest.rajasthan.gov.in/content/raj/forest/en/citizen-services/safari-zoo-ticket-booking.html); Ranthambhore Tiger Reserve's official site, [forestrajasthan.com](https://forestrajasthan.com/) (zones, vehicles and booking calendar), and its [FAQ](https://booking.forestrajasthan.com/faq), [terms](https://booking.forestrajasthan.com/terms) (timings, rules and refunds), [privacy and refund policy](https://booking.forestrajasthan.com/privacy) and [about](https://booking.forestrajasthan.com/about) pages; the Forest Department's [Aaranyak portal](https://aaranyak.forest.rajasthan.gov.in/); Rajasthan Tourism on [Ranthambore](https://www.tourism.rajasthan.gov.in/ranthambore.html), [Ranthambore Fort](https://www.tourism.rajasthan.gov.in/ranthambore-fort.html), [Sawai Madhopur](https://www.tourism.rajasthan.gov.in/sawaimadhopur.html) and [contacts](https://www.tourism.rajasthan.gov.in/contact-us.html); IMD's 1991–2020 normals for Sawai Madhopur (as tabled on [Wikipedia's Sawai Madhopur page](https://en.wikipedia.org/wiki/Sawai_Madhopur), which cites IMD); and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Not confirmed on an official page: core and buffer zones, any zones closed this season, a Wednesday afternoon closure, Holi or Diwali closures, the fort and temple hours, which IDs foreigners need, phone and plastic rules, and train timings. The live booking page was behind a bot check, so we couldn't see seat availability. Weather, timings and rules change, so check before you travel.
+Checked on 24 Nov 2026: the Rajasthan Forest Department's [safari booking page](https://forest.rajasthan.gov.in/content/raj/forest/en/citizen-services/safari-zoo-ticket-booking.html); Ranthambhore Tiger Reserve's official site, [forestrajasthan.com](https://forestrajasthan.com/) (zones, vehicles and booking calendar), and its [FAQ](https://booking.forestrajasthan.com/faq), [terms](https://booking.forestrajasthan.com/terms) (timings, rules and refunds), [privacy and refund policy](https://booking.forestrajasthan.com/privacy) and [about](https://booking.forestrajasthan.com/about) pages; the Forest Department's [Aaranyak portal](https://aaranyak.forest.rajasthan.gov.in/); Rajasthan Tourism on [Ranthambore](https://www.tourism.rajasthan.gov.in/ranthambore.html), [Ranthambore Fort](https://www.tourism.rajasthan.gov.in/ranthambore-fort.html), [Sawai Madhopur](https://www.tourism.rajasthan.gov.in/sawaimadhopur.html) and [contacts](https://www.tourism.rajasthan.gov.in/contact-us.html); IMD's 1991–2020 normals for Sawai Madhopur (as tabled on [Wikipedia's Sawai Madhopur page](https://en.wikipedia.org/wiki/Sawai_Madhopur), which cites IMD); and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Not confirmed on an official page: core and buffer zones, any zones closed this season (none found in news either, 29 Nov 2026), a Wednesday afternoon closure, Holi or Diwali closures, the fort and temple hours, which IDs foreigners need, phone and plastic rules, and train timings. The live booking page was behind a bot check, so we couldn't see seat availability. Weather, timings and rules change, so check before you travel. Checked on 29 Nov 2026: the Forest Department's [safari booking page](https://forest.rajasthan.gov.in/content/raj/forest/en/citizen-services/safari-zoo-ticket-booking.html) (still links to forestrajasthan.com; the booking site itself was behind a bot check again), and news reports on the [10% fee rise from 1 April 2026](https://www.patrika.com/en/sawai-madhopur-news/ranthambore-tiger-safari-gets-costlier-with-10-fee-hike-20465999) (Patrika, 1 Apr 2026) and the [police tourist helpline](https://www.freepressjournal.in/india/ranthambore-tourism-season-rajasthan-police-launches-24x7-tourist-helpline-from-october-1) (Free Press Journal, 23 Sep 2026).

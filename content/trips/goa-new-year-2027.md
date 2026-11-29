@@ -3,16 +3,23 @@ seo_title: Goa New Year 2027: party guide, rules and where to stay
 title: Goa New Year 2027: parties, beaches, rules and how to plan the night
 description: Planning New Year's Eve 2027 in Goa? What's announced so far, North or South Goa, the midnight music rule, last year's traffic plan, beach fines, safety, getting there and where to stay.
 date: 2026-11-22
-updated: 2026-11-28
+updated: 2026-11-29
 place: Goa New Year
 best: 31 Dec 2026
 hub_title: no
 photo: goa-anjuna-new-year-night
 packing: beach
 feature_until: 2027-01-01
-glance: New Year's Eve=Thursday 31 December 2026; 1 January 2027 is a Friday, so many people get a long weekend | Parties=2027 line-ups and ticket prices aren't announced yet (22 Nov 2026) | Music=Outdoor loudspeakers allowed until midnight from 24 to 31 December 2026, with permission | Traffic=Last year, Calangute–Baga was closed to vehicles from 3 PM to 6 AM | Weather=Days about 33 °C, nights about 21 °C, almost no rain | Fly to=Mopa (GOX) for North Goa, Dabolim (GOI) for central and South Goa | Emergency=112, Goa Tourism helpline 1364
+glance: New Year's Eve=Thursday 31 December 2026; 1 January 2027 is a Friday, so many people get a long weekend | Parties=2027 line-ups and ticket prices aren't announced yet (29 Nov 2026) | Music=Outdoor loudspeakers allowed until midnight from 24 to 31 December 2026, with permission | Traffic=Last year, Calangute–Baga was closed to vehicles from 3 PM to 6 AM | Weather=Days about 33 °C, nights about 21 °C, almost no rain | Fly to=Mopa (GOX) for North Goa, Dabolim (GOI) for central and South Goa | Emergency=112, Goa Tourism helpline 1364
 ---
 New Year's Eve is Goa's biggest night of the year. Beaches fill up, shacks and clubs hold parties, and fireworks go off along the coast at midnight. It is also the most crowded and costly time to visit, with traffic jams in North Goa and strict rules on music, drinking and driving. This guide covers what's announced for New Year 2027 so far, where to go, the rules, and how to plan the trip.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Loudspeakers can play from 10 PM to midnight on 24 and 25 December and from 26 to 31 December 2026, with permission given case by case, says Goa's Department of Information and Publicity (order of 7 April 2026).
+- Sunburn 2026 is not in Goa. It runs on 18 and 19 December 2026 at Mahalaxmi Racecourse in Mumbai, say news reports (Curly Tales, Devdiscourse).
+- Goa Tourism's 2026–27 calendar lists Carnaval in February 2027 in Porvorim, Panaji, Margao, Vasco, Mapusa and Morjim. Exact dates aren't out yet. Ash Wednesday is 10 February 2027, and Carnaval is held in the days just before it.
+- Not announced yet as of 29 Nov 2026: this year's New Year's Eve traffic plan from Goa Traffic Police, and party line-ups and ticket prices. Check Goa Police and the venue before you go.
 
 For a day-by-day plan (airports, beaches, sights and the rules for foreign visitors), read our [Goa trip plan](goa.html). Staying on after New Year? Our [Goa in January guide](goa-in-january.html) covers the quieter weeks and the Feast of the Three Kings. Still choosing where to spend New Year? Compare places in [New Year trips 2027](new-year-trips-2027.html).
 
@@ -28,12 +35,12 @@ Christmas to New Year is Goa's busiest week, so book travel and hotels early.
 
 ## Goa New Year parties 2027: what's announced
 
-Not much yet. On 22 November 2026, the line-ups, venues and ticket prices for this year's New Year's Eve parties had not been announced. **We'll check again by 15 December 2026** and update this page.
+Not much yet. On 29 November 2026, the line-ups, venues and ticket prices for this year's New Year's Eve parties had not been announced. **We'll check again by 15 December 2026** and update this page.
 
 What we know:
 
 - **Goa Tourism's tentative calendar** lists a Sea Food Festival and the Ramponkaranche Fest in Arambol in December 2026, a Food and Cultural Festival in Margao in January 2027, and Carnaval in February 2027. It doesn't list an official New Year's Eve party.
-- **Sunburn:** news reports say the December 2026 Sunburn festival is in Mumbai, not Goa.
+- **Sunburn:** news reports say Sunburn 2026 is in Mumbai, not Goa, on 18 and 19 December 2026 at Mahalaxmi Racecourse.
 - **Parties are run by hotels, clubs and beach shacks,** not by the government. Each sets its own tickets and rules.
 
 Before you buy a party ticket:
@@ -61,7 +68,7 @@ Before you buy a party ticket:
 
 ### Music until midnight
 
-Goa's government allows outdoor loudspeakers until midnight from **24 to 31 December 2026**, with permission. Nothing is allowed after midnight. On other nights, loudspeakers must stop at 10 PM.
+Goa's government allows outdoor loudspeakers until midnight from **24 to 31 December 2026**, with permission. Its order of 7 April 2026 names Christmas Eve, Christmas Day and 26 to 31 December, and each permission is given case by case. Nothing is allowed after midnight. On other nights, loudspeakers must stop at 10 PM.
 
 ### Drinking and the beach fines
 
@@ -140,15 +147,15 @@ See our full [Goa packing list](../guides/goa-packing-list.html), and try the [w
 
 ### What are the Goa New Year party 2027 ticket prices?
 
-They haven't been announced yet (22 Nov 2026). Each club, hotel or shack sets its own price. Buy only from the venue or a ticket site you know, and check what's included. We'll update this page in December.
+They haven't been announced yet (29 Nov 2026). Each club, hotel or shack sets its own price. Buy only from the venue or a ticket site you know, and check what's included. We'll update this page in December.
 
 ### Is Sunburn in Goa for New Year 2027?
 
-News reports say the December 2026 Sunburn festival is in Mumbai, not Goa.
+No. News reports say Sunburn 2026 is in Mumbai, on 18 and 19 December 2026 at Mahalaxmi Racecourse.
 
 ### What is the name of Goa's New Year festival?
 
-Goa has no single official New Year's Eve festival. Parties are held by clubs, hotels and beach shacks. Goa's big festival is Carnaval, in February.
+Goa has no single official New Year's Eve festival. Parties are held by clubs, hotels and beach shacks. Goa's big festival is Carnaval, in February 2027; Goa Tourism hasn't given the exact dates yet (29 Nov 2026).
 
 ### Until what time is music allowed in Goa on New Year's Eve?
 
@@ -173,4 +180,4 @@ It depends on your travel, hotel and dates, and all cost the most over New Year.
 
 ## Sources
 
-Checked on 22 Nov 2026: our [Goa trip guide](goa.html), whose official sources were checked on 3 Nov 2026: [Goa Department of Tourism](https://goatourism.gov.in/), [GTDC beach guidelines](https://goa-tourism.com/wp-content/uploads/2025/08/GTDC-DOs-DONTs.pdf), [Goa's 2022 tourist places order](https://goatourism.gov.in/wp-content/uploads/2022/10/Order-under-Goa-Tourist-Places-Protection-Maintenance-Act.pdf), the [loudspeaker order for December 2026](https://dip.goa.gov.in/govt-permits-loudspeakers-in-night-hours-on-special-days/) (Goa's Department of Information and Publicity), the [IMD's Goa averages](https://city.imd.gov.in/citywx/extreme/DEC/goa2.htm) and [Konkan Railway](https://konkanrailway.com/introduction). Last year's traffic plan, the rental plate rule, the Sunburn venue and the Arpora fire come from news reports. Rules change, so check Goa Police and Goa Tourism before you go.
+Checked on 22 Nov 2026: our [Goa trip guide](goa.html), whose official sources were checked on 3 Nov 2026: [Goa Department of Tourism](https://goatourism.gov.in/), [GTDC beach guidelines](https://goa-tourism.com/wp-content/uploads/2025/08/GTDC-DOs-DONTs.pdf), [Goa's 2022 tourist places order](https://goatourism.gov.in/wp-content/uploads/2022/10/Order-under-Goa-Tourist-Places-Protection-Maintenance-Act.pdf), the [loudspeaker order for December 2026](https://dip.goa.gov.in/govt-permits-loudspeakers-in-night-hours-on-special-days/) (Goa's Department of Information and Publicity), the [IMD's Goa averages](https://city.imd.gov.in/citywx/extreme/DEC/goa2.htm) and [Konkan Railway](https://konkanrailway.com/introduction). Last year's traffic plan, the rental plate rule, the Sunburn venue and the Arpora fire come from news reports. Rules change, so check Goa Police and Goa Tourism before you go. Checked on 29 Nov 2026: the [loudspeaker press release of 7 April 2026](https://dip.goa.gov.in/govt-permits-loudspeakers-in-night-hours-on-special-days/) (Goa's Department of Information and Publicity), [Goa Tourism's calendar of events 2026–27](https://goatourism.gov.in/wp-content/uploads/2018/12/State-Festival-2026-2027.pdf), and news reports on Sunburn 2026 from [Curly Tales](https://curlytales.com/experiences/sunburn-festival-dates-pre-sale-tickets-to-go-live-on-may/) and [Devdiscourse](https://www.devdiscourse.com/article/entertainment/3902128-sunburn-festival-to-return-with-19th-edition-in-mumbai-in-december).

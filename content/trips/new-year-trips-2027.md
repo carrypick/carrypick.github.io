@@ -3,7 +3,7 @@ seo_title: New Year trips 2027: where to go for New Year in India and abroad
 title: Where to go for New Year 2027: the best New Year trips in India and abroad
 description: New Year trip ideas for 2027: Goa, Kerala, Andaman, Udaipur, Jaipur, Rishikesh, Coorg, Meghalaya, Manali, Shimla and Kashmir in India, and Dubai, Thailand, Bali, Singapore, Vietnam, Sri Lanka, the Maldives and Malaysia abroad. Weather, New Year's Eve events, visas and when to book.
 date: 2026-11-22
-updated: 2026-11-22
+updated: 2026-11-29
 place: New Year 2027
 best: 31 Dec 2026 – 3 Jan 2027
 hub_title: no
@@ -13,6 +13,14 @@ feature_until: 2027-01-01
 glance: Dates=New Year's Eve is Thursday 31 December 2026. 1 January 2027 is a Friday, so it makes a 3-day weekend where it's a holiday | Beach party=[Goa New Year 2027](goa-new-year-2027.html) | Fireworks abroad=[Dubai New Year 2027](dubai-new-year-2027.html), or Marina Bay in [Singapore](singapore-trip-from-india.html) | Carnival=Fort Kochi's Cochin Carnival in [Kerala](kerala.html) | Snow chance=[Kashmir](kashmir-in-december.html) (Gulmarg), [Manali](manali.html) or [Shimla](shimla-in-december.html); snow isn't guaranteed | Calm and warm=[Andaman](andaman-in-december.html), [Sri Lanka](sri-lanka-trip-from-india.html) or the [Maldives](maldives-trip-from-india.html) | No visa needed for Indians=[Thailand](thailand-trip-from-india.html) (up to 30 days) | Book=Now. New Year week is the busiest and costliest time of the year almost everywhere
 ---
 New Year's Eve 2027 falls on a **Thursday**, and New Year's Day on **Friday 1 January 2027**. If 1 January is a holiday for you, that's a 3-day weekend. Take Thursday off too, and you get four days, from 31 December to 3 January. This page compares the best places for a New Year trip, in India and abroad, with links to our full guides.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Goa allows loudspeakers until midnight on 24 and 25 December and from 26 to 31 December 2026, with permission, says Goa's Department of Information and Publicity. Sunburn 2026 is in Mumbai (18–19 December), not Goa, say news reports.
+- Dubai: Emaar's release of 17 November 2026 says Cirque du Soleil joins the Burj Khalifa countdown this year. The Dubai Shopping Festival runs from 4 December 2026 to 17 January 2027.
+- Singapore announced its ONE Countdown 2027 on 19 November 2026. Marina Bay's fireworks show starts at 10:30 PM and builds to midnight, says Mothership (19 Nov 2026).
+- Malaysia's visa-free entry for Indians still ends on 31 December 2026, says Business Standard (19 Nov 2026). If you arrive on or after 1 January 2027, check Malaysia's immigration site.
+- Not announced yet as of 29 Nov 2026: Goa's New Year traffic plan, Dubai's metro timings, the Cochin Carnival programme, and any fog-season train cancellations in north India. We found no official or dated report of snow in Manali town yet this season.
 
 Planning other breaks in 2027? See every [long weekend in 2027](../tools/long-weekends-2027.html), from the official holiday list. Want more choice for the whole winter? Compare places in [where to go in December and January](where-to-go-in-december-january.html).
 
@@ -55,7 +63,7 @@ Weather figures are averages from each guide's official sources.
 
 ### Goa: for India's biggest New Year party
 
-New Year's Eve is Goa's busiest night. North Goa (Calangute, Baga, Anjuna, Vagator) has the parties and the traffic jams; South Goa (Colva, Palolem, Agonda) is calmer. Outdoor music is allowed until midnight from 24 to 31 December 2026, and drinking on the beach is fined. This year's party line-ups and prices aren't out yet.
+New Year's Eve is Goa's busiest night. North Goa (Calangute, Baga, Anjuna, Vagator) has the parties and the traffic jams; South Goa (Colva, Palolem, Agonda) is calmer. Outdoor music is allowed until midnight from 24 to 31 December 2026, and drinking on the beach is fined. This year's party line-ups and prices aren't out yet (29 Nov 2026). Sunburn isn't in Goa this year: news reports say it's in Mumbai on 18–19 December.
 
 Read our [Goa New Year 2027 guide](goa-new-year-2027.html), and the full [Goa trip guide](goa.html).
 
@@ -92,7 +100,7 @@ Read [Coorg in December](coorg-in-december.html) and [Meghalaya in December](meg
 
 ### Manali, Shimla and Kashmir: for the mountains and a chance of snow
 
-- **Manali:** very cold nights and big New Year crowds. Snow isn't guaranteed: December 2025 was very dry. Rohtang Pass is closed in winter.
+- **Manali:** very cold nights and big New Year crowds. Snow isn't guaranteed: December 2025 was very dry, and we found no official or dated news report of snow in Manali town yet this season (29 Nov 2026). Rohtang Pass is closed in winter; traffic towards the Atal Tunnel and Lahaul can be stopped for some hours after fresh snow, so check Kullu police updates on the day.
 - **Shimla:** easy from Delhi and Chandigarh, with the toy train from Kalka. Snow is more likely in January and February than at New Year.
 - **Kashmir:** Gulmarg often has snow in December, and the Gulmarg Gondola runs above it. Carry a postpaid SIM, as most prepaid SIMs from other states don't work there.
 
@@ -110,7 +118,7 @@ Read [Nainital in December](nainital-in-december.html), [Mussoorie in December](
 
 ### Dubai: for the Burj Khalifa fireworks
 
-Dubai's midnight show at the Burj Khalifa is free to watch from Downtown Dubai's public viewing areas, and last year there were fireworks at 40 places across the city. The weather is mild, about 26 °C by day. Most Indians need a visa before they fly, so apply early.
+Dubai's midnight show at the Burj Khalifa is free to watch from Downtown Dubai's public viewing areas, and last year there were fireworks at 40 places across the city. This year, Emaar says Cirque du Soleil joins the countdown, and the Dubai Shopping Festival runs from 4 December to 17 January. The weather is mild, about 26 °C by day. Most Indians need a visa before they fly, so apply early.
 
 Read our [Dubai New Year 2027 guide](dubai-new-year-2027.html), and the full [Dubai trip guide](dubai-trip-from-india.html).
 
@@ -122,7 +130,7 @@ Read the [Thailand trip guide](thailand-trip-from-india.html).
 
 ### Singapore: for the Marina Bay countdown
 
-Marina Bay holds Singapore's New Year's Eve countdown; this year's details weren't out on 21 November 2026. Orchard Road's Christmas lights stay up until 3 January. Indians need a visa, applied for through an agent, which usually takes 3 to 5 working days, so apply now.
+Marina Bay holds Singapore's New Year's Eve countdown. On 19 November 2026, Singapore announced the ONE Countdown 2027: news reports say Marina Bay's fireworks show starts at 10:30 PM and builds to midnight, with details at marinabaycountdown.gov.sg. Orchard Road's Christmas lights stay up until 3 January. Indians need a visa, applied for through an agent, which usually takes 3 to 5 working days, so apply now.
 
 Read the [Singapore trip guide](singapore-trip-from-india.html).
 
@@ -132,7 +140,7 @@ Read the [Singapore trip guide](singapore-trip-from-india.html).
 - **Maldives:** a resort island for a couple's New Year. Short showers in December, and the costliest time of year. See the [Maldives guide](maldives-trip-from-india.html).
 - **Sri Lanka:** a free online ETA for Indians, the same clock as India, and drier weather from January. See the [Sri Lanka guide](sri-lanka-trip-from-india.html).
 - **Vietnam:** a cool Hanoi and Ha Long Bay in the north, warm and dry Ho Chi Minh City in the south. You need an e-visa. See the [Vietnam guide](vietnam-trip-from-india.html).
-- **Malaysia:** Kuala Lumpur, Langkawi and Penang. Our guide says Indians don't need a visa for up to 30 days until 31 December 2026, so check the rule if you arrive after that. See the [Malaysia guide](malaysia-trip-from-india.html).
+- **Malaysia:** Kuala Lumpur, Langkawi and Penang. Indians don't need a visa for up to 30 days until 31 December 2026. On 19 November 2026, Business Standard reported that Malaysia's official sites still show that end date, so if you arrive on or after 1 January 2027, check the rule first. See the [Malaysia guide](malaysia-trip-from-india.html).
 
 Compare all our [international trips from India](international-trips-from-india.html) by flight time, best months and visa type.
 
@@ -163,7 +171,7 @@ Each of our trip guides has a packages box for that place, too.
 
 - **Book flights and hotels now.** New Year week is the busiest time almost everywhere, and prices rise every week.
 - **Trains:** reservations open about 60 days before you travel, so seats for late December are already on sale.
-- **Leave a spare day** before 31 December in case of fog delays in North India, or cancelled ferries.
+- **Leave a spare day** before 31 December in case of fog delays in North India, or cancelled ferries. On 29 November 2026 we found no list yet of trains cancelled for this fog season; check NTES or your zone's railway notices before you travel.
 - **Check your baggage limits:** see the [baggage rules for Indian airlines](../baggage/index.html) and [what you can carry on a flight](../baggage/can-i-carry.html).
 
 Compare hotels and flights for your dates:
@@ -206,4 +214,4 @@ It depends on where you go, how you travel and your hotel, and all cost the most
 
 ## Sources
 
-Checked on 22 Nov 2026. The weather, visa rules and New Year details on this page come from our trip guides, where each official source is listed with its date: [Goa](goa.html), [Kerala](kerala.html), [Andaman](andaman-in-december.html), [Udaipur](udaipur.html), [Jaipur](jaipur.html), [Rishikesh](rishikesh-in-december.html), [Coorg](coorg-in-december.html), [Meghalaya](meghalaya-in-december.html), [Munnar](munnar-in-december.html), [Manali](manali.html), [Shimla](shimla-in-december.html), [Kashmir](kashmir-in-december.html), [Dubai](dubai-trip-from-india.html), [Thailand](thailand-trip-from-india.html), [Bali](bali-trip-from-india.html), [Singapore](singapore-trip-from-india.html), [Vietnam](vietnam-trip-from-india.html), [Sri Lanka](sri-lanka-trip-from-india.html), [Maldives](maldives-trip-from-india.html) and [Malaysia](malaysia-trip-from-india.html). The Dubai fireworks details come from Emaar and the Dubai Media Office, as listed in our [Dubai New Year guide](dubai-new-year-2027.html). Rules and events change every year, so check official sites before you go.
+Checked on 22 Nov 2026. The weather, visa rules and New Year details on this page come from our trip guides, where each official source is listed with its date: [Goa](goa.html), [Kerala](kerala.html), [Andaman](andaman-in-december.html), [Udaipur](udaipur.html), [Jaipur](jaipur.html), [Rishikesh](rishikesh-in-december.html), [Coorg](coorg-in-december.html), [Meghalaya](meghalaya-in-december.html), [Munnar](munnar-in-december.html), [Manali](manali.html), [Shimla](shimla-in-december.html), [Kashmir](kashmir-in-december.html), [Dubai](dubai-trip-from-india.html), [Thailand](thailand-trip-from-india.html), [Bali](bali-trip-from-india.html), [Singapore](singapore-trip-from-india.html), [Vietnam](vietnam-trip-from-india.html), [Sri Lanka](sri-lanka-trip-from-india.html), [Maldives](maldives-trip-from-india.html) and [Malaysia](malaysia-trip-from-india.html). The Dubai fireworks details come from Emaar and the Dubai Media Office, as listed in our [Dubai New Year guide](dubai-new-year-2027.html). Rules and events change every year, so check official sites before you go. Checked on 29 Nov 2026: Goa's [loudspeaker press release](https://dip.goa.gov.in/govt-permits-loudspeakers-in-night-hours-on-special-days/) (7 Apr 2026); [Emaar's NYE 2027 press release](https://www.emaar.com/en/press-release-listing/emaar-celebrates-dubais-unstoppable-spirit-with-spectacular-nye-2027-and-special-performance-by-cirque-du-soleil) (17 Nov 2026); the [Dubai Shopping Festival 2026–27 release](https://www.zawya.com/en/press-release/government-news/citywide-dubai-shopping-festival-returns-with-most-action-packed-season-yet-1650724) (Dubai Department of Economy and Tourism, on Zawya); and news reports on [Sunburn 2026 in Mumbai](https://www.devdiscourse.com/article/entertainment/3902128-sunburn-festival-to-return-with-19th-edition-in-mumbai-in-december) (Devdiscourse), [Singapore's countdown sites](https://mothership.sg/2026/11/where-to-go-for-countdown-fireworks-singapore/) (Mothership, 19 Nov 2026) and [Malaysia's visa-free end date](https://www.business-standard.com/immigration/malaysia-s-visa-free-facility-for-indians-tourists-to-end-on-dec-31-126111900259_1.html) (Business Standard, 19 Nov 2026).

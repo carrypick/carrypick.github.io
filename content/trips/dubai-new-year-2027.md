@@ -3,16 +3,24 @@ seo_title: Dubai New Year 2027: Burj Khalifa fireworks, free spots, metro
 title: Dubai New Year's Eve 2027: Burj Khalifa fireworks, where to watch for free, and getting home
 description: Plan New Year's Eve 2027 in Dubai: what Emaar has announced for the Burj Khalifa fireworks, the free viewing areas in Downtown Dubai, other fireworks spots, last year's metro hours and road closures, visas for Indians and tips for the night.
 date: 2026-11-22
-updated: 2026-11-22
+updated: 2026-11-29
 place: Dubai New Year
 best: 31 Dec 2026
 hub_title: no
 photo: dubai-burj-al-arab-fireworks
 packing: abroad
 feature_until: 2027-01-01
-glance: New Year's Eve=Thursday 31 December 2026; 1 January 2027 is a Friday | Main show=Burj Khalifa, Downtown Dubai: fireworks, a drone show, the Dubai Fountain and light projections at midnight, says Emaar | Watch for free=Downtown Dubai's public viewing areas, first come, first served. Arrive before road closures start, from about 4 PM | Ticketed=Burj Park. Emaar says tickets are "coming soon" (22 Nov 2026) | Other fireworks=40 locations last year, including Global Village, Atlantis The Royal, Expo City, Dubai Frame and Hatta | Metro last year=Non-stop from 5 AM on 31 December to 11:59 PM on 1 January | Time=Dubai is 1 hour 30 minutes behind India, so India's midnight is 10:30 PM in Dubai | Emergency=Police 999, non-emergency police 901, ambulance 998
+glance: New Year's Eve=Thursday 31 December 2026; 1 January 2027 is a Friday | Main show=Burj Khalifa, Downtown Dubai: fireworks, a drone show, the Dubai Fountain and light projections at midnight, says Emaar | Watch for free=Downtown Dubai's public viewing areas, first come, first served. Arrive before road closures start, from about 4 PM | Ticketed=Burj Park. Emaar's page links to Platinumlist for tickets (29 Nov 2026) | Other fireworks=40 locations last year, including Global Village, Atlantis The Royal, Expo City, Dubai Frame and Hatta | Metro last year=Non-stop from 5 AM on 31 December to 11:59 PM on 1 January | Time=Dubai is 1 hour 30 minutes behind India, so India's midnight is 10:30 PM in Dubai | Emergency=Police 999, non-emergency police 901, ambulance 998
 ---
 Dubai's New Year's Eve is one of the biggest in the world. At midnight the Burj Khalifa lights up with fireworks, and dozens of other places across the city have their own shows. You can watch the main show for free, but you have to plan: roads around Downtown Dubai close from the afternoon, and the crowds are huge. This guide covers what has been announced for New Year's Eve 2027 (the night of 31 December 2026), the free and paid ways to watch, other fireworks spots, getting there and back, and the visa if you're coming from India.
+
+**December 2026 update (checked 29 Nov 2026):**
+
+- Emaar's press release of 17 November 2026 says Cirque du Soleil artists will take part in the Burj Khalifa countdown for the first time, and that the Burj Park ticketed area returns.
+- Emaar's New Year page now has a "Book Your Tickets Now" button for Burj Park, linking to the ticket seller Platinumlist. Emaar hasn't put prices on its own page.
+- The Dubai Shopping Festival's 32nd edition runs from 4 December 2026 to 17 January 2027, says the Dubai Department of Economy and Tourism.
+- Global Village Season 31 opened on 14 October 2026, says Khaleej Times. Its New Year's Eve countdown times aren't out yet.
+- Not announced yet as of 29 Nov 2026: RTA's metro and tram timings, the road closure list and this year's fireworks locations. Check RTA and Dubai Media Office in late December.
 
 Planning the whole trip? Read our [Dubai trip guide](dubai-trip-from-india.html) for the visa, flights, a 5-day plan and the metro. Staying into January? See [Dubai in January](dubai-in-january.html) for the Shopping Festival's last weeks and the Dubai Marathon. Still choosing where to spend New Year? Compare places in [New Year trips 2027](new-year-trips-2027.html).
 
@@ -20,15 +28,15 @@ Plan your budget with our [trip budget calculator](../tools/trip-budget-calculat
 
 ## Burj Khalifa fireworks 2027: what's announced
 
-Emaar, which owns the Burj Khalifa and runs the Downtown Dubai celebration, has put up its page for New Year's Eve 2027. On 22 November 2026 it said:
+Emaar, which owns the Burj Khalifa and runs the Downtown Dubai celebration, has put up its page for New Year's Eve 2027. On 29 November 2026 it said:
 
 - **At midnight:** "fireworks, a drone show, the Dubai Fountain and projection light up Downtown Dubai together". The last 60 seconds of the year are counted down on the tower's front.
 - **Cirque du Soleil** gives a special one-night performance in Downtown Dubai.
-- **Burj Park,** the ticketed area, has acts by Cirque du Soleil and the Blue Man Group. Tickets are "coming soon".
+- **Burj Park,** the ticketed area, has acts by Cirque du Soleil and the Blue Man Group. The page now has a ticket button linking to Platinumlist. It says Burj Park celebrations start at 6 PM, with the live stream from 9 PM and the Cirque du Soleil show at 11:25 PM.
 - **Road closures** are "expected from 4 PM across Downtown Dubai".
 - **Watch online:** Emaar streams the show live for people who can't be there.
 
-Not announced yet (22 Nov 2026): Burj Park ticket prices and dates, this year's road closure list, and RTA's metro and tram timings. **We'll check again by 15 December 2026.**
+Not announced yet (29 Nov 2026): Burj Park prices and badge pickup dates on Emaar's own page, this year's road closure list, and RTA's metro and tram timings. **We'll check again by 15 December 2026.**
 
 ## Where to watch for free in Downtown Dubai
 
@@ -54,7 +62,7 @@ Emaar also runs a celebration at Dubai Creek Harbour, across the creek from Down
 
 ## Burj Park tickets
 
-Burj Park is the ticketed area right below the Burj Khalifa. For New Year's Eve 2027, Emaar shows tickets as "coming soon" (22 Nov 2026). Last year:
+Burj Park is the ticketed area right below the Burj Khalifa. For New Year's Eve 2027, Emaar's page links to Platinumlist for tickets, but Emaar hasn't published prices or badge pickup dates itself (29 Nov 2026). Last year:
 
 - **Tickets** were sold online only, through the event's official website. Emaar's press release of 24 November 2025 gave AED 950 plus VAT for adults and AED 550 plus VAT for children aged 5 to 12. Children under 5 entered free but still needed a ticket for their badge. Prices for 2027 aren't out yet.
 - **Badge pickup was compulsory:** from 26 to 30 December, at Dubai Mall or Dubai Hills Mall. There was no badge pickup on 31 December, and lost badges weren't replaced.
@@ -98,7 +106,7 @@ These are last year's plans (New Year's Eve 2026). Expect something similar, and
 
 ## Visa and flights from India
 
-Most Indians need a UAE visit visa before they fly, arranged through a tourism company, an airline or a hotel. GDRFA Dubai lists AED 200 for 30 days, plus VAT. Indians with a US green card or visa, or a UK or EU residence visa, can get a visa on arrival. The details, fees and documents are in our [Dubai trip guide](dubai-trip-from-india.html#dubai-visa-for-indians). Apply early: offices and agents slow down over Christmas.
+Most Indians need a UAE visit visa before they fly, arranged through a tourism company, an airline or a hotel. GDRFA Dubai lists AED 200 for 30 days, plus VAT. Some Indians can get a visa on arrival instead: the UAE's ICP said on 25 June 2026 that Indians with a valid residence permit from the US, the UK, an EU country, Singapore, Japan, South Korea, Australia, New Zealand or Canada can get a 14-day visa (AED 100) or a 60-day visa (AED 250). GDRFA Dubai also lists a US visa or green card. Rules here changed during 2026, so check with ICP or your airline before you fly. The details, fees and documents are in our [Dubai trip guide](dubai-trip-from-india.html#dubai-visa-for-indians). Apply early: offices and agents slow down over Christmas.
 
 Visiting from another country? Check the visa rules for your passport on the UAE government's official sites before you book.
 
@@ -153,7 +161,7 @@ Yes. Emaar has free public viewing areas in Downtown Dubai, on a first-come, fir
 
 ### How much are Burj Park tickets for New Year 2027?
 
-Not announced yet: Emaar shows tickets as "coming soon" (22 Nov 2026). Last year Emaar's press release gave AED 950 plus VAT for adults and AED 550 plus VAT for children aged 5 to 12.
+Emaar hasn't published them on its own page (29 Nov 2026); its ticket button goes to Platinumlist, so check the price there before you pay. Last year Emaar's press release gave AED 950 plus VAT for adults and AED 550 plus VAT for children aged 5 to 12.
 
 ### Where else can I see fireworks in Dubai on New Year's Eve?
 
@@ -173,4 +181,4 @@ It depends on your flights, hotel and dates, and both cost the most around New Y
 
 ## Sources
 
-Checked on 22 Nov 2026: Emaar's [New Year's Eve 2027 page](https://mydubainewyear.emaar.com/en/), [public viewing areas](https://mydubainewyear.emaar.com/en/public-viewing-areas/), [Downtown Dubai event guide](https://mydubainewyear.emaar.com/en/event-guide-dubai-downtown/), [Dubai Creek Harbour event guide](https://mydubainewyear.emaar.com/en/event-guide-dubai-creek-harbour/) and [FAQ](https://mydubainewyear.emaar.com/en/faq/) (last year's badge, gate and parking details); [Emaar press release of 24 Nov 2025](https://www.emaar.com/en/press-release-listing/emaars-nye-celebration-to-run) (Burj Park tickets); Dubai Media Office: [Event Security Committee plans for New Year 2026](https://www.mediaoffice.ae/en/news/2025/december/26-12/dubais-event-security-committee-announces-full-readiness-for-new-year) (26 Dec 2025: locations, metro, road closures, parking, beaches, parks), [RTA holiday timings](https://www.mediaoffice.ae/en/news/2025/december/29-12/rta-announces-new-years-timings-2026) (29 Dec 2025: E100 bus, parking) and [RTA ridership](https://www.mediaoffice.ae/en/news/2026/january/01-01/rta-new-year-passengers) (1 Jan 2026); [RTA: marine transport on New Year's Eve 2026](https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/2026-new-year-eve-celebrations-aboard-marine-transport-in-dubai); [Dubai Media Office: marine traffic plan](https://mediaoffice.ae/en/news/2025/december/30-12/pcfc-announce-new-years-2026-marine-traffic); and [Gulf News on Global Village's seven countdowns](https://gulfnews.com/uae/global-village-to-host-seven-new-year-countdowns-and-fireworks-in-one-night-for-2026-1.500380141) (news report). The visa, weather and metro fines come from our [Dubai trip guide](dubai-trip-from-india.html), where their official sources are listed. Plans change every year, so check Emaar and RTA before you go.
+Checked on 22 Nov 2026: Emaar's [New Year's Eve 2027 page](https://mydubainewyear.emaar.com/en/), [public viewing areas](https://mydubainewyear.emaar.com/en/public-viewing-areas/), [Downtown Dubai event guide](https://mydubainewyear.emaar.com/en/event-guide-dubai-downtown/), [Dubai Creek Harbour event guide](https://mydubainewyear.emaar.com/en/event-guide-dubai-creek-harbour/) and [FAQ](https://mydubainewyear.emaar.com/en/faq/) (last year's badge, gate and parking details); [Emaar press release of 24 Nov 2025](https://www.emaar.com/en/press-release-listing/emaars-nye-celebration-to-run) (Burj Park tickets); Dubai Media Office: [Event Security Committee plans for New Year 2026](https://www.mediaoffice.ae/en/news/2025/december/26-12/dubais-event-security-committee-announces-full-readiness-for-new-year) (26 Dec 2025: locations, metro, road closures, parking, beaches, parks), [RTA holiday timings](https://www.mediaoffice.ae/en/news/2025/december/29-12/rta-announces-new-years-timings-2026) (29 Dec 2025: E100 bus, parking) and [RTA ridership](https://www.mediaoffice.ae/en/news/2026/january/01-01/rta-new-year-passengers) (1 Jan 2026); [RTA: marine transport on New Year's Eve 2026](https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/2026-new-year-eve-celebrations-aboard-marine-transport-in-dubai); [Dubai Media Office: marine traffic plan](https://mediaoffice.ae/en/news/2025/december/30-12/pcfc-announce-new-years-2026-marine-traffic); and [Gulf News on Global Village's seven countdowns](https://gulfnews.com/uae/global-village-to-host-seven-new-year-countdowns-and-fireworks-in-one-night-for-2026-1.500380141) (news report). The visa, weather and metro fines come from our [Dubai trip guide](dubai-trip-from-india.html), where their official sources are listed. Plans change every year, so check Emaar and RTA before you go. Checked on 29 Nov 2026: Emaar's [New Year's Eve 2027 page](https://mydubainewyear.emaar.com/en/) (ticket button, timings) and [press release of 17 Nov 2026](https://www.emaar.com/en/press-release-listing/emaar-celebrates-dubais-unstoppable-spirit-with-spectacular-nye-2027-and-special-performance-by-cirque-du-soleil); the Department of Economy and Tourism's [Dubai Shopping Festival 2026–27 release](https://www.zawya.com/en/press-release/government-news/citywide-dubai-shopping-festival-returns-with-most-action-packed-season-yet-1650724) (on Zawya); [ICP: visa for Indians and others with residence abroad](https://icp.gov.ae/en/media-center/icp-expands-eligibility-for-uae-entry-visa-for-nationals-of-certain-countries/) (25 Jun 2026); and [Khaleej Times on Global Village Season 31](https://www.khaleejtimes.com/uae/dubai-global-village-open-october-14-season-31) (news report).
