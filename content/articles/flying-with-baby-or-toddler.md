@@ -1,8 +1,9 @@
 ---
-seo_title: Flying with a baby in India: infant ticket, baggage, stroller
+seo_title: Flying with a baby: infant ticket, baby food, baggage, stroller
 title: Flying with a baby or toddler: airline rules and tips
 description: Infant age limits, the infant ticket, the baby's baggage allowance, strollers at the gate, bassinets and the documents a baby needs on IndiGo, Air India, Akasa Air, SpiceJet, Air India Express and Emirates, from each airline's own pages, plus tips for the airport and the flight.
 date: 2026-11-23
+updated: 2026-11-29
 category: baby-kids
 photo: airport-terminal
 ---
@@ -125,6 +126,14 @@ Yes. On Indian airlines an infant pays a fixed infant fee per flight and sits on
 ### What is IndiGo's infant baggage allowance?
 
 One hand bag up to 7 kg and 115 cm, and no check-in bag, on domestic and international flights. One stroller or baby pram per infant goes free.
+
+### Can I carry baby food and formula on a flight?
+
+Yes. In India, baby food is an exception to the 100 ml liquids rule: milk, formula, juice, sterilised water and baby meals can go in your cabin bag in bottles over 100 ml, if it's a reasonable amount for the journey. Security may open or check them, so keep them in one place at the top of the bag. Powdered formula is the easiest to carry. See our [liquids rules](../baggage/can-i-carry/liquids.html).
+
+### Can I take a baby car seat on the flight?
+
+An infant under 2 flies on your lap, so the car seat usually goes as checked baggage or at the gate. SpiceJet's FAQ says baby and car seats aren't allowed in the cabin. A child of 2 or older with their own seat can use an approved car seat on some airlines, like Emirates; ask the airline when you book.
 
 ### Is a stroller allowed in the flight?
 

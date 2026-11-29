@@ -1,8 +1,9 @@
 ---
-seo_title: School bag size chart by class and age, in litres and cm (India)
+seo_title: School bag size chart by age and class, in litres, cm and inches
 title: School bag size chart by class and age
 description: Which school bag size suits class 1, class 5 or class 10? A size chart in litres, cm and inches by age, plus the 10% body weight rule from India's School Bag Policy 2020.
 date: 2026-11-21
+updated: 2026-11-29
 category: backpacks
 photo: backpack-street
 ---
@@ -106,6 +107,10 @@ About **30–37 litres** and 46–50 cm tall. Older students carry more books an
 
 ## Questions
 
+### What size school bag for a 6 year old?
+
+About 12–15 litres and 35 cm tall (14 inches). Most 6 year olds are in class 1. Keep it light: the bag and books together should be about 1.6–2 kg for a child of 16–20 kg.
+
 ### What size school bag for a 7 year old?
 
 About 12–18 litres and 35–38 cm tall. Most 7 year olds are in class 1 or 2.
@@ -113,6 +118,14 @@ About 12–18 litres and 35–38 cm tall. Most 7 year olds are in class 1 or 2.
 ### What size school bag for an 8 or 9 year old?
 
 About 18–25 litres and 38–43 cm tall, for class 3 to 4.
+
+### What size school bag for a 10 year old?
+
+About 20–25 litres and 40–43 cm tall (16–17 inches), for class 4 or 5. A 10 year old weighing 30 kg should carry about 3 kg in total, bag included.
+
+### What is the school bag size in cm by age?
+
+Roughly: 28–32 cm for ages 3–5, 35–38 cm for 6–7, 38–43 cm for 8–10, 43–47 cm for 11–13, and 46–50 cm for 14 and up. See the chart at the top. The bag shouldn't be taller than the child's back, from the shoulders to the waist.
 
 ### What is the school bag weight limit in India?
 

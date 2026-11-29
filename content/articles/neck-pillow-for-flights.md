@@ -1,8 +1,9 @@
 ---
-seo_title: Neck pillow for flights: memory foam vs inflatable
-title: Neck pillow for flights: memory foam or inflatable?
+seo_title: Neck pillow for travel: memory foam vs inflatable, which to buy
+title: Neck pillow for travel: memory foam or inflatable?
 description: How to choose a travel neck pillow for a long flight, a night train or a bus: memory foam vs inflatable, packed size, weight, washable covers and eye masks, with three neck pillows compared by their listed specs.
 date: 2026-11-23
+updated: 2026-11-29
 category: travel-gear
 subcategory: neck-pillows
 photo: plane-window
@@ -96,6 +97,14 @@ Take the cover off and wash it as its label says. Our Mokobara pick's cover is m
 ### Which side of a neck pillow goes in front?
 
 The thick part goes where your head falls. Wear it at the back if your head drops back, or turn it round if your chin drops forward.
+
+### Is a travel neck pillow good for neck pain?
+
+It can help you rest without your head dropping sideways, which is what makes many people's necks stiff after a long flight or bus ride. It isn't a treatment. If you already have neck pain, choose a firm memory foam pillow that doesn't push your head forward, and ask your doctor if the pain lasts.
+
+### Can I use a travel neck pillow in a car or bus?
+
+Yes. It works the same way on a long car drive (as a passenger), an overnight bus or a chair car. An inflatable one is handy here, as you can let the air out and put it in your pocket when you get off.
 
 ### Is a neck pillow good for the train?
 

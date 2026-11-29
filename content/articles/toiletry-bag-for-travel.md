@@ -1,8 +1,9 @@
 ---
-seo_title: Toiletry bag for travel: hanging or flat, which to buy
+seo_title: Toiletry bag for men and women: hanging or flat, which to buy
 title: Toiletry bag for travel: hanging or flat, for men and women
 description: How to choose a toiletry bag for travel: hanging vs flat, size in litres, water-resistant lining, weight, and how it works with the 100 ml liquids bag at airport security, with three toiletry bags for men and women compared by their listed specs.
 date: 2026-11-23
+updated: 2026-11-29
 category: travel-gear
 subcategory: passport-toiletry
 photo: cabin-bag-airport
@@ -86,9 +87,17 @@ A bigger hanging bag with a metal hook, 3 zip pockets and a waterproof pouch tha
 
 ## Questions
 
+### What is a toiletry bag?
+
+A small zip bag or pouch for the things you use in the bathroom: toothbrush, paste, soap, shampoo, razor, creams and medicines. It keeps them together and keeps a leak away from your clothes. It's also called a wash bag, a toiletry kit or, for men, a shaving kit or dopp kit.
+
 ### Which toiletry bag is good for men?
 
 Any of these. Toiletry bags aren't really made for men or women: choose by size and pockets. Our Lifelong pick is light and flat for a shaving kit; the Travel Blue and Mokobara bags hang up.
+
+### Which toiletry bag is good for women?
+
+A hanging bag with several pockets, so makeup, skincare and hair things don't end up in one pile. Our Travel Blue and Mokobara picks hang up, and the Mokobara one has a pouch that comes off. A separate small pouch for makeup helps too.
 
 ### What is a hanging toiletry bag?
 

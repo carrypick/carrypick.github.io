@@ -1,8 +1,9 @@
 ---
-seo_title: Passport holder: RFID, size and which to buy
+seo_title: Passport holder for men, women and families: which to buy
 title: Passport holder: one passport or the whole family's?
 description: How to choose a passport holder or travel wallet: single vs family passport holders, what RFID blocking does, what fits inside, size and weight, with passport holders for one person and a family of four compared by their listed specs.
 date: 2026-11-23
+updated: 2026-11-29
 category: travel-gear
 subcategory: passport-toiletry
 photo: airport-terminal
@@ -85,6 +86,18 @@ One with a slot for each passport and a zip all round. Our HAMELIN pick takes 4 
 ### Do I need an RFID passport holder?
 
 It isn't a must. RFID blocking stops contactless cards from being read through the holder, which some people like for travel abroad. Both of our picks list it.
+
+### Which passport holder is good for a couple?
+
+Either two single holders, so each of you carries your own passport, or one family holder with 2 to 4 slots if one person handles the documents. A family holder like our HAMELIN pick also keeps both boarding passes and the hotel booking in one place.
+
+### Is there a difference between passport holders for men and women?
+
+Not really: both hold the same 125 x 88 mm passport. Holders sold "for women" are often a long zip-around travel wallet with room for a phone, and ones "for men" are slimmer to fit a pocket. Choose by how you carry it.
+
+### Can I get a passport holder with my name on it?
+
+Some sellers print or emboss a name on leather or PU holders. Check the listing says personalised and how long printing takes, especially for a gift. Our two picks are not personalised.
 
 ### Will a passport holder fit in my pocket?
 
