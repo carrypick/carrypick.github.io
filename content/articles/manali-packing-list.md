@@ -31,7 +31,7 @@ IMD's 1991–2020 averages for Manali, as in our [Manali in January guide](../tr
 - **Nights are below or near freezing** all winter. Himachal Tourism says December and January nights can fall below −5 °C. The coldest January night on IMD's record is −11.6 °C.
 - **Solang, Sissu and the Atal Tunnel are colder** than Manali town, and windy. Pack for the snow point, not for the Mall Road.
 - **Sunny days feel mild,** so you'll take layers off at lunch and put them back on at 4 pm.
-- **Snow isn't certain.** January and February are wetter than December. Check the forecast for your dates and our [Manali guide](../trips/manali.html#will-there-be-snow) before you pack.
+- **Snow isn't certain.** January and February are wetter than December. Check the forecast for your dates and our [Manali guide](../trips/manali.html#best-time-to-visit-manali) before you pack.
 
 ## The short list
 
@@ -203,7 +203,7 @@ Kids' winter jacket and thermals:
 
 ## Driving to Manali in winter
 
-If you drive or take a taxi, Himachal Police advise carrying warm clothes, blankets, food, water, a first-aid kit, a torch and a power bank, and snow chains or anti-skid tyres. See [driving in snow](../trips/manali.html#driving-in-snow) in our Manali guide. After snow, the road to Solang and the Atal Tunnel is often closed to tourist cars or open to 4x4s only.
+If you drive or take a taxi, Himachal Police advise carrying warm clothes, blankets, food, water, a first-aid kit, a torch and a power bank, and snow chains or anti-skid tyres. See [driving in snow](../trips/manali.html#best-time-to-visit-manali) in our Manali guide. After snow, the road to Solang and the Atal Tunnel is often closed to tourist cars or open to 4x4s only.
 
 ## Going elsewhere in the snow?
 

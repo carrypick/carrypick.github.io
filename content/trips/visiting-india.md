@@ -96,7 +96,7 @@ Goods worth up to ₹25,000, plus your used personal things, one laptop, up to 2
 
 ### What is the emergency number in India?
 
-112. For tourist help, the Incredible India helpline is 1800-11-1363.
+Dial 112 in an emergency. For tourist help, the Incredible India helpline is 1800-11-1363.
 
 ## Sources
 

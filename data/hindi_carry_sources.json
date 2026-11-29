@@ -1,0 +1,433 @@
+{
+ "_note": "Sources shown on each hi/can-i-carry/<slug>.html page, kept here so edits to the English page's sources do not change the Hindi page. Frozen 28 Nov 2026 from the live Hindi pages.",
+ "pages": {
+  "alcohol": [
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "IndiGo dangerous goods table (PDF)",
+    "url": "https://www.goindigo.in/content/dam/s6web/in/en/assets/static-pages/baggage/IndiGo-DGR-Table.pdf"
+   },
+   {
+    "label": "Akasa Air conditions of carriage",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "SpiceJet baggage FAQ",
+    "url": "https://corporate.spicejet.com/airtravelbaggagefaq.aspx"
+   },
+   {
+    "label": "SpiceJet dangerous goods list",
+    "url": "https://corporate.spicejet.com/DGR.aspx"
+   },
+   {
+    "label": "Air India Express baggage FAQ",
+    "url": "https://www.airindiaexpress.com/support/faqs/baggage"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "BCAS list of items banned in the cabin (archived copy, read 21 Nov 2026)",
+    "url": "https://web.archive.org/web/20240919062225/https://bcasindia.gov.in/passenger_pdf/prohibited.pdf"
+   }
+  ],
+  "cigarettes-and-lighter": [
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "Airports Authority of India",
+    "url": "https://www.aai.aero/en/node/92938"
+   }
+  ],
+  "coconut": [
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   }
+  ],
+  "dry-fruits": [
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   }
+  ],
+  "ghee": [
+   {
+    "label": "IndiGo list of things not allowed in flight (read 26 Nov 2026)",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "SpiceJet dangerous goods list (read 26 Nov 2026)",
+    "url": "https://corporate.spicejet.com/DGR.aspx"
+   },
+   {
+    "label": "Air India Express prohibited items (PDF, read 26 Nov 2026)",
+    "url": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/AIX_Prohibited_Items.pdf"
+   },
+   {
+    "label": "Air India restricted items (read 26 Nov 2026)",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage (read 26 Nov 2026)",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules, read 26 Nov 2026)",
+    "url": "https://kannurairport.aero/corporate/security"
+   }
+  ],
+  "hair-dryer-and-straightener": [
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "SpiceJet terms",
+    "url": "https://corporate.spicejet.com/tnc.aspx"
+   }
+  ],
+  "laptop": [
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "SpiceJet terms",
+    "url": "https://corporate.spicejet.com/tnc.aspx"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   }
+  ],
+  "liquids": [
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "Airports Authority of India",
+    "url": "https://www.aai.aero/en/node/92938"
+   }
+  ],
+  "medicines": [
+   {
+    "label": "IndiGo list of things not allowed in flight (read 26 Nov 2026)",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "SpiceJet dangerous goods list (read 26 Nov 2026)",
+    "url": "https://corporate.spicejet.com/DGR.aspx"
+   },
+   {
+    "label": "Air India Express prohibited items (PDF, read 26 Nov 2026)",
+    "url": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/AIX_Prohibited_Items.pdf"
+   },
+   {
+    "label": "Air India restricted items (read 26 Nov 2026)",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage (read 26 Nov 2026)",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Airports Authority of India prohibited items (read 26 Nov 2026)",
+    "url": "https://www.aai.aero/en/node/92938"
+   },
+   {
+    "label": "BCAS list of items banned in the cabin (archived copy, read 26 Nov 2026)",
+    "url": "https://web.archive.org/web/20240919062225/https://bcasindia.gov.in/passenger_pdf/prohibited.pdf"
+   }
+  ],
+  "nail-cutter": [
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Airports Authority of India",
+    "url": "https://www.aai.aero/en/node/92938"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   }
+  ],
+  "perfume": [
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Airports Authority of India",
+    "url": "https://www.aai.aero/en/node/92938"
+   },
+   {
+    "label": "SpiceJet baggage FAQ",
+    "url": "https://corporate.spicejet.com/airtravelbaggagefaq.aspx"
+   }
+  ],
+  "pickle": [
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   }
+  ],
+  "power-bank": [
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "DGCA Dangerous Goods Advisory Circular 01/2025, 11 Nov 2025 (PDF)",
+    "url": "https://www.dgca.gov.in/digigov-portal/Upload?flag=iframeAttachView&attachId=It%2B0TP06x06YSOsdpSINLg%3D%3D&baseLocale=en_US"
+   },
+   {
+    "label": "BCAS list of items banned in the cabin (archived copy, read 21 Nov 2026)",
+    "url": "https://web.archive.org/web/20240919062225/https://bcasindia.gov.in/passenger_pdf/prohibited.pdf"
+   }
+  ],
+  "razor": [
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Airports Authority of India",
+    "url": "https://www.aai.aero/en/node/92938"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "IndiGo dangerous goods table (PDF)",
+    "url": "https://www.goindigo.in/content/dam/s6web/in/en/assets/static-pages/baggage/IndiGo-DGR-Table.pdf"
+   },
+   {
+    "label": "SpiceJet dangerous goods list",
+    "url": "https://corporate.spicejet.com/DGR.aspx"
+   },
+   {
+    "label": "Air India Express prohibited items (PDF)",
+    "url": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/AIX_Prohibited_Items.pdf"
+   },
+   {
+    "label": "BCAS list of items banned in the cabin (archived copy, read 21 Nov 2026)",
+    "url": "https://web.archive.org/web/20240919062225/https://bcasindia.gov.in/passenger_pdf/prohibited.pdf"
+   }
+  ],
+  "spices-and-masala": [
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   }
+  ],
+  "sweets-and-home-food": [
+   {
+    "label": "IndiGo list of things not allowed in flight",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "Air India restricted items",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Kannur Airport security list (based on BCAS rules)",
+    "url": "https://kannurairport.aero/corporate/security"
+   },
+   {
+    "label": "GOV.UK: bringing food into Great Britain (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-food-animals-plants-into-uk"
+   },
+   {
+    "label": "GOV.UK: meat, dairy, fish and animal products (read 28 Nov 2026)",
+    "url": "https://www.gov.uk/bringing-food-into-great-britain/meat-dairy-fish-animal-products"
+   },
+   {
+    "label": "US CBP: bringing agricultural products into the US (read 28 Nov 2026)",
+    "url": "https://www.cbp.gov/travel/clearing-cbp/bringing-agricultural-products-united-states"
+   },
+   {
+    "label": "Singapore Food Agency: food allowed for travellers (read 28 Nov 2026)",
+    "url": "https://www.sfa.gov.sg/bringing-food-for-private-consumption-from-overseas/list-of-food---food-products-allowed"
+   }
+  ],
+  "trimmer": [
+   {
+    "label": "IndiGo list of things not allowed in flight (read 26 Nov 2026)",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "IndiGo dangerous goods table (PDF, read 26 Nov 2026)",
+    "url": "https://www.goindigo.in/content/dam/s6web/in/en/assets/static-pages/baggage/IndiGo-DGR-Table.pdf"
+   },
+   {
+    "label": "SpiceJet dangerous goods list (read 26 Nov 2026)",
+    "url": "https://corporate.spicejet.com/DGR.aspx"
+   },
+   {
+    "label": "Air India Express prohibited items (PDF, read 26 Nov 2026)",
+    "url": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/AIX_Prohibited_Items.pdf"
+   },
+   {
+    "label": "Air India restricted items (read 26 Nov 2026)",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage (read 26 Nov 2026)",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "BCAS list of items banned in the cabin (archived copy, read 26 Nov 2026)",
+    "url": "https://web.archive.org/web/20240919062225/https://bcasindia.gov.in/passenger_pdf/prohibited.pdf"
+   }
+  ],
+  "umbrella": [
+   {
+    "label": "IndiGo list of things not allowed in flight (read 26 Nov 2026)",
+    "url": "https://www.goindigo.in/baggage/dangerous-goods-policy.html"
+   },
+   {
+    "label": "Air India restricted items (read 26 Nov 2026)",
+    "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html"
+   },
+   {
+    "label": "Akasa Air conditions of carriage (read 26 Nov 2026)",
+    "url": "https://www.akasaair.com/quick-links/conditions-of-carriage"
+   },
+   {
+    "label": "SpiceJet dangerous goods list (read 26 Nov 2026)",
+    "url": "https://corporate.spicejet.com/DGR.aspx"
+   },
+   {
+    "label": "SpiceJet Citizen's Charter (read 26 Nov 2026)",
+    "url": "https://corporate.spicejet.com/Charter.aspx"
+   },
+   {
+    "label": "Air India Express prohibited items (PDF, read 26 Nov 2026)",
+    "url": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/AIX_Prohibited_Items.pdf"
+   },
+   {
+    "label": "BCAS list of items banned in the cabin (archived copy, read 26 Nov 2026)",
+    "url": "https://web.archive.org/web/20240919062225/https://bcasindia.gov.in/passenger_pdf/prohibited.pdf"
+   }
+  ]
+ }
+}

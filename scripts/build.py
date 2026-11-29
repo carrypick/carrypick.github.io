@@ -414,6 +414,10 @@ def page(cfg, title, description, body, depth, path, schema=None, og_type="websi
               % (e(tg), icon("send", "icon icon-sm"))) if tg else ""
     html_lang, og_locale = ("hi-IN", "hi_IN") if lang == "hi" else ("en-IN", "en_IN")
     hindi_font = '\n<link rel="stylesheet" href="%s">' % HINDI_FONT if lang == "hi" else ""
+    # English pages load the web font without blocking the first paint (text shows in the fallback font, then swaps).
+    # Hindi pages keep the old blocking link, so they do not change.
+    font_link = (f'<link rel="stylesheet" href="{FONTS}">' if lang == "hi" else
+                 f'<link rel="stylesheet" href="{FONTS}" media="print" onload="this.media=\'all\'"><noscript><link rel="stylesheet" href="{FONTS}"></noscript>')
     foot_cats = "".join(
         '<li><a href="%scategory/%s.html">%s</a></li>' % (p, slug, e(c["name"])) for slug, c in cfg["categories"].items()
     )
@@ -435,7 +439,7 @@ def page(cfg, title, description, body, depth, path, schema=None, og_type="websi
 <link rel="apple-touch-icon" href="{p}assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="{FONTS}">{hindi_font}
+{font_link}{hindi_font}
 <link rel="stylesheet" href="{p}assets/style.css">
 </head>
 <body>

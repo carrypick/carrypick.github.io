@@ -23,6 +23,8 @@ from html import escape as e
 from common import ROOT
 
 CARRY_HI_DIR = ROOT / "content" / "carry-hi"  # same file names as content/carry
+# Each Hindi item page keeps its own source list, so editing the English sources does not change the Hindi page.
+HI_CARRY_SOURCES = json.loads((ROOT / "data" / "hindi_carry_sources.json").read_text(encoding="utf-8"))["pages"]
 SIZE_PATH = "hi/trolley-bag-size-chart.html"
 SIZE_CHECKED = "2026-11-15"  # the English size chart's SIZE_CHART_UPDATED when this Hindi page was last matched to it
 EXTRA_HUB = "hi/extra-baggage-charges.html"
@@ -360,7 +362,10 @@ def build_carry(B, cfg, deals_by_asin, pages, lastmod):
         for where, label in (("cabin", "केबिन बैग"), ("checked", "चेक-इन बैग")):
             state, word = ANSWER_HI[it[where]]
             rows += f'<tr><th scope="row">{label}</th><td><span class="fit fit-{state}">{e(L[word])}</span> {e(h[where + "_short"])}</td></tr>'
-        sources = [s.split("=", 1) for s in a.get("sources", "").split(" | ") if "=" in s]
+        sources = HI_CARRY_SOURCES.get(h["slug"])
+        if sources is None:  # a new Hindi page: start from the English list, then freeze it in data/hindi_carry_sources.json
+            warn("data/hindi_carry_sources.json has no sources for hi/can-i-carry/%s.html (English list used)" % h["slug"])
+            sources = [{"label": x[0], "url": x[1]} for x in (s.split("=", 1) for s in a.get("sources", "").split(" | ") if "=" in s)]
         related = [r.split("=", 1) for r in h.get("related", "").split(" | ") if "=" in r]
         others = "".join(f'<li><a href="{x["slug"]}.html">{e(names.get(y["item"], {}).get("name", y["item"]))}</a></li>'
                          for x, _, y in items if x["slug"] != h["slug"])
@@ -378,7 +383,7 @@ def build_carry(B, cfg, deals_by_asin, pages, lastmod):
 <p class="checked">{B.hi_date(checked)} को जाँचा गया। सुरक्षा कर्मचारी फिर भी कोई भी चीज़ रोक सकते हैं, और एयरलाइनें ज़्यादा सख़्त हो सकती हैं या नियम बदल सकती हैं, इसलिए उड़ान से पहले अपनी एयरलाइन से पूछ लें।</p>
 {content}
 <h2>स्रोत</h2>
-<p lang="en">{B.sources_html([{"label": label, "url": url} for label, url in sources])}</p>
+<p lang="en">{B.sources_html(sources)}</p>
 <h2>लोग और क्या पूछते हैं</h2>
 <ul class="airline-links">{others}<li><a href="../can-i-carry.html">सभी {count} चीज़ें</a></li></ul>
 {('<h2>ये भी देखें</h2><ul class="airline-links">%s</ul>' % "".join(f'<li><a href="{p}{e(u)}">{e(label)}</a></li>' for u, label in related)) if related else ""}

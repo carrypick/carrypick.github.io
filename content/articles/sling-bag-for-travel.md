@@ -59,7 +59,7 @@ The passport size is the ICAO standard (125 x 88 mm). Phone and power bank sizes
 
 ## Your sling on a flight
 
-A sling usually goes on board as your personal item, and most Indian airlines allow one small personal bag up to 3 kg alongside your cabin bag. On some fares and airlines it counts inside your 7 kg. The rules for each airline are in our [handbag and sling guide](handbag-and-sling-guide.html#your-bag-on-a-flight) and our [airline baggage rules](../baggage/index.html).
+A sling usually goes on board as your personal item, and most Indian airlines allow one small personal bag up to 3 kg alongside your cabin bag. On some fares and airlines it counts inside your 7 kg. The rules for each airline are in our [handbag and sling guide](handbag-and-sling-guide.html#your-handbag-on-a-flight) and our [airline baggage rules](../baggage/index.html).
 
 - **Power banks go in your cabin bag or sling,** never in checked bags. See [power bank rules on flights](power-bank-rules-on-flights.html).
 - **Keep it on you at security** and put it in the tray last, so it reaches the other side with you.

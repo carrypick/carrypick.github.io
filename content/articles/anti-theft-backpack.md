@@ -20,7 +20,7 @@ photo: backpack-street
 
 **For crowded trains and metros**, a hidden back zip is the strongest choice. **For train journeys and hostels**, where your bag sits on a rack, a lock helps more.
 
-[[toppicks:Our anti-theft backpacks|Compare all five|#compare-them]]
+[[toppicks:Our anti-theft backpacks|Compare all five|#anti-theft-backpacks-compared]]
 [[top:B078GLXMDY|Hidden back zip|The main zip sits against your back. Secret pockets on the strap and back.]]
 [[top:B09VTDMRY7|With a number lock|A lock you set yourself, 25 litres, 2 compartments.]]
 [[top:B0DPKFT27W|Office bag with a hidden pocket|30 litres, a hidden back pocket and an 18-month warranty.]]
