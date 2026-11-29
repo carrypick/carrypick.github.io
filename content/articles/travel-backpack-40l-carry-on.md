@@ -1,8 +1,9 @@
 ---
-seo_title: 40L carry-on travel backpack: will it fit as cabin baggage?
-title: 40 litre carry-on travel backpack: which airlines it fits
-description: Will a 40 L travel backpack fit as cabin baggage? We checked three 40–45 L backpacks by their listed size against the cabin limits of IndiGo, Air India, Emirates, Qatar Airways, Lufthansa, US airlines and more, plus the 7 kg rule.
+seo_title: Is a 40L backpack carry-on size? Airline-by-airline check
+title: 40L backpack carry-on: is it cabin size, and which airlines it fits
+description: Is a 40L backpack carry-on size? Usually, at about 50 x 34 x 23 cm. We checked three 40–45 L backpacks against IndiGo, Air India, Emirates, Qatar Airways, Lufthansa, US airlines, Ryanair, easyJet and Wizz Air, plus the 7 kg rule.
 date: 2026-11-23
+updated: 2026-11-29
 category: backpacks
 subcategory: travel-backpacks
 photo: plane-cabin
@@ -37,8 +38,14 @@ Each bag's listed size against each airline's cabin size on our [baggage pages](
 | [Lufthansa](../baggage/lufthansa.html), [Turkish Airlines](../baggage/turkish-airlines.html) | 55 x 40 x 23 cm, 8 kg | Fits | Too deep | Fits |
 | American, Delta, United | 56 x 36 (or 35) x 23 cm, no weight limit | Fits | Too deep | Fits |
 | Air France, KLM | 55 x 35 x 25 cm, 12 kg with the small bag | Fits | Fits | Fits |
+| Ryanair, free small bag | 40 x 30 x 20 cm | Too big | Too big | Too big |
+| Ryanair, with Priority | 55 x 40 x 20 cm, 10 kg | Too deep | Too deep | Too deep |
+| easyJet, free under-seat bag | 45 x 36 x 20 cm, 15 kg | Too big | Too big | Too big |
+| easyJet, paid large cabin bag | 56 x 45 x 25 cm | Fits | Fits | Fits |
+| Wizz Air, free bag | 40 x 30 x 20 cm, 10 kg | Too big | Too big | Too big |
+| Wizz Air, with Priority | 55 x 40 x 23 cm, 10 kg | Fits | Too deep | Fits |
 
-"Too deep" means the listed depth is over the limit by 1–5 cm. A soft backpack that isn't packed full often squashes thinner, but the airline can still ask you to check it in. Airlines change rules, so check your own flight. Our [cabin bag checker](../baggage/checker.html) tells you if a size fits, and [carry-on size by airline](carry-on-size-by-airline.html) lists more airlines worldwide.
+"Too deep" means the listed depth is over the limit by 1–5 cm. A soft backpack that isn't packed full often squashes thinner, but the airline can still ask you to check it in. On European budget airlines, the free bag is a small under-seat bag, so a 40 L backpack needs the paid cabin-bag option. Airlines change rules, so check your own flight. Our [cabin bag checker](../baggage/checker.html) tells you if a size fits, and [carry-on size by airline](carry-on-size-by-airline.html) lists more airlines worldwide.
 
 ## 40 L vs 30 L vs 45 L
 
@@ -89,6 +96,18 @@ From each listing on Amazon.in, read on 23 Nov 2026:
 
 Often, yes. A 40 L backpack listed at about 50 x 34 x 23 cm fits IndiGo, Akasa, SpiceJet, Qatar Airways, Lufthansa and US airlines. It's too deep for Air India, Emirates, flydubai and Air Arabia when packed full.
 
+### Is a 40L backpack too big for carry-on?
+
+Not for most full-service airlines. It is too big for the free bag on Ryanair, easyJet and Wizz Air, which must fit under the seat (40 x 30 x 20 cm on Ryanair and Wizz Air, 45 x 36 x 20 cm on easyJet). Buy their cabin-bag option instead. On Ryanair even that is only 20 cm deep, so pack the backpack slim.
+
+### Can I take a 40L backpack on Ryanair?
+
+Not as the free small bag, which is 40 x 30 x 20 cm. With Priority & 2 Cabin Bags you can take a 10 kg bag up to 55 x 40 x 20 cm. Our three picks are listed at 23–25 cm deep, so they only fit if they're packed thin.
+
+### Should I get a 40L backpack with wheels?
+
+Wheels and a handle add weight, and they count in the size. Our lightest wheeled cabin bags weigh about 2 kg empty, against 0.6–0.9 kg for these three backpacks, and on a 7 kg airline that difference is clothes you can't take. A backpack with a trolley sleeve is usually the better carry-on. If you want wheels, a [light cabin trolley](lightest-cabin-trolley-bag.html) is simpler.
+
 ### Can I carry a 40L backpack on IndiGo?
 
 Yes, if it measures 55 x 35 x 25 cm or less and weighs 7 kg or less with everything in it. All three of our picks are listed within that size.
@@ -107,6 +126,6 @@ On IndiGo, Akasa and Air India you can take one small personal item as well, up 
 
 ## Sources
 
-Cabin sizes and weights come from our baggage pages, which are based on each airline's own website. Bag sizes, weights and features come from each Amazon.in listing, read on 23 Nov 2026. We haven't measured these bags ourselves.
+Cabin sizes and weights come from our baggage pages and our [carry-on size by airline](carry-on-size-by-airline.html) page, which are based on each airline's own website. easyJet's sizes were read on its [cabin bag page](https://www.easyjet.com/en/help/baggage/cabin-bag-and-hold-luggage) and Wizz Air's on its [baggage allowance page](https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance) on 29 Nov 2026. Bag sizes, weights and features come from each Amazon.in listing, read on 23 Nov 2026. We haven't measured these bags ourselves.
 
 [[next:../baggage/checker.html=Check if your bag fits|carry-on-size-by-airline.html=Carry-on size by airline|anti-theft-backpack.html=Anti-theft backpacks]]

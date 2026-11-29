@@ -1,8 +1,9 @@
 ---
-seo_title: Trolley bag size for international travel: 23 kg bag size in cm
-title: Trolley bag size for international travel: which bag fits 23 kg and 158 cm?
-description: For flights abroad, most airlines limit one checked bag to 158 cm in total, and to 23 kg on USA, Canada and Europe routes. See which trolley size fits, with picks.
+seo_title: Trolley bag size for international travel: 158 cm, 23 kg
+title: Trolley bag and luggage size for international travel: check-in and carry-on
+description: For flights abroad, most airlines limit one checked bag to 158 cm (62 inches) in total, and to 23 kg on USA, Canada and Europe routes. Carry-on is about 55 x 40 x 20 cm and 7 kg. Limits by airline, in cm and inches, with picks.
 date: 2026-11-15
+updated: 2026-11-29
 category: luggage
 photo: plane-window
 ---
@@ -39,6 +40,20 @@ These are Economy limits for one checked bag, from the airlines' own pages. Allo
 | Qatar Airways | 20–35 kg | 32 kg | 300 cm |
 
 Air India's figures for the USA, Canada, Europe and Japan were read on its checked baggage page on 15 Nov 2026. The others are from our [international baggage](../baggage/international.html) pages, checked on 3 Nov 2026. Etihad and Singapore Airlines also cap one bag at 32 kg: see their pages there.
+
+## International luggage size in cm and inches
+
+| Bag | Usual limit | In inches |
+|---|---|---|
+| Check-in bag, most airlines | 158 cm in total (length + width + height) | 62 inches in total |
+| Check-in bag, Emirates (not USA/Canada) and flydubai | 203 cm in total | 80 inches in total |
+| A large bag within 158 cm | For example 79 x 49 x 30 cm | About 31 x 19 x 12 in |
+| Carry-on, Air India | 55 x 40 x 20 cm, 7 kg | About 22 x 16 x 8 in |
+| Carry-on, IndiGo | 55 x 35 x 25 cm, 7 kg | About 22 x 14 x 10 in |
+| Carry-on, Emirates | 55 x 38 x 22 cm, 7 kg | About 22 x 15 x 9 in |
+| Carry-on, Qatar Airways | 50 x 37 x 25 cm, 7 kg | About 20 x 15 x 10 in |
+
+Carry-on sizes are from our [Air India](../baggage/air-india-international.html), [IndiGo](../baggage/indigo-international.html), [Emirates](../baggage/emirates.html) and [Qatar Airways](../baggage/qatar-airways.html) pages. Inches are rounded. For more airlines, see [carry-on size by airline](carry-on-size-by-airline.html), or test your bag in the [cabin bag checker](../baggage/checker.html).
 
 ## Which trolley size for a 23 kg bag?
 
@@ -93,6 +108,18 @@ Prefer to buy from a brand's own store? See [VIP trolley bags: sizes, warranty a
 ### What size trolley bag is allowed on international flights?
 
 On most airlines flying from India, one checked bag can be up to 158 cm in total (length + width + height). Emirates and flydubai allow 203 cm, and Qatar Airways 300 cm. Check your airline before you buy a very large bag.
+
+### What is the international luggage size in inches?
+
+For a checked bag, usually 62 inches in total (158 cm), adding length, width and height. For a carry-on, about 22 x 16 x 8 inches on Air India and 22 x 14 x 10 inches on IndiGo, with a 7 kg limit.
+
+### What size carry-on bag is allowed on international flights?
+
+Usually one bag of about 55 cm tall and 7 kg. The width and depth differ: Air India allows 55 x 40 x 20 cm, IndiGo 55 x 35 x 25 cm, Emirates 55 x 38 x 22 cm and Qatar Airways only 50 x 37 x 25 cm. A 55 cm trolley that flies on IndiGo can be too tall for Qatar Airways.
+
+### What luggage size does Emirates allow for international travel?
+
+On most Emirates routes from India, a checked bag can be up to 203 cm in total and 32 kg. On flights to the USA and Canada it uses pieces instead: 23 kg per bag in Economy, and 150 cm in total before an oversize fee. The Economy carry-on is up to 55 x 38 x 22 cm and 7 kg. See our [Emirates baggage page](../baggage/emirates.html) for your fare.
 
 ### What size suitcase do I need for 23 kg?
 

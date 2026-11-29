@@ -1,8 +1,9 @@
 ---
-seo_title: Trolley bag set of 3: sizes, weight and what to check
-title: Trolley bag set of 3: sizes, total weight and what to check
-description: A set of 3 gives you a cabin, medium and large bag. We compared the sizes, total weight, lock and warranty that five Amazon.in sets list, and the size trap in the large bag.
+seo_title: Trolley bag set of 3: sizes, weight and brands compared
+title: Trolley bag set of 3: sizes, total weight, brands and what to check
+description: A trolley bag set of 3 gives you a 55 cm cabin, a 66–69 cm medium and a 76–79 cm large bag. We compared five sets from American Tourister, Safari, Aristocrat and Kamiliant by size, total weight, lock and warranty, and the size trap in the large bag.
 date: 2026-11-23
+updated: 2026-11-29
 category: luggage
 photo: trolley-handles
 ---
@@ -54,6 +55,16 @@ The small bag in a set is sold as "55 cm", but that's only the height. IndiGo wa
 
 If you mostly fly one airline, it can make sense to buy a cabin bag that fits it, and a single medium or large bag, instead of a set. See [how to pick a cabin trolley](cabin-luggage-guide.html).
 
+## What each bag in a set is for
+
+| Bag | Height | In inches | What it suits |
+|---|---|---|---|
+| Small | About 55 cm | About 22 in | Cabin bag on most airlines, if its width and depth fit too (7 kg on Indian airlines) |
+| Medium | 66–69 cm | About 26–27 in | A checked bag on a 15 kg domestic fare, or a week's trip |
+| Large | 76–79 cm | About 30–31 in | A 23 kg checked bag abroad, if it's within 158 cm in total |
+
+Sizes are from the five set listings in the table above. See the [22 inch](22-inch-trolley-bag-size.html), [26 inch](26-inch-trolley-bag-size.html) and [32 inch](32-inch-trolley-bag-size.html) guides for single bags of each size.
+
 ## Set or single bags?
 
 | A set suits you if... | Single bags suit you if... |
@@ -104,6 +115,18 @@ Choosing a brand? See [trolley bag brands compared](best-trolley-bag-brands-indi
 ### What sizes are in a trolley bag set of 3?
 
 Usually a cabin bag of about 55 cm, a medium bag of 66–69 cm and a large bag of 76–79 cm. In inches that's roughly 22, 26 and 30.
+
+### Which brand is best for a trolley bag set of 3?
+
+No brand wins on everything. Of the sets we read, American Tourister's Liftoff+ has TSA locks and a 3-year international warranty, Kamiliant's Rock-Lite is the lightest, and Safari's Thorium Neo is the one in polycarbonate. VIP and Aristocrat are sister brands of the same company. Compare the brands in [VIP vs American Tourister](vip-vs-american-tourister.html), [VIP vs Safari](vip-vs-safari.html) and our [trolley bag brands guide](best-trolley-bag-brands-india.html).
+
+### Which set of 3 is best quality: polycarbonate or polypropylene?
+
+Neither, as a rule. Sellers usually call polycarbonate tougher and polypropylene lighter, but in the listings we read, polypropylene bags were only about 0.2 kg lighter. The wheels, zips, full size and warranty matter as much as the shell. See [polycarbonate vs polypropylene vs ABS](polycarbonate-vs-polypropylene-luggage.html) and [hard vs soft luggage](hard-vs-soft-luggage.html).
+
+### Why don't you show the price of each set?
+
+Prices on Amazon.in change often, sometimes daily, so we don't quote them. Each pick links to the listing, where you can see today's price and offers.
 
 ### Is a set of 3 trolley bags worth it?
 
