@@ -7,7 +7,7 @@
       "slug": "indigo",
       "free": "15 kg, 1 piece (none on Lite fares)",
       "prepaid": [[3, 2250], [5, 3750], [10, 7500], [15, 11250], [20, 15000], [25, 18750], [30, 22500], [40, 30000]],
-      "prepaid_note": "Buy up to 2 hours before departure on IndiGo's website or through its call centre.",
+      "prepaid_note": "Buy on IndiGo's website, app or call centre, up to 1 hour before a domestic flight. One line on IndiGo's excess baggage page still says 2 hours, so don't leave it late.",
       "airport_per_kg": 800,
       "airport_text": "₹800 per kg",
       "piece_short": "₹1,000",
@@ -16,16 +16,54 @@
       "cabin_text": "IndiGo allows one cabin bag up to 7 kg and lists no fee for a heavier one. Its Lite fare terms say a cabin bag over the weight or size limit is charged as a check-in bag. On other fares, expect to check in a heavy cabin bag, where it counts towards your 15 kg.",
       "lite": "Lite fares have no free check-in bag. A 15 kg bag costs ₹2,000, booked ahead or at the airport.",
       "notes": [
-        "Codeshare passengers can add excess or extra bags only at the check-in counter.",
         "Flying IndiGo within India to connect with another airline's international flight? You get 15 kg, and IndiGo charges ₹700 per kg above that.",
         "IndiGo's own international connections have prepaid packs: 8 kg ₹7,000, 15 kg ₹12,500 and 30 kg ₹25,000. Book them at least 6 hours before departure.",
         "No single checked bag may weigh more than 32 kg, even if you pay."
       ],
       "sources": [
-        {"label": "Fees and charges (domestic)", "url": "https://www.goindigo.in/information/fees-and-charges.html"},
-        {"label": "Excess baggage", "url": "https://www.goindigo.in/baggage/excess-baggage.html"},
-        {"label": "Baggage allowance", "url": "https://www.goindigo.in/baggage/baggage-allowance.html"}
-      ]
+        {
+          "label": "Fees and charges (domestic)",
+          "url": "https://www.goindigo.in/information/fees-and-charges.html"
+        },
+        {
+          "label": "Excess baggage",
+          "url": "https://www.goindigo.in/baggage/excess-baggage.html"
+        },
+        {
+          "label": "Baggage allowance",
+          "url": "https://www.goindigo.in/baggage/baggage-allowance.html"
+        }
+      ],
+      "checked": "2026-11-28",
+      "intl_slug": "indigo-international",
+      "how_to_buy": [
+        "Open goindigo.in or the IndiGo app and go to Manage booking (or Add-ons) with your PNR and email or last name.",
+        "Choose Excess baggage, pick the passenger and flight, then the smallest pack that covers your extra kilos (3, 5, 10, 15, 20, 25, 30 or 40 kg).",
+        "Pay online. Packs are bought per passenger and per flight, so a return trip needs a pack for each way.",
+        "On a codeshare ticket (sold by a partner airline) you can't prepay: pay at the IndiGo check-in counter."
+      ],
+      "differs": [
+        "IndiGo sells the biggest range of packs here, up to 40 kg, all at the same ₹750 a kg.",
+        "Super 6E fares get up to 50% off prepaid excess baggage, and Super 6E, UpFront and armed forces fares already include 5 kg more.",
+        "Student and Double Seat fares get 10 kg more, so check your fare before you buy a pack.",
+        "Sports gear (golf, bicycles, skis, surfboards, scuba) pays a handling fee of ₹2,000 pre-booked or ₹2,500 at the airport on top of any excess kilos.",
+        "IndiGo carries no pets, so there is no pet fee to budget for (trained guide dogs only)."
+      ],
+      "faq_extra": [
+        {
+          "q": "What are IndiGo extra baggage charges for international flights?",
+          "a": "It depends on the route. Prepaid on goindigo.in: from ₹3,500 for 3 kg to Dubai and ₹4,000 for 3 kg to Bangkok or Singapore. At the airport: ₹1,500 a kg to the Gulf, ₹2,000 to the rest of Asia and ₹3,000 to Europe."
+        },
+        {
+          "q": "Is IndiGo extra baggage pre-booking cheaper than at the airport?",
+          "a": "Yes, but only by ₹50 a kg on domestic flights: ₹750 a kg prepaid against ₹800 at the counter. For 1 or 2 kg over, paying at the airport (₹800 or ₹1,600) is cheaper than the smallest 3 kg pack (₹2,250)."
+        }
+      ],
+      "intl_gulf": {
+        "airport": "₹1,500 a kg",
+        "prepaid": "₹3,500 for 3 kg, ₹5,900 for 5 kg (to Dubai)"
+      },
+      "prepay_cutoff": 1
     },
     {
       "slug": "air-india",
@@ -42,13 +80,48 @@
       "notes": [
         "Prepaid baggage isn't refunded if your bags weigh less than what you bought.",
         "Air India refunds prepaid baggage if it cancels the flight, or if you cancel the booking at least 48 hours before departure. No refund on a no-show.",
-        "On a return trip, the return flight needs its own excess baggage payment.",
-        "Bags over 32 kg or 200 cm in total aren't taken as checked baggage and must go as cargo."
+        "On a return trip, the return flight needs its own excess baggage payment."
       ],
       "sources": [
-        {"label": "Excess baggage", "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/excess-baggage.html"},
-        {"label": "Cabin baggage", "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html"}
-      ]
+        {
+          "label": "Excess baggage",
+          "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/excess-baggage.html"
+        },
+        {
+          "label": "Cabin baggage",
+          "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html"
+        }
+      ],
+      "checked": "2026-11-29",
+      "intl_slug": "air-india-international",
+      "how_to_buy": [
+        "Online: open Manage Booking on airindia.com with your PNR or ticket number. The prepaid price shows there; Air India doesn't publish a domestic price list.",
+        "By phone: call Air India customer support.",
+        "In person: an Air India city booking office, airport ticket office or an authorised Air India agent.",
+        "Prepay up to 2 hours before departure. To raise one heavy bag to 32 kg, do it at least 6 hours before. Prepaid baggage is only for tickets starting with 098, not codeshare or interline flights."
+      ],
+      "differs": [
+        "Air India is the only airline here that lets you pay to carry a heavier cabin bag on domestic flights: up to 12 kg for ₹3,000.",
+        "Its airport rate is ₹800 a kg plus tax. Flights from or to 12 North-East airports (Guwahati, Dibrugarh, Jorhat, Silchar, Tezpur, North Lakhimpur, Imphal, Shillong, Aizawl, Dimapur, Agartala and Bagdogra) pay no tax on the excess baggage ticket.",
+        "Fares with 25 kg or more include 2 bags; under 25 kg, 1 bag.",
+        "A bag over 158 cm in total pays ₹2,000 plus tax as oversize. Bags over 32 kg or 200 cm aren't taken at all and must go as cargo.",
+        "If your flight date or time changes, the prepaid kilos move to the new flight."
+      ],
+      "faq_extra": [
+        {
+          "q": "What are Air India extra baggage charges on international flights?",
+          "a": "At the airport from India: USD 17 a kg to the Gulf, Africa and SAARC countries, USD 22 to South-East Asia and USD 37 to Australia, plus taxes. To the USA, UK and Europe you pay per extra bag instead, for example USD 240 to the USA. Prepaying in Manage Booking saves up to 20%."
+        },
+        {
+          "q": "Is there tax on Air India excess baggage?",
+          "a": "Yes, the domestic rate of ₹800 a kg is before tax. Flights from or to the 12 North-East airports Air India lists, such as Guwahati, Imphal and Bagdogra, are exempt from that tax."
+        }
+      ],
+      "intl_gulf": {
+        "airport": "USD 17 a kg plus tax",
+        "prepaid": "Not listed (up to 20% less, in Manage Booking)"
+      },
+      "prepay_cutoff": 2
     },
     {
       "slug": "air-india-express",
@@ -68,9 +141,45 @@
         "No single item may weigh more than 32 kg."
       ],
       "sources": [
-        {"label": "Fees and charges (PDF)", "url": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/fees-and-charges.pdf"},
-        {"label": "Baggage questions", "url": "https://www.airindiaexpress.com/support/faqs/baggage"}
-      ]
+        {
+          "label": "Fees and charges (PDF)",
+          "url": "https://www.airindiaexpress.com/content/dam/airindiaexpress/documents/mandatory-disclosure/fees-and-charges.pdf"
+        },
+        {
+          "label": "Baggage questions",
+          "url": "https://www.airindiaexpress.com/support/faqs/baggage"
+        }
+      ],
+      "checked": "2026-11-29",
+      "intl_slug": "air-india-express-international",
+      "how_to_buy": [
+        "Open Manage Booking on airindiaexpress.com or the app, or ask the Tia chat assistant, with your PNR.",
+        "Add Checked baggage in packs of 3, 5, 10, 15 or 25 kg (Xpress Lite: a 10 to 40 kg bag), and Xtra Carry-On if your cabin bag is heavy.",
+        "Pay up to 2 hours before departure. The fee list includes taxes and says the price shown can be lower but never higher.",
+        "Buying through the contact centre adds a ₹50 service fee per add-on."
+      ],
+      "differs": [
+        "Air India Express has no 20 or 30 kg pack on Value fares (it jumps from 15 to 25 kg), so 20 kg extra means the 25 kg pack or 15 kg plus airport kilos.",
+        "Xpress Lite has no checked bag, but a pre-booked 10 kg bag costs only ₹1,000 and 15 kg ₹1,500, far less than the ₹2,000 airport price.",
+        "A heavy cabin bag stopped at the boarding gate costs ₹3,000, more than pre-booking +5 kg (₹3,500 gives you room up to 12 kg).",
+        "Sports gear pays a special handling fee of ₹2,500 a piece pre-booked on domestic flights.",
+        "Its airport rate is 'up to ₹850' a kg, the highest cap of the five airlines here."
+      ],
+      "faq_extra": [
+        {
+          "q": "What are Air India Express extra baggage charges on international flights?",
+          "a": "At the airport from India: INR 1,500 to 1,650 a kg to the UAE, Qatar, Bahrain, Oman and Saudi Arabia, and INR 2,000 to Singapore and Thailand. Pre-booked: INR 6,800 for 5 kg from India to the Gulf. From the UAE to India it is AED 68 to 75 a kg at the airport or AED 310 for 5 kg pre-booked."
+        },
+        {
+          "q": "What is the Air India Express gate baggage charge?",
+          "a": "On domestic flights, a cabin bag that is too heavy at the boarding gate costs ₹3,000 (₹6,000 or AED 290 on international flights). Pre-booking Xtra Carry-On is cheaper: +3 kg ₹2,100 or +5 kg ₹3,500 within India."
+        }
+      ],
+      "intl_gulf": {
+        "airport": "₹1,500 to ₹1,650 a kg",
+        "prepaid": "₹6,800 for 5 kg, ₹13,600 for 10 kg"
+      },
+      "prepay_cutoff": 2
     },
     {
       "slug": "akasa-air",
@@ -83,16 +192,54 @@
       "piece_text": "₹1,000 for each extra bag, booked ahead or at the airport. It includes no weight. Akasa's example: with a 15 kg bag and a 9 kg bag, you pay for one extra bag plus 9 kg of excess baggage. A bag over 158 cm in total costs ₹2,500 as oversize baggage.",
       "cabin_short": "No fee listed",
       "cabin_text": "Akasa allows one cabin bag up to 7 kg and 115 cm in total, plus a personal item of up to 3 kg. It lists no fee for a heavier cabin bag, so expect to check it in.",
-      "notes": [
-        "Prepaid excess baggage can't be changed or cancelled on its own, but it's refunded if you cancel the booking and moves with a date change. No refund on a no-show.",
-        "Buy it separately for each flight.",
-        "Student fares get one bag of up to 25 kg on domestic flights.",
-        "International connection packs: 8 kg ₹5,000, 10 kg ₹6,000, 15 kg ₹9,000, 30 kg ₹18,000, on the website, app or Akasa Care Centre only."
-      ],
+      "notes": [],
       "sources": [
-        {"label": "Excess baggage", "url": "https://www.akasaair.com/add-ons/excess-baggage"},
-        {"label": "Baggage", "url": "https://www.akasaair.com/quick-links/baggage"}
-      ]
+        {
+          "label": "Excess baggage",
+          "url": "https://www.akasaair.com/add-ons/excess-baggage"
+        },
+        {
+          "label": "Baggage",
+          "url": "https://www.akasaair.com/quick-links/baggage"
+        }
+      ],
+      "prepay_cutoff": 2,
+      "checked": "2026-11-29",
+      "intl_points": [
+        "Free checked baggage abroad: 30 kg in up to 2 bags (Phuket and Hanoi: 1 bag of 20 kg), each bag up to 32 kg and 158 cm in total. The cabin bag stays 7 kg.",
+        "From India to Abu Dhabi, Doha, Jeddah, Riyadh or Kuwait, prepaid: 5 kg ₹6,000, 10 kg ₹12,000, 15 kg ₹18,000, 20 kg ₹24,000, 30 kg ₹36,000 (₹1,200 a kg). At the airport: ₹1,500 a kg.",
+        "From India to Phuket or Hanoi, prepaid: 5 kg ₹6,600, 10 kg ₹13,200, 30 kg ₹39,600. At the airport: ₹1,500 a kg.",
+        "Coming back to India, at the airport: AED 60 a kg from Abu Dhabi, QAR 60 from Doha, SAR 65 from Jeddah and Riyadh, KWD 5 from Kuwait, THB 600 from Phuket. Prepaid 5 kg: AED 250, QAR 250, SAR 300 or THB 2,750.",
+        "Abroad, an extra bag costs ₹2,000, a bag over 158 cm ₹4,000 and sports gear ₹4,000 a piece. There is no 3 kg pack on international flights.",
+        "On a codeshare flight with a partner airline from India, Akasa lists ₹2,200 a kg to the Middle East and Asia, ₹2,640 to Africa and Europe, ₹3,520 to Australia and the Americas, or ₹11,000 for an extra bag."
+      ],
+      "how_to_buy": [
+        "Book it on akasaair.com, in the Akasa app or through the 24/7 Akasa Care Centre, up to 2 hours before departure.",
+        "Buy it for each flight separately. It can't be moved to another passenger.",
+        "International connection packs (8 to 30 kg) are only for a domestic Akasa flight within 48 hours of your international flight, and only online or through Akasa Care, not at the airport.",
+        "It can't be changed or cancelled on its own. It moves with a date change and is refunded only if the booking is cancelled. No refund for a no-show or unused kilos."
+      ],
+      "differs": [
+        "Akasa's prepaid rate is the same ₹750 a kg as IndiGo, but its packs stop at 30 kg (no 25 or 40 kg pack).",
+        "Abroad, prepaying saves more than at home: ₹1,200 a kg prepaid against ₹1,500 at the airport to the Gulf.",
+        "Sports gear pays ₹2,000 pre-booked or ₹2,500 at the airport on domestic flights, on top of any excess kilos.",
+        "Akasa lists no paid option for a heavier cabin bag: the limit is 7 kg and 115 cm, plus a personal item of up to 3 kg.",
+        "Student fares include one bag of up to 25 kg on domestic flights."
+      ],
+      "faq_extra": [
+        {
+          "q": "What are Akasa Air extra baggage charges on international flights?",
+          "a": "From India to Abu Dhabi, Doha, Jeddah, Riyadh or Kuwait: ₹6,000 for 5 kg prepaid or ₹1,500 a kg at the airport. Coming back, the airport rate is AED 60 a kg from Abu Dhabi, QAR 60 from Doha and SAR 65 from Saudi Arabia."
+        },
+        {
+          "q": "Can I buy Akasa extra baggage at the airport?",
+          "a": "Yes, at ₹800 a kg on domestic flights and ₹1,500 a kg on international flights from India. Pre-booking online up to 2 hours before is cheaper: ₹750 a kg in India."
+        }
+      ],
+      "intl_gulf": {
+        "airport": "₹1,500 a kg",
+        "prepaid": "₹6,000 for 5 kg, ₹12,000 for 10 kg"
+      }
     },
     {
       "slug": "spicejet",
@@ -112,9 +259,16 @@
         "On SpiceJet's Q400 planes the cabin bag limit is smaller: 50 x 35 x 23 cm."
       ],
       "sources": [
-        {"label": "Excess baggage", "url": "https://corporate.spicejet.com/ExcessBaggage.aspx"},
-        {"label": "Fees and charges", "url": "https://corporate.spicejet.com/FeesCharges.aspx"}
-      ]
+        {
+          "label": "Excess baggage",
+          "url": "https://corporate.spicejet.com/ExcessBaggage.aspx"
+        },
+        {
+          "label": "Fees and charges",
+          "url": "https://corporate.spicejet.com/FeesCharges.aspx"
+        }
+      ],
+      "prepay_cutoff": 3
     }
   ]
 }

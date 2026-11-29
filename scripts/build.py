@@ -2027,6 +2027,9 @@ def build_baggage(cfg, deals, data, pages, lastmod, intl=None, extra=None):
         if a.get("infant"):
             faq.append(("How much baggage does an infant get on %s?" % a["name"], a["infant"]))
         excess = a.get("excess") if abroad else None
+        dom = next((x for x in extra_by_slug.values() if x.get("intl_slug") == a["slug"]), None)
+        dom_extra_link = ('<p>Flying within India on %s? See <a href="%s">%s extra baggage charges on domestic flights</a>, with every prepaid pack and how to buy it online.</p>' % (
+            e(dom["name"]), extra_path(dom["slug"])[len("baggage/"):], e(dom["name"]))) if dom else ""
         if excess:
             faq.append(("What are %s extra baggage charges from India?" % a["name"], excess["summary"] + "."))
         if a.get("personal"):
@@ -2069,7 +2072,7 @@ def build_baggage(cfg, deals, data, pages, lastmod, intl=None, extra=None):
 {('<p>' + e(a['checkin_note']) + '</p>') if a.get('checkin_note') else ''}{intl_rows}
 {('<h2>Infants</h2><p>' + e(a['infant']) + '</p>') if a.get('infant') else ''}
 {extra_section(a, extra_by_slug)}
-{('<h2>Extra baggage charges</h2><p>' + e(excess['summary']) + '.</p><ul>' + "".join("<li>%s</li>" % e(x) for x in excess.get("points", [])) + '</ul>') if excess else ''}
+{('<h2>Extra baggage charges</h2><p>' + e(excess['summary']) + '.</p><ul>' + "".join("<li>%s</li>" % e(x) for x in excess.get("points", [])) + '</ul>' + dom_extra_link) if excess else ''}
 {sections_html}
 {('<h2>Good to know</h2><ul>' + notes + '</ul>') if notes else ''}
 {('<h2>What you can pack on ' + e(a['name']) + '</h2><p>' + md_inline(a['carry_note'], '../') + '</p>') if a.get('carry_note') else ''}
@@ -2195,7 +2198,30 @@ def load_extra_baggage(airlines):
             sys.exit("Error: extra baggage entry %s is missing %s or isn't in airlines.json" % (x.get("slug", "?"), ", ".join(missing)))
         x["name"] = names[x["slug"]]["name"]
         x["prepaid_map"] = dict(x["prepaid"] or [])
+        x.setdefault("checked", data["checked"])
+        # International excess fees live with the airline's international page (one source, no copies).
+        if x.get("intl_slug"):
+            if x["slug"] not in intl_by_slug_cache(x["intl_slug"]):
+                sys.exit("Error: extra baggage %s points to %s, which has no 'excess' in airlines_intl.json" % (x["slug"], x["intl_slug"]))
+            x["intl"] = intl_by_slug_cache(x["intl_slug"])[x["slug"]]
+    data["checked"] = max(x["checked"] for x in data["airlines"])
     return data
+
+
+_INTL_RAW = {}
+
+
+def intl_by_slug_cache(intl_slug):
+    """{extra slug: {'points', 'path'}} for one airlines_intl.json entry, read once."""
+    if not _INTL_RAW and INTL_AIRLINES_FILE.exists():
+        for a in json.loads(INTL_AIRLINES_FILE.read_text(encoding="utf-8"))["airlines"]:
+            _INTL_RAW[a["slug"]] = a
+    a = _INTL_RAW.get(intl_slug)
+    if not a or not a.get("excess"):
+        return {}
+    base = intl_slug[:-len("-international")] if intl_slug.endswith("-international") else intl_slug
+    return {base: {"points": a["excess"]["points"], "path": "%s.html" % intl_slug,
+                   "name": a.get("page_name") or a["name"], "checked": a.get("checked", "")}}
 
 
 def airport_cost(x, kg):
@@ -2233,6 +2259,8 @@ def build_extra_airlines(cfg, deals_by_asin, extra, pages, lastmod):
                   "so always check your booking and the airline's official website before you fly.</p>")
     for x in extra["airlines"]:
         name, path = x["name"], extra_path(x["slug"])
+        checked = x["checked"]
+        year = checked[:4]
         summary = prepaid_summary(x)
         if x["prepaid"]:
             rows = []
@@ -2259,25 +2287,41 @@ def build_extra_airlines(cfg, deals_by_asin, extra, pages, lastmod):
              ("%s at the airport. %s doesn't list a prepaid price; you see it in Manage Booking after you book." % (airport_cost(x, 5), name))),
             ("What are %s excess baggage charges at the airport?" % name,
              "%s above your free check-in allowance (%s)." % (x["airport_text"][0].upper() + x["airport_text"][1:], x.get("free", "see your ticket"))),
-            ("How to add extra baggage in %s?" % name, x["prepaid_note"]),
+            ("How to add extra baggage in %s?" % name, " ".join(x["how_to_buy"]) if x.get("how_to_buy") else x["prepaid_note"]),
             ("What if my %s cabin bag is more than 7 kg?" % name, x["cabin_text"]),
             ("Does %s charge for an extra piece of baggage?" % name, x["piece_text"]),
-        ]
+        ] + [(q["q"], q["a"]) for q in x.get("faq_extra", [])]
+        how_html = ("<h2>How to buy %s extra baggage online</h2><ol>%s</ol>" % (
+            e(name), "".join("<li>%s</li>" % e(t) for t in x["how_to_buy"]))) if x.get("how_to_buy") else ""
+        diff_html = ("<h2>What's different on %s</h2><ul>%s</ul>" % (
+            e(name), "".join("<li>%s</li>" % e(t) for t in x["differs"]))) if x.get("differs") else ""
+        if x.get("intl"):
+            it = x["intl"]
+            intl_html = (f'<h2>{e(name)} extra baggage on international flights</h2><ul>'
+                         + "".join("<li>%s</li>" % e(t) for t in it["points"])
+                         + f'</ul><p>Free allowances by route, cabin bag rules and sports fees are on the <a href="../{it["path"]}">{e(it["name"])}</a> page'
+                         + (f' (read on {fmt_date(it["checked"])})' if it.get("checked") else "") + ".</p>")
+        elif x.get("intl_points"):
+            intl_html = (f'<h2>{e(name)} extra baggage on international flights</h2><ul>'
+                         + "".join("<li>%s</li>" % e(t) for t in x["intl_points"]) + "</ul>")
+        else:
+            intl_html = ""
         faq_html, faq_schema = faq_block(faq)
         others = '<ul class="airline-links">' + "".join(
             f'<li><a href="{o["slug"]}.html">{e(o["name"])}</a></li>' for o in extra["airlines"] if o["slug"] != x["slug"]) + "</ul>"
         title = "%s extra baggage charges: per kg, prepaid and at the airport" % name
+        scope = "domestic and international flights" if intl_html else "domestic flights"
         # The airline's own airport rate makes each title different, not just the name.
         seo = next((t for t in ("%s extra baggage charges %s: %s at the airport" % (name, year, x["airport_text"]),
                                 "%s extra baggage charges %s: %s" % (name, year, x["airport_text"]),
                                 "%s extra baggage charges: %s" % (name, x["airport_text"])) if len(t) <= 65),
                    "%s extra baggage charges %s: per kg, prepaid and airport rates" % (name, year))
-        desc = ("%s excess baggage charges on domestic flights: %s at the airport%s. Extra bag: %s. Cabin bag over 7 kg: %s. Checked %s." % (
+        desc = ("%s excess baggage charges in India: %s at the airport%s. Extra bag: %s. Cabin bag over 7 kg: %s.%s Checked %s." % (
             name, x["airport_text"], ("; online " + summary) if summary else "", x.get("piece_short", "see below"),
-            x.get("cabin_short", "see below"), fmt_date(checked)))
+            x.get("cabin_short", "see below"), " International rates too." if intl_html else "", fmt_date(checked)))
         inner = f"""<nav class="crumbs"><a href="{p}index.html">Home</a><span>/</span><a href="../index.html">Baggage rules</a><span>/</span><a href="../extra-baggage-charges.html">Extra baggage charges</a></nav>
       <h1>{e(title)}</h1>
-      <p class="muted small">Checked on {fmt_date(checked)} against {e(name)}'s official website &middot; domestic flights</p>"""
+      <p class="muted small">Checked on {fmt_date(checked)} against {e(name)}'s official website &middot; {scope}</p>"""
         body = f"""{page_head("luggage", media(cfg, "luggage", "media media-tile"), inner, p)}
 <div class="wrap"><article class="guide">
 <div class="answer"><h2>Quick answer</h2><ul>
@@ -2296,13 +2340,10 @@ def build_extra_airlines(cfg, deals_by_asin, extra, pages, lastmod):
 <p>{e(x["cabin_text"])}</p>
 {('<h2>Lite fares</h2><p>' + e(x["lite"]) + '</p>') if x.get("lite") else ''}
 {('<h2>Good to know</h2><ul>' + notes + '</ul>') if notes else ''}
-<h2>How to pay less</h2>
-<ul>
-<li><strong>Weigh your bag at home</strong> with a {scale_link}, then buy the smallest slab that covers the extra weight. Prepaid kilos you don't use aren't refunded.</li>
-<li><strong>Check the cabin bag size</strong> in our <a href="../checker.html">cabin bag checker</a>: a bag that's too big gets checked in.</li>
-<li><strong>Type your real bag weights</strong> into the <a href="{p}tools/bag-weight.html">excess baggage calculator</a> to see how many kg you are over and what it costs.</li>
-</ul>
-<p>Compare {e(name)} with other airlines on our <a href="../extra-baggage-charges.html">extra baggage charges</a> page, and see the free allowance on the <a href="../{x["slug"]}.html">{e(name)} baggage rules</a> page.</p>
+{how_html}
+{diff_html}
+{intl_html}
+<p>Weigh your bag at home with a {scale_link} before you buy a pack, or type your bag weights into the <a href="{p}tools/bag-weight.html">excess baggage calculator</a>. Compare {e(name)} with other airlines on our <a href="../extra-baggage-charges.html">extra baggage charges</a> page, and see the free allowance on the <a href="../{x["slug"]}.html">{e(name)} baggage rules</a> page.</p>
 {faq_html}
 <h2>Source</h2>
 <p>Official {e(name)} pages, read on {fmt_date(checked)}: {sources_html(x["sources"])}</p>
@@ -2386,6 +2427,32 @@ def build_extra_baggage(cfg, deals_by_asin, extra, pages, lastmod):
         ("Is prepaid excess baggage refundable?",
          "Not for kilos you don't use: if you buy 5 kg and carry 3 kg extra, there's no refund. Airlines do refund it if they cancel the flight, and some refund it when you cancel the whole booking in time."),
     ]
+    # "1 hour before departure on IndiGo, 2 hours on Air India, ..." from each airline's prepay_cutoff (hours).
+    by_cut = {}
+    for x in rows_all:
+        by_cut.setdefault(x.get("prepay_cutoff", 2), []).append(x["name"])
+    def _names(n):
+        return n[0] if len(n) == 1 else ", ".join(n[:-1]) + " and " + n[-1]
+    cutoff_text = ", ".join("%d hour%s before departure on %s" % (h, "" if h == 1 else "s", _names(n)) for h, n in sorted(by_cut.items()))
+    dates = sorted({x["checked"] for x in rows_all})
+    checked_line = ("Checked on %s against each airline's official website" % fmt_date(dates[0]) if len(dates) == 1 else
+                    "Checked against each airline's official website between %s and %s" % (fmt_date(dates[0]), fmt_date(dates[-1])))
+    gulf = [x for x in rows_all if x.get("intl_gulf")]
+    intl_section = ""
+    if gulf:
+        intl_rows = "".join(f'<tr><th scope="row"><a href="extra-baggage-charges/{x["slug"]}.html">{e(x["name"])}</a></th>'
+                            f'<td>{e(x["intl_gulf"]["airport"])}</td><td>{e(x["intl_gulf"]["prepaid"])}</td></tr>' for x in gulf)
+        intl_section = ('<h2>Extra baggage charges on international flights from India</h2>'
+                        '<p>Abroad, the same airlines charge about twice the domestic rate, and the price depends on the route. '
+                        'These are the rates from India to the Gulf (UAE, Qatar, Oman, Saudi Arabia), the busiest routes. '
+                        'Each airline page lists its other routes and the rates for the flight back to India.</p>'
+                        '<div class="table-wrap"><table class="compare snug"><thead><tr><th>Airline</th><th>At the airport, per kg</th>'
+                        f'<th>Prepaid online</th></tr></thead><tbody>{intl_rows}</tbody></table></div>'
+                        '<p>On flights to the USA, Canada, the UK and Europe, Air India counts bags, not kilos: an extra bag costs USD 240 to the USA at the airport. '
+                        'Gulf and foreign airlines have their own rates: see the <a href="international.html">international baggage rules</a> page.</p>')
+        faq.append(("What are extra baggage charges on international flights from India?",
+                    "From India to the Gulf at the airport: " + "; ".join("%s %s" % (x["name"], x["intl_gulf"]["airport"]) for x in gulf)
+                    + ". Prepaying online is cheaper on every one of them."))
     faq_html, faq_schema = faq_block(faq)
     sources = "".join(f'<li><strong>{e(x["name"])}:</strong> {sources_html(x["sources"])}</li>' for x in rows_all)
     pick_box = inline_pick(cfg, scale, p) if scale else ""
@@ -2394,15 +2461,15 @@ def build_extra_baggage(cfg, deals_by_asin, extra, pages, lastmod):
     guide_links = ", ".join(f'<a href="../guides/{slug}.html">{text}</a>' for slug, text in guides if (ARTICLES_DIR / (slug + ".md")).exists())
 
     title = "Extra baggage charges on domestic flights in India"
-    seo = "Extra baggage charges per kg %s for Indian airlines" % year
+    seo = "Extra baggage charges per kg %s: IndiGo, Air India, Akasa" % year
     desc = ("Excess baggage charges on IndiGo, Air India, Air India Express, Akasa Air and SpiceJet domestic flights: prepaid slabs, "
             "airport rate per kg, extra bags and cabin bags over 7 kg. Checked %s." % fmt_date(checked))
     inner = f"""<nav class="crumbs"><a href="../index.html">Home</a><span>/</span><a href="index.html">Baggage rules</a><span>/</span>Extra baggage charges</nav>
       <h1>{e(title)}</h1>
-      <p class="muted small">Checked on {fmt_date(checked)} against each airline's official website &middot; domestic flights</p>"""
+      <p class="muted small">{checked_line} &middot; domestic and international flights</p>"""
     body = f"""{page_head("luggage", media(cfg, "luggage", "media media-tile"), inner, p, "bathroom-scale")}
 <div class="wrap"><article class="guide">
-<p class="lead">Over your free baggage allowance? Here's what India's main airlines charge for extra kilos, extra bags and heavy cabin bags on domestic flights, and how to pay less.</p>
+<p class="lead">Over your free baggage allowance? Here's what India's main airlines charge for extra kilos, extra bags and heavy cabin bags on domestic flights, what they charge from India to the Gulf, and how to pay less.</p>
 <div class="answer"><h2>Quick answer</h2><ul>
 <li><strong>At the airport:</strong> {air_lo} to {air_hi} per kg over your free check-in allowance (usually 15 kg).</li>
 <li><strong>Online, before you fly:</strong> about {pre_lo} to {pre_hi} per kg, sold in slabs such as 3, 5 and 10 kg.</li>
@@ -2417,7 +2484,7 @@ def build_extra_baggage(cfg, deals_by_asin, extra, pages, lastmod):
 <div class="table-wrap"><table class="compare snug"><thead><tr><th>Airline</th>{"".join("<th>%d kg</th>" % kg for kg in slabs)}</tr></thead><tbody>{"".join(pre_rows)}</tbody></table></div>
 <h2>At the airport, extra bags and heavy cabin bags</h2>
 <div class="table-wrap"><table class="compare snug"><thead><tr><th>Airline</th><th>At the airport</th><th>Extra bag</th><th>Cabin bag over 7 kg</th></tr></thead><tbody>{air_rows}</tbody></table></div>
-<p class="checked">Checked on {fmt_date(checked)}. Fees change often and can depend on your fare and route. The price shown when you pay is final, so always check your booking and the airline's website before you fly.</p>
+<p class="checked">{checked_line}. Fees change often and can depend on your fare and route. The price shown when you pay is final, so always check your booking and the airline's website before you fly.</p>
 <h2>Airport or online: what 5 kg extra costs</h2>
 <div class="table-wrap"><table class="compare snug"><thead><tr><th>Airline</th><th>Online</th><th>At the airport</th><th>You save</th></tr></thead><tbody>{"".join(five_rows)}</tbody></table></div>
 <p>Buying online is cheaper on every airline here, but only by about ₹50 to ₹100 per kg. The bigger saving comes from not paying for kilos you don't need:</p>
@@ -2425,8 +2492,9 @@ def build_extra_baggage(cfg, deals_by_asin, extra, pages, lastmod):
 <li><strong>Prepaid kilos aren't refunded.</strong> Buy 5 kg, carry 3 kg extra, and the other 2 kg are lost.</li>
 {two_kg_line}
 <li><strong>Buy the slab after you weigh.</strong> Pack, weigh the bag at home, then buy the smallest slab that covers it.</li>
-<li><strong>The online window closes early:</strong> 2 hours before departure on IndiGo, Air India, Air India Express and Akasa Air, 3 hours on SpiceJet.</li>
+<li><strong>The online window closes early:</strong> {cutoff_text}.</li>
 </ul>
+{intl_section}
 <h2>How to avoid extra baggage charges</h2>
 <ul>
 <li><strong>Weigh your bags at home.</strong> A {scale_link} costs less than a few kilos at the airport. Most check-in bags are allowed 15 kg, and most cabin bags 7 kg.</li>
