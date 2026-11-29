@@ -1,5 +1,95 @@
 [
   {
+    "asin": "B0FMF122TM",
+    "added_at": "2026-11-29T09:09:56+05:30",
+    "title": "Aristocrat Liberty 78 cm Large Hard Check-in Trolley, 106 L",
+    "category": "luggage",
+    "subcategory": "large-trolleys",
+    "highlights": [
+      "Big 106 litres for long trips",
+      "Hard polypropylene case",
+      "8 spinner wheels and a combination lock",
+      "3-year warranty, made in India"
+    ],
+    "note": "A big budget hard bag from VIP Industries for long family and wedding trips.",
+    "brand": "Aristocrat",
+    "colour": "Jet Black",
+    "best_for": [
+      "Long trips",
+      "Family travel"
+    ],
+    "specs": {
+      "Size": "78 x 53 x 33 cm (164 cm total)",
+      "Capacity": "106 L",
+      "Weight": "Not listed",
+      "Shell": "Polypropylene",
+      "Lock": "Combination lock",
+      "Warranty": "3 years"
+    },
+    "skip_if": "you fly IndiGo: at 164 cm in total it is over IndiGo's 158 cm limit for a checked bag.",
+    "deal_seen_at": "2026-11-29T09:09:00+05:30"
+  },
+  {
+    "asin": "B0GPN9GY3F",
+    "added_at": "2026-11-29T09:09:56+05:30",
+    "title": "American Tourister Travix 67 cm Medium Check-in Trolley, Polycarbonate, 84 L",
+    "category": "luggage",
+    "subcategory": "medium-trolleys",
+    "highlights": [
+      "84 litres for a week away",
+      "Hard polycarbonate shell",
+      "Recessed combination lock and 8 wheels",
+      "3-year global warranty"
+    ],
+    "note": "A medium American Tourister check-in bag with a polycarbonate shell and a built-in lock.",
+    "brand": "American Tourister",
+    "colour": "Coffee",
+    "best_for": [
+      "Week-long trips",
+      "Check-in bag"
+    ],
+    "specs": {
+      "Size": "67 x 45 x 28 cm (140 cm total)",
+      "Capacity": "84 L",
+      "Weight": "3.43 kg",
+      "Shell": "Polycarbonate",
+      "Lock": "Recessed combination lock",
+      "Warranty": "3 years global"
+    },
+    "skip_if": "you want a cabin bag or a very big case: this is a medium check-in size.",
+    "deal_seen_at": "2026-11-29T09:08:00+05:30"
+  },
+  {
+    "asin": "B0GPNFY6DC",
+    "added_at": "2026-11-29T09:09:56+05:30",
+    "title": "American Tourister Barcelona 55 cm Cabin Trolley, Polycarbonate, 32 L",
+    "category": "luggage",
+    "subcategory": "cabin-trolleys",
+    "highlights": [
+      "Hard polycarbonate shell",
+      "8 spinner wheels",
+      "Mounted combination lock",
+      "3-year global warranty"
+    ],
+    "note": "A light, slim American Tourister cabin bag with a tough polycarbonate shell.",
+    "brand": "American Tourister",
+    "colour": "Gun Metal",
+    "best_for": [
+      "Short trips",
+      "Cabin bag"
+    ],
+    "specs": {
+      "Size": "55 x 40 x 20 cm (115 cm total)",
+      "Capacity": "32 L",
+      "Weight": "2.28 kg",
+      "Shell": "Polycarbonate",
+      "Wheels": "8",
+      "Warranty": "3 years global"
+    },
+    "skip_if": "you fly IndiGo, Akasa or SpiceJet: at 40 cm wide it is over their 35 cm width limit for cabin bags.",
+    "deal_seen_at": "2026-11-29T09:08:00+05:30"
+  },
+  {
     "asin": "B0H6JJZPZT",
     "added_at": "2026-11-27T09:09:23+05:30",
     "title": "Skybags Brat Pro Max 35L Laptop Backpack (up to 15.6 inch), 3 Compartments",
