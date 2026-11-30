@@ -3,6 +3,7 @@ seo_title: Hard vs soft luggage: pros, cons and which is better
 title: Hard vs soft luggage: which is better?
 description: Hard vs soft luggage pros and cons, for checked bags, carry-on and international flights. Plus the listed weights of our hard and soft picks: soft isn't always lighter.
 date: 2026-11-23
+updated: 2026-11-30
 category: luggage
 photo: packed-suitcase
 ---

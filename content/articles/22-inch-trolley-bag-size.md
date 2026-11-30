@@ -3,6 +3,7 @@ seo_title: 22 inch trolley bag in cm: is it cabin size, small or medium?
 title: 22 inch trolley bag: size in cm, and is it allowed as a cabin bag?
 description: A 22 inch trolley is 55.9 cm, a small cabin size. It's 0.9 cm over the 55 cm limit of most Indian airlines, but fits Etihad, Singapore Airlines and 11 more. Tables for 27 airlines.
 date: 2026-11-15
+updated: 2026-11-30
 category: luggage
 photo: plane-cabin
 ---

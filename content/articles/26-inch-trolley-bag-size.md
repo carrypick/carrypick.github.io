@@ -3,6 +3,7 @@ seo_title: 26 inch trolley bag in cm: size, capacity and how many kg
 title: 26 inch trolley bag: size in cm, litres and how many kg it holds
 description: A 26 inch trolley is 66 cm, the most common medium size in India. See what 66–70 cm bags really measure, how many litres and kg they hold, and three picks.
 date: 2026-11-15
+updated: 2026-11-30
 category: luggage
 photo: packed-suitcase
 ---
