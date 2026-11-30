@@ -1,5 +1,65 @@
 [
   {
+    "asin": "B097BHM5TV",
+    "added_at": "2026-11-30T09:11:15+05:30",
+    "title": "Safari Nudge 24L Laptop Backpack, 3 Compartments (up to 16 inch)",
+    "category": "backpacks",
+    "subcategory": "laptop-backpacks",
+    "highlights": [
+      "3 compartments and 4 pockets",
+      "Padded sleeve for laptops up to 16 inch",
+      "Padded back and shoulder straps",
+      "Very light at 370 g"
+    ],
+    "note": "A light, simple Safari laptop bag for college or office days.",
+    "brand": "Safari",
+    "colour": "Black",
+    "best_for": [
+      "College",
+      "Office"
+    ],
+    "specs": {
+      "Capacity": "24 L",
+      "Size": "47 x 33 x 13 cm (H x W x D)",
+      "Laptop fit": "Up to 16 inch",
+      "Weight": "370 g",
+      "Material": "Polyester",
+      "Warranty": "Not listed"
+    },
+    "skip_if": "you need a big bag for a trip: at 24 litres it is made for daily use.",
+    "deal_seen_at": "2026-11-30T09:12:00+05:30"
+  },
+  {
+    "asin": "B0D62MVWP9",
+    "added_at": "2026-11-30T09:11:15+05:30",
+    "title": "American Tourister Instavibe 79 cm Large Hard Check-in Trolley, 126.6 L",
+    "category": "luggage",
+    "subcategory": "large-trolleys",
+    "highlights": [
+      "Very big 126.6 litres",
+      "Dent-resistant polypropylene shell",
+      "8 spinner wheels and a mounted TSA lock",
+      "3-year international warranty"
+    ],
+    "note": "A very roomy American Tourister case for long family trips.",
+    "brand": "American Tourister",
+    "colour": "Black",
+    "best_for": [
+      "Long trips",
+      "Family travel"
+    ],
+    "specs": {
+      "Size": "82 x 56 x 37 cm (175 cm total)",
+      "Capacity": "126.6 L",
+      "Weight": "4.8 kg",
+      "Shell": "Polypropylene",
+      "Lock": "TSA combination lock",
+      "Warranty": "3 years international"
+    },
+    "skip_if": "your airline has the usual 158 cm limit for checked bags (IndiGo too): at 175 cm in total this case is bigger, so you may pay extra.",
+    "deal_seen_at": "2026-11-30T09:09:00+05:30"
+  },
+  {
     "asin": "B0FMF122TM",
     "added_at": "2026-11-29T09:09:56+05:30",
     "title": "Aristocrat Liberty 78 cm Large Hard Check-in Trolley, 106 L",
