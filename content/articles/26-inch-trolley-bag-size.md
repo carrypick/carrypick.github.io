@@ -107,6 +107,14 @@ The 66–70 cm bags we read list 68–78 litres. Similar bags can list quite dif
 
 Yes, as a checked bag. The 66–70 cm bags we read are 136–143.5 cm in total, within the 158 cm limit of Indian airlines. It's too big for the cabin.
 
+### Is a 26 inch trolley allowed on international flights?
+
+Yes, as a checked bag. At 136–143.5 cm in total, the bags we read are within the 158 cm limit that most airlines from India use, and within Etihad's standard bag size of 76 x 52 x 30 cm. Emirates allows 150 cm per bag on flights to the USA and Canada, so a 141 cm bag fits there too. See [international baggage rules](../baggage/international.html).
+
+### Is a 26 inch trolley bag enough for 23 kg?
+
+Often, yes. With 68–78 litres it can hold around 23 kg of dense clothes and shoes, but light clothes can fill it before 23 kg. If you have a 23 kg allowance and pack bulky winter clothes, a [28 inch trolley](28-inch-trolley-bag-size.html) gives more room.
+
 ### Is a 26 inch suitcase big enough for 2 weeks?
 
 For one person, often yes, if you can wash clothes on the way. With winter clothes, or packing for two, a [large trolley](28-inch-trolley-bag-size.html) is easier.
@@ -119,6 +127,6 @@ For one person, often yes, if you can wash clothes on the way. With winter cloth
 
 ## Sources
 
-Listed sizes and weights read on Amazon.in on 15 Nov 2026, for 7 medium trolleys of 66–70.5 cm, and on 6 Nov 2026 for 36 medium models. The picks' sizes are as listed when we added them. These came from Amazon search results, so they aren't every bag on sale. Sellers don't always say whether wheels are included. Airline limits: see our [baggage rules](../baggage/index.html), checked 3 Nov 2026. Train limits: [Indian Railways](https://indianrail.gov.in/luggage_Rule.html).
+Listed sizes and weights read on Amazon.in on 15 Nov 2026, for 7 medium trolleys of 66–70.5 cm, and on 6 Nov 2026 for 36 medium models. The picks' sizes are as listed when we added them. These came from Amazon search results, so they aren't every bag on sale. Sellers don't always say whether wheels are included. Airline limits: see our [baggage rules](../baggage/index.html) and [international baggage](../baggage/international.html) pages, rechecked on the airlines' own sites 26–29 Nov 2026. Train limits: [Indian Railways](https://indianrail.gov.in/luggage_Rule.html).
 
 [[next:#our-picks=Compare our three 26 inch picks|cabin-luggage-guide.html#our-cabin-bag-picks=Add a cabin bag that fits IndiGo or Air India|28-inch-trolley-bag-size.html=Need more room? See 28 inch (large) trolleys]]

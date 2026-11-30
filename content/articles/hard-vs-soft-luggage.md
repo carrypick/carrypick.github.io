@@ -1,7 +1,7 @@
 ---
-seo_title: Hard vs soft luggage: which is better for flights and trains?
+seo_title: Hard vs soft luggage: pros, cons and which is better
 title: Hard vs soft luggage: which is better?
-description: Hard shells protect better and shrug off rain. Soft bags squeeze into tight spaces and have outside pockets. We compared the listed weights of our hard and soft picks.
+description: Hard vs soft luggage pros and cons, for checked bags, carry-on and international flights. Plus the listed weights of our hard and soft picks: soft isn't always lighter.
 date: 2026-11-23
 category: luggage
 photo: packed-suitcase
@@ -34,6 +34,18 @@ We chose these by their listed specs, not by Amazon reviews, and we haven't test
 | Cleaning | Wipe clean | Harder to clean |
 | Lock | Usually built in | Built in on some, zip pullers on others |
 
+## Pros and cons
+
+**Hard shell (polypropylene, polycarbonate or ABS)**
+
+- Pros: protects fragile things, keeps rain out, wipes clean, keeps its shape so the size you measure is the size the airline measures, and usually has a built-in lock.
+- Cons: no outside pockets, shows scuffs, doesn't squeeze into a full boot or under a berth, and opens in two halves, so it needs floor space to pack.
+
+**Soft (polyester or nylon fabric)**
+
+- Pros: outside pockets for papers and chargers, gives a little in tight spaces, hides scuffs, and often has an expansion zip.
+- Cons: less protection for bottles and gifts, fabric can soak through in heavy rain, harder to clean, and a stuffed or expanded bag can grow past the size on its label.
+
 ## What the listings weigh
 
 These are our picks, by the empty weight each Amazon.in listing states. We have far fewer soft picks than hard ones, so treat this as a small sample.
@@ -59,6 +71,17 @@ These are our picks, by the empty weight each Amazon.in listing states. We have 
 | Gifts, bottles, fragile things | Hard | Less likely to crush |
 
 On Indian trains, the size limits are tighter in AC 3-tier and AC Chair Car. See our [train luggage rules](../baggage/train-luggage-rules.html).
+
+## Hard or soft for international travel?
+
+For a checked bag abroad, most people are better off with **hard**. The reasons are about rules, not looks:
+
+- **Size limits are strict.** Most airlines from India allow 158 cm in total for one checked bag (length + width + height). On 23 Nov 2026 the Bernplus soft pick above was listed at 148.5 cm, but a soft bag with its expansion zip open, or packed until it bulges, can measure more. A hard shell stays the size it says. See [which trolley size fits a 23 kg bag](trolley-bag-size-for-international-travel.html).
+- **Weight limits per bag.** Abroad you often get 23 kg per bag, and no airline we checked takes a single bag over 32 kg. Every kilo of the bag counts, so compare empty weights in the table above.
+- **Locks for the USA.** US security may open checked bags, and a TSA-accepted lock can be opened without breaking it. Hard trolleys usually have one built in; on soft bags check the listing. See [TSA locks explained](tsa-lock.html).
+- **Long transfers.** On a trip with a change of planes, a checked bag is loaded and unloaded twice or more, which is where a hard shell protects bottles and gifts.
+
+Soft still makes sense abroad as a second bag for clothes only, or as an under-seat bag in the cabin: see [carry-on size by airline](carry-on-size-by-airline.html).
 
 ## Hard shell materials
 
@@ -108,12 +131,20 @@ It can be, if you don't pack anything fragile. Choose one with a lock and strong
 
 Either works. What matters is the size: many 55 cm hard bags are too wide or deep for Indian airlines. Use our [cabin bag checker](../baggage/checker.html).
 
+### Hard or soft luggage for international travel?
+
+Hard is usually better for a checked bag abroad. It keeps its listed size against the 158 cm limit, protects fragile things on flights with a transfer, and usually has a built-in TSA lock for US flights. A soft bag is fine for clothes only, if you keep the expansion zip closed.
+
+### Is a soft bag bigger when expanded?
+
+Yes. An expansion zip usually adds a few centimetres of depth, and airlines measure the bag as you hand it in. If a soft bag is near the 158 cm limit, measure it expanded and packed before you fly.
+
 ### Is soft luggage waterproof?
 
 Usually not fully. Many soft bags are water-resistant fabric, so heavy rain can soak through. A hard shell keeps water out better, though zips can still let some in.
 
 ## Sources
 
-Empty weights, sizes and materials as stated on each pick's Amazon.in listing, read between 3 and 23 Nov 2026. The comparison table is general guidance on how hard and soft luggage behave, not a test of these bags. Train limits: [Indian Railways](https://indianrail.gov.in/luggage_Rule.html).
+Empty weights, sizes and materials as stated on each pick's Amazon.in listing, read between 3 and 23 Nov 2026. The comparison table is general guidance on how hard and soft luggage behave, not a test of these bags. Train limits: [Indian Railways](https://indianrail.gov.in/luggage_Rule.html). Checked-bag size and weight limits from the airline pages behind our [international baggage](../baggage/international.html) guide, read 26–29 Nov 2026.
 
 [[next:#our-picks=Compare our hard and soft picks|polycarbonate-vs-polypropylene-luggage.html=Polycarbonate vs polypropylene|../baggage/luggage-size-chart.html=Trolley bag sizes in cm and inches]]

@@ -11,7 +11,7 @@ For a flight abroad, the right check-in trolley is usually a **large bag of 75â€
 
 ## Quick answer
 
-- **Size: up to 158 cm in total.** Most airlines flying from India use this limit for one checked bag. Emirates and flydubai allow 203 cm, and Qatar Airways 300 cm.
+- **Size: up to 158 cm in total.** Most airlines flying from India use this limit for one checked bag. Emirates and flydubai allow 203 cm, and Qatar Airways 300 cm, on routes to the Gulf, Europe and Asia. Many others charge for a bigger bag: see [oversize fees by airline](32-inch-trolley-bag-size.html#is-a-32-inch-trolley-allowed-in-flight).
 - **Weight: 23 kg per bag on piece fares.** Air India gives one or two bags of 23 kg each to the USA, Canada and Europe. Gulf and Asia routes usually give a total in kg instead, with no bag over 32 kg.
 - **For a 23 kg bag, pick a large trolley within 158 cm.** A medium one may run out of room before 23 kg unless you pack heavy things.
 - **The bag's weight counts.** A 3.5 kg bag leaves 19.5 kg for your things, and a 4.5 kg bag only 18.5 kg.
@@ -146,6 +146,7 @@ On many Gulf and Asia routes, yes, if your fare allows 30 kg: no single bag can 
 - [4 wheel vs 8 wheel trolley bags](4-wheel-vs-8-wheel-trolley.html)
 - [Lightest cabin trolley bags](lightest-cabin-trolley-bag.html)
 - [Trolley bag set of 3](trolley-bag-set-of-3.html)
+- [Hard vs soft luggage](hard-vs-soft-luggage.html)
 
 ## Sources
 

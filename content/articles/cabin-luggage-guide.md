@@ -38,7 +38,7 @@ To test your own bag against every airline at once, use the [cabin bag checker](
 
 ## Flying abroad
 
-Most international airlines we track also allow 7 kg in Economy on their India routes, but not all: Lufthansa and Turkish Airlines allow 8 kg, and Gulf Air 6 kg. Their size limits vary more, from 50 x 37 x 25 cm on Qatar Airways to 56 x 45 x 25 cm on Saudia, Thai Airways and British Airways. See the full table in [carry-on size by airline](carry-on-size-by-airline.html), and each airline's page under [international baggage](../baggage/international.html).
+Most international airlines we track also allow 7 kg in Economy on their India routes, but not all: Lufthansa and Turkish Airlines allow 8 kg, and Gulf Air 6 kg. Their size limits vary more, from 50 x 37 x 25 cm on Qatar Airways to 56 x 45 x 25 cm on Saudia, Thai Airways and British Airways. See the full table in [carry-on size by airline](carry-on-size-by-airline.html), and each airline's page under [international baggage](../baggage/international.html). Have a 22 x 14 x 9 inch bag? See [which international airlines it fits](22-inch-trolley-bag-size.html#is-a-22-inch-trolley-allowed-on-international-flights).
 
 ## Why "55 cm cabin size" isn't the full story
 

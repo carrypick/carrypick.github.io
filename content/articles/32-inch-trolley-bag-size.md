@@ -13,7 +13,8 @@ A 32 inch trolley bag is **81.3 cm** tall. That's the biggest size most brands m
 - **32 inches is 81.3 cm.** 30 inches is 76.2 cm.
 - **It's a check-in bag only.** It's far too big for the cabin.
 - **None of the 11 bags of 79–82 cm we read on 15 Nov is within 158 cm.** Their totals (length + width + height) are 159–175 cm. The one exception we know of is the Liftoff+ 79 cm below.
-- **Airlines with bigger limits take it,** such as Emirates (203 cm) and Qatar Airways (300 cm) on flights from India.
+- **A few airlines take it free of size fees:** Emirates and flydubai (203 cm), Qatar Airways (300 cm) on India–Gulf, Europe and Asia routes, Air India Express in India and AirAsia (both 81 x 119 x 119 cm). On flights to the USA, Emirates and Qatar Airways have smaller limits and charge for a bigger bag.
+- **Many others charge for it:** Air India USD 125, Cathay Pacific USD 200, IndiGo ₹4,000 at the airport on international flights, Kuwait Airways KWD 16.
 - **On a 15 kg fare, it's too much bag.** A typical one weighs 4.15 kg empty, so only 10.85 kg is left for your things.
 - **Going abroad to study?** See our [study abroad packing list](study-abroad-packing-list.html), with student baggage allowances and lists for the USA, the UK, Canada, Australia and Germany.
 
@@ -58,18 +59,29 @@ The only bag of 79 cm or more that we've found within 158 cm is the American Tou
 
 ## Is a 32 inch trolley allowed in flight?
 
-Yes, as a checked bag, but only where the airline's size limit is big enough. A typical 32 inch bag is about 167 cm in total. These are the limits for one checked bag in Economy, from our [baggage rules](../baggage/index.html) and [international baggage](../baggage/international.html) pages:
+Yes, as a checked bag, but on most airlines it's over the size limit. A typical 32 inch bag is about 167 cm in total (80.5 cm tall). We compared that with the Economy limit for one checked bag on 27 airlines. The limits come from each airline's own pages, which we read for our [baggage rules](../baggage/index.html) and [international baggage](../baggage/international.html) pages between 26 and 29 Nov 2026:
 
 | Airline | Limit for one checked bag | A 167 cm bag |
 |---|---|---|
-| IndiGo, Air India, Akasa Air, SpiceJet (domestic) | 158 cm in total | Too big |
-| Air India Express | 81 x 119 x 119 cm | Fits by size |
-| IndiGo and Air India (international) | 158 cm in total | Too big |
-| Air Arabia, Gulf Air, Kuwait Airways, Oman Air, Saudia | 158 cm in total | Too big |
-| Emirates, flydubai | 203 cm in total | Fits |
-| Qatar Airways | 300 cm in total | Fits |
+| [Emirates](../baggage/emirates.html) (India to Dubai, Europe, Asia) | 203 cm in total | Fits |
+| [flydubai](../baggage/flydubai.html) | 203 cm in total | Fits |
+| [Qatar Airways](../baggage/qatar-airways.html) (India to Doha, Europe, Asia) | 300 cm in total | Fits |
+| [Air India Express](../baggage/air-india-express.html) (domestic), [AirAsia](../baggage/airasia.html) | 81 x 119 x 119 cm | Fits by size |
+| [Oman Air](../baggage/oman-air.html) | 158 cm in total | Oversize charge (160–210 cm), even within your free kilos |
+| [Etihad](../baggage/etihad.html) | Standard bag 76 x 52 x 30 cm | Oversize fee (most 32 inch bags are over 76 cm tall) |
+| [Cathay Pacific](../baggage/cathay-pacific.html) | 158 cm in total | USD 200 (158–203 cm) |
+| [Air India](../baggage/air-india-international.html) (international) | 158 cm in total | USD 125 oversize fee |
+| [IndiGo](../baggage/indigo-international.html) (international) | 158 cm in total | Special baggage: ₹4,000 at the airport |
+| [Kuwait Airways](../baggage/kuwait-airways.html) | 158 cm in total | KWD 16 oversize fee |
+| Emirates and Qatar Airways (USA and Canada) | 150 cm (Emirates), 158 cm (Qatar) | Oversize fee: USD 90 on Qatar |
+| [Saudia](../baggage/saudia.html) | 158 cm in total | Over the limit; bags over 205 cm go as cargo |
+| [Air Arabia](../baggage/air-arabia.html), [Gulf Air](../baggage/gulf-air.html), [Thai Airways](../baggage/thai-airways.html), [Malaysia Airlines](../baggage/malaysia-airlines.html), [Lufthansa](../baggage/lufthansa.html), [Turkish Airlines](../baggage/turkish-airlines.html) | 158 cm in total | Too big |
+| [Air India](../baggage/air-india.html) and [Akasa Air](../baggage/akasa-air.html) (domestic) | 158 cm in total | Oversize: ₹2,000 + tax (Air India), ₹2,500 (Akasa Air) |
+| [IndiGo](../baggage/indigo.html) and [SpiceJet](../baggage/spicejet.html) (domestic) | 158 cm in total | Too big |
 
-A bag that's too big isn't always refused, but you can be asked to pay. Air India and Akasa Air list an oversize charge for a bag over 158 cm on domestic flights: see [extra baggage charges](../baggage/extra-baggage-charges.html). Most airlines also cap one bag at **32 kg**, however big it is.
+"Too big" means the airline lists 158 cm as its limit and no oversize price we could find, so you may be asked to repack or pay at the counter. Oversize fees come on top of any extra-kilo charges: see [extra baggage charges](../baggage/extra-baggage-charges.html). Most airlines also cap one bag at **32 kg**, however big it is.
+
+**On a trip with two airlines, the smaller limit decides.** If you fly Emirates to Dubai and then a 158 cm airline onward, pick a bag within 158 cm, such as the 79 cm pick below.
 
 ## What about 30 inch?
 
@@ -115,7 +127,15 @@ Prefer to buy from a brand's own store? See [VIP trolley bags: sizes, warranty a
 
 ### Is a 32 inch trolley bag allowed in flight?
 
-Only as a checked bag. Most Indian airlines limit one checked bag to 158 cm in total, and every 79–82 cm bag we read was over that. Emirates allows 203 cm and Qatar Airways 300 cm on flights from India.
+Only as a checked bag. Most Indian airlines limit one checked bag to 158 cm in total, and every 79–82 cm bag we read was over that. Emirates and flydubai allow 203 cm, and Qatar Airways 300 cm, on flights from India to the Gulf, Europe and Asia. Air India Express allows 81 x 119 x 119 cm on domestic flights.
+
+### Is a 32 inch trolley allowed on Emirates?
+
+Yes, on flights from India to Dubai, Europe and Asia, where each bag can be up to 203 cm in total and 32 kg. On flights to the USA and Canada, Emirates' limit is 150 cm, and a bag of 150–203 cm pays an oversize fee.
+
+### What is the oversize baggage charge for a 32 inch bag?
+
+It depends on the airline. On the official pages we read: Air India ₹2,000 + tax in India and USD 125 on international flights, Akasa Air ₹2,500 in India, Cathay Pacific USD 200 for 158–203 cm, Qatar Airways USD 90 on routes to the Americas, Kuwait Airways KWD 16, and IndiGo ₹4,000 at the airport on international flights.
 
 ### How many kg can a 32 inch trolley carry?
 
@@ -137,6 +157,6 @@ A 32 inch trolley is about 5 cm taller. It's usually wider and deeper too, which
 
 ## Sources
 
-Listed sizes and weights read on Amazon.in on 15 Nov 2026, for 11 trolleys 79–82 cm tall, one colour each. The Liftoff+ 79 cm was read on 6 Nov 2026. These came from Amazon search results, so they aren't every bag on sale. Sellers don't always say whether wheels are included. Airline limits are from our [baggage rules](../baggage/index.html) (checked 3 Nov 2026). Check your airline before you fly.
+Listed sizes and weights read on Amazon.in on 15 Nov 2026, for 11 trolleys 79–82 cm tall, one colour each. The Liftoff+ 79 cm was read on 6 Nov 2026. These came from Amazon search results, so they aren't every bag on sale. Sellers don't always say whether wheels are included. Airline limits and oversize fees are from each airline's official pages, read 26–29 Nov 2026 for our [baggage rules](../baggage/index.html) and airline pages (each one lists its sources). Check your airline before you fly.
 
 [[next:#our-picks=Compare our three big-bag picks|28-inch-trolley-bag-size.html=See large trolleys within the 158 cm limit|trolley-bag-size-for-international-travel.html=Flying abroad? Pick a bag for a 23 kg allowance]]

@@ -1,7 +1,7 @@
 ---
 seo_title: 22 inch trolley bag in cm: is it cabin size, small or medium?
 title: 22 inch trolley bag: size in cm, and is it allowed as a cabin bag?
-description: A 22 inch trolley is 55.9 cm, a small cabin size, but 0.9 cm over the 55 cm limit of most Indian airlines. See what "22 inch" bags measure and three that fit.
+description: A 22 inch trolley is 55.9 cm, a small cabin size. It's 0.9 cm over the 55 cm limit of most Indian airlines, but fits Etihad, Singapore Airlines and 11 more. Tables for 27 airlines.
 date: 2026-11-15
 category: luggage
 photo: plane-cabin
@@ -14,6 +14,7 @@ A 22 inch trolley bag is **55.9 cm** tall. It's a **small, cabin-size** bag, not
 - **It's a small (cabin) size.** Medium trolleys start at about 65 cm (26 inches).
 - **On paper, it's 0.9 cm too tall** for IndiGo, Air India, Akasa Air and SpiceJet, which allow 55 cm. Air India Express allows 56 cm.
 - **Listings don't agree on what "22 inch" means.** We found "22 inch" bags 55–58 cm tall, and many 55 cm bags sold as "20 inch". Check the size in cm.
+- **Flying abroad?** By size it fits Etihad, Saudia, Kuwait Airways, Oman Air, Singapore Airlines, Thai, Malaysia Airlines, Cathay Pacific, AirAsia and British Airways, but not Emirates, Qatar Airways, flydubai or Lufthansa. See the [international table](#is-a-22-inch-trolley-allowed-on-international-flights).
 - **Weight counts too.** Cabin bags are usually limited to 7 kg, and these bags weigh 2.2–2.8 kg empty.
 
 [[toppicks:Our picks for this size|Compare all three|#our-picks]]
@@ -40,7 +41,7 @@ On 15 Nov 2026 we searched Amazon.in for "22 inch trolley bag". Most results wer
 
 ## Is a 22 inch trolley allowed in the cabin?
 
-Here are the limits we checked on each airline's site on 3 Nov 2026, and whether a standard 22 x 14 x 9 inch bag (55.9 x 35.6 x 22.9 cm) fits:
+Here are the limits from each airline's own site (last rechecked 26–28 Nov 2026), and whether a standard 22 x 14 x 9 inch bag (55.9 x 35.6 x 22.9 cm) fits:
 
 | Airline | Limit in cm | Limit in inches | 22 x 14 x 9 inch bag |
 |---|---|---|---|
@@ -49,8 +50,28 @@ Here are the limits we checked on each airline's site on 3 Nov 2026, and whether
 | Air India Express | 56 x 36 x 23 | 22 x 14.2 x 9.1 | Fits |
 | Akasa Air | 55 x 35 x 25 | 21.7 x 13.8 x 9.8 | 0.9 cm over |
 | SpiceJet (Boeing) | 55 x 35 x 25 | 21.7 x 13.8 x 9.8 | 0.9 cm over |
+| SpiceJet (Q400) | 50 x 35 x 23 | 19.7 x 13.8 x 9.1 | 5.9 cm over |
 
 All five allow 7 kg in the cabin. Staff don't measure every bag, but a bag that's over can be sent to check-in. If you fly IndiGo, Air India, Akasa Air or SpiceJet, a 55 cm bag is the safe "22 inch" choice. Got a bag in mind? Type its size into our [cabin bag checker](../baggage/checker.html).
+
+## Is a 22 inch trolley allowed on international flights?
+
+On many, yes. 22 x 14 x 9 inches is the standard carry-on size of American Airlines, Delta and United, and many Asian and Gulf airlines allow 56 cm. We compared a 55.9 x 35.6 x 22.9 cm bag with the Economy cabin limits on 22 airlines' own pages, which we read between 26 and 29 Nov 2026 for our [international baggage pages](../baggage/international.html):
+
+| Airline | Cabin bag limit | 22 x 14 x 9 inch bag |
+|---|---|---|
+| [Etihad](../baggage/etihad.html), [Cathay Pacific](../baggage/cathay-pacific.html), [Malaysia Airlines](../baggage/malaysia-airlines.html), [AirAsia](../baggage/airasia.html), [Batik Air](../baggage/batik-air.html), [Vietjet](../baggage/vietjet.html), [Air India Express](../baggage/air-india-express-international.html) | 56 x 36 x 23 cm | Fits |
+| [Saudia](../baggage/saudia.html), [Thai Airways](../baggage/thai-airways.html), [British Airways](../baggage/british-airways.html) | 56 x 45 x 25 cm | Fits |
+| [Kuwait Airways](../baggage/kuwait-airways.html) | 56 x 46 x 25 cm | Fits |
+| [Singapore Airlines](../baggage/singapore-airlines.html), [Oman Air](../baggage/oman-air.html) | 115 cm in total | Fits (114.4 cm in total) |
+| [Emirates](../baggage/emirates.html) | 55 x 38 x 22 cm | 0.9 cm too tall and too deep |
+| [Lufthansa](../baggage/lufthansa.html), [Turkish Airlines](../baggage/turkish-airlines.html) | 55 x 40 x 23 cm | 0.9 cm too tall |
+| [IndiGo](../baggage/indigo-international.html) (international) | 55 x 35 x 25 cm | 0.9 cm too tall |
+| [flydubai](../baggage/flydubai.html), [Air Arabia](../baggage/air-arabia.html), [Air India](../baggage/air-india-international.html) (international) | 55 x 38–40 x 20 cm | 0.9 cm too tall, 2.9 cm too deep |
+| [Qatar Airways](../baggage/qatar-airways.html) | 50 x 37 x 25 cm | 5.9 cm too tall |
+| [Gulf Air](../baggage/gulf-air.html) | 45 x 40 x 30 cm | 10.9 cm too tall |
+
+Weight limits differ too: 7 kg on most of these, 6 kg on Gulf Air and 8 kg on Lufthansa and Turkish Airlines. On a trip with two airlines, the smaller limit decides. So for India to Europe on Air India and then Lufthansa, pick a bag that fits both: 55 x 40 x 20 cm.
 
 ## Is a 22 inch trolley small or medium?
 
@@ -106,6 +127,10 @@ It's a cabin size, but it's 0.9 cm taller than the 55 cm limit of IndiGo, Air In
 
 Small. Medium trolleys in India are 65–69 cm tall, about 26 inches.
 
+### Is a 22 inch carry-on allowed on Emirates or Qatar Airways?
+
+Not by its size on paper. Emirates allows 55 x 38 x 22 cm, so a 22 x 14 x 9 inch bag is 0.9 cm too tall and too deep. Qatar Airways allows 50 x 37 x 25 cm, so it's 5.9 cm too tall. Etihad allows 56 x 36 x 23 cm, and it fits.
+
 ### Is a 22 inch bag allowed in IndiGo?
 
 Not by its size on paper. IndiGo allows 55 x 35 x 25 cm, and a 22 x 14 x 9 inch bag is 55.9 x 35.6 x 22.9 cm, a little over on height and width.
@@ -126,6 +151,6 @@ The 55–58 cm bags we read listed 30–55 litres.
 
 ## Sources
 
-Listed sizes and weights read on Amazon.in on 15 Nov 2026, for 6 bags. The picks' sizes are as listed when we added them. Sellers don't always say whether wheels are included. Airline limits checked on 3 Nov 2026: [IndiGo](https://www.goindigo.in/baggage/cabin-baggage.html), [Air India](https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html), [Air India Express](https://www.airindiaexpress.com/support/faqs/baggage), [Akasa Air](https://www.akasaair.com/quick-links/baggage) and [SpiceJet](https://corporate.spicejet.com/Baggage.aspx). Check your airline before you fly.
+Listed sizes and weights read on Amazon.in on 15 Nov 2026, for 6 bags. The picks' sizes are as listed when we added them. Sellers don't always say whether wheels are included. Indian airline limits first checked on 3 Nov 2026 and rechecked 26–28 Nov 2026 (unchanged): [IndiGo](https://www.goindigo.in/baggage/cabin-baggage.html), [Air India](https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html), [Air India Express](https://www.airindiaexpress.com/support/faqs/baggage), [Akasa Air](https://www.akasaair.com/quick-links/baggage) and [SpiceJet](https://corporate.spicejet.com/Baggage.aspx). International limits from each airline's own pages, read 26–29 Nov 2026; the links in the table go to our page for each airline, which lists the official sources. Check your airline before you fly.
 
 [[next:#our-picks=Compare our three cabin picks|../baggage/checker.html=Check a bag's size against every airline|26-inch-trolley-bag-size.html=Need a check-in bag? See 26 inch (medium) trolleys]]

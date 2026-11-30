@@ -1825,7 +1825,7 @@ def build_intl_hub(cfg, intl, picks, pages, lastmod, head, disclaimer, checker_c
 <div class="table-wrap"><table class="compare"><thead><tr><th>Our pick</th>{matrix_head}</tr></thead><tbody>{matrix_rows}</tbody></table></div>
 <p>Weigh your packed bags at home with a {scale_link}, and check them against your fare with our <a href="../tools/bag-weight.html">excess baggage calculator</a>.</p>
 {faq_html}
-<p>Buying a check-in bag for this trip? See <a href="../guides/trolley-bag-size-for-international-travel.html">which trolley size fits a 23 kg bag and the 158 cm limit</a>.</p>
+<p>Buying a check-in bag for this trip? See <a href="../guides/trolley-bag-size-for-international-travel.html">which trolley size fits a 23 kg bag and the 158 cm limit</a>, <a href="../guides/32-inch-trolley-bag-size.html#is-a-32-inch-trolley-allowed-in-flight">which airlines take a 32 inch bag and their oversize fees</a>, and <a href="../guides/hard-vs-soft-luggage.html#hard-or-soft-for-international-travel">hard or soft luggage for flights abroad</a>.</p>
 {packing_abroad}
 {visa_india.link_line(None, '../', 'Flying abroad?')}
 {('<p>Still choosing a country? Compare <a href="../trips/international-trips-from-india.html">international trips from India</a> by flight time, best months and visa type.</p>') if (TRIPS_DIR / "international-trips-from-india.md").exists() else ''}
