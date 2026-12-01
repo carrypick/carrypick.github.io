@@ -3,11 +3,12 @@ title: How much alcohol can I bring into India? Customs limits 2026
 seo_title: How much alcohol can I bring to India? 2 litre rule 2026
 description: Indian Customs allows 2 litres of alcohol or wine per passenger duty free, and 100 cigarettes, 25 cigars or 125 g of tobacco. What 2 litres means in bottles, duty-free shops and going over the limit.
 date: 2026-11-15
-checked: 2026-11-15
+checked: 2026-12-01
 nav: Alcohol and cigarettes
 order: 2
+lead: **Short answer:** you can bring 2 litres of alcohol or wine per passenger into India duty free, bottles from the duty-free shop included, plus 100 cigarettes or 25 cigars.
 quick: **Alcohol:** up to **2 litres** of alcohol or wine per passenger, duty free, when you arrive by air or sea. | **Cigarettes:** up to **100 cigarettes**, or 25 cigars, or 125 g of tobacco. One carton of 200 is over the limit. | **Duty-free shop bottles count** towards the 2 litres. | **Over the limit?** The extra isn't covered by your ₹75,000 allowance or the 35% baggage rate, so it pays the normal, higher duty. Declare it at the Red Channel. | **E-cigarettes and vapes** can't be brought into India at all.
-sources: Baggage Rules, 2026, Annexure I (items not covered by the allowance)=https://taxinformation.cbic.gov.in/view-pdf/1010571/ENG/Notifications | Customs Baggage (Declaration and Processing) Regulations, 2026 (duty-free allowance table on the declaration form)=https://taxinformation.cbic.gov.in/view-pdf/1010572/ENG/Notifications | CBIC Guide for International Travellers (February 2026), question 47=https://www.cbic.gov.in/resources/htdocs-cbec/travellerguide_atithi.pdf | CBIC Master Circular 04/2026-Customs (detention and re-export)=https://taxinformation.cbic.gov.in/view-pdf/1003304/ENG/Circulars | Baggage duty rate and its exclusions: Notification 26/2016-Customs=https://taxinformation.cbic.gov.in/view-pdf/1002630/ENG/Notifications | Prohibition of Electronic Cigarettes Act, 2019 (India Code)=https://www.indiacode.nic.in/handle/123456789/13078
+sources: Baggage Rules, 2026, Annexure I (items not covered by the allowance)=https://taxinformation.cbic.gov.in/view-pdf/1010571/ENG/Notifications | Customs Baggage (Declaration and Processing) Regulations, 2026 (duty-free allowance table on the declaration form)=https://taxinformation.cbic.gov.in/view-pdf/1010572/ENG/Notifications | CBIC Guide for International Travellers (February 2026; reread 1 Dec 2026), question 47=https://www.cbic.gov.in/resources/htdocs-cbec/travellerguide_atithi.pdf | CBIC Master Circular 04/2026-Customs (detention and re-export)=https://taxinformation.cbic.gov.in/view-pdf/1003304/ENG/Circulars | Baggage duty rate and its exclusions: Notification 26/2016-Customs=https://taxinformation.cbic.gov.in/view-pdf/1002630/ENG/Notifications | Prohibition of Electronic Cigarettes Act, 2019 (India Code)=https://www.indiacode.nic.in/handle/123456789/13078 | CBIC tax portal: customs notifications issued in 2026, checked up to 98/2026-Customs (N.T.) of 27 Nov 2026 (no change to the baggage rules)=https://taxinformation.cbic.gov.in/
 related: baggage/can-i-carry/alcohol.html=Alcohol on domestic flights | baggage/can-i-carry/cigarettes-and-lighter.html=Cigarettes and lighters on flights | baggage/can-i-carry/liquids.html=Liquids in your cabin bag
 ---
 ## The 2-litre rule
@@ -33,7 +34,7 @@ Every passenger arriving in India by air or sea can bring **2 litres** of alcoho
 - **Don't want to pay?** You can ask Customs to keep the extra bottles. You get a detention receipt and can take them back when you leave India. Detained goods must be collected within 6 months (Customs can extend this), and storage charges may apply.
 - **Many bottles of the same drink** can look like goods for sale. Goods in commercial quantity aren't allowed as baggage, even if you offer to pay duty.
 
-## Cigarettes, cigars and tobacco
+## How many cigarettes can I bring to India?
 
 The duty-free limit is **100 cigarettes**, or **25 cigars**, or **125 g of tobacco**.
 
@@ -63,6 +64,18 @@ Up to 2 litres of alcohol or wine per passenger, duty free, when you arrive by a
 ### Can I bring 3 bottles of alcohol to India?
 
 Three 750 ml bottles make 2.25 litres, which is 250 ml over the duty-free limit, so the extra pays duty. Two 1-litre bottles, or two 750 ml bottles, are within the limit.
+
+### How much liquor can I carry from Dubai duty free to India?
+
+2 litres in all, whether you buy it at Dubai duty free, in a shop in Dubai or at the arrival duty-free shop in India. For example, two 1-litre bottles, or two 750 ml bottles. Anything above 2 litres pays duty.
+
+### Can I carry alcohol in my luggage to India?
+
+Yes, up to 2 litres duty free. Bottles bought after security can fly in the cabin in the shop's sealed bag, but for a connecting domestic flight, move bottles to your check-in bag. See our [alcohol rules for flights](../can-i-carry/alcohol.html).
+
+### How much alcohol can I carry to Dubai?
+
+The UAE allows 4 litres, or 2 cartons of 24 beer cans, for passengers aged 18 or older, and confiscates the extra. See our [UAE customs rules](uae-dubai.html).
 
 ### How much alcohol can I bring from duty free to India?
 

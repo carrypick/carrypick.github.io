@@ -3,13 +3,13 @@ title: Indian customs rules for international passengers (2026)
 seo_title: Duty free allowance India 2026: ₹75,000 limit and customs rules
 description: Flying into India? Since 2 Feb 2026 the duty-free allowance is ₹75,000 (₹25,000 for foreign tourists), plus 2 litres of alcohol and one laptop. Gold, cash, duty and what to declare.
 date: 2026-11-15
-checked: 2026-11-15
+checked: 2026-12-01
 nav: Customs rules: overview
 checked_against: the Baggage Rules, 2026 and other official CBIC and RBI documents
 photo: baggage-belt
-lead: Coming home from Dubai, the US or anywhere abroad? Here's what Indian Customs lets you bring in without paying duty, what you must declare, and how much duty you pay on the rest. India's new Baggage Rules, 2026 apply since 2 February 2026.
+lead: **Short answer:** you can bring new goods worth ₹75,000 per person into India duty free (₹25,000 for foreign tourists), plus 2 litres of alcohol, 100 cigarettes and one new laptop. Coming home from Dubai, the US or anywhere abroad? Here's what Indian Customs lets you bring in without paying duty, what you must declare, and how much duty you pay on the rest. India's new Baggage Rules, 2026 apply since 2 February 2026.
 quick: **Duty-free allowance:** goods worth ₹75,000 per person for Indian residents, NRIs, OCI cardholders and foreigners living in India; ₹25,000 for foreign tourists. Only when you arrive by air or sea. | **Also duty free:** your used personal things, and one new laptop if you're 18 or older. | **Alcohol and cigarettes:** up to 2 litres of alcohol, and 100 cigarettes (or 25 cigars or 125 g of tobacco). | **Gold jewellery:** 20 g for men and 40 g for women, only if you lived abroad for more than one year. | **Over the limit?** Duty is 35% of the value above your allowance. Declare it on the Atithi app and use the Red Channel. | **Cash:** declare foreign currency notes over US$5,000, or more than US$10,000 in all. Indian notes: up to ₹25,000. See [cash limits](customs/cash-and-currency.html).
-sources: Baggage Rules, 2026 (Notification 14/2026-Customs (N.T.), 1 Feb 2026)=https://taxinformation.cbic.gov.in/view-pdf/1010571/ENG/Notifications | Customs Baggage (Declaration and Processing) Regulations, 2026 (Notification 15/2026-Customs (N.T.))=https://taxinformation.cbic.gov.in/view-pdf/1010572/ENG/Notifications | CBIC Master Circular 04/2026-Customs on the Baggage Rules, 2026=https://taxinformation.cbic.gov.in/view-pdf/1003304/ENG/Circulars | CBIC Guide for International Travellers (updated February 2026)=https://www.cbic.gov.in/resources/htdocs-cbec/travellerguide_atithi.pdf | Baggage duty rate: Notification 26/2016-Customs=https://taxinformation.cbic.gov.in/view-pdf/1002630/ENG/Notifications | Notification 04/2026-Customs, which updates the duty rate notification for the 2026 rules=https://taxinformation.cbic.gov.in/view-pdf/1010573/ENG/Notifications | PIB press release on the new rules, 2 Feb 2026=https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222384 | RBI: Export and Import of Currency Regulations, 2015 (amended up to 24 Feb 2026)=https://rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=10255
+sources: Baggage Rules, 2026 (Notification 14/2026-Customs (N.T.), 1 Feb 2026)=https://taxinformation.cbic.gov.in/view-pdf/1010571/ENG/Notifications | Customs Baggage (Declaration and Processing) Regulations, 2026 (Notification 15/2026-Customs (N.T.))=https://taxinformation.cbic.gov.in/view-pdf/1010572/ENG/Notifications | CBIC Master Circular 04/2026-Customs on the Baggage Rules, 2026=https://taxinformation.cbic.gov.in/view-pdf/1003304/ENG/Circulars | CBIC Guide for International Travellers (says "updated as of February 2026"; reread 1 Dec 2026)=https://www.cbic.gov.in/resources/htdocs-cbec/travellerguide_atithi.pdf | Baggage duty rate: Notification 26/2016-Customs=https://taxinformation.cbic.gov.in/view-pdf/1002630/ENG/Notifications | Notification 04/2026-Customs, which updates the duty rate notification for the 2026 rules=https://taxinformation.cbic.gov.in/view-pdf/1010573/ENG/Notifications | PIB press release on the new rules, 2 Feb 2026=https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222384 | RBI: Export and Import of Currency Regulations, 2015 (last amended 23 Feb 2026; reread 1 Dec 2026)=https://rbi.org.in/Scripts/BS_FemaNotifications.aspx?Id=10255 | CBIC tax portal: customs notifications issued in 2026, checked up to 98/2026-Customs (N.T.) of 27 Nov 2026 (no change to the baggage rules)=https://taxinformation.cbic.gov.in/
 related: baggage/international.html=International baggage rules | guides/dubai-packing-list.html=Dubai packing list | guides/trolley-bag-size-for-international-travel.html=Trolley size for a 23 kg bag | baggage/can-i-carry.html=Can I carry it on a flight? | baggage/luggage-size-chart.html=Luggage size chart
 ---
 ## Duty-free allowance by passenger
@@ -47,7 +47,7 @@ The Baggage Rules, 2026 replaced the Baggage Rules, 2016 from **2 February 2026*
 
 These can't use your ₹75,000 or ₹25,000 allowance:
 
-- Alcohol or wine over **2 litres** (see [what 2 litres means in bottles](customs/alcohol-and-cigarettes.html)).
+- Alcohol or wine over **2 litres** (see [what 2 litres means in bottles](customs/alcohol-and-cigarettes.html)). Taking a connecting flight within India? See [alcohol on domestic flights](can-i-carry/alcohol.html).
 - Cigarettes over **100**, cigars over **25**, or tobacco over **125 g**.
 - **Gold or silver that isn't jewellery**, such as bars, biscuits and coins.
 - **Televisions.**
@@ -116,7 +116,7 @@ The same rules apply whichever country you fly in from. The big three questions 
 - **iPhones and electronics:** they use your ₹75,000 allowance. One new laptop is extra. See our [rules for iPhones and laptops](customs/iphone-and-laptop.html).
 - **Alcohol:** 2 litres per passenger. Bottles from the duty-free shop count too. See our [alcohol and cigarette limits](customs/alcohol-and-cigarettes.html).
 
-Flying the other way, from India to Dubai? The UAE has its own customs limits for gifts, cash and medicines. See [what you can carry from India to Dubai](customs/uae-dubai.html).
+Flying the other way, from India to Dubai? The UAE has its own customs limits for gifts, cash and medicines. See [what you can carry from India to Dubai](customs/uae-dubai.html), and our [Dubai trip guide](../trips/dubai-trip-from-india.html) for the visa, flights and a 5-day plan.
 
 Bringing back gifts? Weigh your bags before you leave for the airport. Gifts and bottles add up fast, and most airlines won't take a single bag over 32 kg. See the limits on our [international baggage rules](international.html) page.
 
@@ -127,6 +127,18 @@ Bringing back gifts? Weigh your bags before you leave for the airport. Gifts and
 ### What is the duty-free allowance in India in 2026?
 
 ₹75,000 per person for Indian residents, NRIs, OCI cardholders and foreigners on a visa other than a tourist visa, and ₹25,000 for foreign tourists, when you arrive by air or sea. This applies since 2 February 2026 under the Baggage Rules, 2026.
+
+### What is the duty-free allowance in India for foreigners?
+
+₹25,000 for foreign tourists. A foreigner on a visa other than a tourist visa, staying in India more than 6 months, gets ₹75,000 like an Indian resident. Used personal things are free for everyone.
+
+### What can I bring from Dubai to India duty free?
+
+New goods worth up to ₹75,000 per person, 2 litres of alcohol, 100 cigarettes and one new laptop (age 18+). Gold jewellery is free only after more than a year abroad: 40 g for women, 20 g for men. Gold bars and coins always pay duty.
+
+### Is there an official PDF of the duty-free rules?
+
+Yes. CBIC's [Guide for International Travellers](https://www.cbic.gov.in/resources/htdocs-cbec/travellerguide_atithi.pdf) (updated February 2026) explains the allowance, gold, cash and the Atithi declaration. The legal text is the [Baggage Rules, 2026](https://taxinformation.cbic.gov.in/view-pdf/1010571/ENG/Notifications).
 
 ### Is the duty-free allowance per person or per family?
 

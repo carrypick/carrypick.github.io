@@ -3,15 +3,15 @@ title: What can I carry from India to Dubai? UAE customs rules (2026)
 seo_title: What can I carry from India to Dubai? UAE customs rules 2026
 description: UAE customs lets you bring gifts worth AED 3,000, 200 cigarettes and 4 litres of alcohol duty free. Declare over AED 60,000 in cash or gold. Paan and poppy seeds are banned, and some medicines are controlled.
 date: 2026-11-16
-checked: 2026-11-16
+checked: 2026-12-01
 nav: UAE customs (Dubai)
 order: 9
 checked_against: official UAE government pages (the UAE government portal, Dubai Customs, Abu Dhabi Customs, ICP and the Ministry of Health and Prevention)
 not_advice: This page explains the UAE's rules in simple words. It is not legal advice. UAE customs officers make the final decision, and rules can change, so check with Dubai Customs, the UAE's ICP or the Ministry of Health and Prevention if you're unsure.
 photo: dubai-burj-khalifa
-lead: Flying from India to Dubai, Abu Dhabi or Sharjah? These are the UAE's own customs rules for what you bring in: the duty-free limits, cash, banned things, medicines and food. For the trip home, see our [Indian customs rules](../customs.html).
+lead: **Short answer:** the UAE lets you bring gifts worth AED 3,000, 200 cigarettes and 4 litres of alcohol duty free; declare more than AED 60,000 in cash or gold; paan, poppy seeds and drugs are banned. Flying from India to Dubai, Abu Dhabi or Sharjah? These are the UAE's own customs rules for what you bring in: the duty-free limits, cash, banned things, medicines and food. For the trip home, see our [Indian customs rules](../customs.html).
 quick: **Duty free:** gifts, perfumes and personal luggage worth up to **AED 3,000**, plus your own phone, laptop, camera, jewellery and clothes. | **Cigarettes:** up to **200 cigarettes**, or 50 cigars, or 500 g of tobacco. | **Alcohol:** up to **4 litres**, or 2 cartons of 24 beer cans. Extra alcohol is confiscated. Nobody under 18 can bring in alcohol or tobacco. | **Cash:** declare more than **AED 60,000** in cash, cheques, gold or precious stones, on the Afseh app, the iDeclare app or the customs form. Declaring is free. | **Banned:** drugs, **paan and betel leaves**, naswar, **poppy seeds (khus khus)**, fake goods and fake money. | **Medicines:** prescribed medicines for your own use, in normal amounts. Controlled ones, such as tramadol, pregabalin and codeine, need a prescription or medical report, for up to 3 months.
-sources: UAE government portal: Customs clearance (updated 27 Oct 2026)=https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance | Dubai Customs: Passenger Customs Guide, version 6, 2025=https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf | Dubai Customs: Service Guide, version 9, 2025 (questions on medicines)=https://www.dubaicustoms.gov.ae/en/OpenData/Publications/DubaiCustomsServiceGuide2025_V09.pdf | Dubai Customs: Prohibited and Restricted Goods=https://www.dubaicustoms.gov.ae/en/mobile/Pages/ProhibitedandRestrictedGoods.aspx | Abu Dhabi Customs: Restricted and Prohibited Goods=https://www.adcustoms.gov.ae/Policies-and-Regulations/Restricted-Banned-Commodities | ICP: travellers must disclose cash over AED 60,000 (7 Feb 2023)=https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-ports-security-instructs-travellers-to-disclose-cash-amounts/ | UAE government portal: Drugs and controlled medicines (updated 9 Nov 2026)=https://u.ae/en/information-and-services/health-and-fitness/Health-and-wellbeing/drugs-and-controlled-medicines | Ministry of Health and Prevention: controlled medicines travellers may carry (list updated 15 Sep 2022)=https://assets.u.ae/api/public/content/7344def481c54a4684aa3a2d1968a4f5?v=6018e94e
+sources: UAE government portal: Customs clearance (updated 27 Oct 2026; reread 1 Dec 2026)=https://u.ae/en/information-and-services/visiting-and-exploring-the-uae/Tourist-services-and-information/Customs-clearance | Dubai Customs: Passenger Customs Guide, version 6, 2025 (reread 1 Dec 2026)=https://www.dubaicustoms.gov.ae/en/OpenData/Publications/PassengerCustomsGuide.pdf | Dubai Customs: Service Guide, version 9, 2025 (questions on medicines)=https://www.dubaicustoms.gov.ae/en/OpenData/Publications/DubaiCustomsServiceGuide2025_V09.pdf | Dubai Customs: Prohibited and Restricted Goods (reread 1 Dec 2026)=https://www.dubaicustoms.gov.ae/en/mobile/Pages/ProhibitedandRestrictedGoods.aspx | Abu Dhabi Customs: Restricted and Prohibited Goods=https://www.adcustoms.gov.ae/Policies-and-Regulations/Restricted-Banned-Commodities | ICP: travellers must disclose cash over AED 60,000 (7 Feb 2023)=https://icp.gov.ae/en/media-center/identity-citizenship-customs-and-ports-security-instructs-travellers-to-disclose-cash-amounts/ | UAE government portal: Drugs and controlled medicines (updated 9 Nov 2026)=https://u.ae/en/information-and-services/health-and-fitness/Health-and-wellbeing/drugs-and-controlled-medicines | Ministry of Health and Prevention: controlled medicines travellers may carry (list updated 15 Sep 2022)=https://assets.u.ae/api/public/content/7344def481c54a4684aa3a2d1968a4f5?v=6018e94e
 related: guides/dubai-packing-list.html=Dubai packing list | trips/dubai-trip-from-india.html=Dubai trip guide | baggage/emirates.html=Emirates baggage rules | baggage/flydubai.html=flydubai baggage rules | baggage/international.html=International baggage rules | baggage/can-i-carry/medicines.html=Can I carry medicines on a flight?
 ---
 ## Duty-free allowance in the UAE
@@ -44,7 +44,7 @@ Keep cash, cards and your passport together, on you:
 
 [[pick:B0BHC41KYN]]
 
-## Banned: don't pack these
+## Items not allowed in Dubai (banned)
 
 The UAE government portal, Dubai Customs and Abu Dhabi Customs list these as banned:
 
@@ -58,7 +58,7 @@ The UAE government portal, Dubai Customs and Abu Dhabi Customs list these as ban
 - **Pirated films, music and software.**
 - **Laser pens with a red beam** (Abu Dhabi Customs).
 
-## Need a permit first
+## Restricted items: need a permit first
 
 These are restricted. You need approval from the right UAE authority before you bring them in:
 
@@ -91,7 +91,7 @@ Keep medicines in your cabin bag. See [can I carry medicines on a flight?](../ca
 ## E-cigarettes and vapes
 
 - **Not banned, but restricted.** The UAE lists e-cigarettes and electronic hookahs as restricted goods, and Dubai Customs' iDeclare app asks if you carry them.
-- **Your airline decides the bag.** Vapes and their batteries usually go only in your cabin bag, never in check-in. Check your airline's page before you fly.
+- **Your airline decides the bag.** Vapes and their batteries usually go only in your cabin bag, never in check-in. Check your airline's page before you fly, and see our [cigarettes, lighters and vapes on flights](../can-i-carry/cigarettes-and-lighter.html).
 
 ## Packing tips for the UAE
 
@@ -112,6 +112,18 @@ Gifts, perfumes and personal luggage worth up to AED 3,000, plus 200 cigarettes 
 ### How much cash can I carry from India to Dubai?
 
 Indian rules let you take up to ₹25,000 in Indian notes and up to US$3,000 in foreign currency notes per trip. The UAE asks you to declare more than AED 60,000 in cash, cheques, gold or precious stones.
+
+### Can I carry dirhams from India to Dubai?
+
+Yes. India lets you buy foreign currency notes, dirhams included, worth up to US$3,000 per trip from a bank or money changer. The UAE asks you to declare only above AED 60,000. See [cash limits from India](cash-and-currency.html).
+
+### What items are not allowed in Dubai?
+
+Drugs, poppy seeds (khus khus), paan and betel leaves, naswar, fake goods and fake money, gambling tools, indecent material and red-beam laser pens. Medicines, pets, plants, drones and food in large amounts need a permit. Airline rules on what goes in the cabin, such as liquids, are separate.
+
+### What food is not allowed in Dubai?
+
+Poppy seeds and paan are banned. Food products need permits and food in commercial amounts isn't allowed. We found no official limit in kg for ghee, pickles or sweets for yourself; home-cooked meals are the riskiest.
 
 ### Can I carry medicines from India to Dubai?
 
@@ -143,4 +155,4 @@ Vapes aren't banned, but the UAE lists e-cigarettes as restricted, and Dubai Cus
 
 ### How much alcohol can I take to Dubai?
 
-Up to 4 litres, or 2 cartons of 24 beer cans, if you're 18 or older. Extra alcohol is confiscated.
+Up to 4 litres, or 2 cartons of 24 beer cans, if you're 18 or older. Extra alcohol is confiscated. Coming back, India allows only 2 litres: see our [alcohol limits for India](alcohol-and-cigarettes.html).

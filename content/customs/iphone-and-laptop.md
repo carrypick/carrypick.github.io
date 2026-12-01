@@ -1,13 +1,14 @@
 ---
 title: Customs rules for iPhones, laptops and electronics in India (2026)
-seo_title: How many iPhones can I bring to India? Laptop customs rules 2026
+seo_title: How many iPhones and laptops can I bring to India? 2026
 description: One new laptop is duty free for passengers aged 18+. A new iPhone uses your ₹75,000 allowance, and above it you pay 35% duty on the extra only. TVs, drones, PlayStations and how many phones.
 date: 2026-11-15
-checked: 2026-11-15
+checked: 2026-12-01
 nav: iPhones, laptops and electronics
 order: 3
+lead: **Short answer:** there's no fixed number of iPhones. New phones share your ₹75,000 duty-free allowance, one new laptop is free on top of it, and you pay 35% duty only on the value above the allowance.
 quick: **Laptop:** one new laptop is duty free for passengers aged 18 or older, on top of your allowance. | **New iPhone or other phone:** it uses your duty-free allowance of ₹75,000 (Indian residents, NRIs, OCI cardholders) or ₹25,000 (foreign tourists). | **Above the allowance:** you pay 35% duty on the value above it, not on the whole price. | **The phone and laptop you already use** are free, as your used personal things. | **Declare** a TV, drone or satellite phone at the Red Channel. TVs aren't covered by the allowance at all.
-sources: Baggage Rules, 2026, rules 3 and 5 and Annexure I=https://taxinformation.cbic.gov.in/view-pdf/1010571/ENG/Notifications | CBIC Guide for International Travellers (February 2026), questions 6, 18 and 43 to 45=https://www.cbic.gov.in/resources/htdocs-cbec/travellerguide_atithi.pdf | Customs Baggage (Declaration and Processing) Regulations, 2026 (declaration form CBD-I)=https://taxinformation.cbic.gov.in/view-pdf/1010572/ENG/Notifications | CBIC Master Circular 04/2026-Customs (commercial quantity, export certificates)=https://taxinformation.cbic.gov.in/view-pdf/1003304/ENG/Circulars | Baggage duty rate: Notification 26/2016-Customs=https://taxinformation.cbic.gov.in/view-pdf/1002630/ENG/Notifications | Notification 04/2026-Customs (updates the rate notification for the 2026 rules)=https://taxinformation.cbic.gov.in/view-pdf/1010573/ENG/Notifications
+sources: Baggage Rules, 2026, rules 3 and 5 and Annexure I=https://taxinformation.cbic.gov.in/view-pdf/1010571/ENG/Notifications | CBIC Guide for International Travellers (February 2026; reread 1 Dec 2026), questions 6, 18 and 43 to 45=https://www.cbic.gov.in/resources/htdocs-cbec/travellerguide_atithi.pdf | Customs Baggage (Declaration and Processing) Regulations, 2026 (declaration form CBD-I)=https://taxinformation.cbic.gov.in/view-pdf/1010572/ENG/Notifications | CBIC Master Circular 04/2026-Customs (commercial quantity, export certificates)=https://taxinformation.cbic.gov.in/view-pdf/1003304/ENG/Circulars | Baggage duty rate: Notification 26/2016-Customs=https://taxinformation.cbic.gov.in/view-pdf/1002630/ENG/Notifications | Notification 04/2026-Customs (updates the rate notification for the 2026 rules)=https://taxinformation.cbic.gov.in/view-pdf/1010573/ENG/Notifications | CBIC tax portal: customs notifications issued in 2026, checked up to 98/2026-Customs (N.T.) of 27 Nov 2026 (no change to the baggage rules)=https://taxinformation.cbic.gov.in/
 related: baggage/can-i-carry/laptop.html=Laptop on a flight | baggage/can-i-carry/power-bank.html=Power banks on a flight | tools/laptop-backpack.html=Which backpack fits my laptop? | guides/laptop-backpack-guide.html=Laptop backpack guide
 ---
 ## How much duty on a new phone?
@@ -24,7 +25,7 @@ New electronics bought abroad, such as phones, watches, cameras, earbuds and gam
 
 These examples assume nothing else new in your bags. Customs decides the value in rupees and works out the final amount, which can include a surcharge. Keep the bills and boxes with you.
 
-## Laptops
+## How many laptops can I bring to India?
 
 - **One new laptop is free** for every passenger aged 18 or older (not airline crew). It's on top of the ₹75,000 or ₹25,000 allowance.
 - **A second new laptop** uses your allowance like any other item.
@@ -40,6 +41,8 @@ The rules don't give a number. What matters:
 - **It must be for personal use.** Goods in commercial quantity, more than you'd need for yourself and your family, can't be cleared as baggage, even if you offer to pay duty.
 - **Allowances can't be pooled.** Each passenger has their own allowance for what they carry, but two people can't add theirs together to clear one costly phone.
 - **Declare** if the total value of your new goods is above your allowance, then pay at the Red Channel.
+
+Shopping in Dubai? Our [Dubai trip guide](../../trips/dubai-trip-from-india.html) covers the visa, flights and a 5-day plan.
 
 ## The phone and laptop you already use
 
@@ -62,6 +65,18 @@ If you're moving home after 3 months or more abroad, the transfer of residence r
 ### How many iPhones can I bring from Dubai to India?
 
 The rules give no number. Phones for your own and your family's use are allowed, but goods in commercial quantity can't be cleared as baggage. New phones use your ₹75,000 allowance, and you pay 35% duty on the value above it.
+
+### How many iPhones are allowed from the USA to India?
+
+The same rule as from Dubai: no fixed number, only phones for your own and your family's use. Their total value shares your ₹75,000 allowance with your other new goods, and duty is 35% of the value above it.
+
+### How many laptops can I carry from Dubai to India?
+
+One new laptop is free for each passenger aged 18 or older. A second new laptop uses your ₹75,000 allowance. Several new laptops can look like goods for sale, which can't be cleared as baggage.
+
+### Is a watch bought abroad duty free?
+
+A new watch counts towards your duty-free allowance like a phone. The watch you already wear is a used personal thing and is free.
 
 ### Is there customs duty on an iPhone bought abroad?
 
