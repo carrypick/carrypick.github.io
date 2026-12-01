@@ -1,5 +1,65 @@
 [
   {
+    "asin": "B0FDG7HRNS",
+    "added_at": "2026-12-01T09:08:57+05:30",
+    "title": "Safari Sprinter 55 cm Cabin Duffle Trolley Bag, Soft, 43 L",
+    "category": "luggage",
+    "subcategory": "duffles",
+    "highlights": [
+      "Big top opening for easy packing",
+      "2 in-line skate wheels and a telescopic handle",
+      "Light at 1.5 kg",
+      "5-year international warranty"
+    ],
+    "note": "A light Safari duffle on wheels for short trips by train, bus or road.",
+    "brand": "Safari",
+    "colour": "Grey",
+    "best_for": [
+      "Weekend trips",
+      "Train and bus trips"
+    ],
+    "specs": {
+      "Size": "55 x 29 x 30 cm (114 cm total)",
+      "Capacity": "43 L",
+      "Weight": "1.5 kg",
+      "Material": "Polyester, water resistant",
+      "Wheels": "2",
+      "Warranty": "5 years international"
+    },
+    "skip_if": "you need a sure-fit cabin bag: at 30 cm deep it is over the 25 cm limit of IndiGo, Akasa and SpiceJet and the 20 cm limit of Air India.",
+    "deal_seen_at": "2026-12-01T09:08:00+05:30"
+  },
+  {
+    "asin": "B08JM1TG4P",
+    "added_at": "2026-12-01T09:08:57+05:30",
+    "title": "Titan Workwear Black Dial Men's Watch, Black Leather Strap (NT1802SL11)",
+    "category": "watches",
+    "subcategory": "mens-watches",
+    "highlights": [
+      "Clean black dial with simple markers",
+      "Black leather strap with buckle",
+      "Quartz movement, low upkeep",
+      "Water resistant to 50 m"
+    ],
+    "note": "A plain, all-black Titan watch that suits office wear and everyday use.",
+    "brand": "Titan",
+    "colour": "Black",
+    "best_for": [
+      "Office",
+      "Gift"
+    ],
+    "specs": {
+      "Case size": "48 mm",
+      "Case thickness": "7.7 mm",
+      "Strap": "Black leather, 22 mm",
+      "Movement": "Quartz",
+      "Water resistance": "50 m",
+      "Warranty": "Not listed"
+    },
+    "skip_if": "you have a thin wrist: the listing gives a big 48 mm case.",
+    "deal_seen_at": "2026-12-01T09:07:00+05:30"
+  },
+  {
     "asin": "B097BHM5TV",
     "added_at": "2026-11-30T09:11:15+05:30",
     "title": "Safari Nudge 24L Laptop Backpack, 3 Compartments (up to 16 inch)",
