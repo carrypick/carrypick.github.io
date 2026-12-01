@@ -3,6 +3,7 @@ seo_title: Places to visit in February 2027 in India and abroad
 title: Where to go in February: places to visit in India and abroad
 description: The best places to visit in February 2027, in India and outside India: snow in Gulmarg, Auli and Manali, the driest month in the Andaman, Goa Carnival, the Jaisalmer Desert Festival on 18–20 February, Kerala, Hampi and Pondicherry in the south, tiger safaris, and abroad Thailand, Vietnam, Dubai, Singapore, Malaysia, Sri Lanka, the Maldives, Bali, Japan and Europe, with February's long weekends and honeymoon ideas.
 date: 2026-11-25
+updated: 2026-12-01
 place: India and abroad in February
 best: February
 photo: jaisalmer-dancing-camel
@@ -11,6 +12,15 @@ feature_until: 2027-02-28
 glance: For snow=[Gulmarg](gulmarg-in-january.html), [Auli](auli-in-december.html) or [Manali](manali-in-january.html) (snow isn't guaranteed) | For the clearest sea=[Andaman](andaman-in-december.html): February is the driest month | For a festival=[Jaisalmer Desert Festival](jaisalmer-in-december.html), 18–20 February 2027 | For beaches and Carnival=[Goa](goa-in-january.html): Carnival dates to be announced | Abroad, without a visa=[Thailand](thailand-trip-from-india.html), [Sri Lanka](sri-lanka-trip-from-india.html) (free ETA) or the [Maldives](maldives-trip-from-india.html) (visa on arrival) | For a honeymoon=[In India](honeymoon-destinations-in-india.html) or [abroad](honeymoon-destinations-outside-india.html) | Valentine's Day 2027=Sunday 14 February
 ---
 February is the last cool month for most of India, and one of the best months of the year to travel. The snow in Kashmir and the Himalayas is at its deepest, the sea around the Andaman is at its calmest, Rajasthan's desert festivals are on, and the crowds of Christmas and New Year have gone home. Abroad, February is still dry season in Thailand, Sri Lanka and the Maldives, and Singapore's best months begin.
+
+**February 2027 update (checked 1 Dec 2026):**
+
+- **Malaysia needs a visa from January.** Malaysia's Immigration Department says the visa-free entry for Indians ends on **31 December 2026**. From **1 January 2027**, Indians need a visa before they arrive, and applications open online from 1 December 2026 (the department's statement of 17 November 2026, as quoted by news reports).
+- **Festival dates still stand.** On 1 Dec 2026, Rajasthan Tourism's list still showed the Udaipur World Music Festival on 9–11 February, the Nagaur Fair on 12–15 February and the Jaisalmer Desert Festival on 18–20 February 2027.
+- **Goa Carnival:** Goa Tourism's calendar still says only "February 2027". It's held in the days before Ash Wednesday (10 February), so expect it around **6 to 9 February**.
+- **Kerala:** the Attukal Pongala in Thiruvananthapuram is expected on **22 February 2027** (news report; the temple trust hadn't confirmed it).
+- **Abroad:** Thailand's Makha Bucha is on Sunday 21 February 2027. Bali's rains are expected to peak in February (news reports of BMKG's outlook), and Indonesia may raise its visa-on-arrival fee (no start date yet). Sri Lanka's free ETA for Indians still applies "until further notice".
+- **Not announced yet as of 1 Dec 2026:** the Goa Carnival dates and the Gulmarg snow events (Khelo India Winter Games). We'll check again by 15 December 2026.
 
 This page sums up our trip guides that fit February, in India and abroad, with the festival dates we could confirm and the long weekends of February 2027. Each place links to its full guide, where the official sources are listed.
 
@@ -117,7 +127,7 @@ Read [Jaisalmer](jaisalmer-in-december.html), [Rajasthan in January](rajasthan-i
 | [Sri Lanka](sri-lanka-trip-from-india.html) | Sigiriya, Kandy, the tea hills, the south coast | January to March is best for the west and south coasts and the hills | Free ETA, apply online |
 | [Maldives](maldives-trip-from-india.html) | A beach honeymoon | February to April is the driest time around Malé | Visa on arrival |
 | [Singapore](singapore-trip-from-india.html) | A city trip with kids | February to April is the driest | Needed, through an agent |
-| [Malaysia](malaysia-trip-from-india.html) | Kuala Lumpur, Langkawi, Penang | December to February is best for Langkawi and Penang | Visa-free until 31 Dec 2026: check the rule for 2027 |
+| [Malaysia](malaysia-trip-from-india.html) | Kuala Lumpur, Langkawi, Penang | December to February is best for Langkawi and Penang | Visa needed from 1 January 2027 |
 | [Dubai](dubai-trip-from-india.html) | Shopping, the desert, beaches | In season (November to March); Ramadan from about 8 February | Needed before you fly |
 | [Vietnam](vietnam-trip-from-india.html) | Ha Long Bay, Hoi An, the south | Hoi An's sunny season starts in February; Tet on 6 February | e-Visa |
 | [Bali](bali-trip-from-india.html) | Rice terraces and temples | Still the wettest season (December to February) | Visa on arrival |
@@ -132,7 +142,7 @@ These three are the easiest warm trips abroad in February. **[Thailand](thailand
 
 ### Singapore and Malaysia
 
-**[Singapore](singapore-trip-from-india.html)** starts its driest stretch in February, after the wet months of November to January. **[Malaysia](malaysia-trip-from-india.html)** is at its best in Langkawi and Penang from December to February; avoid the east coast islands until the monsoon ends. Indians could visit Malaysia without a visa only until 31 December 2026, so check the rule before you book.
+**[Singapore](singapore-trip-from-india.html)** starts its driest stretch in February, after the wet months of November to January. **[Malaysia](malaysia-trip-from-india.html)** is at its best in Langkawi and Penang from December to February; avoid the east coast islands until the monsoon ends. Visa-free entry for Indians ends on 31 December 2026, so for a February 2027 trip you need a Malaysian visa before you fly, says Malaysia's Immigration Department (as quoted by news reports, 19 November 2026).
 
 ### Dubai and Vietnam
 
@@ -201,4 +211,4 @@ Yes. Most of India is still cool and dry, the Andaman and the Maldives have calm
 
 ## Sources
 
-Checked on 25 Nov 2026. The weather, festival dates and rules on this page come from our trip guides, where each official source is listed with its date: [Gulmarg in January](gulmarg-in-january.html), [Auli](auli-in-december.html), [Manali in January](manali-in-january.html), [Andaman](andaman-in-december.html), [Goa in January](goa-in-january.html), [Jaisalmer](jaisalmer-in-december.html), [Rajasthan in January](rajasthan-in-january.html), [Rann Utsav](rann-utsav-2026.html), [Kerala](kerala.html), [Munnar](munnar-in-december.html), [Hampi](hampi-in-december.html), [Pondicherry](pondicherry-in-december.html), [Rishikesh](rishikesh-in-december.html), [Thailand](thailand-trip-from-india.html), [Sri Lanka](sri-lanka-trip-from-india.html), [Maldives](maldives-trip-from-india.html), [Singapore](singapore-trip-from-india.html), [Malaysia](malaysia-trip-from-india.html), [Dubai in January](dubai-in-january.html), [Vietnam in January](vietnam-in-january.html), [Bali in January](bali-in-january.html), [Japan](japan-trip-from-india.html) and [Europe](europe-trip-from-india.html). February's long weekends are from the [DoPT holiday list for 2027](../tools/long-weekends-2027.html).
+Checked on 25 Nov 2026. The weather, festival dates and rules on this page come from our trip guides, where each official source is listed with its date: [Gulmarg in January](gulmarg-in-january.html), [Auli](auli-in-december.html), [Manali in January](manali-in-january.html), [Andaman](andaman-in-december.html), [Goa in January](goa-in-january.html), [Jaisalmer](jaisalmer-in-december.html), [Rajasthan in January](rajasthan-in-january.html), [Rann Utsav](rann-utsav-2026.html), [Kerala](kerala.html), [Munnar](munnar-in-december.html), [Hampi](hampi-in-december.html), [Pondicherry](pondicherry-in-december.html), [Rishikesh](rishikesh-in-december.html), [Thailand](thailand-trip-from-india.html), [Sri Lanka](sri-lanka-trip-from-india.html), [Maldives](maldives-trip-from-india.html), [Singapore](singapore-trip-from-india.html), [Malaysia](malaysia-trip-from-india.html), [Dubai in January](dubai-in-january.html), [Vietnam in January](vietnam-in-january.html), [Bali in January](bali-in-january.html), [Japan](japan-trip-from-india.html) and [Europe](europe-trip-from-india.html). February's long weekends are from the [DoPT holiday list for 2027](../tools/long-weekends-2027.html). Rechecked on 1 Dec 2026 for the February 2027 update: news reports quoting Malaysia's Immigration Department (Deccan Chronicle and Business Standard, 19 Nov 2026), [Rajasthan Tourism's fairs and festivals page](https://tourism.rajasthan.gov.in/fairs-and-festivals.html), Goa Tourism's [Calendar of Events 2026–2027](https://goatourism.gov.in/wp-content/uploads/2018/12/State-Festival-2026-2027.pdf), [Sri Lanka's free visa notice](https://www.immigration.gov.lk/content/files/visa/Free%20Tourist%20Visas%20for%20Nationals%20of%2040%20Selected%20Countries.pdf), and the news reports listed on our Thailand, Bali and Kerala January guides.
