@@ -1,8 +1,9 @@
 ---
-seo_title: Sikkim trip plan 2026–27: permits, Tsomgo Lake, 6-day plan
-title: Sikkim trip plan: Gangtok, permits, the best time to go and a 6-day route
-description: Plan a Sikkim trip: the best time to visit Gangtok with IMD averages for every month, getting there from Bagdogra and NJP (no Pakyong flights), NH10 road status after the 2026 landslides, permits for Tsomgo Lake, Nathu La and North Sikkim (Lachung, Lachen, Gurudongmar, Yumthang), the foreigner permit on e-FRRO, the plastic bottle ban and the Rs 50 tourist fee, and a 6-day plan.
+seo_title: Sikkim trip plan for 3, 5, 6 days: cost, permits, best time
+title: Sikkim trip plan: 3, 5 and 6 day routes from Gangtok, trip cost, permits, the best time and what to wear
+description: Plan a Sikkim trip: 3, 5 and 6 day routes, what a trip costs, the best time to visit Gangtok with IMD averages for every month, getting there from Bagdogra and NJP (no Pakyong flights), NH10 road status after the 2026 landslides, permits for Tsomgo Lake, Nathu La and North Sikkim (Lachung, Lachen, Gurudongmar, Yumthang), the foreigner permit on e-FRRO, the plastic bottle ban and the Rs 50 tourist fee, and a 6-day plan.
 date: 2026-11-25
+updated: 2026-12-01
 place: Sikkim
 best: Oct–Dec for clear views; Mar–May for flowers
 photo: tsomgo-lake
@@ -10,6 +11,8 @@ packing: hills
 feature_until: 2027-05-31
 glance: Best time=October to December for clear mountain views; March to May for rhododendrons. June to September is heavy monsoon | Gangtok weather=About 17 °C by day and 10 °C at night in November; 12 °C and 6 °C in January (IMD averages) | Get there=Fly to Bagdogra (IXB) or take a train to New Jalpaiguri (NJP), then go up by road on NH10. Pakyong airport has had no scheduled flights since June 2024 | Permits=Needed for Tsomgo Lake, Nathu La and North Sikkim. Your Sikkim-registered tour operator or taxi applies for you | Foreigners=Need a Restricted Area Permit for all of Sikkim, applied online on e-FRRO | Plastic=Plastic water bottles of 2 litres or less are banned across Sikkim | Emergency=112
 ---
+**Short answer:** plan 5 or 6 days from Bagdogra or NJP: Gangtok, a day at Tsomgo Lake, and one or two nights in North Sikkim at Lachung. With 3 days, stay in Gangtok and do Tsomgo Lake. Go from October to December for clear views, carry a passport, voter ID or driving licence for permits (not Aadhaar, says the official page), and keep a spare day for roads. There's no fixed trip cost: see [Sikkim trip cost and budget](#sikkim-trip-cost-and-budget).
+
 Sikkim is a small Himalayan state between Nepal, Tibet and Bhutan. Most trips start in Gangtok, the capital, and go up to the high lakes and valleys: Tsomgo Lake and Nathu La in the east, and Lachung, Yumthang, Lachen and Gurudongmar Lake in the north. The high places need permits, the roads close after landslides and snow, and the weather changes a lot by month. This guide covers when to go, how to get there, which permits you need, the road status and a 6-day plan.
 
 Visiting India from abroad? Start here: our [visiting India guide](visiting-india.html) covers the e-Visa, what to pack, SIM cards and money. All of Sikkim needs an extra permit for foreigners: see [for foreign visitors](#for-foreign-visitors).
@@ -97,7 +100,15 @@ North Sikkim has had a hard few years. After the October 2023 flood, Lachen and 
 
 We found no later report. Lachung and Lachen appear to be open, but **whether Gurudongmar is open this winter is not confirmed**, and snow often blocks Gurudongmar and Zero Point in winter. Your operator will know on the day the permit is applied for.
 
-## A 6-day Sikkim plan
+## Sikkim trip plan for 3 days
+
+1. **Day 1: up to Gangtok** from Bagdogra or NJP, and an evening on MG Marg.
+2. **Day 2: Tsomgo Lake and Baba Mandir,** and Nathu La if it's open that day and you're an Indian citizen. Your operator applies for the permit a day ahead.
+3. **Day 3: Rumtek Monastery in the morning,** then down to Bagdogra or NJP. Don't book a midday flight.
+
+North Sikkim needs at least two nights, so leave it for a longer trip.
+
+## Sikkim trip plan for 5 or 6 days
 
 This plan starts and ends at Bagdogra or NJP. Your operator may change the order to match permits, closed days and roads.
 
@@ -108,10 +119,19 @@ This plan starts and ends at Bagdogra or NJP. Your operator may change the order
 5. **Day 5: back to Gangtok,** or rest a day and visit Rumtek Monastery.
 6. **Day 6: down to Bagdogra or NJP.** Leave early, and don't book a flight at midday: landslides and traffic can hold you up.
 
+- **Only 5 days?** After Yumthang on day 4, drive on to Gangtok the same day, and go down to Bagdogra or NJP on day 5. It's a long day, so start early.
 - **Add a day for Lachen and Gurudongmar Lake** (Gangtok to Lachen, then Gurudongmar at dawn and across to Lachung). Gurudongmar is very high, so read the health tips below first.
 - **Add two days for Pelling** in West Sikkim, for the Pemayangtse Monastery and the Rabdentse ruins.
 - **Doing 3 or 4 days?** Stay in Gangtok and do Tsomgo Lake, and skip North Sikkim: it needs at least two nights.
 - **Keep one spare day** in winter and in the monsoon for closed roads or stopped permits.
+
+## Sikkim trip cost and budget
+
+**Short answer:** a Sikkim trip has no fixed cost. The taxi from Bagdogra or NJP, the permit-area tours by Sikkim-registered taxi, and hotels are the biggest part, and they rise from Christmas to New Year and in the spring school holidays.
+
+- **Fixed fees:** we couldn't read an official list of permit or entry fees on a Sikkim government page on 1 Dec 2026. The one fee we know of is the Rs 50 tourist fee that hotels and homestays collect at check-in (covering up to 30 days; children under 5 don't pay), from a news report of 15 March 2025 on the state's 2025 rules.
+- **Permit-area tours** (Tsomgo, Nathu La, Lachung, Lachen) are priced by your operator for the whole car, so a couple or group of 4 can share one. Ask what the price includes: permits, the driver's stay and meals in North Sikkim.
+- **Add up your own trip,** per person, for a couple or for a group, in our [trip budget calculator](../tools/trip-budget-calculator.html). Coming from Kolkata or Guwahati by road? Work out the fuel with the [road trip cost calculator](../tools/road-trip-cost-calculator.html).
 
 ## Things to do in Sikkim
 
@@ -149,6 +169,7 @@ What should I wear? Try the [what-to-wear helper](../tools/what-to-wear.html) fo
 - **Tsomgo, Nathu La and North Sikkim:** your warmest clothes in any month. Thermals, a warm jacket, a woollen cap, gloves and waterproof shoes, more so if there's snow.
 - **Rain:** a rain jacket or poncho from April to October.
 - **Sun:** sunglasses and sunscreen for the high lakes, where the sun is strong.
+- **Dress for women:** jeans or warm trousers with thermals, a sweater and a warm jacket from October to March; a stole for monasteries. In December, Gangtok averages about 14 °C by day and 7 °C at night (IMD), and Tsomgo is far colder.
 
 For our picks and full lists, see [what to wear on a winter hill trip](../guides/winter-clothes-for-hill-trips.html), [which shoes to take](../guides/travel-shoes-guide.html), [shoes for a snow trip](../guides/shoes-for-manali-and-kashmir-trip.html) and the [hill trip packing checklist](../packing/hills.html), or make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -205,6 +226,22 @@ No. The Sikkim government's page says Nathu La permits are issued Tuesday to Sun
 
 Pakyong airport is near Gangtok, but it has had no scheduled flights since June 2024. Fly to Bagdogra (IXB) and drive up.
 
+### What is a good Sikkim trip plan for 3 days?
+
+Day 1 up to Gangtok and MG Marg, day 2 Tsomgo Lake and Baba Mandir (and Nathu La for Indian citizens when it's open), day 3 Rumtek Monastery and back down to Bagdogra or NJP. North Sikkim needs a longer trip.
+
+### How much does a Sikkim trip cost?
+
+There's no fixed total, because taxis, permit-area tours and hotels change by season and group size. We found no official fee list on a Sikkim government page; the Rs 50 tourist fee collected at check-in comes from a 2025 news report. Add your own costs in our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Is Sikkim good to visit in December?
+
+Yes. December is the driest month in Gangtok (about 16 mm of rain on IMD's averages) and the mountain views are clear, but it's cold: about 14 °C by day and 7 °C at night in Gangtok. Snow can stop Tsomgo and Nathu La permits for a few days, so keep a spare day.
+
+### What should women wear on a Sikkim trip?
+
+Layers: thermals, a sweater and a warm jacket from October to March, with a woollen cap, gloves and waterproof shoes for Tsomgo and North Sikkim. Add a rain jacket from April to October, and a stole for monasteries.
+
 ### Is NH10 open now?
 
 It reopened for one-way traffic on 20 September 2026 after the monsoon landslides at 20th Mile. It closes often in the rains, so check with your hotel or driver, or the Sikkim Police, on the day you travel.
@@ -215,4 +252,4 @@ Yes. All of Sikkim needs a Restricted Area Permit for foreigners, applied online
 
 ## Sources
 
-Checked on 25 Nov 2026: IMD's 1991–2020 averages and records for Gangtok (as tabled on [Wikipedia's Gangtok page](https://en.wikipedia.org/wiki/Gangtok), which cites IMD; IMD's own table was not read); the Sikkim government's [Tourism and Civil Aviation page on permits](https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtourism-civil-aviation-department%2Fgeneral-info) (undated; Sikkim Tourism's own site could not be opened safely on 25 Nov 2026); the plastic bottle notification in the [Sikkim government's report to the National Green Tribunal](https://www.greentribunal.gov.in/sites/default/files/news_updates/12TH%20QUARTERLY%20REPORT%20BY%20GOVT.%20OF%20SIKKIM%20IN%20OA%20NO.%20606%20of%202018%20(COMPLIANCE%20OF%20MSW%20MANAGEMENT%20RULES,%202016%20(State%20of%20Sikkim).pdf); [e-FRRO](https://indianfrro.gov.in/efrro/); [Incredible India: a week in Sikkim](https://www.incredibleindia.gov.in/en/trips/trip-listing/from-monasteries-to-mountains-a-week-in-sikkim); All India Radio on [NH10 in August 2025](https://www.newsonair.gov.in/nh-10-reopens-after-six-days-of-landslide-disruption-in-sikkim-and-kalimpong), the [NH10 sanction in October 2026](https://newsonair.gov.in/central-government-sanctions-rs-993-64-crore-for-development-of-nh-10-in-sikkim/) and [North Sikkim tourism restarting in September 2025](https://www.newsonair.gov.in/tourism-resumes-in-mangan-district-of-north-sikkim-after-floods-and-landslides/); [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: no Pakyong flights since June 2024 ([NewKerala, 22 Jul 2025](https://www.newkerala.com/news/o/no-scheduled-flight-operated-sikkim-airport-june-ministry-civil-264)) and the April 2026 airport meeting ([India Today NE](https://www.indiatodayne.in/sikkim/story/bi-annual-aac-meeting-at-sikkims-pakyong-airport-reviews-operations-discusses-resumption-of-flights-1379839-2026-04-22)); the Sevoke–Rangpo line ([IANS via NewKerala, 18 Nov 2026](https://www.newkerala.com/news/a/sikkim-get-first-ever-rail-connectivity-june-2028-as-523.htm)); NH10 in 2026 ([EastMojo, 10 Aug](https://eastmojo.com/sikkim/2026/08/10/sikkims-nh-10-stretch-reopens-after-month-long-landslide-disruption/), [UNI, 20 Sep](https://www.uniindia.com/east-india/transport-sikkim-nh10-reopen/186726)); NH717A ([India Today NE, 7 Apr 2025](https://www.indiatodayne.in/assam/story/centre-sanctions-rs-770-crore-for-nh-717a-upgradation-in-darjeeling-and-sikkim-mp-raju-bista-welcomes-move-1195277-2025-04-07)); Lachen and Gurudongmar reopening ([India Today NE, 8 Mar 2026](https://www.indiatodayne.in/sikkim/story/permits-for-tourists-to-visit-north-sikkims-lachen-gurudongmar-lake-to-resume-from-march-9-1356421-2026-03-08)), the April road collapse ([EastMojo, 9 Apr 2026](https://eastmojo.com/sikkim/2026/04/09/north-sikkim-landslide-tourists-evacuated-after-five-days/)) and the 4 PM rule ([ANI via NewKerala, 11 Sep 2026](https://www.newkerala.com/news/a/sikkim-lachen-reopens-tourists-restricted-vehicular-movement-timings-842.htm)); the planned online permit system ([IANS via NewKerala, 18 Aug 2026](https://www.newkerala.com/news/a/sikkim-govt-launch-online-permit-system-tourism-regulation-649.htm)); the foreigner permit on e-FRRO ([India Today NE, 8 Jan 2026](https://www.indiatodayne.in/sikkim/story/sikkim-ends-offline-permits-for-foreign-tourists-mandates-online-clearance-1328387-2026-01-08)); the Rs 50 tourist fee ([India Today NE, 15 Mar 2025](https://www.indiatodayne.in/sikkim/story/tourists-visiting-sikkim-to-now-pay-mandatory-rs-50-entry-fees-1184074-2025-03-15)). The Bagdogra–Gangtok distance, rhododendron and snow months and the Gurudongmar rule for foreigners are from travel sites and not confirmed officially. Roads and permits in Sikkim change quickly, so check before you travel.
+On 1 Dec 2026 we looked for an official Sikkim fee list and found none we could read; the trip plans and costs section use only the facts below. Checked on 25 Nov 2026: IMD's 1991–2020 averages and records for Gangtok (as tabled on [Wikipedia's Gangtok page](https://en.wikipedia.org/wiki/Gangtok), which cites IMD; IMD's own table was not read); the Sikkim government's [Tourism and Civil Aviation page on permits](https://www.sikkim.gov.in/department/departmentmenudetails?url=Menu%3Dtourism-civil-aviation-department%2Fgeneral-info) (undated; Sikkim Tourism's own site could not be opened safely on 25 Nov 2026); the plastic bottle notification in the [Sikkim government's report to the National Green Tribunal](https://www.greentribunal.gov.in/sites/default/files/news_updates/12TH%20QUARTERLY%20REPORT%20BY%20GOVT.%20OF%20SIKKIM%20IN%20OA%20NO.%20606%20of%202018%20(COMPLIANCE%20OF%20MSW%20MANAGEMENT%20RULES,%202016%20(State%20of%20Sikkim).pdf); [e-FRRO](https://indianfrro.gov.in/efrro/); [Incredible India: a week in Sikkim](https://www.incredibleindia.gov.in/en/trips/trip-listing/from-monasteries-to-mountains-a-week-in-sikkim); All India Radio on [NH10 in August 2025](https://www.newsonair.gov.in/nh-10-reopens-after-six-days-of-landslide-disruption-in-sikkim-and-kalimpong), the [NH10 sanction in October 2026](https://newsonair.gov.in/central-government-sanctions-rs-993-64-crore-for-development-of-nh-10-in-sikkim/) and [North Sikkim tourism restarting in September 2025](https://www.newsonair.gov.in/tourism-resumes-in-mangan-district-of-north-sikkim-after-floods-and-landslides/); [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: no Pakyong flights since June 2024 ([NewKerala, 22 Jul 2025](https://www.newkerala.com/news/o/no-scheduled-flight-operated-sikkim-airport-june-ministry-civil-264)) and the April 2026 airport meeting ([India Today NE](https://www.indiatodayne.in/sikkim/story/bi-annual-aac-meeting-at-sikkims-pakyong-airport-reviews-operations-discusses-resumption-of-flights-1379839-2026-04-22)); the Sevoke–Rangpo line ([IANS via NewKerala, 18 Nov 2026](https://www.newkerala.com/news/a/sikkim-get-first-ever-rail-connectivity-june-2028-as-523.htm)); NH10 in 2026 ([EastMojo, 10 Aug](https://eastmojo.com/sikkim/2026/08/10/sikkims-nh-10-stretch-reopens-after-month-long-landslide-disruption/), [UNI, 20 Sep](https://www.uniindia.com/east-india/transport-sikkim-nh10-reopen/186726)); NH717A ([India Today NE, 7 Apr 2025](https://www.indiatodayne.in/assam/story/centre-sanctions-rs-770-crore-for-nh-717a-upgradation-in-darjeeling-and-sikkim-mp-raju-bista-welcomes-move-1195277-2025-04-07)); Lachen and Gurudongmar reopening ([India Today NE, 8 Mar 2026](https://www.indiatodayne.in/sikkim/story/permits-for-tourists-to-visit-north-sikkims-lachen-gurudongmar-lake-to-resume-from-march-9-1356421-2026-03-08)), the April road collapse ([EastMojo, 9 Apr 2026](https://eastmojo.com/sikkim/2026/04/09/north-sikkim-landslide-tourists-evacuated-after-five-days/)) and the 4 PM rule ([ANI via NewKerala, 11 Sep 2026](https://www.newkerala.com/news/a/sikkim-lachen-reopens-tourists-restricted-vehicular-movement-timings-842.htm)); the planned online permit system ([IANS via NewKerala, 18 Aug 2026](https://www.newkerala.com/news/a/sikkim-govt-launch-online-permit-system-tourism-regulation-649.htm)); the foreigner permit on e-FRRO ([India Today NE, 8 Jan 2026](https://www.indiatodayne.in/sikkim/story/sikkim-ends-offline-permits-for-foreign-tourists-mandates-online-clearance-1328387-2026-01-08)); the Rs 50 tourist fee ([India Today NE, 15 Mar 2025](https://www.indiatodayne.in/sikkim/story/tourists-visiting-sikkim-to-now-pay-mandatory-rs-50-entry-fees-1184074-2025-03-15)). The Bagdogra–Gangtok distance, rhododendron and snow months and the Gurudongmar rule for foreigners are from travel sites and not confirmed officially. Roads and permits in Sikkim change quickly, so check before you travel.

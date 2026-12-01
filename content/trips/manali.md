@@ -1,16 +1,16 @@
 ---
-seo_title: Manali trip plan: 3, 4 and 5 day itinerary and best time
-title: Manali trip plan: itineraries for 3, 4 and 5 days from Delhi, the best time for snow, and winter roads
-description: A Manali trip plan you can follow: day-by-day routes for 3, 4 and 5 days from Delhi, the best time to visit by season and for snowfall (IMD averages), Rohtang and the Atal Tunnel in winter, the green tax and how to get there.
+seo_title: Manali trip plan for 3, 4, 5 days: cost, best time, dress
+title: Manali trip plan: 3, 4 and 5 day itineraries from Delhi, trip cost and official fees, the best time for snow, and what to wear
+description: A Manali trip plan you can follow: day-by-day routes for 3, 4 and 5 days from Delhi, what a trip costs (official green tax and Rohtang permit fees), the best time by season and for snowfall (IMD averages), Rohtang and the Atal Tunnel in winter, dress for women and men, and how to get there.
 date: 2026-11-03
-updated: 2026-11-26
+updated: 2026-12-01
 place: Manali
 best: Dec–Feb for snow
 photo: manali-town
 packing: hills
 glance: Best time=March to June for pleasant weather; December to February for a chance of snow | Days you need=3 days on the ground for Manali and Solang; 4–5 to add Naggar, Sissu or a spare snow day | From Delhi=About 550–570 km by road; overnight Volvo buses | Nearest airport=Kullu-Manali (KUU) at Bhuntar, 50 km away; most people fly to Chandigarh (IXC) | Rohtang Pass=Closed in winter, usually from November to May | Emergency=112
 ---
-**Short answer:** plan 3 days in Manali itself, plus a night each way on the bus from Delhi, so 5 days in all. Day trips go to Solang Valley (13 km) and, when police allow it, through the Atal Tunnel to Sissu. For snow, go in January or February: December is often dry, and Rohtang Pass is closed in winter. For mild weather and open passes, go from late May to June.
+**Short answer:** plan 3 days in Manali itself, plus a night each way on the bus from Delhi, so 5 days in all. Day trips go to Solang Valley (13 km) and, when police allow it, through the Atal Tunnel to Sissu. For snow, go in January or February: December is often dry, and Rohtang Pass is closed in winter. For mild weather and open passes, go from late May to June. **Cost:** there's no fixed price for a Manali trip, because buses, hotels and cabs change by season; the official fees are in [Manali trip cost and budget](#manali-trip-cost-and-budget).
 
 ## Manali itinerary for 3 days
 
@@ -44,6 +44,23 @@ Going in January? Our [Manali in January guide](manali-in-january.html) has a Ja
 | 5 | Vashisht hot springs, Jogini Falls, Mall Road, then the bus or drive home |
 
 **Adding Kasol or Shimla?** Both mean a long drive back down the valley, so give each at least two nights, and check the drive time in a maps app: hill roads are slow and change with the weather. For an easier toy-train trip, see [Shimla in December and January](shimla-in-december.html). Going on over the Atal Tunnel in summer? See our [Ladakh trip guide](ladakh-trip-guide.html) and [Spiti Valley trip guide](spiti-valley-trip-guide.html).
+
+## Manali trip cost and budget
+
+**Short answer:** a Manali trip has no fixed cost. Bus or flight tickets, hotels and local taxis are the biggest part, and they rise at Christmas, New Year, long weekends and after fresh snow. The fixed parts are the official fees for vehicles, set by Kullu district.
+
+### Fixed costs in Manali
+
+| What | Official fee | Source and date read |
+|---|---|---|
+| Manali green tax, car (for vehicles not registered in Himachal) | ₹200, valid 7 days | Kullu district's [Manali entry page](https://rohtangpermits.hp.gov.in/ManaliEntry/InformatoryScreen), read 1 Dec 2026 |
+| Green tax, bike / passenger vehicle / goods vehicle | ₹100 / ₹300 / ₹500 | Same page |
+| Rohtang Pass tourist permit, car, jeep or MUV | ₹500 a day, plus ₹50 congestion charge at Gulaba bridge | Kullu district's [Rohtang permit page](https://rohtangpermits.hp.gov.in/Home/InformatoryScreen), read 1 Dec 2026 |
+| Rohtang permit, bus or heavy vehicle | ₹500 a day, plus ₹100 congestion charge | Same page |
+| Himachal entry toll, car | Paid at the state border. The 2026–27 toll policy lists ₹130 a day; news reports say it was cut to ₹100 | Toll policy read 3 Nov 2026; not re-checked |
+
+- **Rohtang permit rules** on the official page: a daily limit of 800 petrol and 400 diesel vehicles, issued online at 10:00 and 16:00, up to 2 days ahead; only 3 permits a week for each vehicle; the vehicle must be no more than 10 years old, with a valid PUC certificate; valid for one day, there and back. Rohtang is closed in winter, usually from November to May.
+- **Hotels, buses, cabs and snow gear hire** change by season, so we don't list them. Add your own amounts, per person or for 2, 3 or 4 people, in our [trip budget calculator](../tools/trip-budget-calculator.html). Driving from Delhi or Chandigarh? Work out the fuel with the [road trip cost calculator](../tools/road-trip-cost-calculator.html).
 
 ## Best time to visit Manali
 
@@ -143,6 +160,17 @@ Prefer a ready-made trip? Compare tour packages, and check what each one include
 
 Add up your own costs with our [trip budget calculator](../tools/trip-budget-calculator.html).
 
+## Manali trip dress for women and men
+
+**Short answer:** warm layers from November to February, and a light jacket even in summer. On IMD's averages, Manali's nights are about 0 °C in December and −1 °C in January, and days are about 21–26 °C from April to June.
+
+- **Winter (December to February):** thermal innerwear, a fleece or sweater, a padded or down jacket, woollen cap, gloves, warm socks and waterproof shoes with a good grip. Jeans get cold and wet in snow, so pack warm trousers or thermals underneath.
+- **Spring and summer (March to June):** jeans or trousers, T-shirts or kurtas, and a sweater and light jacket for the evenings and for Solang or Sissu.
+- **Monsoon (July to September):** a rain jacket and quick-dry clothes.
+- **Temples:** we suggest modest clothes at Hadimba Devi and Manu temples.
+
+More detail: [what to wear in Manali in December](../guides/what-to-wear-in-manali-in-december.html), our [Manali packing list](../guides/manali-packing-list.html), [travel essentials for women](../guides/travel-essentials-for-women.html) and the [what-to-wear helper](../tools/what-to-wear.html#manali).
+
 ## What to pack for Manali
 
 Full checklist: our [Manali packing list for snow](../guides/manali-packing-list.html), and [what to wear in Manali in December](../guides/what-to-wear-in-manali-in-december.html). For day and night temperatures by month, try the [what-to-wear helper](../tools/what-to-wear.html#manali).
@@ -200,9 +228,21 @@ In principle all year, but after snowfall police often stop tourist vehicles at 
 
 Most people take an overnight Volvo bus (about 10–12 hours) or drive about 550–570 km. You can also fly to Chandigarh and drive about 300 km. There's no train to Manali.
 
-### How much does a Manali trip cost?
+### How much does a Manali trip cost for 2 people?
 
-We don't publish a cost, because it depends on your dates, transport and hotel. Fixed costs include the green tax if you drive an outside car (₹200 for a car). Add your own amounts in our [trip budget calculator](../tools/trip-budget-calculator.html).
+There's no fixed cost, because buses, hotels and taxis change by season and are highest at Christmas, New Year and after snow. The official fees: the green tax is ₹200 for an outside car (₹100 for a bike), and a Rohtang permit is ₹500 plus a ₹50 congestion charge when the pass is open. Add your own amounts for two in our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### What is the Rohtang Pass permit fee?
+
+₹500 a day for a car, jeep or MUV, plus a ₹50 congestion charge at Gulaba bridge, on Kullu district's permit site (1 Dec 2026). Permits are limited each day and go online up to 2 days ahead. Rohtang is closed in winter, usually from November to May.
+
+### What should women wear on a Manali trip?
+
+In winter, thermals, a warm jacket, woollen cap, gloves and waterproof shoes, because nights are around 0 °C. In summer, jeans or trousers with a sweater and light jacket for the evenings. See [what to wear in Manali in December](../guides/what-to-wear-in-manali-in-december.html).
+
+### Is Manali good to visit in December?
+
+Yes, if you want cold weather and a chance of snow, but snow isn't certain: December averages only about 2 days of rain or snow, and Rohtang is closed. For better snow odds, go in January or February.
 
 ### What is the green tax for Manali?
 
@@ -210,4 +250,4 @@ For vehicles not registered in Himachal Pradesh: ₹200 for a car, ₹100 for a 
 
 ## Sources
 
-Checked on 26 Nov 2026: the green tax on Kullu district's [Manali entry page](https://rohtangpermits.hp.gov.in/ManaliEntry/InformatoryScreen), and news reports on [Kullu's winter flights](https://www.tribuneindia.com/news/himachal/direct-delhi-kullu-flights-suspended-after-october-24/amp) and the [Rohtang closure](https://www.tribuneindia.com/news/himachal/snowfall-brings-high-altitude-travel-to-a-halt-in-himachal) (The Tribune). IMD's 1991–2020 climate normals for Manali, as tabled on [Wikipedia's Manali page](https://en.wikipedia.org/wiki/Manali,_Himachal_Pradesh), which cites IMD. Checked on 3 Nov 2026: [Himachal Tourism](https://himachaltourism.gov.in/destination/manali/) (its site had an invalid security certificate on 26 Nov 2026, so we couldn't re-check it), [HPTDC](https://hptdc.hp.gov.in/access), [Kullu district](https://hpkullu.nic.in/), [Himachal toll policy 2026–27](https://www.hptax.gov.in/public/setpdf/Toll%20Policy%202026_27.pdf), [Airports Authority of India](https://www.aai.aero/en/airports/kullu-manali), [Atal Tunnel factsheet (PIB)](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/mar/doc202232428801.pdf) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Bus times, the toll cut, the littering fine and past snow come from news reports. The itineraries are our suggested routes, not a tested tour. Roads and rules change quickly in winter, so check before you travel.
+Checked on 1 Dec 2026: the green tax on Kullu district's [Manali entry page](https://rohtangpermits.hp.gov.in/ManaliEntry/InformatoryScreen) and the Rohtang permit fee, congestion charge and rules on its [Rohtang permit page](https://rohtangpermits.hp.gov.in/Home/InformatoryScreen). Checked on 26 Nov 2026: news reports on [Kullu's winter flights](https://www.tribuneindia.com/news/himachal/direct-delhi-kullu-flights-suspended-after-october-24/amp) and the [Rohtang closure](https://www.tribuneindia.com/news/himachal/snowfall-brings-high-altitude-travel-to-a-halt-in-himachal) (The Tribune). IMD's 1991–2020 climate normals for Manali, as tabled on [Wikipedia's Manali page](https://en.wikipedia.org/wiki/Manali,_Himachal_Pradesh), which cites IMD. Checked on 3 Nov 2026: [Himachal Tourism](https://himachaltourism.gov.in/destination/manali/) (its site had an invalid security certificate on 26 Nov 2026, so we couldn't re-check it), [HPTDC](https://hptdc.hp.gov.in/access), [Kullu district](https://hpkullu.nic.in/), [Himachal toll policy 2026–27](https://www.hptax.gov.in/public/setpdf/Toll%20Policy%202026_27.pdf), [Airports Authority of India](https://www.aai.aero/en/airports/kullu-manali), [Atal Tunnel factsheet (PIB)](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/mar/doc202232428801.pdf) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Bus times, the toll cut, the littering fine and past snow come from news reports. The itineraries are our suggested routes, not a tested tour. Roads and rules change quickly in winter, so check before you travel.

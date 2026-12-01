@@ -1,9 +1,9 @@
 ---
-seo_title: Goa trip plan: 3, 4 and 5 day itinerary and best time
-title: Goa trip plan: itineraries for 3, 4 and 5 days, the best time to go, and the rules to know
-description: A Goa trip plan you can follow: day-by-day routes for 3, 4 and 5 days, North or South Goa, the best time by season (IMD averages), Mopa or Dabolim airport, getting around, beach fines and the New Year music rule.
+seo_title: Goa trip plan for 3, 4, 5 days: cost, budget, best time
+title: Goa trip plan: 3, 4 and 5 day itineraries, trip cost and fixed fares, the best time to go, and what to wear
+description: A Goa trip plan you can follow: day-by-day routes for 3, 4 and 5 days, what a Goa trip costs (official taxi and airport bus fares), North or South Goa, the best time by season (IMD averages), what to wear, Mopa or Dabolim airport, getting around, beach fines and the New Year music rule.
 date: 2026-11-03
-updated: 2026-11-28
+updated: 2026-12-01
 place: Goa
 best: Nov–Feb
 photo: goa-palolem
@@ -11,7 +11,7 @@ packing: beach
 priority: 1
 glance: Best time=November to February: dry, with days about 32–33 °C and nights about 20–21 °C | Days you need=3 days for North Goa; 4 to add Old Goa and Panaji; 5 to add a South Goa beach | Fly to=Mopa (GOX) for North Goa, Dabolim (GOI) for central and South Goa | Train to=Thivim (North), Karmali (Panaji and Old Goa), Madgaon (South) | Monsoon=June to September, the sea is rough | Emergency=112, Goa Tourism helpline 1364
 ---
-**Short answer:** go between November and February, when Goa is dry and sunny. Three days is enough for North Goa's beaches and forts. With 4 days, add Old Goa's churches and Panaji's old quarter. With 5, spend the last two nights on a quieter South Goa beach such as Palolem or Agonda. Fly into Mopa (GOX) for the north and Dabolim (GOI) for the south, and book early for Christmas and New Year.
+**Short answer:** go between November and February, when Goa is dry and sunny. Three days is enough for North Goa's beaches and forts. With 4 days, add Old Goa's churches and Panaji's old quarter. With 5, spend the last two nights on a quieter South Goa beach such as Palolem or Agonda. Fly into Mopa (GOX) for the north and Dabolim (GOI) for the south, and book early for Christmas and New Year. **Cost:** there's no fixed price for a Goa trip, because flights and hotels change by season, but taxi fares are fixed by the state: see [Goa trip cost and budget](#goa-trip-cost-and-budget).
 
 ## Goa itinerary for 3 days
 
@@ -48,6 +48,26 @@ North and South Goa in one trip. Fly into Mopa and out of Dabolim so you only cr
 **Seven days?** Add a day trip to Dudhsagar Falls (jeep trips usually restart in October after the monsoon; check the booking rules with Goa Tourism on 9307915913 first) and a second South Goa day at Colva or Benaulim. **Only two days?** Stay in one place, North or South, and skip the long drives.
 
 Going after New Year? Our [Goa in January guide](goa-in-january.html) covers each week of the month, the Feast of the Three Kings and January events.
+
+## Goa trip cost and budget
+
+**Short answer:** a Goa trip has no fixed cost. Flights and hotels are the biggest part, and they change most by season: highest from Christmas to New Year, lower from March to May and in the monsoon. What is fixed is the official fare for tourist taxis, set by Goa's State Transport Authority.
+
+### Fixed costs in Goa
+
+| What | Official fare | Source and date read |
+|---|---|---|
+| Tourist taxi, small hatchback (Wagon R, i10, Celerio type) | ₹1,050 for 4 hours or 50 km; ₹2,050 for 8 hours or 100 km; then ₹21 a km | Goa State Transport Authority notification of 4 Aug 2021, linked by Goa Tourism (GTDC), read 1 Dec 2026 |
+| Tourist taxi, sedan (Dzire, Amaze, Etios type) | ₹1,350 for 4 hours; ₹2,600 for 8 hours; then ₹29 a km | Same notification |
+| Tourist taxi, SUV (Ertiga, older Innova, Bolero type) | ₹1,650 for 4 hours; ₹3,200 for 8 hours; then ₹35 a km | Same notification |
+| Extra time in a tourist taxi | ₹100 an hour over the hours in the fare | Same notification |
+| Kadamba electric AC bus from Mopa airport | ₹150 to Mapusa, ₹200 to Panaji or to Sinquerim via Calangute, ₹400 to Margao | Kadamba's poster of "introductory fares", linked by GTDC, read 1 Dec 2026. The poster is from 2023, so check the fare when you board |
+
+- **Taxi rules in the notification:** the fares are for round trips, tolls, ferry and parking charges are extra, night trips after 11 PM cost more, and drivers must show the fare list in the vehicle. If you share a taxi, divide the fare by the number of seats.
+- **Two-wheelers and app cabs:** fares for rental scooters, bike taxis and GoaMiles aren't in this list. Agree the price before you set off.
+- **Everything else changes by date:** flights, hotels, shacks and tours. Add your own amounts in our [trip budget calculator](../tools/trip-budget-calculator.html), split it between 2, 3 or 4 people, and work out fuel for a drive from Mumbai, Pune or Bengaluru with the [road trip cost calculator](../tools/road-trip-cost-calculator.html).
+
+**For a couple, family or group of friends:** the 3-day plan above keeps you in one area, which saves taxi hours. A family or group of 4 can share one sedan or SUV for a full day of sights at the 8-hour fare.
 
 ## North Goa or South Goa?
 
@@ -132,6 +152,17 @@ More in our [visiting India guide](visiting-india.html).
 - **Goa Tourism helpline:** 1364
 - **Women's helpline:** 1091
 
+## Goa trip dress for women and men
+
+**Short answer:** light cotton for the day and one light layer for December and January evenings. On IMD's averages, December days are about 33 °C and nights about 21 °C, and Goa Tourism says light woollens can be worn on December and January evenings.
+
+- **Day and beach:** cotton dresses, shorts, linen shirts, kurtas, a sun hat and flip-flops. Keep swimwear for the beach and the pool. Goa's rules ban nudity in public places.
+- **Churches, temples and Old Goa:** we suggest clothes that cover your shoulders and knees, and a scarf or stole in your bag.
+- **Evening and parties:** a light dress or shirt, comfortable sandals, and a thin shawl or jacket for the breeze.
+- **Monsoon (June to September):** quick-dry clothes, a rain jacket and sandals with a grip.
+
+For day and night temperatures by month, use the [what-to-wear helper](../tools/what-to-wear.html#goa). Full lists for women, men, couples and kids are in our [Goa packing list](../guides/goa-packing-list.html), and the basics are in [travel essentials for women](../guides/travel-essentials-for-women.html).
+
 ## Book flights, stays and tours
 
 Compare fares to both Goa airports:
@@ -190,9 +221,25 @@ November to February. It's dry and sunny, with days about 32–33 °C and nights
 
 November to February for dry weather and calm seas. Avoid the last week of December if you don't want crowds: early December and mid-January have the same weather with fewer people.
 
-### How much does a Goa trip cost?
+### How much does a Goa trip cost for 3 days?
 
-We don't publish a cost, because it depends on your dates, flights and hotel, and Christmas–New Year prices are much higher than the rest of the season. Add your own amounts in our [trip budget calculator](../tools/trip-budget-calculator.html).
+There's no fixed cost, because flights and hotels change by season and are highest from Christmas to New Year. The fixed part is the official taxi fare: ₹2,050 for a small tourist taxi for 8 hours or 100 km, or ₹2,600 for a sedan, under the state's 2021 notification. Add your own flights, hotel and food in our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### What is the official taxi fare in Goa?
+
+Goa's State Transport Authority fixes tourist taxi fares: for a small hatchback, ₹1,050 for 4 hours or 50 km and ₹2,050 for 8 hours or 100 km; for a sedan, ₹1,350 and ₹2,600. Tolls, ferries and parking are extra, and night trips after 11 PM cost more.
+
+### How much is the bus from Mopa airport?
+
+Kadamba's electric AC airport bus listed introductory fares of ₹150 to Mapusa, ₹200 to Panaji or Calangute–Sinquerim, and ₹400 to Margao on its poster linked by Goa Tourism (read 1 Dec 2026). The poster is from 2023, so check the fare when you board.
+
+### What should women wear on a Goa trip?
+
+Light cotton dresses, shorts or kurtas for the day, swimwear only on the beach or at the pool, and a light layer for December and January evenings. We suggest covering shoulders and knees in churches and temples. See our [Goa packing list](../guides/goa-packing-list.html).
+
+### Is Goa safe for women?
+
+Take the usual care: use registered taxis or official counters at the airports, agree the fare first, and swim only where lifesavers are on duty. In an emergency call 112, and the women's helpline is 1091.
 
 ### Which airport is best for Goa?
 
@@ -204,4 +251,4 @@ No. Drinking in the open, including on beaches, can be fined ₹5,000 to ₹50,0
 
 ## Sources
 
-Checked on 26 Nov 2026: IMD's 1981–2010 [climate table for Goa](https://city.imd.gov.in/citywx/extreme/DEC/goa2.htm) and Goa's [2026 loudspeaker order](https://dip.goa.gov.in/govt-permits-loudspeakers-in-night-hours-on-special-days/). Checked on 3 Nov 2026: [Goa Department of Tourism](https://goatourism.gov.in/), [Goa Tourism (GTDC)](https://goa-tourism.com/), [GTDC beach guidelines](https://goa-tourism.com/wp-content/uploads/2025/08/GTDC-DOs-DONTs.pdf), [Goa's 2022 tourist places order](https://goatourism.gov.in/wp-content/uploads/2022/10/Order-under-Goa-Tourist-Places-Protection-Maintenance-Act.pdf), [Airports Authority of India](https://www.aai.aero/en/airports/goa), [Mopa airport](https://www.miagoaairport.com/), [Konkan Railway](https://konkanrailway.com/introduction), [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html) and [UNESCO](https://whc.unesco.org/en/list/234/). Rental plates, last year's New Year traffic plan and Uber and Ola come from news reports. Distances are approximate. The itineraries are our suggested routes, not a tested tour. Rules change, so check official sites before you go.
+Checked on 1 Dec 2026: Goa State Transport Authority's [tourist taxi fare notification](https://goa-tourism.com/wp-content/uploads/2023/06/Tourist-Taxi-Rates.pdf) (Official Gazette, 5 Aug 2021) and Kadamba's [Mopa airport bus poster](https://goa-tourism.com/wp-content/uploads/2023/02/Airport-bus-service.pdf), both linked from [Goa Tourism's tourist taxi rates page](https://goa-tourism.com/tourist-taxi-rates/). Checked on 26 Nov 2026: IMD's 1981–2010 [climate table for Goa](https://city.imd.gov.in/citywx/extreme/DEC/goa2.htm) and Goa's [2026 loudspeaker order](https://dip.goa.gov.in/govt-permits-loudspeakers-in-night-hours-on-special-days/). Checked on 3 Nov 2026: [Goa Department of Tourism](https://goatourism.gov.in/), [Goa Tourism (GTDC)](https://goa-tourism.com/), [GTDC beach guidelines](https://goa-tourism.com/wp-content/uploads/2025/08/GTDC-DOs-DONTs.pdf), [Goa's 2022 tourist places order](https://goatourism.gov.in/wp-content/uploads/2022/10/Order-under-Goa-Tourist-Places-Protection-Maintenance-Act.pdf), [Airports Authority of India](https://www.aai.aero/en/airports/goa), [Mopa airport](https://www.miagoaairport.com/), [Konkan Railway](https://konkanrailway.com/introduction), [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html) and [UNESCO](https://whc.unesco.org/en/list/234/). Rental plates, last year's New Year traffic plan and Uber and Ola come from news reports. Distances are approximate. The itineraries are our suggested routes, not a tested tour. Rules change, so check official sites before you go.

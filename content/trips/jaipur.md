@@ -1,16 +1,16 @@
 ---
-seo_title: Jaipur trip plan: 1, 2 and 3 day itinerary and tickets
-title: Jaipur trip plan: itineraries for 1, 2 and 3 days, the composite ticket, and the best time to go
-description: A Jaipur trip plan you can follow: day-by-day routes for 1, 2 and 3 days (Amer, Hawa Mahal, City Palace, Jantar Mantar, Nahargarh), the ₹550 composite ticket, monument hours, the best time by season (IMD averages) and getting there from Delhi.
+seo_title: Jaipur trip plan for 1, 2, 3 days: places, cost, tickets
+title: Jaipur trip plan: 1, 2 and 3 day itineraries, places to visit, trip cost and ticket prices, the best time and what to wear
+description: A Jaipur trip plan you can follow: day-by-day routes for 1, 2 and 3 days (Amer, Hawa Mahal, City Palace, Jantar Mantar, Nahargarh), what the tickets cost (the ₹550 composite ticket and City Palace), monument hours, what to wear, the best time by season (IMD averages) and getting there from Delhi.
 date: 2026-11-03
-updated: 2026-11-26
+updated: 2026-12-01
 place: Jaipur
 best: Oct–Mar
 photo: jaipur-hawa-mahal
 packing: week
 glance: Best time=October to March. December and January days about 22–25 °C, nights about 8–10 °C | Days you need=2 days for the main sights; 3 days to add Nahargarh, markets and a slower pace | Composite ticket=₹550 Indians, ₹1700 foreign tourists, valid 2 days (not City Palace) | Fly to=Jaipur International Airport (JAI), Sanganer | Train to=Jaipur Junction (JP) | From Delhi=About 3.5 to 5 hours by road
 ---
-**Short answer:** two days is enough for Jaipur's main sights, and three lets you add Nahargarh's sunset, the bazaars and a slower pace. Go between October and March, when afternoons are sunny and mornings cool. Start each day early: Amer Fort opens at 7 AM. Buy the official composite ticket (₹550 for Indians, ₹1700 for foreign tourists, valid two days) and the separate City Palace ticket.
+**Short answer:** two days is enough for Jaipur's main sights, and three lets you add Nahargarh's sunset, the bazaars and a slower pace. Go between October and March, when afternoons are sunny and mornings cool. Start each day early: Amer Fort opens at 7 AM. Buy the official composite ticket (₹550 for Indians, ₹1700 for foreign tourists, valid two days) and the separate City Palace ticket. **Cost:** tickets for the main sights come to ₹950 for an Indian adult (the composite plus City Palace); hotels, trains and cabs change by season. See [Jaipur trip cost and budget](#jaipur-trip-cost-and-budget).
 
 ## Jaipur itinerary for 2 days
 
@@ -56,6 +56,25 @@ These are the distances Rajasthan's official ticket site gives, checked on 26 No
 
 Drive times depend on old-city traffic, so check a maps app on the day. **Getting around:** the Jaipur Metro runs from Mansarovar to Badi Chaupar, the nearest stop for Hawa Mahal and City Palace. Buses to Amer leave from Ajmeri Gate and MI Road. Nahargarh has no public transport, so take a taxi. Use prepaid kiosks or app cabs, or agree the fare first.
 
+## Jaipur trip cost and budget
+
+**Short answer:** there's no fixed cost for a Jaipur trip, because hotels, trains, flights and cabs change by season and are highest from Christmas to New Year. The monument tickets are fixed, and these are the official prices.
+
+### Fixed costs in Jaipur
+
+| What | Indian adult | Foreign tourist | Source and date read |
+|---|---|---|---|
+| Jaipur composite ticket (10 sights, 2 days) | ₹550 (student ₹180) | ₹1700 (student ₹800) | [Rajasthan's official booking site](https://obms-tourist.rajasthan.gov.in/package-details/jaipur-Package), read 1 Dec 2026 |
+| Amer Fort alone | ₹200 (student ₹100) | ₹1000 (student ₹500) | [Amer Fort page](https://obms-tourist.rajasthan.gov.in/place-details/Amber-Fort), read 1 Dec 2026 |
+| Hawa Mahal alone | ₹100 (student ₹50) | ₹600 (student ₹300) | [Hawa Mahal page](https://obms-tourist.rajasthan.gov.in/place-details/Hawa-Mahal), read 1 Dec 2026 |
+| City Palace museum | ₹400 (student or child under 12 ₹200) | See the site's international tab | [City Palace](https://citypalace.org/visit), read 1 Dec 2026 |
+| City Palace composite (with Jaigarh and the royal cenotaphs) | ₹500 (student or child under 12 ₹300) | See the site | Same page |
+| Golf cart at City Palace | ₹150 a person | ₹150 a person | Same page |
+
+- **For a 2 or 3 day trip:** an Indian adult pays ₹550 for the composite and ₹400 for City Palace, so ₹950 in tickets for all the main sights in the plans above. A foreign tourist pays ₹1700 for the composite plus City Palace's own ticket.
+- **Free entry** at Amer for children under 7, and on Rajasthan Diwas, World Heritage Day (18 April), World Museum Day (18 May) and World Tourism Day (27 September), says the official page.
+- **Everything else** (hotels, trains, flights, autos and cabs) changes by date. Add your own amounts, per person or for a couple, in our [trip budget calculator](../tools/trip-budget-calculator.html). Driving from Delhi? Work out the fuel and tolls with the [road trip cost calculator](../tools/road-trip-cost-calculator.html).
+
 ## Monument hours and tickets
 
 | Place | Hours | Indian adult | Foreign tourist |
@@ -67,7 +86,7 @@ Drive times depend on old-city traffic, so check a maps app on the day. **Gettin
 | Nahargarh Fort | Opens 10 AM; check the closing time | ₹100 | ₹600 |
 | City Palace (privately run) | 9:30 AM – 6:30 PM, last tickets 6 PM | ₹400 | ₹1200 (listed on 3 Nov 2026) |
 
-Hours for Amer, Hawa Mahal and Jantar Mantar are from the official ticket site on 26 Nov 2026; these monuments close on Dhulandi, the day after Holi. Single-monument fees are as listed on 3 Nov 2026, after the 1 January 2026 increase reported in the news. Children under 7 enter free, and students with a valid ID pay less.
+Hours for Amer, Hawa Mahal and Jantar Mantar are from the official ticket site on 26 Nov 2026; these monuments close on Dhulandi, the day after Holi. Fees for Amer and Hawa Mahal were re-checked on the official site on 1 Dec 2026; the others are as listed on 3 Nov 2026, after the 1 January 2026 increase reported in the news. Children under 7 enter free, and students with a valid ID pay less.
 
 ### The composite ticket
 
@@ -75,7 +94,7 @@ Rajasthan's "Jaipur Package" costs **₹550 for Indians** and **₹1700 for fore
 
 - **Is it worth it?** For a foreign tourist, the five main sights cost ₹3400 one by one, so the ₹1700 package halves it. For an Indian adult they cost ₹600, so the ₹550 package saves a little and adds five smaller sites.
 - **Where to buy:** only on the official site, [obms-tourist.rajasthan.gov.in](https://obms-tourist.rajasthan.gov.in/package-details/jaipur-Package), or at the monument counters.
-- **City Palace isn't included.** Its own site lists ₹400 for an Indian adult (₹200 for students and children under 12), or ₹500 for a composite with Jaigarh and the royal cenotaphs.
+- **City Palace isn't included.** Its own site lists ₹400 for an Indian adult (₹200 for students and children under 12), or ₹500 for a composite with Jaigarh and the royal cenotaphs. On 1 Dec 2026 it said the Museum at Night is temporarily closed, and the Textile Gallery in Mubarak Mahal has been closed for restoration since 27 March 2026.
 
 ## Best time to visit Jaipur
 
@@ -133,6 +152,17 @@ Prefer a guided day or a ready-made trip? Compare tours, and check what each one
 
 Add up your own costs with our [trip budget calculator](../tools/trip-budget-calculator.html).
 
+## Jaipur trip dress for women and men
+
+**Short answer:** light clothes for sunny afternoons and a warm layer for early mornings and nights from November to February. On IMD's averages, December is about 24.5 °C by day and 9.5 °C at night in Jaipur, and January about 22.6 °C and 8.6 °C.
+
+- **Winter sightseeing:** a kurta, shirt or top with jeans or comfortable trousers, and a sweater or jacket for Amer at 7 AM and Nahargarh after sunset.
+- **Summer (April to June):** loose cotton, a hat and sunglasses; May averages about 40.7 °C by day.
+- **Photos at the forts:** bright colours stand out against the pink and ochre walls. Wear flat shoes with a grip for Amer's ramps and steps.
+- **Temples:** we suggest covering shoulders and knees, and you'll take off your shoes.
+
+For temperatures by month, use the [what-to-wear helper](../tools/what-to-wear.html#jaipur), and see our [Rajasthan packing list](../guides/rajasthan-packing-list.html) and [travel essentials for women](../guides/travel-essentials-for-women.html).
+
 ## What to pack for Jaipur
 
 Full list: our [Rajasthan packing list](../guides/rajasthan-packing-list.html). For day and night temperatures by month, try the [what-to-wear helper](../tools/what-to-wear.html#jaipur).
@@ -174,10 +204,22 @@ No. City Palace is run privately and has its own ticket: ₹400 for an Indian ad
 
 October to March. December and January have sunny days around 22–25 °C and cold nights around 8–10 °C on IMD's averages. April to June is very hot.
 
+### How much does a Jaipur trip cost for 3 days?
+
+There's no fixed total, because hotels, trains and cabs change by season. The tickets are fixed: for an Indian adult, ₹550 for the 2-day composite ticket and ₹400 for City Palace, so ₹950 for the main sights (official sites, 1 Dec 2026). Add your own stay, food and travel in our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### What are the main places to visit on a Jaipur trip?
+
+Amer Fort, Hawa Mahal, Jantar Mantar, City Palace, Albert Hall Museum, Nahargarh Fort and Jal Mahal (seen from the lake bank), plus Johari and Bapu bazaars. The 2-day plan above covers them all.
+
+### What should women wear on a Jaipur trip?
+
+In winter, a kurta, top or shirt with jeans or trousers, and a sweater or jacket for cold mornings and nights. In summer, loose cotton and a hat. Wear flat shoes with a grip for the forts. See our [Rajasthan packing list](../guides/rajasthan-packing-list.html).
+
 ### How do I get from Delhi to Jaipur?
 
 By train to Jaipur Junction, by flight to Jaipur airport (JAI), or by road in about 3.5 to 5 hours on the Delhi–Mumbai Expressway or the old highway.
 
 ## Sources
 
-Checked on 26 Nov 2026: Rajasthan's official ticket site for the [Jaipur Package](https://obms-tourist.rajasthan.gov.in/package-details/jaipur-Package) and the hours and distances on its [Amer Fort](https://obms-tourist.rajasthan.gov.in/place-details/Amber-Fort), [Hawa Mahal](https://obms-tourist.rajasthan.gov.in/place-details/Hawa-Mahal) and [Jantar Mantar](https://obms-tourist.rajasthan.gov.in/place-details/Jantar-Mantar) pages, [City Palace](https://citypalace.org/visit), IMD's 1981–2010 [climate table for Jaipur](https://city.imd.gov.in/citywx/extreme/DEC/jaipur2.htm) and the [Jaipur Literature Festival](https://www.jaipurliteraturefestival.org/). Checked on 3 Nov 2026: single-monument fees on the official ticket site, [Rajasthan Tourism](https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/jaipur.html), [Jaipur Metro](https://transport.rajasthan.gov.in/jmrc/), [UNESCO](https://whc.unesco.org/en/list/1605/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Not re-confirmed today: Nahargarh's and Albert Hall's hours, and single-monument fees (the official site shows them only during booking). The fee increase and last year's traffic rules come from news reports. The itineraries are our suggested routes, not a tested tour.
+Checked on 1 Dec 2026: Rajasthan's official ticket site for the Jaipur Package and the [Amer Fort](https://obms-tourist.rajasthan.gov.in/place-details/Amber-Fort) and [Hawa Mahal](https://obms-tourist.rajasthan.gov.in/place-details/Hawa-Mahal) prices and free-entry days, and [City Palace](https://citypalace.org/visit) tickets and notices. Checked on 26 Nov 2026: Rajasthan's official ticket site for the [Jaipur Package](https://obms-tourist.rajasthan.gov.in/package-details/jaipur-Package) and the hours and distances on its [Amer Fort](https://obms-tourist.rajasthan.gov.in/place-details/Amber-Fort), [Hawa Mahal](https://obms-tourist.rajasthan.gov.in/place-details/Hawa-Mahal) and [Jantar Mantar](https://obms-tourist.rajasthan.gov.in/place-details/Jantar-Mantar) pages, [City Palace](https://citypalace.org/visit), IMD's 1981–2010 [climate table for Jaipur](https://city.imd.gov.in/citywx/extreme/DEC/jaipur2.htm) and the [Jaipur Literature Festival](https://www.jaipurliteraturefestival.org/). Checked on 3 Nov 2026: single-monument fees on the official ticket site, [Rajasthan Tourism](https://www.tourism.rajasthan.gov.in/content/rajasthan-tourism/en/tourist-destinations/jaipur.html), [Jaipur Metro](https://transport.rajasthan.gov.in/jmrc/), [UNESCO](https://whc.unesco.org/en/list/1605/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Not re-confirmed on 1 Dec 2026: Nahargarh's and Albert Hall's hours, and the Jantar Mantar, Albert Hall and Nahargarh single-monument fees. The fee increase and last year's traffic rules come from news reports. The itineraries are our suggested routes, not a tested tour.

@@ -1,16 +1,16 @@
 ---
-seo_title: Kerala trip plan: 4, 5 and 7 day itinerary and best time
-title: Kerala trip plan: itineraries for 4, 5 and 7 days, the best time to go, and what to know
-description: A Kerala trip plan you can follow: day-by-day routes for 4, 5 and 7 days (Kochi, Munnar, Alappuzha houseboats, Varkala), the best time to visit by season, travel times, safe houseboats, Eravikulam tickets, rules and Christmas–New Year tips.
+seo_title: Kerala trip plan for 4, 5, 7 days: places, cost, best time
+title: Kerala trip plan: 4, 5 and 7 day itineraries, the places to see, trip cost and fixed fees, the best time and what to wear
+description: A Kerala trip plan you can follow: day-by-day routes for 4, 5 and 7 days (Kochi, Munnar, Alappuzha houseboats, Varkala), the main places, what a trip costs (official Eravikulam fees), the best time to visit by season, what to wear, travel times, safe houseboats, Eravikulam tickets, rules and Christmas–New Year tips.
 date: 2026-11-03
-updated: 2026-11-28
+updated: 2026-12-01
 place: Kerala
 best: Nov–Feb
 photo: kerala-houseboat
 packing: week
 glance: Best time=November to February. Houseboats are best from October to February (Kerala Tourism) | Classic route=Kochi → Munnar → Alappuzha → Varkala or Kovalam | Days you need=4 days for Kochi and Munnar or Alappuzha; 5 days for all three; 7 days to add a beach | Fly to=Kochi (COK) for Kochi, Munnar and Alappuzha; Thiruvananthapuram (TRV) for Kovalam and Varkala | Monsoon=Rain usually reaches Kerala around 1 June and lasts to September | Emergency=112, police 100, ambulance 108
 ---
-**Short answer:** go between November and February, fly into Kochi, and follow the classic loop: Kochi, then the tea hills of Munnar, then a houseboat night on the backwaters at Alappuzha (Alleppey). With 5 days you can see all three. With 7, end at a cliff or beach in Varkala or Kovalam and fly home from Thiruvananthapuram. The tables below give each day, the travel time between stops, and what to book ahead.
+**Short answer:** go between November and February, fly into Kochi, and follow the classic loop: Kochi, then the tea hills of Munnar, then a houseboat night on the backwaters at Alappuzha (Alleppey). With 5 days you can see all three. With 7, end at a cliff or beach in Varkala or Kovalam and fly home from Thiruvananthapuram. The tables below give each day, the travel time between stops, and what to book ahead. **Cost:** there's no fixed price for a Kerala trip, because hotels and houseboats change by season; the fixed fees are in [Kerala trip cost and budget](#kerala-trip-cost-and-budget).
 
 ## Kerala itinerary for 5 days
 
@@ -20,7 +20,7 @@ The most popular plan. It uses Kochi airport at both ends, so no long drive back
 |---|---|---|
 | 1 | Kochi | Land at COK. Fort Kochi in the evening: the Chinese fishing nets at sunset and St Francis Church |
 | 2 | Munnar | Leave early: about 3–4.5 hours up hill roads. Tea estates and the Tea Museum in the afternoon |
-| 3 | Munnar | Eravikulam National Park in the morning (book online, closed 1 Feb to 1 Apr). Mattupetty dam and lake after lunch |
+| 3 | Munnar | Eravikulam National Park in the morning (book online, closed in February and March). Mattupetty dam and lake after lunch |
 | 4 | Alappuzha, on a houseboat | Drive down from the hills. Board a houseboat around midday. It cruises the backwaters, then moors for the night |
 | 5 | Home | Leave the boat in the morning, then about 55 km back to Kochi airport. Mattancherry Palace or Jew Town on the way, if your flight is late |
 
@@ -52,6 +52,35 @@ Only have the Republic Day weekend? 26 January 2027 is a Tuesday, so these 4-day
 Prefer a calmer beach? Stay at Kovalam instead of Varkala: it's about 14 km from TRV. Book an open-jaw ticket (into Kochi, out of Thiruvananthapuram) so you don't drive back north.
 
 **Still choosing between Kerala, Goa and the hills?** Compare them in [where to go in December and January](where-to-go-in-december-january.html). **Going for a week in January?** Our [Kerala in January guide](kerala-in-january.html) has a January route with Sabarimala crowd dates and the Kerala Literature Festival.
+
+## Kerala trip places at a glance
+
+| Place | Known for | Days to give it |
+|---|---|---|
+| Kochi (Fort Kochi, Mattancherry) | Chinese fishing nets, St Francis Church, Mattancherry Palace, Jew Town | 1–2 |
+| Munnar | Tea estates, Eravikulam National Park, Mattupetty, Top Station | 2 |
+| Alappuzha (Alleppey) | Houseboats on the backwaters and Vembanad Lake | 1 night |
+| Varkala | Red cliffs above the sea | 1–2 |
+| Kovalam | Lighthouse Beach, close to Thiruvananthapuram airport | 1–2 |
+
+More on each place is further down this page.
+
+## Kerala trip cost and budget
+
+**Short answer:** a Kerala trip has no fixed cost. Hotels, houseboats and flights are the biggest part, and they're highest from Christmas to New Year. The fixed fees we could confirm on an official page are for Eravikulam National Park in Munnar.
+
+### Fixed costs in Kerala
+
+| What | Official fee | Source and date read |
+|---|---|---|
+| Eravikulam National Park, Indian adult | ₹200 | [eravikulamnationalpark.in](https://www.eravikulamnationalpark.in/), read 1 Dec 2026 |
+| Eravikulam, foreign visitor | ₹500 | Same page |
+| Eravikulam, ordinary camera / video camera | ₹50 / ₹350 | Same page |
+| Eravikulam reservation fee | ₹50 | Same page (counter 9 AM to 3 PM at the information centre in Munnar) |
+
+- **Entry time:** 8 AM to 2 PM, and the park closes for the Nilgiri tahr calving season in February and March.
+- **Houseboats, hotels, cabs and flights** change by season and by boat class (Silver, Gold or Diamond), so we don't list them. Ask the DTPC prepaid counter in Alappuzha for the day's houseboat rates.
+- **Add up your own trip,** per person or for 2, 3 or 4 people, in our [trip budget calculator](../tools/trip-budget-calculator.html). Driving Kochi–Munnar–Alappuzha yourself? Work out the fuel with the [road trip cost calculator](../tools/road-trip-cost-calculator.html).
 
 ## Travel times between stops
 
@@ -97,7 +126,7 @@ Coastal figures are IMD long-term averages (1991–2020). Munnar's come from tea
 ## Munnar
 
 - **The hills:** Munnar town is about 1,600 m up, surrounded by tea estates.
-- **Eravikulam National Park:** about 13 km from town, home to the Nilgiri tahr (a mountain goat) and South India's highest peak, Anamudi. Visitors can enter only the Rajamala tourism zone. Book on [eravikulamnationalpark.in](https://www.eravikulamnationalpark.in/). When we checked on 3 Nov 2026, it listed entry from 8 AM to 2 PM, ₹200 for Indians and ₹500 for foreign visitors. The park is closed from 1 February to 1 April every year. No plastic, food, alcohol, smoking or loud music inside.
+- **Eravikulam National Park:** about 13 km from town, home to the Nilgiri tahr (a mountain goat) and South India's highest peak, Anamudi. Visitors can enter only the Rajamala tourism zone. Book on [eravikulamnationalpark.in](https://www.eravikulamnationalpark.in/). When we checked on 1 Dec 2026, it listed entry from 8 AM to 2 PM, ₹200 for Indians and ₹500 for foreign visitors, plus ₹50 for a camera and a ₹50 reservation fee. The park closes for the calving season in February and March. No plastic, food, alcohol, smoking or loud music inside.
 - **Tea Museum:** about 2 km from town, at the Nallathanni estate. Its operator says it's closed on Mondays.
 - **Mattupetty:** a dam and lake with boating, a 13 km drive away.
 - **Holiday traffic:** roads between Pallivasal and Mattupetty have jammed in past New Year rushes, so start early.
@@ -157,6 +186,17 @@ Prefer a ready-made trip? Compare tour packages, and check what each one include
 
 Add up your own costs with our [trip budget calculator](../tools/trip-budget-calculator.html).
 
+## Kerala trip dress for women and men
+
+**Short answer:** light cotton for the coast and the backwaters, and a warm jacket for Munnar's nights. On IMD's averages, Kochi is about 22–33 °C in December, while Munnar's January nights are about 2–9 °C.
+
+- **Kochi, Alappuzha, Varkala, Kovalam:** loose cotton or linen, kurtas, dresses or shirts with a hat and sunscreen. Keep swimwear for the beach and the pool.
+- **Munnar:** a sweater or fleece, a warm jacket, socks and closed shoes from December to February.
+- **Temples:** Sree Padmanabhaswamy Temple allows only Hindus inside, and women must wear a sari or similar, while men wear a mundu or dhoti with no shirt. Guruvayur has a similar code. In churches and the Paradesi Synagogue (entered barefoot), we suggest covering shoulders and knees.
+- **Monsoon (June to September):** quick-dry clothes, a poncho and sandals with a grip.
+
+For temperatures by month, use the [what-to-wear helper](../tools/what-to-wear.html#kerala), and see the [Kerala packing list](../guides/kerala-packing-list.html) and [travel essentials for women](../guides/travel-essentials-for-women.html).
+
 ## What to pack for Kerala
 
 Full list: our [Kerala packing list](../guides/kerala-packing-list.html), for the coast, the backwaters and Munnar's cold mornings. For day and night temperatures by month, try the [what-to-wear helper](../tools/what-to-wear.html#kerala).
@@ -194,9 +234,21 @@ October to February, according to Kerala Tourism. The water is calm and the weat
 
 It can be, if you want green hills, fewer crowds and don't mind rain. The monsoon usually reaches Kerala around 1 June. Hill roads can be slow, and you shouldn't swim in the sea during high-wave warnings.
 
-### How much does a Kerala trip cost?
+### How much does a Kerala trip cost per person?
 
-We don't publish a cost, because it depends on your dates, hotels and houseboat. Some fixed costs: Eravikulam entry was listed at ₹200 for Indians and ₹500 for foreign visitors when we checked in November 2026. Add your own flights, stays and food in our [trip budget calculator](../tools/trip-budget-calculator.html).
+There's no fixed cost, because hotels, houseboats and flights change by season. The fixed fees we could confirm: Eravikulam entry is ₹200 for an Indian adult and ₹500 for a foreign visitor, plus ₹50 for a camera and a ₹50 reservation fee (official site, 1 Dec 2026). Add your own amounts per person in our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### What are the main places for a Kerala trip?
+
+Kochi (Fort Kochi and Mattancherry), Munnar's tea hills and Eravikulam, a houseboat on the Alappuzha backwaters, and a beach at Varkala or Kovalam. Five days covers the first three; seven adds the beach.
+
+### Is Kerala good to visit in December?
+
+Yes. December is in the November-to-February peak season: dry on the coast (about 22–33 °C in Kochi on IMD's averages), calm backwaters and cold nights in Munnar. Christmas to New Year is the busiest and costliest week, so book early.
+
+### What should women wear on a Kerala trip?
+
+Light cotton kurtas, dresses or loose trousers for the coast, and a warm jacket for Munnar's nights in December and January. Inside Sree Padmanabhaswamy Temple, women must wear a sari or similar. See our [Kerala packing list](../guides/kerala-packing-list.html).
 
 ### Which airport is best for a Kerala trip?
 
@@ -220,4 +272,4 @@ Yes, according to news reports. The first day of every month is a dry day in Ker
 
 ## Sources
 
-Checked on 26 Nov 2026: [Kerala Tourism: Cochin Carnival](https://www.keralatourism.org/event/cochin-carnival/114/), [houseboat classification](https://www.keralatourism.org/cls/houseboats/Houseboat.htm), [Munnar](https://www.keralatourism.org/destination/munnar/202), [Eravikulam National Park](https://www.eravikulamnationalpark.in/) (closure dates; entry times and fees as listed on 3 Nov 2026) and the [Kochi-Muziris Biennale](https://www.kochimuzirisbiennale.org/). Checked on 3 Nov 2026: [Kochi Water Metro](https://watermetro.co.in/), [Kerala Police 112](https://keralapolice.gov.in/page/emergency-response-support-system), [KSRTC](https://keralartc.com/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Coastal weather uses IMD 1991–2020 averages, Munnar's uses UPASI tea research data, and the monsoon onset is IMD's normal date for Kerala. The dry day and last year's New Year arrangements come from news reports. Distances are approximate. Check official sites before you go.
+Checked on 1 Dec 2026: [Eravikulam National Park](https://www.eravikulamnationalpark.in/) (entry fees, camera and reservation fees, entry time and closure months). Checked on 26 Nov 2026: [Kerala Tourism: Cochin Carnival](https://www.keralatourism.org/event/cochin-carnival/114/), [houseboat classification](https://www.keralatourism.org/cls/houseboats/Houseboat.htm), [Munnar](https://www.keralatourism.org/destination/munnar/202), and the [Kochi-Muziris Biennale](https://www.kochimuzirisbiennale.org/). Checked on 3 Nov 2026: [Kochi Water Metro](https://watermetro.co.in/), [Kerala Police 112](https://keralapolice.gov.in/page/emergency-response-support-system), [KSRTC](https://keralartc.com/) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). Coastal weather uses IMD 1991–2020 averages, Munnar's uses UPASI tea research data, and the monsoon onset is IMD's normal date for Kerala. The dry day and last year's New Year arrangements come from news reports. Distances are approximate. Check official sites before you go.

@@ -1,14 +1,17 @@
 ---
-seo_title: Leh Ladakh trip guide 2027: best time, permits, 7-day plan
-title: Leh Ladakh trip guide: best time, permits, roads and a 7-day plan
-description: Plan a Leh Ladakh trip for summer 2027: the best months with IMD's Leh averages, flying to Leh or driving the Srinagar and Manali roads, the Leh permit portal for Indians and foreigners (Nubra, Pangong, Tso Moriri, Hanle), the official 48-hour rest rule and altitude sickness, postpaid SIMs, a 7-day plan and what to wear.
+seo_title: Leh Ladakh trip 2027: cost, best time, bike route, 7-day plan
+title: Leh Ladakh trip guide: trip cost and fees, the best time, permits, bike routes and a 7-day plan
+description: Plan a Leh Ladakh trip for summer 2027: what a trip costs (official permit and green tax fees), the best months with IMD's Leh averages, a bike trip, flying to Leh or driving the Srinagar and Manali roads, the Leh permit portal for Indians and foreigners (Nubra, Pangong, Tso Moriri, Hanle), the official 48-hour rest rule and altitude sickness, postpaid SIMs, a 7-day plan and what to wear.
 date: 2026-11-25
+updated: 2026-12-01
 place: Ladakh
 best: May or June to September
 photo: leh-from-shanti-stupa
 packing: hills
 glance: Best time=June to September; May and October are colder, and the Manali road may be shut | Weather in Leh=About 24–28 °C by day and 11–16 °C at night in June–August (IMD averages); very dry | Height=Leh airport is at about 3,256 m, one of the highest in the world | First 48 hours=Complete rest in Leh is compulsory, says the Leh administration | Permits=Indians pay the fees online on the Leh permit portal; foreigners need a Protected Area Permit | Phones=Only postpaid SIMs work reliably, says Ladakh Police | Emergency=112
 ---
+**Short answer:** go between June and September, when both roads are usually open, and plan at least 6–7 days if you fly in, because the first 48 hours in Leh must be rest. There's no fixed trip cost: flights, hotels and taxis change by season, and the fixed parts are the permit fees on the official Leh portal and, by road from Manali, Himachal's green tax. See [Ladakh trip cost and budget](#ladakh-trip-cost-and-budget).
+
 Ladakh is India's high, cold desert: blue lakes, huge bare mountains, white monasteries and roads over passes above 5,000 m. It's also very high from the moment you land. Leh's airport is at about 3,256 m, and altitude sickness is the biggest risk on any Ladakh trip, so the government asks every tourist to rest for the first two days. This guide covers the best months, flying in or driving from Srinagar or Manali, permits for Indians and foreigners, altitude sickness, phones and cash, a 7-day plan and what to pack.
 
 Thinking of Spiti too? Read our [Spiti Valley trip guide](spiti-valley-trip-guide.html): Spiti is lower than Ladakh's lakes and is often done on its own trip from Shimla or Manali. Driving up via Manali? See our [Manali guide](manali.html). Coming from Srinagar? See [Kashmir in December](kashmir-in-december.html) for Srinagar and Sonamarg.
@@ -39,6 +42,10 @@ Long-term averages for Leh from the India Meteorological Department (IMD), as ta
 - **On the passes and at the lakes,** it's much colder than in Leh. Carry warm layers even in July.
 
 **Best time by bike or car:** June to September, when both roads are normally open. **Best time for snowfall:** from about October, when the roads start to close, so plan on flying.
+
+## Is Ladakh open in December?
+
+Yes, by air. Leh airport is open all year. The Manali road is closed in winter, and the Srinagar road over Zoji La can shut for days after snow, though BRO said it was closed for only four days in the winter of 2025–26. Ladakh Tourism says winter temperatures can drop to −30 °C, and many hotels and camps close, so a December trip suits experienced travellers with warm gear.
 
 ## How to reach Ladakh
 
@@ -73,6 +80,31 @@ The Manali–Atal Tunnel–Baralacha La–Leh road crosses several high passes a
 - **Quickest:** a direct flight from Delhi to Leh, with Air India, IndiGo or SpiceJet.
 - **By road:** Delhi to Manali, which our [Manali guide](manali.html) puts at about 550–570 km, then two days to Leh. Or fly or take the train to Jammu or Srinagar, then drive via Zoji La.
 - **A good mix:** drive in via Srinagar or Manali to adjust to the height slowly, and fly back to Delhi from Leh.
+
+## Ladakh trip by bike
+
+- **When:** June to September, when both the Srinagar and Manali roads are normally open. In 2026 the Manali road opened to light vehicles over Baralacha La on 15 May, news reports said, so don't plan it for early May.
+- **Routes:** in by Srinagar–Zoji La–Kargil (a night in Kargil) or Manali–Atal Tunnel–Baralacha La (a night at Jispa or Sarchu), and out by the other road. Riding up slowly helps with the height, but you must still rest 48 hours in Leh before Khardung La or Pangong.
+- **Fees on the way:** an outside bike pays Manali's ₹100 green tax (see the table below), and the Leh permit fees apply for Nubra, Pangong and the other protected areas.
+- **Fuel and phones:** fill up in Leh, carry spare fuel for Hanle or Tso Moriri, and bring a postpaid SIM.
+- **Gear:** riding jacket and gloves, rain covers and warm layers for the passes. See the bike-trip list in our [Ladakh packing list](../guides/ladakh-packing-list.html).
+
+Work out your fuel for the whole loop with the [road trip cost calculator](../tools/road-trip-cost-calculator.html).
+
+## Ladakh trip cost and budget
+
+**Short answer:** a Ladakh trip has no fixed cost. Flights to Leh, hotels, camps and taxis are the biggest part, and they're highest in June, July and August. The fixed parts are official fees.
+
+### Fixed costs for Ladakh
+
+| What | Official fee | Source and date read |
+|---|---|---|
+| Leh permit fees for Indians (environment or green fee, Red Cross Fund and wildlife fee) | Shown on the [Leh permit portal](https://www.lahdclehpermit.in/) when you register and pick your circuits. The portal says the existing fee structure continues | Leh permit portal, read 1 Dec 2026 |
+| Discount for booking through a local travel agent | 10% off the total fees | Same portal, read 1 Dec 2026 |
+| Manali green tax, by road from Manali (outside vehicles) | ₹200 a car, ₹100 a bike, ₹300 a passenger vehicle, valid 7 days | Kullu district's [Manali entry page](https://rohtangpermits.hp.gov.in/ManaliEntry/InformatoryScreen), read 1 Dec 2026 |
+
+- **We don't list the Leh fee amounts,** because the portal only shows them inside the registration form, and it warns about fake environment fee slips. Pay only on the official portal or through a registered Leh travel agent.
+- **For 2 people or a group:** the portal works out the permit fees for the people and circuits you enter, while a taxi or a self-drive car's fuel is shared. Add your own flights, stays and taxi for 1, 2 or 4 people in our [trip budget calculator](../tools/trip-budget-calculator.html), and the fuel with the [road trip cost calculator](../tools/road-trip-cost-calculator.html).
 
 ## Ladakh permits for Indians and foreigners
 
@@ -184,6 +216,7 @@ Ladakh in summer is hot in the sun and cold in the shade, at night and on the pa
 - **Sun protection matters most.** The sun is very strong at this height, so wear a cap, sunglasses and sunscreen every day.
 - **Shoes:** comfortable walking shoes with a good grip. Add warm socks for the lakes.
 - **Bikers:** add riding gear, rain covers and a good pair of gloves.
+- **Dress for women:** the same layers work for everyone. Wear trousers or leggings with a thermal top, a fleece and a windproof jacket, and keep a scarf or stole for the sun and for monasteries, where we suggest dressing modestly.
 
 For the full list, read our [Ladakh packing list](../guides/ladakh-packing-list.html): sun protection, layers, a bike-trip list, cash, power and permit papers. For colder months, use our [snow trip packing list](../guides/snow-trip-packing-list.html), the [Manali packing list](../guides/manali-packing-list.html) (good for the Manali–Leh road) and the [winter hill trip packing list](../packing/hills.html). For warm layers, read [what to wear on a winter hill trip](../guides/winter-clothes-for-hill-trips.html) and our [sunglasses guide](../guides/sunglasses-buying-guide.html).
 
@@ -224,6 +257,22 @@ At least 6–7 days if you fly in, because the first two days must be rest. Add 
 
 Usually not in early May. In 2026 it opened to light vehicles on 15 May, news reports said. The 2027 date is to be announced. The Srinagar–Zoji La road usually opens earlier, and you can fly to Leh all year.
 
+### How much does a Ladakh trip cost for 2 people?
+
+There's no fixed total, because flights, hotels and taxis change by season and are highest from June to August. The fixed parts are the Leh permit fees, which the official portal works out for your group and circuits (10% less through a local travel agent), and, by road from Manali, the ₹200 green tax for an outside car or ₹100 for a bike. Add your own costs for two in our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### What is the best time for a Ladakh trip by bike?
+
+June to September, when the Srinagar and Manali roads are normally open. The Manali road opened on 15 May in 2026, news reports said, and the 2027 date is to be announced. Rest 48 hours in Leh before riding higher.
+
+### Is Ladakh open in December?
+
+Yes, by air: Leh airport is open all year. The Manali road is closed in winter, it's very cold (Ladakh Tourism says it can drop to −30 °C), and many hotels and camps close.
+
+### What should women wear on a Ladakh trip?
+
+Layers: a thermal top and trousers, a fleece and a windproof jacket, plus a woollen cap, gloves, sunglasses and sunscreen. Nights at Pangong are cold even in summer. Dress modestly at monasteries. See our [Ladakh packing list](../guides/ladakh-packing-list.html).
+
 ### Does my phone work in Ladakh?
 
 Only postpaid connections work reliably, says Ladakh Police. Prepaid SIMs from other states are unreliable, and many valleys have little or no network.
@@ -243,4 +292,4 @@ Rest completely for the first 48 hours in Leh, then go up slowly. Drink plenty o
 
 ## Sources
 
-Checked on 25 Nov 2026: IMD averages for Leh as tabled on [Wikipedia's Leh page](https://en.wikipedia.org/wiki/Leh), [Leh airport's airlines](https://en.wikipedia.org/wiki/Kushok_Bakula_Rimpochee_Airport) (Wikipedia), the [Leh permit portal](https://www.lahdclehpermit.in/) and its [circuits](https://www.lahdclehpermit.in/circuits) and [health advisory](https://www.lahdclehpermit.in/healthadvisory), the [Leh administration's 48-hour rule](https://leh.nic.in/48-hours-acclimatization-for-tourists-arriving-in-leh/), [Ladakh Tourism's advisory](https://tourism.ladakh.gov.in/advisory), [Ladakh Police tourist safety page](https://police.ladakh.gov.in/pages/touristsafety.html) (phones, ATMs and helplines), the [Ladakh administration on a single PAP, 24 August 2026](https://ladakh.gov.in/?p=61453), [PIB on Zoji La, 2025](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2117332&reg=48&lang=2), [All India Radio on Zoji La, 9 March 2026](https://www.newsonair.gov.in/historic-winter-opening-of-zojila-pass-ensures-ladakh-connectivity), [UK travel advice](https://www.gov.uk/foreign-travel-advice/india/warnings-and-insurance), [US travel advisory](https://travel.state.gov/en/international-travel/travel-advisories/india.html) (checked 15 Nov 2026) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: the end of the Inner Line Permit for Indians in 2021 ([Deccan Herald](https://www.deccanherald.com/amp/story/india/indian-citizens-no-longer-need-inner-line-permit-to-visit-protected-areas-in-ladakh-1017167.html)) and the Manali–Leh road in 2026 (The Tribune, [12 May](https://www.tribuneindia.com/news/india/bro-reopens-manali-leh-national-highway-after-42-day-clear-up/) and [16 May](https://www.tribuneindia.com/news/himachal/manali-leh-road-reopens-for-light-vehicles-via-baralacha-la/)). Not confirmed on an official page: the 2027 opening dates of Zoji La and the Manali–Leh road, the permit fee amounts, and the foreigners' group size and permit length. Roads, permits and flights change, so check before you travel.
+Checked on 1 Dec 2026: the [Leh permit portal](https://www.lahdclehpermit.in/) (the fee structure notice and the 10% discount through local travel agents) and the green tax on Kullu district's [Manali entry page](https://rohtangpermits.hp.gov.in/ManaliEntry/InformatoryScreen). Checked on 25 Nov 2026: IMD averages for Leh as tabled on [Wikipedia's Leh page](https://en.wikipedia.org/wiki/Leh), [Leh airport's airlines](https://en.wikipedia.org/wiki/Kushok_Bakula_Rimpochee_Airport) (Wikipedia), the [Leh permit portal](https://www.lahdclehpermit.in/) and its [circuits](https://www.lahdclehpermit.in/circuits) and [health advisory](https://www.lahdclehpermit.in/healthadvisory), the [Leh administration's 48-hour rule](https://leh.nic.in/48-hours-acclimatization-for-tourists-arriving-in-leh/), [Ladakh Tourism's advisory](https://tourism.ladakh.gov.in/advisory), [Ladakh Police tourist safety page](https://police.ladakh.gov.in/pages/touristsafety.html) (phones, ATMs and helplines), the [Ladakh administration on a single PAP, 24 August 2026](https://ladakh.gov.in/?p=61453), [PIB on Zoji La, 2025](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2117332&reg=48&lang=2), [All India Radio on Zoji La, 9 March 2026](https://www.newsonair.gov.in/historic-winter-opening-of-zojila-pass-ensures-ladakh-connectivity), [UK travel advice](https://www.gov.uk/foreign-travel-advice/india/warnings-and-insurance), [US travel advisory](https://travel.state.gov/en/international-travel/travel-advisories/india.html) (checked 15 Nov 2026) and [Indian e-Visa](https://indianvisaonline.gov.in/evisa/tvoa.html). From news reports: the end of the Inner Line Permit for Indians in 2021 ([Deccan Herald](https://www.deccanherald.com/amp/story/india/indian-citizens-no-longer-need-inner-line-permit-to-visit-protected-areas-in-ladakh-1017167.html)) and the Manali–Leh road in 2026 (The Tribune, [12 May](https://www.tribuneindia.com/news/india/bro-reopens-manali-leh-national-highway-after-42-day-clear-up/) and [16 May](https://www.tribuneindia.com/news/himachal/manali-leh-road-reopens-for-light-vehicles-via-baralacha-la/)). Not confirmed on an official page: the 2027 opening dates of Zoji La and the Manali–Leh road, the permit fee amounts, and the foreigners' group size and permit length. Roads, permits and flights change, so check before you travel.
