@@ -1,8 +1,9 @@
 ---
-seo_title: Uzbekistan trip from India 2026: e-visa, Samarkand, Bukhara
+seo_title: Uzbekistan trip cost from India 2026: e-visa, 7-day plan
 title: Uzbekistan trip from India: the e-visa, direct flights to Tashkent, a 7-day Samarkand and Bukhara plan and the best time to go
 description: Plan an Uzbekistan trip from India: the Uzbekistan e-visa for Indians on the official portal (US$20 single entry, stay up to 30 days, apply at least 3 working days ahead), 5-day visa-free transit, direct flights from Delhi and Mumbai to Tashkent, a 7-day Tashkent, Samarkand, Bukhara and Khiva plan by fast train, the weather by month, and veg food tips.
 date: 2026-11-23
+updated: 2026-12-01
 place: Uzbekistan
 best: April to early June and September to October, when days are warm and nights mild; July and August are hot and dry, and December to February is cold, often near freezing at night
 photo: samarkand-registan
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=An e-visa online, on the official portal e-visa.gov.uz | e-Visa fee=US$20 single entry, US$35 double, US$50 multiple | Stay=Up to 30 days; enter within 90 days | Apply=At least 3 working days before you arrive; decided in 2 working days | Direct flights=Uzbekistan Airways from Delhi and Mumbai, IndiGo from Mumbai, and others from Delhi and Hyderabad to Tashkent | Weather in December=Tashkent about 9 °C by day and 0 °C at night | Time=India is 30 minutes ahead of Uzbekistan | Money=Uzbek som (UZS)
 ---
 Uzbekistan is one of the most talked-about new trips for Indians: the blue-tiled madrasas of the Registan in Samarkand, the old city of Bukhara, the walled town of Khiva, and the metro stations and bazaars of Tashkent. It's about 1,580 km from Delhi, under 3 hours by direct flight, and Indians can get an e-visa online in a few days. There are many links with India too: Babur, who founded the Mughal empire, was born in the Fergana Valley, and Indian films are popular. This guide covers the visa, flights, a 7-day plan by fast train, the weather by month, getting around and food for vegetarians.
+
+**In short:** Indians can get an Uzbekistan e-visa online: the consular fee is US$20 for a single entry, says the official portal (checked 1 Dec 2026), for a stay of up to 30 days. Seven days covers Tashkent, Samarkand, Bukhara and Khiva by fast train. April to early June and September to October are the best months.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Going in winter? Read our guide to [winter clothes](../guides/winter-clothes-for-hill-trips.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html).
 
@@ -58,7 +61,18 @@ Compare flights to Uzbekistan:
 
 [[fly:Uzbekistan]]
 
-## A 7-day Uzbekistan itinerary: Tashkent, Samarkand, Bukhara and Khiva
+## Uzbekistan trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. These official fees don't change with the season (checked 1 Dec 2026):
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| e-Visa, single entry | US$20 consular fee; the bank may add a fee | e-visa.gov.uz |
+| e-Visa, double or multiple entry | US$35 double, US$50 multiple (read 23 Nov 2026) | e-visa.gov.uz |
+
+The big costs are flights, hotels, fast-train tickets between the cities and guided tours. Direct flights are short; check the bag allowance before you compare fares, for example in the [IndiGo international baggage rules](../baggage/indigo-international.html). Going in winter? Pack with our [snow trip packing list](../guides/snow-trip-packing-list.html), or use the [full travel packing checklist](../packing/index.html) for spring and autumn.
+
+## Uzbekistan trip plan: a 7-day itinerary with Tashkent, Samarkand, Bukhara and Khiva
 
 Most first trips from India spend a week on the Silk Road cities, travelling between them by train. This plan starts and ends in Tashkent.
 
@@ -83,7 +97,7 @@ Prefer a package with trains, hotels and guides booked for you? Compare packages
 
 [[tours:Uzbekistan]]
 
-## Uzbekistan weather by month, and the best time to go
+## Best time to visit Uzbekistan from India: the weather by month
 
 Long-term averages from Uzhydromet, Uzbekistan's weather service, published by the World Meteorological Organization:
 
@@ -168,9 +182,9 @@ For what to buy, see the [full travel packing checklist](../packing/index.html).
 
 ## Questions
 
-### Do Indians need a visa for Uzbekistan?
+### Is Uzbekistan visa free for Indians?
 
-Yes. Indians can apply for an Uzbekistan e-visa online on the official portal, e-visa.gov.uz, at least 3 working days before they arrive. Indians can also transit Uzbek airports without a visa for up to 5 days with an onward ticket.
+No, except for a 5-day airport transit. Indians can apply for an Uzbekistan e-visa online on the official portal, e-visa.gov.uz, at least 3 working days before they arrive. Indians can also transit Uzbek airports without a visa for up to 5 days with an onward ticket.
 
 ### What is the Uzbekistan visa fee for Indians?
 
@@ -208,6 +222,18 @@ It takes some planning: most dishes have meat. Ask for vegetable samsa, salads, 
 
 India is 30 minutes ahead of Uzbekistan, all year.
 
+### How much does an Uzbekistan trip from India cost for a couple?
+
+It depends on the season, your city, the hotels and the trains, so we don't quote a price. The fixed cost per person is the e-visa: US$20 for a single entry, says the official portal. Add your own flight, hotel, train and tour quotes for two to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Is Uzbekistan safe for Indians?
+
+Uzbekistan is a popular new trip from India. Carry your passport and e-visa, agree shared-taxi fares first, change money at ATMs or exchange counters, not with people on the street, and dress modestly at mosques. Emergency numbers: police 102, ambulance 103 and fire 101.
+
+### What should women wear in Uzbekistan?
+
+Normal casual clothes are fine in the cities. At mosques and mausoleums, cover your shoulders and knees and carry a scarf. Add light layers in spring and autumn, and a warm jacket, thermals, a cap and gloves from December to February.
+
 ## Sources
 
-Checked on 23 Nov 2026: Uzbekistan's official [e-visa portal](https://e-visa.gov.uz/) and its [what you need to know](https://e-visa.gov.uz/what-you-need-to-know) terms (US$20 single, US$35 double, US$50 multiple entry; apply at least 3 working days ahead; decided in 2 working days; stay up to 30 days; valid for entry within 90 days; photo 35 × 45 mm; printed or electronic e-visa); the Embassy of Uzbekistan in New Delhi, [consular section](https://www.uzbekembassy.in/consular-section/) (India on the e-visa list and the 5-day visa-free transit list; embassy documents and fees) and its [visa information for Indian citizens](https://www.uzbekembassy.in/important-visa-information-for-indian-citizens-travelling-to-uzbekistan/) (embassy visa in about 2 working days); averages for [Tashkent](https://worldweather.wmo.int/en/city.html?cityId=115) and [Samarkand](https://worldweather.wmo.int/en/city.html?cityId=116) from Uzhydromet on the WMO's World Weather Information Service; flights from the Wikipedia page of [Tashkent International Airport](https://en.wikipedia.org/wiki/Tashkent_International_Airport). Not confirmed on an official page: train times and timetables, flight times, and the rules for registering your stay. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Uzbekistan e-visa portal: what you need to know](https://e-visa.gov.uz/what-you-need-to-know) (consular fee US$20). Checked on 23 Nov 2026: Uzbekistan's official [e-visa portal](https://e-visa.gov.uz/) and its [what you need to know](https://e-visa.gov.uz/what-you-need-to-know) terms (US$20 single, US$35 double, US$50 multiple entry; apply at least 3 working days ahead; decided in 2 working days; stay up to 30 days; valid for entry within 90 days; photo 35 × 45 mm; printed or electronic e-visa); the Embassy of Uzbekistan in New Delhi, [consular section](https://www.uzbekembassy.in/consular-section/) (India on the e-visa list and the 5-day visa-free transit list; embassy documents and fees) and its [visa information for Indian citizens](https://www.uzbekembassy.in/important-visa-information-for-indian-citizens-travelling-to-uzbekistan/) (embassy visa in about 2 working days); averages for [Tashkent](https://worldweather.wmo.int/en/city.html?cityId=115) and [Samarkand](https://worldweather.wmo.int/en/city.html?cityId=116) from Uzhydromet on the WMO's World Weather Information Service; flights from the Wikipedia page of [Tashkent International Airport](https://en.wikipedia.org/wiki/Tashkent_International_Airport). Not confirmed on an official page: train times and timetables, flight times, and the rules for registering your stay. Rules change, so check before you travel.

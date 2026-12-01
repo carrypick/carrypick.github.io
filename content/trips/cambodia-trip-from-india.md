@@ -1,15 +1,18 @@
 ---
-seo_title: Cambodia trip from India 2026: e-visa, Angkor Wat, 6-day plan
+seo_title: Cambodia trip cost from India 2026: e-visa, Angkor Wat, 6 days
 title: Cambodia trip from India: the e-visa, Angkor Wat tickets, flights, a 6-day plan and the best time to go
 description: Plan a Cambodia trip from India: the Cambodia e-visa for Indians on the official site (US$30, single entry, 1 month's stay, 3 business days), the e-Arrival form, Angkor Pass prices from the official Angkor Enterprise site, direct flights from Delhi to Phnom Penh, a 6-day Siem Reap and Phnom Penh plan, the weather by month, veg food tips and the Indian Embassy's job-scam warning.
 date: 2026-11-23
+updated: 2026-12-01
 place: Cambodia
 best: November to February, the dry and slightly cooler months; March to May is very hot, and the rains are heaviest from June to October
 photo: angkor-wat
 packing: abroad
-glance: Visa for Indians=An e-visa online, on the official site evisa.gov.kh, before you travel | e-Visa fee=US$30, single entry, stay up to 1 month (read 23 Nov 2026) | Processing=3 business days | Before you fly=Fill in the free e-Arrival form within 7 days before you arrive | Angkor Pass=US$37 for 1 day, US$62 for 3 days, US$72 for 7 days, on the official Angkor Enterprise site | Weather in December=Siem Reap about 31 °C by day and 20 °C at night, almost no rain | Time=Cambodia is 1 hour 30 minutes ahead of India | Money=Cambodian riel (KHR); US dollars are widely used
+glance: Visa for Indians=An e-visa online, on the official site evisa.gov.kh, before you travel | e-Visa fee=US$30, single entry, stay up to 1 month (read 1 Dec 2026) | Processing=3 business days | Before you fly=Fill in the free e-Arrival form within 7 days before you arrive | Angkor Pass=US$37 for 1 day, US$62 for 3 days, US$72 for 7 days, on the official Angkor Enterprise site | Weather in December=Siem Reap about 31 °C by day and 20 °C at night, almost no rain | Time=Cambodia is 1 hour 30 minutes ahead of India | Money=Cambodian riel (KHR); US dollars are widely used
 ---
 Cambodia is the home of Angkor Wat, one of the largest temple complexes in the world, and one of the easiest short trips abroad from India: a flight of about 4 to 5 hours from Delhi, an e-visa online, and the temples, the jungle-covered ruins of Ta Prohm and the faces of the Bayon in a few days. Add Phnom Penh, the capital, for its Royal Palace and riverside, or combine Cambodia with Vietnam or Thailand. This guide covers the visa, flights, Angkor tickets, a 6-day plan, the weather by month, getting around and food for vegetarians.
+
+**In short:** Indians need a Cambodia e-visa: US$30, single entry, a stay of up to 1 month, ready in 3 business days, says the official site (checked 1 Dec 2026). An Angkor Pass costs US$37 for 1 day. Five or six days covers Siem Reap and Phnom Penh, and November to February is the best time to go.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html). Cambodia is often combined with [Vietnam](vietnam-trip-from-india.html) or [Thailand](thailand-trip-from-india.html).
 
@@ -19,7 +22,7 @@ Plan your budget with our [trip budget calculator](../tools/trip-budget-calculat
 
 ## Cambodia visa for Indians
 
-Indians need a visa for Cambodia; India isn't on its list of visa-exempt countries, which covers Southeast Asian neighbours only. The easiest way is the **Cambodia e-visa** (Visa T, the tourist visa) on the official site of Cambodia's Ministry of Foreign Affairs. The site lists (page last updated 1 Jan 2025, read 23 Nov 2026):
+Indians need a visa for Cambodia; India isn't on its list of visa-exempt countries, which covers Southeast Asian neighbours only. The easiest way is the **Cambodia e-visa** (Visa T, the tourist visa) on the official site of Cambodia's Ministry of Foreign Affairs. The site lists (page last updated 1 Jan 2025, read 1 Dec 2026):
 
 - **Apply only on the official site, [evisa.gov.kh](https://www.evisa.gov.kh/).** Many other websites look official and charge extra.
 - **e-Visa fee:** US$30, paid online by Visa or Mastercard credit card.
@@ -60,7 +63,7 @@ Compare flights to Cambodia:
 
 Angkor Archaeological Park covers about 400 km² of temples and forest, the remains of the capitals of the Khmer Empire from the 9th to the 15th century, says UNESCO. You need an **Angkor Pass** to visit. Buy it only from **Angkor Enterprise**, the official ticket office: on [its website](https://www.angkorenterprise.gov.kh/en/available-tickets), in its mobile app, or at the ticket counter in Siem Reap.
 
-Prices on the official site, read 23 Nov 2026:
+Prices on the official site, read 1 Dec 2026:
 
 | Ticket | Price | Use it within |
 |---|---|---|
@@ -77,7 +80,18 @@ Prices on the official site, read 23 Nov 2026:
 - **3-day and 7-day passes need a photo** for identification; the 1-day pass doesn't.
 - **What each pass covers:** a 1-day pass suits the "Small Circuit" (Angkor Wat, the Bayon, Ta Prohm, Phnom Bakheng and more). With 3 or 7 days you can add the "Grand Circuit" (Preah Khan, Neak Pean, Ta Som, East Mebon, Pre Rup and more).
 
-## A 6-day Cambodia itinerary: Siem Reap and Phnom Penh
+## Cambodia trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. These official fees don't change with the season (checked 1 Dec 2026):
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| Tourist e-visa (Visa T) | US$30, single entry, stay up to 1 month | evisa.gov.kh |
+| Angkor Pass | US$37 for 1 day, US$62 for 3 days, US$72 for 7 days; children under 12 free | Angkor Enterprise |
+
+The big costs are flights, hotels, a tuk-tuk or car with a driver at Angkor, and the flight or bus to Phnom Penh. Most routes from India connect in Bangkok, Kuala Lumpur, Singapore or Ho Chi Minh City; see the [Thai Airways](../baggage/thai-airways.html), [Malaysia Airlines](../baggage/malaysia-airlines.html), [Singapore Airlines](../baggage/singapore-airlines.html) or [VietJet](../baggage/vietjet.html) baggage rules. Combining Cambodia with Vietnam? Pack with our [Vietnam packing list](../guides/vietnam-packing-list.html).
+
+## Cambodia trip plan: a 6-day itinerary with Siem Reap and Phnom Penh
 
 Most first trips from India spend 3 days at Angkor and 2 in Phnom Penh. Fly into one city and out of the other, or take the bus or a domestic flight between them.
 
@@ -103,7 +117,7 @@ Prefer a package with hotels, transfers and a guide at Angkor booked for you? Co
 
 [[activities:Cambodia]]
 
-## Cambodia weather by month, and the best time to go
+## Best time to visit Cambodia from India: the weather by month
 
 Long-term averages (1982–2024) from Cambodia's Ministry of Water Resources and Meteorology, published by the World Meteorological Organization:
 
@@ -185,13 +199,13 @@ For what to buy, see the [full travel packing checklist](../packing/index.html).
 
 ## Questions
 
-### Do Indians need a visa for Cambodia?
+### Is Cambodia visa free for Indians?
 
-Yes. Indians can apply for a Cambodia e-visa online on the official site, evisa.gov.kh, before they travel. It costs US$30, gives one entry and a stay of up to 1 month, and takes 3 business days.
+No. Indians need a visa, and can apply for a Cambodia e-visa online on the official site, evisa.gov.kh, before they travel. It costs US$30, gives one entry and a stay of up to 1 month, and takes 3 business days.
 
 ### What is the Cambodia visa fee for Indians?
 
-US$30 for the tourist e-visa, says the official site (page last updated 1 Jan 2025, read 23 Nov 2026). You pay online by Visa or Mastercard.
+US$30 for the tourist e-visa, says the official site (page last updated 1 Jan 2025, read 1 Dec 2026). You pay online by Visa or Mastercard.
 
 ### How long does the Cambodia e-visa take?
 
@@ -207,11 +221,11 @@ A recent passport-size photo in digital format, as a JPEG or PNG file, says the 
 
 ### How much is the Angkor Wat ticket?
 
-On the official Angkor Enterprise site (read 23 Nov 2026), the Angkor Pass costs US$37 for 1 day, US$62 for 3 days and US$72 for 7 days. Children under 12 don't need a ticket.
+On the official Angkor Enterprise site (read 1 Dec 2026), the Angkor Pass costs US$37 for 1 day, US$62 for 3 days and US$72 for 7 days. Children under 12 don't need a ticket.
 
 ### How much does a Cambodia trip from India cost?
 
-It depends on your dates, hotels and how long you stay. Add your own flight, hotel, food, visa and Angkor Pass amounts to our [trip budget calculator](../tools/trip-budget-calculator.html), and split the total with friends or family.
+It depends on your dates, hotels and how long you stay, so we don't quote a price. Fixed costs per person are the e-visa (US$30) and the Angkor Pass (US$37 for 1 day, US$62 for 3 days), on the official sites. Add your own flight, hotel, food, visa and Angkor Pass amounts to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person or a couple, and split the total with friends or family.
 
 ### Are there direct flights from India to Cambodia?
 
@@ -229,6 +243,14 @@ Five or six days: three at Angkor from Siem Reap and two in Phnom Penh. With mor
 
 Cambodia is 1 hour 30 minutes ahead of India all year.
 
+### Is Cambodia safe for Indian tourists?
+
+Cambodia is a popular short trip from India, with most visitors in Siem Reap and Phnom Penh. Buy the e-visa only on evisa.gov.kh and the Angkor Pass only from Angkor Enterprise, agree tuk-tuk prices first, and never accept a job offer on a tourist visa: the Indian Embassy warns about job scams. Emergency numbers: police 117, ambulance 119. Save the [Embassy of India, Phnom Penh](https://embindpp.gov.in/) contact details.
+
+### What should I wear to Angkor Wat?
+
+Clothes that cover your shoulders and knees: a T-shirt and long trousers or a long skirt. Visitors in short shorts or sleeveless tops can be stopped at Angkor Wat's upper level. Add a sun hat, sunscreen and shoes with grip for steep temple steps.
+
 ## Sources
 
-Checked on 23 Nov 2026: Cambodia's official [e-Visa site](https://www.evisa.gov.kh/) and its [Visa T (tourist visa) page](https://www.evisa.gov.kh/information/tourist_visa/4) (last updated 1 Jan 2025: US$30, single entry, valid 3 months from issue, stay 1 month, 3 business days, passport valid more than 6 months on entry, digital JPEG or PNG photo, Visa or Mastercard; visa-exempt countries; e-visa entry ports and the temporary closure of Cham Yeam and Poipet; e-Arrival for all travellers within 7 days before arrival); Angkor Enterprise's [available tickets](https://www.angkorenterprise.gov.kh/en/available-tickets) and [FAQs](https://www.angkorenterprise.gov.kh/en/faqs) (pass prices, validity, opening hours, children under 12, photos, sunset entry, circuits); [UNESCO's Angkor page](https://whc.unesco.org/en/list/668/); averages for [Siem Reap](https://worldweather.wmo.int/en/city.html?cityId=347) and [Phnom Penh](https://worldweather.wmo.int/en/city.html?cityId=348) from the Ministry of Water Resources and Meteorology on the WMO's World Weather Information Service (1982–2024); flights from the Wikipedia pages of [Techo International Airport](https://en.wikipedia.org/wiki/Techo_International_Airport) and [Siem Reap–Angkor International Airport](https://en.wikipedia.org/wiki/Siem_Reap%E2%80%93Angkor_International_Airport); the [Embassy of India, Phnom Penh](https://embindpp.gov.in/) and its advisory on jobs in Cambodia. Not confirmed on an official page: a visa on arrival for Indians, whether IndiGo's Kolkata–Siem Reap flight is running now, and flight times. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Cambodia e-Visa: tourist visa (Visa T)](https://www.evisa.gov.kh/information/tourist_visa/4) (US$30; page last updated 1 Jan 2025); [Angkor Enterprise: available tickets](https://www.angkorenterprise.gov.kh/en/available-tickets) (US$37, US$62, US$72) and [FAQ](https://www.angkorenterprise.gov.kh/en/faqs) (children under 12). Checked on 23 Nov 2026: Cambodia's official [e-Visa site](https://www.evisa.gov.kh/) and its [Visa T (tourist visa) page](https://www.evisa.gov.kh/information/tourist_visa/4) (last updated 1 Jan 2025: US$30, single entry, valid 3 months from issue, stay 1 month, 3 business days, passport valid more than 6 months on entry, digital JPEG or PNG photo, Visa or Mastercard; visa-exempt countries; e-visa entry ports and the temporary closure of Cham Yeam and Poipet; e-Arrival for all travellers within 7 days before arrival); Angkor Enterprise's [available tickets](https://www.angkorenterprise.gov.kh/en/available-tickets) and [FAQs](https://www.angkorenterprise.gov.kh/en/faqs) (pass prices, validity, opening hours, children under 12, photos, sunset entry, circuits); [UNESCO's Angkor page](https://whc.unesco.org/en/list/668/); averages for [Siem Reap](https://worldweather.wmo.int/en/city.html?cityId=347) and [Phnom Penh](https://worldweather.wmo.int/en/city.html?cityId=348) from the Ministry of Water Resources and Meteorology on the WMO's World Weather Information Service (1982–2024); flights from the Wikipedia pages of [Techo International Airport](https://en.wikipedia.org/wiki/Techo_International_Airport) and [Siem Reap–Angkor International Airport](https://en.wikipedia.org/wiki/Siem_Reap%E2%80%93Angkor_International_Airport); the [Embassy of India, Phnom Penh](https://embindpp.gov.in/) and its advisory on jobs in Cambodia. Not confirmed on an official page: a visa on arrival for Indians, whether IndiGo's Kolkata–Siem Reap flight is running now, and flight times. Rules change, so check before you travel.

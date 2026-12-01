@@ -1,8 +1,9 @@
 ---
-seo_title: Georgia trip from India 2026: e-visa, itinerary, December snow
+seo_title: Georgia trip cost from India 2026: e-visa, 6-day plan, snow
 title: Georgia trip from India: the e-visa, a 6-day plan and Georgia in December
 description: Plan a Georgia trip from India: the Georgian e-visa for Indians (US$20 plus a 2% service fee and a US$15 DuVerify step), visa-free entry for 90 days in 180 with a valid US, UK, EU or Schengen visa or residence permit, flights from India, a 6-day Tbilisi, Kazbegi and Kakheti plan, Gudauri skiing and Georgia in December, and veg food tips.
 date: 2026-11-21
+updated: 2026-12-01
 place: Georgia
 best: May to October for sightseeing and Kazbegi; late December to March for snow and skiing in Gudauri
 photo: georgia-gergeti
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Georgian e-visa online, US$20 plus a 2% service fee, plus the US$15 DuVerify step | With a US, UK, EU or Schengen visa=No Georgian visa needed: up to 90 days in any 180 | Decision time=At least 5 working days | Weather in December=Tbilisi about 4 °C on average | Ski season=Opens on 20 December 2026 in Gudauri and Bakuriani | Time=India is 1 hour 30 minutes ahead of Georgia | Money=Georgian lari (₾, GEL)
 ---
 Georgia, the small country between the Black Sea and the Caucasus mountains, has become a popular trip abroad for Indians: old churches on mountain tops, the old town of Tbilisi, wine villages, and snow and skiing in winter. Indians apply for a Georgian e-visa online, and those with a valid US, UK, EU or Schengen visa or residence permit don't need one at all. This guide covers the visa, flights, a 6-day plan, Georgia in December, skiing at Gudauri, getting around and food for vegetarians.
+
+**In short:** most Indians need a Georgian e-visa: US$20 plus a 2% service fee, then the US$15 DuVerify step, says the official portal (checked 1 Dec 2026). With a valid US, UK, EU or Schengen visa or residence permit, you don't need one. Six or seven days covers Tbilisi, Kazbegi and Kakheti. May to October is best for sightseeing, and December to March for snow.
 
 Packing for the trip? Use our [checklist for trips abroad](../tools/packing-list-maker.html#abroad), and for a winter trip our guide to [winter clothes for snow and hill trips](../guides/winter-clothes-for-hill-trips.html). Checking other countries? See which ones let Indians in without a visa in our [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html). Comparing trips abroad? See all our [international trips from India](international-trips-from-india.html).
 
@@ -54,7 +57,18 @@ Compare flights to Georgia:
 
 [[fly:Georgia]]
 
-## A 6-day Georgia itinerary
+## Georgia trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. These official fees don't change with the season (checked 1 Dec 2026):
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| e-Visa | US$20 plus a 2% service fee, not refunded if refused | evisa.gov.ge FAQ |
+| DuVerify step (mandatory, within 24 hours) | US$15 per person | evisa.gov.ge application page |
+
+The big costs are flights (one stop, through the Gulf or Istanbul), hotels and day tours to Kazbegi or Kakheti. Low-cost fares to the Gulf may have no checked bag, so check the [flydubai](../baggage/flydubai.html), [Air Arabia](../baggage/air-arabia.html), [Qatar Airways](../baggage/qatar-airways.html) or [Turkish Airlines](../baggage/turkish-airlines.html) baggage rules before you compare. Going in winter? Pack with our [snow trip packing list](../guides/snow-trip-packing-list.html).
+
+## Georgia trip plan: a 6-day itinerary
 
 Most first trips from India spend 5 to 7 days: Tbilisi, the mountains of Kazbegi and a day in the wine region. This plan keeps the long drives on separate days.
 
@@ -79,7 +93,7 @@ Prefer a package with hotels, transfers and day trips booked for you? Compare pa
 
 [[tours:Georgia]]
 
-## Georgia weather in December and the best time to go
+## Best time to visit Georgia from India, and the weather in December
 
 Long-term averages for Tbilisi from Georgia's hydrometeorology department, published by the World Meteorological Organization:
 
@@ -169,9 +183,9 @@ For what to buy, see our guide to [winter clothes for snow and hill trips](../gu
 
 ## Questions
 
-### Do Indians need a visa for Georgia?
+### Is Georgia visa free for Indians?
 
-Yes, unless you hold a valid visa or residence permit of a country on Georgia's list, such as the USA, the UK or a Schengen country. Most Indians apply for an e-visa on Georgia's official portal, evisa.gov.ge, before they travel.
+No, not for most Indians. You need a visa unless you hold a valid visa or residence permit of a country on Georgia's list, such as the USA, the UK or a Schengen country. Most Indians apply for an e-visa on Georgia's official portal, evisa.gov.ge, before they travel.
 
 ### Can Indians with a US, UK or Schengen visa enter Georgia without a visa?
 
@@ -205,6 +219,22 @@ Yes. Khachapuri (cheese bread), lobio (bean stew), badrijani (aubergine with wal
 
 India is 1 hour 30 minutes ahead of Georgia.
 
+### How much does a Georgia trip from India cost for a couple?
+
+It depends on the season, your city, the hotels and the tours, so we don't quote a price. Fixed costs per person are the e-visa (US$20 plus a 2% service fee) and the DuVerify step (US$15), says the official portal; with a valid US, UK or Schengen visa you pay neither. Add your own quotes for two to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Which month is best to visit Georgia from India?
+
+May to October for sightseeing, the Kazbegi road and the wine villages; September and October are the grape harvest. For snow and skiing, go from December to March, when Gudauri and Bakuriani are open. Tbilisi averages about 4 °C in December.
+
+### Is Georgia safe for Indian tourists?
+
+Georgia is a popular trip from India. Use ride-hailing apps for taxis in Tbilisi, check the road and weather before a mountain day in winter, and carry your insurance papers, which the border can ask for. Save the contact details of the [Embassy of India, Tbilisi](https://www.eoitbilisi.gov.in/).
+
+### What should I wear in Georgia in December?
+
+A warm padded jacket, thermal innerwear, a sweater or fleece, gloves, a woolly cap and waterproof boots with a good grip. Women should carry a scarf for churches. See our [snow trip packing list](../guides/snow-trip-packing-list.html).
+
 ## Sources
 
-Checked on 21 Nov 2026: Georgia's official [e-visa portal](https://www.evisa.gov.ge/GeoVisa/en/VisaApp), its [FAQ](https://www.evisa.gov.ge/GeoVisa/en/Home/FAQ) (fee, decision time, passport, 90 days in 180) and its [list of documents by country](https://www.evisa.gov.ge/geovisa/countries/index.html); [Government of Georgia Ordinance No. 256](https://matsne.gov.ge/en/document/view/2867377) on visa-free entry for holders of listed visas and residence permits (as amended on 17 Apr 2025); the [Ministry of External Affairs: India–Georgia bilateral brief](https://www.mea.gov.in/Portal/ForeignRelation/India-Georgia.pdf) (July 2026; flights and the embassy); [Mountain Trails Agency: ski season 2026–27](https://mta.ski/en/news/skiseason2027) (28 Oct 2026); [Tbilisi averages from Georgia's hydrometeorology department](https://worldweather.wmo.int/en/city.html?cityId=209) on the WMO's World Weather Information Service; [Embassy of Georgia in India: bringing medicines into Georgia](https://india.mfa.gov.ge/en/tsamlebis-saqartveloshi-shemotanis-da-saqartvelodan-gatanis-tsesi); [Tbilisi Transport Company: fares](https://ttc.com.ge/en/fares); flights from the Wikipedia pages of [Tbilisi International Airport](https://en.wikipedia.org/wiki/Tbilisi_International_Airport) and [Batumi International Airport](https://en.wikipedia.org/wiki/Batumi_International_Airport); winter closures of the Gudauri–Kobi road from reports by Georgia's public broadcaster. Not confirmed on an official page: how many days the e-visa gives for each trip, the ski season's closing date, and Tbilisi's daytime and night temperatures. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Georgian e-visa portal: FAQ](https://www.evisa.gov.ge/GeoVisa/en/Home/FAQ) ("20 USD + 2% service fee", not refundable) and [application page](https://www.evisa.gov.ge/GeoVisa/en/VisaApp) (DuVerify, "15USD per applicant"). Checked on 21 Nov 2026: Georgia's official [e-visa portal](https://www.evisa.gov.ge/GeoVisa/en/VisaApp), its [FAQ](https://www.evisa.gov.ge/GeoVisa/en/Home/FAQ) (fee, decision time, passport, 90 days in 180) and its [list of documents by country](https://www.evisa.gov.ge/geovisa/countries/index.html); [Government of Georgia Ordinance No. 256](https://matsne.gov.ge/en/document/view/2867377) on visa-free entry for holders of listed visas and residence permits (as amended on 17 Apr 2025); the [Ministry of External Affairs: India–Georgia bilateral brief](https://www.mea.gov.in/Portal/ForeignRelation/India-Georgia.pdf) (July 2026; flights and the embassy); [Mountain Trails Agency: ski season 2026–27](https://mta.ski/en/news/skiseason2027) (28 Oct 2026); [Tbilisi averages from Georgia's hydrometeorology department](https://worldweather.wmo.int/en/city.html?cityId=209) on the WMO's World Weather Information Service; [Embassy of Georgia in India: bringing medicines into Georgia](https://india.mfa.gov.ge/en/tsamlebis-saqartveloshi-shemotanis-da-saqartvelodan-gatanis-tsesi); [Tbilisi Transport Company: fares](https://ttc.com.ge/en/fares); flights from the Wikipedia pages of [Tbilisi International Airport](https://en.wikipedia.org/wiki/Tbilisi_International_Airport) and [Batumi International Airport](https://en.wikipedia.org/wiki/Batumi_International_Airport); winter closures of the Gudauri–Kobi road from reports by Georgia's public broadcaster. Not confirmed on an official page: how many days the e-visa gives for each trip, the ski season's closing date, and Tbilisi's daytime and night temperatures. Rules change, so check before you travel.

@@ -1,8 +1,9 @@
 ---
-seo_title: Kazakhstan trip from India 2026: visa-free 14 days, Almaty
+seo_title: Kazakhstan trip cost from India 2026: visa-free, Almaty plan
 title: Kazakhstan trip from India: the visa-free rule, a 5-day Almaty plan and Almaty in winter
 description: Plan a Kazakhstan trip from India: no visa for Indians for up to 14 days at a time (42 days in 180), direct flights from Delhi and Mumbai to Almaty, a 5-day Almaty itinerary with Shymbulak, Kok Tobe and Charyn Canyon, Almaty weather in winter, getting around, and veg food tips.
 date: 2026-11-21
+updated: 2026-12-01
 place: Kazakhstan
 best: June to September for lakes and hikes; December to March for snow near Almaty
 photo: big-almaty-lake
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Not needed for up to 14 days at a time, and 42 days in any 180 | Longer stay=Apply for a Kazakh visa or e-visa before you go | Weather in December=Almaty about 0 °C by day and −9 °C at night | Time=India is 30 minutes ahead of Kazakhstan | Money=Kazakh tenge (₸, KZT) | Direct flights=From Delhi and Mumbai to Almaty
 ---
 Kazakhstan has become a favourite short trip abroad for Indians: there are direct flights from Delhi and Mumbai to Almaty, and Indians don't need a visa for a stay of up to 14 days. Almaty sits right below snowy mountains, so in one trip you get a modern city, a ski resort in the mountains just above the city, lakes and canyons. This guide covers the visa rule, flights, a 5-day Almaty plan, Almaty in winter, snow and skiing, getting around and food for vegetarians.
+
+**In short:** Indians can visit Kazakhstan without a visa for up to 14 days at a time, and 42 days in any 180, says Kazakhstan's embassy in New Delhi (checked 1 Dec 2026). Five days is enough for Almaty and the mountains. December to February is the snow season, and June to September is best for lakes and canyons.
 
 Packing for the trip? Use our [checklist for trips abroad](../tools/packing-list-maker.html#abroad), and for a winter trip our guide to [winter clothes for snow and hill trips](../guides/winter-clothes-for-hill-trips.html). Checking other countries? See which ones let Indians in without a visa in our [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html). Comparing trips abroad? See all our [international trips from India](international-trips-from-india.html).
 
@@ -48,7 +51,18 @@ Compare flights to Kazakhstan:
 
 [[fly:Kazakhstan]]
 
-## A 5-day Almaty itinerary
+## Kazakhstan trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. These official fees don't change with the season (checked 1 Dec 2026):
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| Visa, up to 14 days | None: visa-free for Indians | Embassy of Kazakhstan, New Delhi |
+| Tourist visa, for longer stays | US$60 single entry, US$90 multiple entry (consular fee) | Embassy of Kazakhstan, New Delhi: consular page |
+
+The big costs are flights, hotels, ski passes and gear hire at Shymbulak, and day tours to the lakes and canyons. Check the bag allowance before you compare fares: see the [IndiGo international baggage rules](../baggage/indigo-international.html), and wear your heavy jacket on the plane. Going for snow? Pack with our [snow trip packing list](../guides/snow-trip-packing-list.html).
+
+## Kazakhstan trip plan: a 5-day Almaty itinerary
 
 Most Indians spend 4 to 6 days in and around Almaty. This plan works all year; the winter notes are below the table.
 
@@ -72,7 +86,7 @@ Prefer a package with hotels, transfers and day trips booked for you? Compare pa
 
 [[tours:Kazakhstan]]
 
-## Almaty weather in winter and the best time to go
+## Best time to visit Kazakhstan from India, and Almaty in winter
 
 Averages from Kazhydromet, Kazakhstan's weather service, published by the World Meteorological Organization:
 
@@ -198,6 +212,22 @@ It takes some planning. Kazakh food is mostly meat, but Almaty has many Indian r
 
 India is 30 minutes ahead of Kazakhstan. Since 1 March 2024 all of Kazakhstan uses one time zone, UTC+5.
 
+### How much does a Kazakhstan trip from India cost for a couple?
+
+It depends on the season, your city, the hotels and whether you ski, so we don't quote a price. There's no visa fee for a stay of up to 14 days. Add your own flight, hotel and tour quotes for two to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### What is the best time to visit Kazakhstan from India for snowfall?
+
+December to February. Almaty averages about 0 °C by day and −9 °C at night in December, and the mountains above the city are colder, with skiing at Shymbulak. For lakes, canyons and hikes, go from June to September.
+
+### Is Kazakhstan safe for Indians?
+
+Kazakhstan is a popular short trip from India. Carry your passport, return ticket and hotel bookings, leave before your 14 days end, and check the forecast before a mountain day. The Embassy of India in Astana publishes an [advisory for Indian travellers](https://www.indembastana.gov.in/page/advisory-to-indian-travellers-in-kazakhstan/); read it before you go.
+
+### What should I wear in Kazakhstan in December?
+
+A warm padded jacket, thermal innerwear, a sweater or fleece, gloves, a woolly cap, a scarf and waterproof boots with a good grip. Nights in Almaty are below freezing. See our [snow trip packing list](../guides/snow-trip-packing-list.html).
+
 ## Sources
 
-Checked on 21 Nov 2026: the [Embassy of Kazakhstan in New Delhi: visa-free regime for Indian citizens](https://www.gov.kz/memleket/entities/mfa-delhi/press/news/details/398872?lang=en) (11 Jul 2022) and its [visa page](https://www.gov.kz/memleket/entities/mfa-delhi/press/article/details/204180?lang=en) (21 May 2025; e-visa and fees); the [Embassy of India, Astana: visa-free travel for Indians for up to 14 days](https://www.indembastana.gov.in/page/kazakhstan-introduced-visa-free-travel-for-citizens-of-india-for-up-to-14-days/), its [advisory to Indian travellers](https://www.indembastana.gov.in/page/advisory-to-indian-travellers-in-kazakhstan/) (undated) and its [contact page](https://www.indembastana.gov.in/page/contact-us/); [Kazakh Invest: registration of foreign citizens](https://invest.gov.kz/invest-guide/arrival/registration-of-foreign-citizens/); the Ministry of Foreign Affairs of Kazakhstan on the [single time zone from 1 March 2024](https://www.gov.kz/org/mfa-jakarta/press/news/details/715495?lang=en); [eGov: rules for importing goods](https://egov.kz/cms/en/articles/customs/rules-for-importing-goods) (cash declaration); Kazhydromet averages for [Almaty](https://worldweather.wmo.int/en/city.html?cityId=152) and [Astana](https://worldweather.wmo.int/en/city.html?cityId=153) on the WMO's World Weather Information Service; direct flights from the Wikipedia page of [Almaty International Airport](https://en.wikipedia.org/wiki/Almaty_International_Airport); the Shymbulak season opening and the Medeu rink closure from Kazakh news reports (18 Nov 2026 and 14 Dec 2025). Not confirmed on an official page: Shymbulak's lift hours and dates, and winter access to Big Almaty Lake. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Embassy of Kazakhstan, New Delhi: visa-free regime for Indians](https://www.gov.kz/memleket/entities/mfa-delhi/press/news/details/398872?lang=en) (14 days, 42 in 180) and its [consular page](https://www.gov.kz/memleket/entities/mfa-delhi/press/article/details/204180?lang=en) (tourist visa US$60 single, US$90 multiple). Checked on 21 Nov 2026: the [Embassy of Kazakhstan in New Delhi: visa-free regime for Indian citizens](https://www.gov.kz/memleket/entities/mfa-delhi/press/news/details/398872?lang=en) (11 Jul 2022) and its [visa page](https://www.gov.kz/memleket/entities/mfa-delhi/press/article/details/204180?lang=en) (21 May 2025; e-visa and fees); the [Embassy of India, Astana: visa-free travel for Indians for up to 14 days](https://www.indembastana.gov.in/page/kazakhstan-introduced-visa-free-travel-for-citizens-of-india-for-up-to-14-days/), its [advisory to Indian travellers](https://www.indembastana.gov.in/page/advisory-to-indian-travellers-in-kazakhstan/) (undated) and its [contact page](https://www.indembastana.gov.in/page/contact-us/); [Kazakh Invest: registration of foreign citizens](https://invest.gov.kz/invest-guide/arrival/registration-of-foreign-citizens/); the Ministry of Foreign Affairs of Kazakhstan on the [single time zone from 1 March 2024](https://www.gov.kz/org/mfa-jakarta/press/news/details/715495?lang=en); [eGov: rules for importing goods](https://egov.kz/cms/en/articles/customs/rules-for-importing-goods) (cash declaration); Kazhydromet averages for [Almaty](https://worldweather.wmo.int/en/city.html?cityId=152) and [Astana](https://worldweather.wmo.int/en/city.html?cityId=153) on the WMO's World Weather Information Service; direct flights from the Wikipedia page of [Almaty International Airport](https://en.wikipedia.org/wiki/Almaty_International_Airport); the Shymbulak season opening and the Medeu rink closure from Kazakh news reports (18 Nov 2026 and 14 Dec 2025). Not confirmed on an official page: Shymbulak's lift hours and dates, and winter access to Big Almaty Lake. Rules change, so check before you travel.

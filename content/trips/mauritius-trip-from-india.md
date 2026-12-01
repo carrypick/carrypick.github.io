@@ -1,8 +1,9 @@
 ---
-seo_title: Mauritius trip from India 2026: visa, 5-day plan, honeymoon
+seo_title: Mauritius trip cost from India 2026: visa, 5-day honeymoon plan
 title: Mauritius trip from India: visa, a 5-day plan, honeymoon tips and the weather in December
 description: Plan a Mauritius trip from India: no visa needed for Indians (Mauritius Passport and Immigration Office) and what you must show on arrival, the free All-in-One Travel Digital Form, direct flights from Delhi, Mumbai, Chennai and Bengaluru, a 5-day itinerary with Grand Bassin, Chamarel, Le Morne and Île aux Cerfs, honeymoon tips, the weather in December from Mauritius Meteorological Services, and veg food.
 date: 2026-11-21
+updated: 2026-12-01
 place: Mauritius
 best: May to November is drier and less humid; December to April is hot, with more rain and the cyclone season
 photo: mauritius-le-morne-lagoon
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Not needed, says Mauritius's Passport and Immigration Office | Bring=Return ticket, hotel booking, enough money, passport valid for your whole stay | Travel form=All-in-One Travel Digital Form, free, online, before you fly | Weather in December=Port Louis about 31 °C by day and 23 °C at night, rain on about 6 days | Time=1 hour 30 minutes behind India | Money=Mauritian rupee (Rs, MUR) | Direct flights=Delhi, Mumbai, Chennai and Bengaluru
 ---
 Mauritius is one of the easiest beach holidays abroad for Indians. You don't need a visa, there are direct flights from four Indian cities, and with its Indian-origin population, Hindi and Bhojpuri words, temples and vegetarian food, many Indians feel at home. It's a favourite for honeymoons: blue lagoons, resorts on white beaches and a mountain backdrop. This guide covers the entry rules, the travel form, flights, a 5-day itinerary, honeymoon tips, the weather and food.
+
+**In short:** Indians don't need a visa for Mauritius, says its Passport and Immigration Office (checked 1 Dec 2026). Fill in the free All-in-One Travel Digital Form before you fly. Five to seven days is enough, May to November is the driest and most comfortable time, and December is warm and busy.
 
 Packing for the trip? Use our [checklist for trips abroad](../tools/packing-list-maker.html#abroad), the [beach trip checklist](../packing/index.html#beach) and the [international baggage rules](../baggage/international.html). On your honeymoon? See our [honeymoon packing list](../guides/honeymoon-packing-list.html#beach-honeymoon-maldives-bali-goa-and-kerala), and compare Mauritius with other [honeymoon destinations outside India](honeymoon-destinations-outside-india.html). Comparing countries? See all our [international trips from India](international-trips-from-india.html), and the entry rules in our [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html#mauritius).
 
@@ -58,7 +61,18 @@ Compare flights to Mauritius:
 
 [[fly:Mauritius]]
 
-## A 5-day Mauritius itinerary
+## Mauritius trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. These official fees don't change with the season (checked 1 Dec 2026):
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| Visa | None: India is listed as "No visa required" | Passport and Immigration Office country list |
+| All-in-One Travel Digital Form | Free: the government charges no fee | safemauritius.govmu.org |
+
+The big costs are flights, the resort, airport transfers and sea trips. A resort's meal plan (half board or all-inclusive) changes the total a lot, so compare it when you get quotes for a couple or a family. Check the bag allowance before you compare fares: see the [Air India](../baggage/air-india-international.html) and [IndiGo](../baggage/indigo-international.html) international baggage rules, and pack with our [honeymoon packing list](../guides/honeymoon-packing-list.html#beach-honeymoon-maldives-bali-goa-and-kerala) or the [beach trip checklist](../packing/index.html#beach).
+
+## Mauritius trip plan: a 5-day itinerary
 
 Mauritius is small, so you can stay in one hotel and see the island on day trips by taxi or with a driver. This plan does one area per day.
 
@@ -90,7 +104,7 @@ Prefer a package with the hotel, transfers and sightseeing booked for you? Compa
 - **For the photos,** pack bright or white outfits, and go to the Seven Coloured Earth and Le Morne in the morning light. See our [honeymoon packing list](../guides/honeymoon-packing-list.html#beach-honeymoon-maldives-bali-goa-and-kerala).
 - **Mauritius or the Maldives?** Mauritius has more to see beyond the beach (mountains, waterfalls, temples, markets) and needs no visa. The Maldives is about staying on one island. See our [Maldives trip guide](maldives-trip-from-india.html).
 
-## Mauritius weather in December and the best time to go
+## Best time to visit Mauritius from India, and the weather in December
 
 Mauritius has two seasons, says Mauritius Meteorological Services (MMS): a warm, humid summer from November to April, and a cooler, dry winter from June to September. May and October are in between. Long-term averages for Port Louis from MMS, published by the World Meteorological Organization:
 
@@ -172,9 +186,9 @@ For our full lists, see the [beach trip checklist](../packing/index.html#beach),
 
 ## Questions
 
-### Do Indians need a visa for Mauritius?
+### Is Mauritius visa free for Indians?
 
-No. Mauritius's Passport and Immigration Office lists India as "No visa required". At the airport, show a passport valid for your stay, a return ticket, a hotel booking and enough money for your trip. The immigration officer decides how long you can stay.
+Yes. Mauritius's Passport and Immigration Office lists India as "No visa required". At the airport, show a passport valid for your stay, a return ticket, a hotel booking and enough money for your trip. The immigration officer decides how long you can stay.
 
 ### Is there a visa on arrival for Indians in Mauritius?
 
@@ -212,6 +226,22 @@ Delhi, Mumbai and Chennai (Air Mauritius), Mumbai (Air India) and Bengaluru (Ind
 
 Mauritius is 1 hour 30 minutes behind India.
 
+### How much does a Mauritius trip from India cost for a couple?
+
+It depends on the season, your city, the resort and its meal plan, so we don't quote a price. There's no visa fee, and the All-in-One Travel Digital Form is free. Add your own flight, hotel, transfer and sea-trip quotes for two to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Which month is best to visit Mauritius from India?
+
+May to November, when there's less rain and less humidity; October is the driest month, says Mauritius Meteorological Services. December is warm, about 31 °C by day in Port Louis, and busy. January to March is the hottest and wettest time, and the cyclone season.
+
+### Is Mauritius safe for Indian tourists?
+
+Mauritius is a popular family and honeymoon trip from India. Most risks for visitors are at sea: swim where there are lifeguards, follow the beach flags, book boat trips with licensed operators, and don't go out when a cyclone warning is in force. Save the contact details of the [High Commission of India, Port Louis](https://hcimauritius.gov.in/) before you fly.
+
+### What should I wear in Mauritius?
+
+Light cotton clothes, swimwear, a cap and reef-safe sunscreen, plus one modest outfit for Grand Bassin and other temples, and a light jacket from June to September. See our [honeymoon packing list](../guides/honeymoon-packing-list.html) and the [beach trip checklist](../packing/index.html#beach).
+
 ## Sources
 
-Checked on 21 Nov 2026: [Passport and Immigration Office of Mauritius: visa requirements](https://passport.govmu.org/passport/?page_id=605) and its [country-wise visa list](https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf) (India: "No visa required"; tourist stays up to six months in a calendar year, case by case); [Passport and Immigration Office: travel requirements](https://passport.govmu.org/passport/?page_id=587) (passport, return ticket, money, hotel booking); [Mauritius All-in-One Travel Digital Form](https://safemauritius.govmu.org/) (Ministry of Health and Wellness); [Mauritius Meteorological Services: climate of Mauritius](http://metservice.intnet.mu/climate-services/climate-of-mauritius.php); [MMS long-term averages for Port Louis on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=1219); direct flights from the Wikipedia page of [Sir Seewoosagur Ramgoolam International Airport](https://en.wikipedia.org/wiki/Sir_Seewoosagur_Ramgoolam_International_Airport); the [High Commission of India, Port Louis](https://hcimauritius.gov.in/). RBI cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Passport and Immigration Office: country-wise visa list](https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf) (India: "No visa required") and the [All-in-One Travel Digital Form](https://safemauritius.govmu.org/) ("completely free of charge"). Checked on 21 Nov 2026: [Passport and Immigration Office of Mauritius: visa requirements](https://passport.govmu.org/passport/?page_id=605) and its [country-wise visa list](https://passport.govmu.org/passport/wp-content/uploads/2021/03/Visa-Requirement-Country-2025.pdf) (India: "No visa required"; tourist stays up to six months in a calendar year, case by case); [Passport and Immigration Office: travel requirements](https://passport.govmu.org/passport/?page_id=587) (passport, return ticket, money, hotel booking); [Mauritius All-in-One Travel Digital Form](https://safemauritius.govmu.org/) (Ministry of Health and Wellness); [Mauritius Meteorological Services: climate of Mauritius](http://metservice.intnet.mu/climate-services/climate-of-mauritius.php); [MMS long-term averages for Port Louis on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=1219); direct flights from the Wikipedia page of [Sir Seewoosagur Ramgoolam International Airport](https://en.wikipedia.org/wiki/Sir_Seewoosagur_Ramgoolam_International_Airport); the [High Commission of India, Port Louis](https://hcimauritius.gov.in/). RBI cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Rules change, so check before you travel.

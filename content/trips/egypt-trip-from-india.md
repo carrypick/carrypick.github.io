@@ -1,8 +1,9 @@
 ---
-seo_title: Egypt trip from India 2026: e-visa, flights, Nile cruise plan
+seo_title: Egypt trip cost from India 2026: e-visa, 7-day Nile cruise plan
 title: Egypt trip from India: the e-visa, direct flights, a 7-day plan with a Nile cruise and the best time to go
 description: Plan an Egypt trip from India: the Egypt e-visa for Indians on the official portal (US$30 single entry, US$65 multiple), apply at least 7 days ahead, what we couldn't confirm about a visa on arrival with a US, UK or Schengen visa, direct EgyptAir flights from Delhi and Mumbai to Cairo, a 7-day Cairo, Aswan, Nile cruise and Luxor plan, the weather by month, and veg food tips.
 date: 2026-11-22
+updated: 2026-12-01
 place: Egypt
 best: October to April, when Cairo is warm and Luxor and Aswan aren't too hot; June to August is very hot in the south, above 40 °C in Luxor
 photo: giza-pyramids
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=An e-visa online, on the official portal, before you travel | e-Visa fee=US$30 single entry, US$65 multiple entry | Apply=At least 7 days before you leave | Direct flights=EgyptAir from Delhi and Mumbai to Cairo | Weather in December=Cairo about 20 °C by day and 11 °C at night; Luxor about 24 °C and 8 °C | Time=India is 3 hours 30 minutes ahead of Egypt in winter, 2 hours 30 minutes in summer | Money=Egyptian pound (E£, EGP)
 ---
 Egypt is the trip of a lifetime for many Indians: the pyramids and the Sphinx at Giza, the treasures of the Grand Egyptian Museum, a cruise on the Nile between Aswan and Luxor, and the temples and royal tombs of Luxor. It's about 4,400 km from Delhi, with direct flights to Cairo, and Indians can apply for an e-visa online. This guide covers the visa, flights, a 7-day plan with a Nile cruise, the weather by month, getting around and food for vegetarians.
+
+**In short:** Indians need an Egypt e-visa before they travel: US$30 single entry or US$65 multiple entry, says the official portal (checked 1 Dec 2026). Seven days covers Cairo, Giza and a Nile cruise between Aswan and Luxor, and October to April is the best time to go.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html).
 
@@ -48,7 +51,18 @@ Compare flights to Egypt:
 
 [[fly:Egypt]]
 
-## A 7-day Egypt itinerary: Cairo, Aswan, a Nile cruise and Luxor
+## Egypt trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. These official fees don't change with the season (checked 1 Dec 2026):
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| Tourist e-visa, single entry | US$30 | visa2egypt.gov.eg FAQ |
+| Tourist e-visa, multiple entry | US$65 | visa2egypt.gov.eg FAQ |
+
+The big costs are flights, the Nile cruise, hotels and site tickets. Ticket prices for the pyramids, the museums and the tombs are set by Egypt's Ministry of Tourism and Antiquities, and we couldn't read a current price list on an official page, so we don't quote them; many sites also charge extra for cameras. EgyptAir flies direct; if you connect through the Gulf, see the [Emirates](../baggage/emirates.html), [Qatar Airways](../baggage/qatar-airways.html) or [flydubai](../baggage/flydubai.html) baggage rules. Pack with our [full travel packing checklist](../packing/index.html).
+
+## Egypt trip plan: a 7-day itinerary with Cairo, Aswan, a Nile cruise and Luxor
 
 Most first trips from India spend a week: 2 or 3 days in Cairo and Giza, then 3 or 4 nights on the Nile between Aswan and Luxor. This plan uses one domestic flight each way.
 
@@ -75,7 +89,7 @@ Prefer a package with the Nile cruise, flights inside Egypt and guides booked fo
 
 [[activities:Egypt]]
 
-## Egypt weather by month, and the best time to go
+## Best time to visit Egypt from India: the weather by month
 
 Long-term averages (1981–2010) from the Egyptian Meteorological Authority, published by the World Meteorological Organization:
 
@@ -160,9 +174,9 @@ For what to buy, see the [full travel packing checklist](../packing/index.html).
 
 ## Questions
 
-### Do Indians need a visa for Egypt?
+### Is Egypt visa free for Indians?
 
-Yes. Indians can apply for an Egypt e-visa online on the official portal, visa2egypt.gov.eg, at least 7 days before they leave.
+No. Indians need a visa, and can apply for an Egypt e-visa online on the official portal, visa2egypt.gov.eg, at least 7 days before they leave.
 
 ### What is the Egypt visa fee for Indians?
 
@@ -196,6 +210,18 @@ Yes. Koshari, ful medames, ta'meya, hummus and baba ghanoush are vegetarian, but
 
 India is 3 hours 30 minutes ahead of Egypt in winter, and 2 hours 30 minutes ahead during Egypt's summer time, from late April to late October.
 
+### How much does an Egypt trip from India cost for a couple?
+
+It depends on the season, your city, the hotels and the Nile cruise, so we don't quote a price. The fixed cost per person is the e-visa: US$30 single entry or US$65 multiple entry, says the official portal. Add your own flight, cruise, hotel and ticket quotes for two to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Is Egypt safe for Indian tourists?
+
+Egypt is a popular trip from India, and most visits stay on the main tourist route from Cairo to Luxor and Aswan. Use ride-hailing apps or agree taxi fares first, buy site tickets at the official ticket offices, and check the Indian Embassy's website for any advisory before you go. Save the emergency numbers: police 122, ambulance 123 and tourist police 126, and the [Embassy of India, Cairo](https://www.eoicairo.gov.in/).
+
+### What should women wear in Egypt?
+
+Clothes that cover the shoulders and knees, especially outside resorts, and a scarf for mosques. In winter add a sweater or light jacket for evenings and the cruise deck, and wear comfortable closed shoes for sand and temple steps.
+
 ## Sources
 
-Checked on 22 Nov 2026: Egypt's official [e-Visa portal](https://visa2egypt.gov.eg/eVisa/Home) and its [FAQ](https://visa2egypt.gov.eg/eVisa/FAQ) (India on the e-visa list; US$30 single entry, US$65 multiple entry; apply at least 7 days ahead; passport valid 6 months from arrival; e-visa printout, travel plan and hotel bookings); averages for [Cairo](https://worldweather.wmo.int/en/city.html?cityId=248), [Luxor](https://worldweather.wmo.int/en/city.html?cityId=1271) and [Hurghada](https://worldweather.wmo.int/en/city.html?cityId=1270) from the Egyptian Meteorological Authority on the WMO's World Weather Information Service; flights from the Wikipedia page of [Cairo International Airport](https://en.wikipedia.org/wiki/Cairo_International_Airport); summer time from Wikipedia's [Time in Egypt](https://en.wikipedia.org/wiki/Egypt_Standard_Time); the [Embassy of India, Cairo](https://www.eoicairo.gov.in/). Not confirmed on an official page: a visa on arrival for Indians (with or without a US, UK or Schengen visa), the e-visa's validity and length of stay, its processing time, and flight times. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Egypt e-Visa portal: FAQ](https://visa2egypt.gov.eg/eVisa/FAQ) (single entry US$30, multiple entries US$65). Checked on 22 Nov 2026: Egypt's official [e-Visa portal](https://visa2egypt.gov.eg/eVisa/Home) and its [FAQ](https://visa2egypt.gov.eg/eVisa/FAQ) (India on the e-visa list; US$30 single entry, US$65 multiple entry; apply at least 7 days ahead; passport valid 6 months from arrival; e-visa printout, travel plan and hotel bookings); averages for [Cairo](https://worldweather.wmo.int/en/city.html?cityId=248), [Luxor](https://worldweather.wmo.int/en/city.html?cityId=1271) and [Hurghada](https://worldweather.wmo.int/en/city.html?cityId=1270) from the Egyptian Meteorological Authority on the WMO's World Weather Information Service; flights from the Wikipedia page of [Cairo International Airport](https://en.wikipedia.org/wiki/Cairo_International_Airport); summer time from Wikipedia's [Time in Egypt](https://en.wikipedia.org/wiki/Egypt_Standard_Time); the [Embassy of India, Cairo](https://www.eoicairo.gov.in/). Not confirmed on an official page: a visa on arrival for Indians (with or without a US, UK or Schengen visa), the e-visa's validity and length of stay, its processing time, and flight times. Rules change, so check before you travel.

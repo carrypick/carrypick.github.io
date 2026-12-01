@@ -1,8 +1,9 @@
 ---
-seo_title: Oman trip from India 2026: visa, Muscat flights, 7-day plan
+seo_title: Oman trip cost from India 2026: visa, Muscat, 7-day plan
 title: Oman trip from India: the Oman visa for Indians, direct flights to Muscat, a 7-day plan and the best time to go
 description: Plan an Oman trip from India: the Tourist Visit Visa for Indians on the Royal Oman Police e-visa site, 14 days without a visa if you hold a US, UK, Canada, Australia, Schengen or Japan visa or a GCC residence, apply at least 4 days ahead, direct flights to Muscat from many Indian cities, a 7-day Muscat, Nizwa, desert and Wadi Shab plan, Salalah's monsoon season, the weather by month, and veg food tips.
 date: 2026-11-23
+updated: 2026-12-01
 place: Oman
 best: October to March, when Muscat is about 25 to 30 °C by day; May to September is very hot in the north, but Salalah is green and cool in its July and August monsoon
 photo: muscat-grand-mosque
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=A Tourist Visit Visa online on the Royal Oman Police e-visa site, for 10 days, 14 days or one month | With a US, UK or Schengen visa=14 days without a visa, also with a Canada, Australia or Japan visa or a GCC residence; not extendable | Apply=At least 4 days before you travel | Direct flights=Oman Air, SalamAir, Air India Express and IndiGo from many Indian cities to Muscat | Weather in December=Muscat about 27 °C by day and 18 °C at night | Time=India is 1 hour 30 minutes ahead of Oman | Money=Omani rial (OMR)
 ---
 Oman is one of the closest trips abroad from India: about 2 hours' flight from Mumbai to Muscat, with direct flights from more than a dozen Indian cities. It has the grand mosque and old souq of Muscat, forts and date palms in Nizwa, a night in the Wahiba Sands desert, turquoise pools in Wadi Shab, and turtles at Ras al Jinz. Indians can apply for a tourist visa online, or visit for 14 days without a visa if they hold a valid US, UK, Schengen or similar visa. This guide covers the visa, flights, a 7-day plan, the weather by month, getting around and food for vegetarians.
+
+**In short:** Indians with a valid US, UK, Canada, Australia, Schengen or Japan visa, or a GCC residence permit, can stay in Oman 14 days without a visa, says Oman's foreign ministry (checked 1 Dec 2026). Others apply online for a Tourist Visit Visa (10 days, 14 days or one month) on the Royal Oman Police site. Five to seven days is enough, and October to March is the best time to go.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html).
 
@@ -66,7 +69,18 @@ Compare flights to Oman:
 
 [[fly:Oman]]
 
-## A 7-day Oman itinerary: Muscat, Nizwa, the desert and Wadi Shab
+## Oman trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. These official fees don't change with the season (checked 1 Dec 2026):
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| 14 days with a US, UK, Canada, Australia, Schengen or Japan visa, or a GCC residence | None: visa-free, not extendable | Oman's foreign ministry (updated 22 Sep 2026) |
+| Tourist Visit Visa (10 days, 14 days or one month) | Shown on the ROP site when you apply; we couldn't read it on a public page | Royal Oman Police e-visa: visa types |
+
+The big costs are flights, hotels, a car or driver, and a night at a desert camp. Flights from India are short, and fares change a lot around Eid, Diwali and the school holidays. Check the bag allowance before you compare: see the [Oman Air](../baggage/oman-air.html), [Air India Express](../baggage/air-india-express-international.html) and [IndiGo](../baggage/indigo-international.html) international baggage rules, and pack with our [full travel packing checklist](../packing/index.html).
+
+## Oman trip plan: a 7-day itinerary with Muscat, Nizwa, the desert and Wadi Shab
 
 Most first trips from India spend 5 to 7 days in the north, with a hired car or a driver. This plan makes a loop from Muscat.
 
@@ -91,7 +105,7 @@ Prefer a package with the desert camp, a driver and hotels booked for you? Compa
 
 [[tours:Oman]]
 
-## Oman weather by month, and the best time to go
+## Best time to visit Oman from India: the weather by month
 
 Long-term averages from Oman's Directorate General of Meteorology, published by the World Meteorological Organization (Muscat and Salalah 1986–2009, Nizwa 1999–2009):
 
@@ -177,9 +191,9 @@ For what to buy, see the [full travel packing checklist](../packing/index.html).
 
 ## Questions
 
-### Do Indians need a visa for Oman?
+### Is Oman visa free for Indians?
 
-Yes, unless they hold a valid US, UK, Canada, Australia, Schengen or Japan visa, or a GCC residence permit, which allows 14 days without a visa. Others apply online for a Tourist Visit Visa on the Royal Oman Police e-visa site.
+Only for some. Indians need a visa unless they hold a valid US, UK, Canada, Australia, Schengen or Japan visa, or a GCC residence permit, which allows 14 days without a visa. Others apply online for a Tourist Visit Visa on the Royal Oman Police e-visa site.
 
 ### Can Indians visit Oman with a US visa?
 
@@ -217,6 +231,18 @@ Yes. Muscat has many Indian vegetarian restaurants, and cafés serve hummus, fal
 
 India is 1 hour 30 minutes ahead of Oman, all year.
 
+### How much does an Oman trip from India cost for a couple?
+
+It depends on the season, your city, the hotels and whether you hire a car, so we don't quote a price. With a valid US, UK or Schengen visa there's no visa fee for 14 days; otherwise the ROP site shows the e-visa fee when you apply. Add your own quotes for two to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Is Oman safe for Indians?
+
+Oman is a popular trip from India, and many Indians live and work there. Dress modestly outside the beach and pool, plan sightseeing for early morning in the hot months, and carry water on desert and wadi days. The emergency number is 9999, and the [Embassy of India, Muscat](https://www.indemb-oman.gov.in/) lists its contact details.
+
+### What should a woman tourist wear in Oman?
+
+Clothes that cover the shoulders and knees outside the hotel pool and beach. For the Sultan Qaboos Grand Mosque, women need long sleeves, an ankle-length skirt or trousers and a scarf over the hair. Add a light jacket for winter evenings and the desert.
+
 ## Sources
 
-Checked on 23 Nov 2026: Oman Ministry of Foreign Affairs, [Entry visas](https://www.fm.gov.om/en/visitors/entry-visas/) (India in the second group; 14 days without a visa with a GCC residence or a valid US, Canada, Australia, UK, Schengen or Japan visa; passport valid 6 months, return ticket, hotel booking, health insurance and money; not extendable; family included; Tourist Visit Visa (Unsponsored) through the ROP); the Royal Oman Police [eVisa site](https://evisa.rop.gov.om/), its [types of visa](https://evisa.rop.gov.om/en/types-of-visa) (Tourist Visit Visa for 10 days, 14 days or one month; 72-hour Airport Transit Visa requested by the airline) and its [FAQ](https://evisa.rop.gov.om/en/frequently-asked-questions) (apply at least 4 days ahead; unsponsored visa valid one month before use); averages for [Muscat](https://worldweather.wmo.int/en/city.html?cityId=112), [Salalah](https://worldweather.wmo.int/en/city.html?cityId=113) and [Nizwa](https://worldweather.wmo.int/en/city.html?cityId=1412) from the Directorate General of Meteorology on the WMO's World Weather Information Service; flights from the Wikipedia pages of [Muscat International Airport](https://en.wikipedia.org/wiki/Muscat_International_Airport) and [Salalah International Airport](https://en.wikipedia.org/wiki/Salalah_International_Airport); the [Embassy of India, Muscat](https://www.indemb-oman.gov.in/). Not confirmed on an official page: the e-visa fee, the e-visa processing time, and flight times. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Oman's foreign ministry: entry visas](https://www.fm.gov.om/en/visitors/entry-visas/) (14 days visa-free; last updated 22 Sep 2026) and [Royal Oman Police e-visa: visa types](https://evisa.rop.gov.om/en/types-of-visa) (Tourist Visit Visa for 10 days, 14 days or one month; no fee shown). Checked on 23 Nov 2026: Oman Ministry of Foreign Affairs, [Entry visas](https://www.fm.gov.om/en/visitors/entry-visas/) (India in the second group; 14 days without a visa with a GCC residence or a valid US, Canada, Australia, UK, Schengen or Japan visa; passport valid 6 months, return ticket, hotel booking, health insurance and money; not extendable; family included; Tourist Visit Visa (Unsponsored) through the ROP); the Royal Oman Police [eVisa site](https://evisa.rop.gov.om/), its [types of visa](https://evisa.rop.gov.om/en/types-of-visa) (Tourist Visit Visa for 10 days, 14 days or one month; 72-hour Airport Transit Visa requested by the airline) and its [FAQ](https://evisa.rop.gov.om/en/frequently-asked-questions) (apply at least 4 days ahead; unsponsored visa valid one month before use); averages for [Muscat](https://worldweather.wmo.int/en/city.html?cityId=112), [Salalah](https://worldweather.wmo.int/en/city.html?cityId=113) and [Nizwa](https://worldweather.wmo.int/en/city.html?cityId=1412) from the Directorate General of Meteorology on the WMO's World Weather Information Service; flights from the Wikipedia pages of [Muscat International Airport](https://en.wikipedia.org/wiki/Muscat_International_Airport) and [Salalah International Airport](https://en.wikipedia.org/wiki/Salalah_International_Airport); the [Embassy of India, Muscat](https://www.indemb-oman.gov.in/). Not confirmed on an official page: the e-visa fee, the e-visa processing time, and flight times. Rules change, so check before you travel.

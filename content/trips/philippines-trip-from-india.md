@@ -1,8 +1,9 @@
 ---
-seo_title: Philippines trip from India 2026: visa-free, El Nido, Boracay
+seo_title: Philippines trip cost from India 2026: visa-free, 7-day plan
 title: Philippines trip from India: the visa-free rule for Indians, flights to Manila, a 7-day island plan and the best time to go
 description: Plan a Philippines trip from India: Indians can visit without a visa for 14 days for tourism, or 30 days with a valid US, Japan, Australia, Canada, Schengen, Singapore or UK visa, says the DFA; what to carry, eTravel, direct Air India flights from Delhi to Manila, a 7-day Manila, El Nido and Boracay plan, PAGASA weather by month and veg food tips.
 date: 2026-11-23
+updated: 2026-12-01
 place: Philippines
 best: December to May, the dry season; December to February is the cool dry season, March to May is hot and dry; June to November is the rainy season with typhoons
 photo: el-nido-lagoon
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=No visa for up to 14 days for tourism; 30 days with a valid US, Japan, Australia, Canada, Schengen, Singapore or UK visa or residence permit | Carry=Passport valid 6 months beyond your stay, hotel booking, proof of funds, return or onward ticket | Before you fly=Register on eTravel, the free official arrival form | Direct flights=Air India from Delhi to Manila | Weather in December=Manila about 30 °C by day and 24 °C at night, and drier | Time=The Philippines is 2 hours 30 minutes ahead of India | Money=Philippine peso (₱, PHP)
 ---
 The Philippines is over 7,000 islands of white beaches, limestone lagoons and coral reefs, and since June 2025 Indians can visit for a short holiday without a visa. The favourites are the lagoons of El Nido in Palawan, the white sand of Boracay, and the reefs and waterfalls around Cebu and Bohol. Air India flies direct from Delhi to Manila. This guide covers the visa-free rule and what to carry, flights, a 7-day island plan, the weather by month, getting around and food for vegetarians.
+
+**In short:** Indians can visit the Philippines without a visa for up to 14 days for tourism, or 30 days with a valid US, Japan, Australia, Canada, Schengen, Singapore or UK visa, says the DFA (checked 1 Dec 2026). Register on the free eTravel form before you fly. Seven days covers Manila and one or two islands, and December to May is the best time to go.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html). Many people pair the Philippines with [Singapore](singapore-trip-from-india.html), [Hong Kong](hong-kong-trip-from-india.html) or [Thailand](thailand-trip-from-india.html).
 
@@ -56,7 +59,18 @@ Compare flights to the Philippines:
 
 [[fly:Philippines]]
 
-## A 7-day Philippines itinerary: Manila, El Nido and Boracay
+## Philippines trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. These official fees don't change with the season (checked 1 Dec 2026):
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| Visa, up to 14 days (30 days with a US, UK, Schengen or similar visa) | None: visa-free for tourism | DFA Office of Consular Affairs |
+| eTravel arrival registration | Free | etravel.gov.ph |
+
+The big costs are flights, domestic flights between the islands, hotels and island-hopping tours. Some islands, such as El Nido and Boracay, also charge local environmental fees on arrival, so keep some cash. Air India flies direct from Delhi; see the [Air India international baggage rules](../baggage/air-india-international.html), and check small-plane bag limits for El Nido and Caticlan. Pack with our [beach trip checklist](../packing/index.html#beach).
+
+## Philippines trip plan: a 7-day itinerary with Manila, El Nido and Boracay
 
 The islands are far apart, so most first trips from India pick two places and use domestic flights. This plan does Palawan and Boracay; swap either for Cebu and Bohol if you prefer.
 
@@ -83,7 +97,7 @@ Prefer a package with domestic flights, transfers and island tours booked for yo
 
 [[activities:Philippines]]
 
-## Philippines weather by month, and the best time to go
+## Best time to visit the Philippines from India: the weather by month
 
 The Philippines has two main seasons, says PAGASA, the national weather service: the **dry season from December to May** (cool and dry from December to February, hot and dry from March to May) and the **rainy season from June to November**. Typhoons bring much of the rain and usually come from the Pacific; Mindanao in the far south is hit less often.
 
@@ -167,9 +181,9 @@ For what to buy, see the [full travel packing checklist](../packing/index.html).
 
 ## Questions
 
-### Do Indians need a visa for the Philippines?
+### Is the Philippines visa free for Indians?
 
-Not for a short holiday. Since 8 June 2025, Indians can enter visa-free for up to 14 days for tourism, says the DFA. With a valid US, Japan, Australia, Canada, Schengen, Singapore or UK visa or residence permit, the visa-free stay is 30 days.
+Yes, for a short holiday. Since 8 June 2025, Indians can enter visa-free for up to 14 days for tourism, says the DFA. With a valid US, Japan, Australia, Canada, Schengen, Singapore or UK visa or residence permit, the visa-free stay is 30 days.
 
 ### Can I extend the 14-day visa-free stay in the Philippines?
 
@@ -185,7 +199,7 @@ No. Indians enter visa-free for 14 or 30 days if they qualify, or get a visa bef
 
 ### How much does a Philippines trip from India cost?
 
-It depends on your dates, hotels and how many islands you visit. Add your own flight, hotel, food and tour amounts to our [trip budget calculator](../tools/trip-budget-calculator.html), and split the total with friends or your partner.
+It depends on your dates, hotels and how many islands you visit, so we don't quote a price. There's no visa fee for a stay of up to 14 days, and eTravel is free. Add your own flight, hotel, food and tour amounts to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person or a couple, and split the total with friends or your partner.
 
 ### Are there direct flights from India to the Philippines?
 
@@ -207,6 +221,14 @@ It takes some planning, since many dishes have meat, fish sauce or shrimp paste.
 
 The Philippines is 2 hours 30 minutes ahead of India all year.
 
+### Is the Philippines safe for Indian tourists?
+
+The Philippines is a popular beach trip, and most visits stay on the main islands. Book boat tours with licensed operators, don't go out when PAGASA issues a typhoon warning, and keep your passport, hotel booking and return ticket on your phone. The emergency number is 911, and the [Embassy of India, Manila](https://www.eoimanila.gov.in/) lists its contact details.
+
+### What should I wear in the Philippines?
+
+Light, quick-dry clothes, a swimsuit and a cover-up, a hat, sunglasses and reef-safe sunscreen, and water shoes for boat landings. Add a light rain jacket from June to November, and cover your shoulders and knees in churches.
+
 ## Sources
 
-Checked on 23 Nov 2026: the DFA Office of Consular Affairs statement [Visa-free privileges for Indian nationals entering the Philippines](https://consular.dfa.gov.ph/visa-free-privileges-for-indian-nationals-entering-the-philippines/) (7 June 2025: 14 days visa-free for tourism, not extendible or convertible; 30 days with a valid AJACSSUK visa or residence permit; passport valid 6 months beyond the stay, hotel booking, proof of funds, return or onward ticket; transit and non-tourism visitors need a visa; e-visas through evisa.gov.ph); the official [eTravel](https://etravel.gov.ph/) site ("eTravel is FREE"); [PAGASA's Climate of the Philippines](https://www.pagasa.dost.gov.ph/information/climate-philippines) (seasons, typhoons, mean temperatures); averages for [Metro Manila](https://worldweather.wmo.int/en/city.html?cityId=92) from PAGASA on the WMO's World Weather Information Service (1971–2000); flights from the Wikipedia page of [Ninoy Aquino International Airport](https://en.wikipedia.org/wiki/Ninoy_Aquino_International_Airport); the Embassy of India, Manila's [directory of Indian restaurants](https://www.eoimanila.gov.in/directory-of-indian-restaurants-in-the-philippines). The Philippine Embassy in New Delhi's website was under maintenance when we checked. Not confirmed on an official page: how far ahead you can fill in eTravel, e-visa fees and processing times, and flight times. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [DFA Office of Consular Affairs: visa-free privileges for Indian nationals](https://consular.dfa.gov.ph/visa-free-privileges-for-indian-nationals-entering-the-philippines/) (14 days, or 30 days with an AJACSSUK visa; from 8 June 2025) and [eTravel](https://etravel.gov.ph/) ("eTravel is FREE"). Checked on 23 Nov 2026: the DFA Office of Consular Affairs statement [Visa-free privileges for Indian nationals entering the Philippines](https://consular.dfa.gov.ph/visa-free-privileges-for-indian-nationals-entering-the-philippines/) (7 June 2025: 14 days visa-free for tourism, not extendible or convertible; 30 days with a valid AJACSSUK visa or residence permit; passport valid 6 months beyond the stay, hotel booking, proof of funds, return or onward ticket; transit and non-tourism visitors need a visa; e-visas through evisa.gov.ph); the official [eTravel](https://etravel.gov.ph/) site ("eTravel is FREE"); [PAGASA's Climate of the Philippines](https://www.pagasa.dost.gov.ph/information/climate-philippines) (seasons, typhoons, mean temperatures); averages for [Metro Manila](https://worldweather.wmo.int/en/city.html?cityId=92) from PAGASA on the WMO's World Weather Information Service (1971–2000); flights from the Wikipedia page of [Ninoy Aquino International Airport](https://en.wikipedia.org/wiki/Ninoy_Aquino_International_Airport); the Embassy of India, Manila's [directory of Indian restaurants](https://www.eoimanila.gov.in/directory-of-indian-restaurants-in-the-philippines). The Philippine Embassy in New Delhi's website was under maintenance when we checked. Not confirmed on an official page: how far ahead you can fill in eTravel, e-visa fees and processing times, and flight times. Rules change, so check before you travel.
