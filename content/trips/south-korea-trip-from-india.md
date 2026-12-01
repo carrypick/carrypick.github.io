@@ -1,8 +1,9 @@
 ---
-seo_title: South Korea trip from India 2026: visa, Jeju, 7-day plan
+seo_title: South Korea trip from India 2026: cost, visa, 7-day plan
 title: South Korea trip from India: the Korea visa for Indians, flights to Seoul, a 7-day plan and the best time to go
 description: Plan a South Korea trip from India: the Korean tourist visa for Indians (₹3,600 visa fee plus the VFS charge, documents, 15 to 25 working days), visa-free Jeju for 30 days, the transit rule with a US visa, the e-Arrival Card, flights to Seoul, a 7-day Seoul, Busan and Gyeongju plan, the weather by month and veg food tips.
 date: 2026-11-22
+updated: 2026-12-01
 place: South Korea
 best: April and May for spring flowers, and late September to November for autumn colours; December to February is cold, with snow in the mountains
 photo: seoul-gyeongbokgung
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=A Korean visa before you fly, applied through the Korea Visa Portal and a VFS Korea Visa Application Centre | Visa fee=₹3,600 short-term single entry, plus ₹1,600 VFS charge (read 22 Nov 2026) | Processing=At least 15 working days in Delhi, 25 in Chennai; apply up to 89 days before travel | Jeju island=No visa for up to 30 days if you fly straight to Jeju from abroad | Weather in December=Seoul about 4 °C by day and −3 °C at night; Busan about 10 °C and 2 °C | Time=Korea is 3 hours 30 minutes ahead of India | Money=South Korean won (₩, KRW)
 ---
 South Korea is one of the fastest-growing trips for Indians: K-dramas and K-pop, royal palaces and street food in Seoul, the beaches and fish markets of Busan, old temples in Gyeongju, and the volcanic island of Jeju. Indians need a visa for mainland Korea, applied for in India, so plan at least six weeks ahead. This guide covers the visa, flights, a 7-day plan, the weather by month, getting around, money and food for vegetarians.
+
+**In short:** Indians need a Korean visa before they fly, applied for through the Korea Visa Portal and a VFS centre (Consulate General of Korea in Chennai, checked 1 Dec 2026): ₹3,600 for a short-term single-entry visa plus a ₹1,600 VFS charge (read 22 Nov 2026). Seven days covers Seoul, Gyeongju and Busan, and April, May and late September to November are the best months.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or read our guide to [winter clothes](../guides/winter-clothes-for-hill-trips.html) for a December trip. Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html). Korea is often combined with [Japan](japan-trip-from-india.html) or [Hong Kong](hong-kong-trip-from-india.html).
 
@@ -96,7 +99,15 @@ Compare flights to South Korea:
 
 [[fly:South Korea]]
 
-## A 7-day South Korea itinerary: Seoul, Gyeongju and Busan
+## South Korea trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and are usually highest in the spring blossom and autumn leaf seasons. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family. The visa is the fixed cost:
+
+- **Visa fee:** ₹3,600 for a short-term single-entry visa, plus a ₹1,600 VFS service charge per person (read 22 Nov 2026; see the table above).
+
+The big costs are flights, hotels and the KTX train between Seoul and Busan. Check the bag allowance on the [Air India international](../baggage/air-india-international.html), [Singapore Airlines](../baggage/singapore-airlines.html) or [Cathay Pacific](../baggage/cathay-pacific.html) baggage pages before you book, and pack for the season with our [South Korea packing list](../guides/south-korea-packing-list.html).
+
+## South Korea trip plan: a 7-day Seoul, Gyeongju and Busan itinerary
 
 Most first trips from India spend 4 or 5 days in Seoul and 2 or 3 days in Busan, with Gyeongju on the way. The KTX fast train links Seoul and Busan in about 2½ hours.
 
@@ -122,7 +133,7 @@ Prefer a package with flights, hotels and guides booked for you? Compare package
 
 [[activities:South Korea]]
 
-## South Korea weather by month, and the best time to go
+## Best time to visit South Korea from India, and the weather by month
 
 Long-term averages (1991–2020) from the Korea Meteorological Administration, published by the World Meteorological Organization:
 
@@ -237,7 +248,7 @@ Yes. India isn't on the list of 11 countries excluded from Jeju's visa-free entr
 
 Yes, from Delhi only: Air India and Korean Air fly direct from Delhi to Seoul Incheon. From other Indian cities, fly one-stop via Delhi or another Asian hub.
 
-### What is the best time to visit South Korea?
+### What is the best time to visit South Korea from India?
 
 April and May for spring flowers, and late September to November for autumn colours. December to February is cold but dry, good for snow and skiing. July and August are hot and rainy.
 
@@ -249,6 +260,18 @@ It takes planning. Ask for bibimbap and kimbap without meat, egg or tuna, watch 
 
 Korea is 3 hours 30 minutes ahead of India, all year round.
 
+### How much does a South Korea trip from India cost?
+
+It depends on the season, your hotels and how far you travel, so we don't quote a price. The visa costs ₹3,600 for a short-term single entry, plus the ₹1,600 VFS charge. Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html), for a couple or a family.
+
+### Can Indians use K-ETA for South Korea?
+
+No. K-ETA is the online travel authorisation for visa-free countries, and India isn't on that list. Indians apply for a Korean visa instead, and visa holders don't need a K-ETA.
+
+### Is South Korea safe for Indian tourists?
+
+South Korea is popular with Indian solo travellers, couples and families, and its trains and subways are easy to use. Plan for the cold in winter, and save the police number (112), the fire and ambulance number (119) and the 24-hour Korea Travel Helpline (1330).
+
 ## Sources
 
-Checked on 22 Nov 2026: the Consulate General of Korea in Chennai, [Korean Visa Application Guide](https://overseas.mofa.go.kr/in-chennai-en/brd/m_2785/view.do?seq=750165) (apply through the Visa Portal and KVAC-VFS); the Chennai Korea Visa Application Centre's [visa types, fees, processing times, Jeju and transit rules](https://www.visaforkorea-ce.com/visa-type.html) and its [tourist visa checklist (PDF)](https://www.visaforkorea-ce.com/assets/pdfs/Tourist-visa-sightseeing-new-1_2026.pdf); the [Korea Visa Portal](https://www.visa.go.kr/); the Delhi and Kolkata centre's [visa types, fees and processing times](https://www.visaforkorea-id.com/visa-type.html), [centre addresses and hours](https://www.visaforkorea-id.com/attend-centre.html) and [C-3-9 checklist (PDF)](https://www.visaforkorea-id.com/assets/pdfs/C-3-9_Checklist.pdf); the Embassy of Korea in India's [jurisdiction page](https://overseas.mofa.go.kr/in-en/wpge/m_2660/contents.do); the official [e-Arrival Card guide](https://www.e-arrivalcard.go.kr/portal/guide/eacGuide.do?locale=EN) and [K-ETA eligibility list](https://www.k-eta.go.kr/portal/guide/viewetaalification.do?locale=EN); averages for [Seoul](https://worldweather.wmo.int/en/city.html?cityId=231), [Busan](https://worldweather.wmo.int/en/city.html?cityId=336) and [Jeju](https://worldweather.wmo.int/en/city.html?cityId=337) from the Korea Meteorological Administration on the WMO's World Weather Information Service; the Korea Tourism Organization's [2026 cherry blossom forecast](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1570512), [2026 autumn leaves forecast](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593230), [duty-free allowances](https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140627), [food quarantine](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140628) and [transport cards](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663); the Seoul city government's [Climate Card page](https://english.seoul.go.kr/policy/transportation/climate-card/); emergency numbers from [GOV.UK travel advice](https://www.gov.uk/foreign-travel-advice/south-korea/getting-help); flights from the Wikipedia page of [Incheon International Airport](https://en.wikipedia.org/wiki/Incheon_International_Airport); the [Embassy of India, Seoul](https://www.indembassyseoul.gov.in/). Not confirmed on an official page: the Mumbai consulate's visa centre and fees, the express fee at Delhi, and flight times. Rules change, so check before you travel.
+Checked on 1 Dec 2026: the [Consulate General of Korea in Chennai: Korean Visa Application Guide](https://overseas.mofa.go.kr/in-chennai-en/brd/m_2785/view.do?seq=750165) (Indians apply through the Korea Visa Portal and a Korea Visa Application Centre). Checked on 22 Nov 2026: the Consulate General of Korea in Chennai, [Korean Visa Application Guide](https://overseas.mofa.go.kr/in-chennai-en/brd/m_2785/view.do?seq=750165) (apply through the Visa Portal and KVAC-VFS); the Chennai Korea Visa Application Centre's [visa types, fees, processing times, Jeju and transit rules](https://www.visaforkorea-ce.com/visa-type.html) and its [tourist visa checklist (PDF)](https://www.visaforkorea-ce.com/assets/pdfs/Tourist-visa-sightseeing-new-1_2026.pdf); the [Korea Visa Portal](https://www.visa.go.kr/); the Delhi and Kolkata centre's [visa types, fees and processing times](https://www.visaforkorea-id.com/visa-type.html), [centre addresses and hours](https://www.visaforkorea-id.com/attend-centre.html) and [C-3-9 checklist (PDF)](https://www.visaforkorea-id.com/assets/pdfs/C-3-9_Checklist.pdf); the Embassy of Korea in India's [jurisdiction page](https://overseas.mofa.go.kr/in-en/wpge/m_2660/contents.do); the official [e-Arrival Card guide](https://www.e-arrivalcard.go.kr/portal/guide/eacGuide.do?locale=EN) and [K-ETA eligibility list](https://www.k-eta.go.kr/portal/guide/viewetaalification.do?locale=EN); averages for [Seoul](https://worldweather.wmo.int/en/city.html?cityId=231), [Busan](https://worldweather.wmo.int/en/city.html?cityId=336) and [Jeju](https://worldweather.wmo.int/en/city.html?cityId=337) from the Korea Meteorological Administration on the WMO's World Weather Information Service; the Korea Tourism Organization's [2026 cherry blossom forecast](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1570512), [2026 autumn leaves forecast](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593230), [duty-free allowances](https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140627), [food quarantine](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140628) and [transport cards](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663); the Seoul city government's [Climate Card page](https://english.seoul.go.kr/policy/transportation/climate-card/); emergency numbers from [GOV.UK travel advice](https://www.gov.uk/foreign-travel-advice/south-korea/getting-help); flights from the Wikipedia page of [Incheon International Airport](https://en.wikipedia.org/wiki/Incheon_International_Airport); the [Embassy of India, Seoul](https://www.indembassyseoul.gov.in/). Not confirmed on an official page: the Mumbai consulate's visa centre and fees, the express fee at Delhi, and flight times. Rules change, so check before you travel.

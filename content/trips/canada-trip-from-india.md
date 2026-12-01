@@ -1,8 +1,9 @@
 ---
-seo_title: Canada trip from India 2026: visa, flights, 10-day plan
+seo_title: Canada trip from India 2026: cost, visa fee, 10-day plan
 title: Canada trip from India: the visitor visa, direct flights, a 10-day plan and the best time to go
 description: Plan a Canada trip from India: the Canadian visitor visa for Indians (CAN$100 plus CAN$85 for biometrics), how to apply online, where to give biometrics in India, how to check the processing time, why Indians can't use the eTA even with a US visa, direct flights from Delhi to Toronto and Vancouver, a 10-day Toronto, Niagara Falls, Banff and Vancouver plan, and the weather by month.
 date: 2026-11-23
+updated: 2026-12-01
 place: Canada
 best: June to September for Banff, the Rockies and Vancouver; late September and October for autumn colours in Ontario and Quebec; December to March is cold and snowy, good for skiing
 photo: moraine-lake
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Needed: the visitor visa, applied for online, with biometrics | Visa fee=CAN$100, plus CAN$85 for biometrics, says IRCC | Visa validity=Up to 10 years, or until your passport or biometrics expire | Stay=Usually up to 6 months; the border officer decides | eTA=Not open to Indian passports, even with a US visa | Direct flights=Delhi to Toronto and Vancouver; Mumbai to Toronto in some seasons | Weather in December=Toronto about 2 °C by day and −4 °C at night; Vancouver about 6 °C and rainy | Time=India is 10 hours 30 minutes ahead of Toronto in winter, 13 hours 30 minutes ahead of Vancouver | Money=Canadian dollar (CA$, CAD)
 ---
 Canada is a big trip for many Indian families, often to visit relatives as well as to sightsee: the roar of Niagara Falls, the Toronto skyline, the old streets of Montreal and Quebec City, the turquoise lakes and glaciers of Banff in the Rocky Mountains, and the mountains-meet-the-sea city of Vancouver. There are direct flights from Delhi, but it's a long way, and Indians need a visa with biometrics, so plan early. This guide covers the visa, biometrics, the processing time, flights, a 10-day plan, the weather by month, customs rules, getting around and food for vegetarians.
+
+**In short:** Indians need a Canadian visitor visa with biometrics: CAN$100 plus CAN$85 for biometrics per person (IRCC fee list, checked 1 Dec 2026). Ten days covers Toronto, Niagara Falls, Banff and Vancouver, and June to September is the best time for the Rockies.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html).
 
@@ -62,7 +65,16 @@ Compare flights to Canada:
 
 [[fly:Canada]]
 
-## A 10-day Canada itinerary: Toronto, Niagara, Banff and Vancouver
+## Canada trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and are usually highest in summer and around Christmas. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family. The visa fees are fixed, from IRCC's fee list (checked 1 Dec 2026):
+
+- **Visitor visa:** CAN$100 per person, or at most CAN$500 for a family of 5 or more who apply at the same time and place.
+- **Biometrics:** CAN$85 per person, or at most CAN$170 for a family of 2 or more who apply at the same time.
+
+The big costs are flights, hotels and the flight between Toronto and Calgary or Vancouver. Check the bag allowance on the [Air India international](../baggage/air-india-international.html) and [Lufthansa](../baggage/lufthansa.html) baggage pages before you book, and pack for the cold with our [Canada packing list](../guides/canada-packing-list.html).
+
+## Canada trip plan: a 10-day Toronto, Niagara, Banff and Vancouver itinerary
 
 Most first trips from India combine Toronto and Niagara Falls in the east with the Rocky Mountains and Vancouver in the west, with one domestic flight between them. This plan uses 10 days.
 
@@ -91,7 +103,7 @@ Prefer a package with hotels, flights inside Canada and transfers booked for you
 
 [[activities:Canada]]
 
-## Canada weather by month, and the best time to go
+## Best time to visit Canada from India, and the weather by month
 
 Long-term averages (1971–2000) from the Meteorological Service of Canada (Environment and Climate Change Canada), published by the World Meteorological Organization:
 
@@ -210,6 +222,18 @@ Ten days is enough for Toronto, Niagara Falls, Banff and Vancouver if you fly be
 
 In the Canadian winter, India is 10 hours 30 minutes ahead of Toronto and 13 hours 30 minutes ahead of Vancouver. During daylight saving time (mid-March to early November), it's 9 hours 30 minutes and 12 hours 30 minutes.
 
+### How much does a Canada trip from India cost?
+
+It depends on the season, your hotels and how far you travel inside Canada, so we don't quote a price. The fixed cost is the visa: CAN$100 plus CAN$85 for biometrics per person. Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html), which also works for a couple or a family.
+
+### What is the best time to visit Canada from India?
+
+June to September for Banff, the Rockies and Vancouver; late September and October for autumn colours in Ontario and Quebec. December to March is cold and snowy, good for skiing.
+
+### Is there a family fee for a Canada visitor visa?
+
+Yes. IRCC caps the visitor visa fee at CAN$500 for a family of 5 or more, and the biometrics fee at CAN$170 for a family of 2 or more, if you all apply at the same time and place.
+
 ## Sources
 
-Checked on 23 Nov 2026: Immigration, Refugees and Citizenship Canada, [apply for a visitor visa](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html) (apply online, fees, passport valid 6 months, validity up to 10 years; page dated 16 Nov 2026), [entry requirements by country](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html) (India needs a visa to visit or transit), [eTA for some visa-required countries](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html) (India not on the list), [fee list](https://ircc.canada.ca/english/information/fees/fees.asp) (CAN$100, CAN$500 family; CAN$85, CAN$170 family; dated 10 Nov 2026), [biometrics](https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/biometrics.html), [when to give biometrics](https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/when-to-give.html) (once every 10 years) and [where to give biometrics](https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/where-to-give.html) (VACs in India, 30 days), [how long you can stay](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1016&top=16), [transit without a visa](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/transit/without-visa/eligibility.html) and the [processing times tool](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html); the Canada Border Services Agency, [what you can bring and declare](https://www.cbsa-asfc.gc.ca/travel-voyage/declare-eng.html) (CAN$10,000 rule, food limits; dated 25 Nov 2025); averages for [Toronto](https://worldweather.wmo.int/en/city.html?cityId=264), [Vancouver](https://worldweather.wmo.int/en/city.html?cityId=266) and [Banff](https://worldweather.wmo.int/en/city.html?cityId=623) from the Meteorological Service of Canada on the WMO's World Weather Information Service; flights from the Wikipedia pages of [Toronto Pearson](https://en.wikipedia.org/wiki/Toronto_Pearson_International_Airport) and [Vancouver](https://en.wikipedia.org/wiki/Vancouver_International_Airport) airports; the [High Commission of India, Ottawa](https://hciottawa.gov.in/). Not confirmed on an official page: processing times (they change; use the official tool), the VFS Global India site (it didn't open for us), Parks Canada pass prices and Moraine Lake access, the rules for driving on an Indian licence, and flight times. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [IRCC: fee list](https://ircc.canada.ca/english/information/fees/fees.asp) (visitor visa CAN$100 per person, CAN$500 family maximum; biometrics CAN$85 per person, CAN$170 family maximum). Checked on 23 Nov 2026: Immigration, Refugees and Citizenship Canada, [apply for a visitor visa](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html) (apply online, fees, passport valid 6 months, validity up to 10 years; page dated 16 Nov 2026), [entry requirements by country](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html) (India needs a visa to visit or transit), [eTA for some visa-required countries](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility/eta-x.html) (India not on the list), [fee list](https://ircc.canada.ca/english/information/fees/fees.asp) (CAN$100, CAN$500 family; CAN$85, CAN$170 family; dated 10 Nov 2026), [biometrics](https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/biometrics.html), [when to give biometrics](https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/when-to-give.html) (once every 10 years) and [where to give biometrics](https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/where-to-give.html) (VACs in India, 30 days), [how long you can stay](https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1016&top=16), [transit without a visa](https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/transit/without-visa/eligibility.html) and the [processing times tool](https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html); the Canada Border Services Agency, [what you can bring and declare](https://www.cbsa-asfc.gc.ca/travel-voyage/declare-eng.html) (CAN$10,000 rule, food limits; dated 25 Nov 2025); averages for [Toronto](https://worldweather.wmo.int/en/city.html?cityId=264), [Vancouver](https://worldweather.wmo.int/en/city.html?cityId=266) and [Banff](https://worldweather.wmo.int/en/city.html?cityId=623) from the Meteorological Service of Canada on the WMO's World Weather Information Service; flights from the Wikipedia pages of [Toronto Pearson](https://en.wikipedia.org/wiki/Toronto_Pearson_International_Airport) and [Vancouver](https://en.wikipedia.org/wiki/Vancouver_International_Airport) airports; the [High Commission of India, Ottawa](https://hciottawa.gov.in/). Not confirmed on an official page: processing times (they change; use the official tool), the VFS Global India site (it didn't open for us), Parks Canada pass prices and Moraine Lake access, the rules for driving on an Indian licence, and flight times. Rules change, so check before you travel.

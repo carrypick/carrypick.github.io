@@ -1,8 +1,9 @@
 ---
-seo_title: Australia trip from India 2026: visa, flights, 10-day plan
+seo_title: Australia trip from India 2026: cost, visa, 10-day plan
 title: Australia trip from India: the visitor visa, direct flights, a 10-day plan and the best time to go
 description: Plan an Australia trip from India: the Visitor visa (subclass 600) for Indians, from AUD 250, why Indians can't use the ETA or eVisitor, direct flights from Delhi and Bengaluru to Sydney and Melbourne, a 10-day Sydney, Blue Mountains, Melbourne and Great Ocean Road plan, the weather by month, Opal and myki, and food rules at the airport.
 date: 2026-11-21
+updated: 2026-12-01
 place: Australia
 best: September to November and March to May for mild weather in Sydney and Melbourne; December to February is summer, hot and busy
 photo: sydney-opera-house
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Needed: the Visitor visa (subclass 600), applied for online before you travel | Visa fee=From AUD 250 per person, says Home Affairs | Stay=Up to 12 months; Home Affairs decides the length case by case | ETA or eVisitor=Not open to Indian passports | Direct flights=Delhi to Sydney and Melbourne, Bengaluru to Sydney | Weather in December=Sydney about 26 °C by day and 18 °C at night; Melbourne about 24 °C and 14 °C | Time=Sydney and Melbourne are 5 hours 30 minutes ahead of India in their summer, 4 hours 30 minutes in winter | Money=Australian dollar (A$, AUD)
 ---
 Australia is a big trip from India: Sydney's harbour and Opera House, the cafés, trams and laneways of Melbourne, the Great Ocean Road, the Blue Mountains, and beaches almost everywhere. It's a long flight, about 12 hours direct from Delhi, and Indians need a visa. The good news: the visa is applied for online, the seasons are the opposite of India's, and Sydney and Melbourne have direct flights from India. This guide covers the visa, flights, a 10-day plan, the weather by month, getting around and food for vegetarians.
+
+**In short:** Indians need the Visitor visa (subclass 600), applied for online before you travel, from AUD 250 (Australia's Department of Home Affairs, checked 1 Dec 2026). Ten days covers Sydney, the Blue Mountains, Melbourne and the Great Ocean Road, and September to November or March to May are the best months.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html).
 
@@ -48,7 +51,15 @@ Compare flights to Australia:
 
 [[fly:Australia]]
 
-## A 10-day Australia itinerary: Sydney and Melbourne
+## Australia trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and are usually highest in the Australian summer (December to February) and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family. The visa is the one fixed cost:
+
+- **Visa fee:** the Visitor visa (subclass 600) costs from AUD 250, says Home Affairs (checked 1 Dec 2026).
+
+The big costs are flights, hotels, the flight or drive between Sydney and Melbourne, and tours. Check the bag allowance on the [Air India international](../baggage/air-india-international.html), [Singapore Airlines](../baggage/singapore-airlines.html) or [Malaysia Airlines](../baggage/malaysia-airlines.html) baggage pages before you book, and pack the right plug with our [Australia travel adapter guide](../guides/travel-adapter-for-australia.html).
+
+## Australia trip plan: a 10-day Sydney and Melbourne itinerary
 
 Most first trips from India spend 8 to 12 days on Sydney and Melbourne, with one short flight between them. This plan uses 10 days.
 
@@ -77,7 +88,7 @@ Prefer a package with hotels, internal flights and transfers booked for you? Com
 
 [[activities:Australia]]
 
-## Australia weather by month, and the best time to go
+## Best time to visit Australia from India, and the weather by month
 
 Australia's seasons are the opposite of India's: December to February is summer and June to August is winter. Long-term averages from Australia's Bureau of Meteorology, published by the World Meteorological Organization:
 
@@ -212,6 +223,18 @@ Some of it. Biscuits, chocolate and sweets can usually come in, but homemade foo
 
 Sydney and Melbourne are 5 hours 30 minutes ahead of India from early October to early April, and 4 hours 30 minutes ahead the rest of the year. Perth is 2 hours 30 minutes ahead.
 
+### How much does an Australia trip from India cost?
+
+It depends on the season, your hotels and how you travel between cities, so we don't quote a price. The Visitor visa (subclass 600) costs from AUD 250. Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html), which also works for a couple or a family.
+
+### How do I plan an Australia trip from India?
+
+Choose your dates first (the seasons are the opposite of India's), then apply online for the Visitor visa well before you book anything you can't cancel. Book flights into Sydney or Melbourne, plan one flight or drive between the two cities, and declare any food you bring at the airport.
+
+### What should I wear in Australia in December?
+
+Light cotton clothes, a hat, sunglasses and sunscreen: December is summer, and Sydney averages about 26 °C by day. Pack a light jacket for Melbourne's cool evenings.
+
 ## Sources
 
-Checked on 21 Nov 2026: Australia's Department of Home Affairs: [Visitor visa (subclass 600) Tourist stream](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas) (from AUD 250, up to 12 months, apply in ImmiAccount), the [Electronic Travel Authority (subclass 601)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601) and the [eVisitor (subclass 651)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651) (eligible passport lists, India not on either); the Australian Border Force's [Can you bring it in?](https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/overview); Transport for NSW on [fares](https://transportnsw.info/tickets-fares/fares) and [tapping on and off](https://transportnsw.info/tickets-fares/fares/tapping-on-tapping-off); Transport Victoria on [contactless payments](https://transport.vic.gov.au/tickets-and-payments/contactless) and [myki](https://transport.vic.gov.au/tickets-and-payments/myki); averages for [Sydney](https://worldweather.wmo.int/en/city.html?cityId=300) and [Melbourne](https://worldweather.wmo.int/en/city.html?cityId=301) from the Bureau of Meteorology on the WMO's World Weather Information Service; flights from the Wikipedia pages of [Sydney Airport](https://en.wikipedia.org/wiki/Sydney_Airport) and [Melbourne Airport](https://en.wikipedia.org/wiki/Melbourne_Airport); the [High Commission of India, Canberra](https://www.hcicanberra.gov.in/). Not confirmed on an official page: the visa processing time (Home Affairs gives a tool, not a fixed time), and flight schedules on the airlines' own sites. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Home Affairs: Visitor visa (subclass 600), tourist stream](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas) (from AUD 250). Checked on 21 Nov 2026: Australia's Department of Home Affairs: [Visitor visa (subclass 600) Tourist stream](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas) (from AUD 250, up to 12 months, apply in ImmiAccount), the [Electronic Travel Authority (subclass 601)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601) and the [eVisitor (subclass 651)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651) (eligible passport lists, India not on either); the Australian Border Force's [Can you bring it in?](https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/overview); Transport for NSW on [fares](https://transportnsw.info/tickets-fares/fares) and [tapping on and off](https://transportnsw.info/tickets-fares/fares/tapping-on-tapping-off); Transport Victoria on [contactless payments](https://transport.vic.gov.au/tickets-and-payments/contactless) and [myki](https://transport.vic.gov.au/tickets-and-payments/myki); averages for [Sydney](https://worldweather.wmo.int/en/city.html?cityId=300) and [Melbourne](https://worldweather.wmo.int/en/city.html?cityId=301) from the Bureau of Meteorology on the WMO's World Weather Information Service; flights from the Wikipedia pages of [Sydney Airport](https://en.wikipedia.org/wiki/Sydney_Airport) and [Melbourne Airport](https://en.wikipedia.org/wiki/Melbourne_Airport); the [High Commission of India, Canberra](https://www.hcicanberra.gov.in/). Not confirmed on an official page: the visa processing time (Home Affairs gives a tool, not a fixed time), and flight schedules on the airlines' own sites. Rules change, so check before you travel.

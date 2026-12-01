@@ -1,5 +1,5 @@
 ---
-seo_title: USA trip from India 2026: B1/B2 visa, flights, 10-day plan
+seo_title: USA trip from India 2026: cost, B1/B2 visa, 10-day plan
 title: USA trip from India: the B1/B2 visitor visa, direct flights, a 10-day plan and the best time to go
 description: Plan a USA trip from India: the US tourist visa (B1/B2) for Indians, the US$185 fee, the DS-160 and the interview, how to check the appointment waiting time, why Indians can't use ESTA, direct flights from Delhi and Mumbai to New York and San Francisco, a 10-day New York, Las Vegas, Los Angeles and San Francisco plan, the weather by month, and food rules at US customs.
 date: 2026-11-22
@@ -11,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Needed: the B1/B2 visitor visa, with an interview in India | Visa fee=US$185, says the US State Department | Visa validity=Up to 10 years, multiple entries, for Indians | Stay=Set by the CBP officer when you land, on your I-94 | ESTA=Not open to Indian passports | Direct flights=Delhi and Mumbai to New York; Delhi to San Francisco and Chicago | Weather in December=New York about 6 °C by day and 0 °C at night; Los Angeles about 20 °C | Time=India is 10 hours 30 minutes ahead of New York in winter, 13 hours 30 minutes ahead of California | Money=US dollar (US$, USD)
 ---
 The USA is the big trip many Indians save up for: the skyline and the Statue of Liberty in New York, the lights of Las Vegas and the Grand Canyon, Hollywood and the beaches of Los Angeles, the Golden Gate Bridge in San Francisco, and the theme parks of Orlando. It's a long flight, about 15 to 16 hours direct from Delhi, and Indians need a visa with an interview, so plan early. This guide covers the B1/B2 visa, how to check the appointment waiting time, flights, a 10-day plan, the weather by month, US customs rules on food, getting around and food for vegetarians.
+
+**In short:** Indians need a B1/B2 visitor visa, with an interview in India. The State Department listed a US$185 fee when we read it on 22 Nov 2026; news reports mention an extra US$250 fee, so check the official site before you pay. Ten days covers New York, Las Vegas and California, and April to June or September to October are the best months.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html).
 
@@ -65,7 +67,15 @@ Compare flights to the USA:
 
 [[fly:USA]]
 
-## A 10-day USA itinerary: New York, Las Vegas and California
+## USA trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and are usually highest in the summer holidays and around Christmas. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family. The visa is the one fixed cost:
+
+- **US visa fee:** US$185 for the B1/B2 visa application, says the US State Department (read 22 Nov 2026). Check the official site for the total before you pay (see the note on the US$250 fee above).
+
+The big costs are flights, hotels, the domestic flight between the coasts and car hire or tours. Check the bag allowance on the [Air India international](../baggage/air-india-international.html), [Emirates](../baggage/emirates.html) or [Qatar Airways](../baggage/qatar-airways.html) baggage pages before you book, and pack the right plug with our [USA travel adapter guide](../guides/travel-adapter-for-usa.html).
+
+## USA trip plan: a 10-day New York, Las Vegas and California itinerary
 
 Most first trips from India combine New York on the East Coast with Las Vegas and California in the west, with one long domestic flight between them. This plan uses 10 days.
 
@@ -94,7 +104,7 @@ Prefer a package with hotels, flights inside the USA and transfers booked for yo
 
 [[activities:USA]]
 
-## USA weather by month, and the best time to go
+## Best time to visit the USA from India, and the weather by month
 
 Long-term averages (1981–2010) from the US National Weather Service, published by the World Meteorological Organization:
 
@@ -212,6 +222,18 @@ Declare all food on arrival. CBP inspects agricultural items, and prohibited ite
 ### What is the time difference between India and the USA?
 
 In the US winter, India is 10 hours 30 minutes ahead of New York and 13 hours 30 minutes ahead of California. During US daylight saving time (mid-March to early November), it's 9 hours 30 minutes and 12 hours 30 minutes.
+
+### How much does a USA trip from India cost?
+
+It depends on the season, the cities, your hotels and how you travel between them, so we don't quote a price. The B1/B2 visa fee was US$185 when we read the State Department's page on 22 Nov 2026; check the official site for the total before you pay. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html), which also works for a couple or a family.
+
+### Which is the best season to visit the USA from India?
+
+April to June and September to October, for New York and California. Orlando and Las Vegas are pleasant from November to March, but New York is freezing in January.
+
+### Which places should I visit in the USA on a first trip?
+
+Most first trips from India combine New York on the East Coast with Las Vegas and California (Los Angeles and San Francisco) in the west, with one long domestic flight in between. Our 10-day plan above uses that route.
 
 ## Sources
 

@@ -1,8 +1,9 @@
 ---
-seo_title: UK trip from India 2026: UK visa, flights, 7-day itinerary
+seo_title: UK trip from India 2026: cost, visa fee, 7-day London plan
 title: UK trip from India: London, the Standard Visitor visa, direct flights and a 7-day plan
 description: Plan a UK trip from India, with London at the centre: the Standard Visitor visa for Indians (£135 for up to 6 months, decision usually within 3 weeks), what you need to apply, why Indians can't use the UK ETA, direct flights from Delhi, Mumbai, Bengaluru, Hyderabad, Chennai, Ahmedabad and Amritsar, a 7-day London, Oxford and Edinburgh plan, the weather by month, and paying for the Tube with contactless.
 date: 2026-11-21
+updated: 2026-12-01
 place: UK
 best: May to September for long days and the mildest weather; December is cold and dark early, with Christmas lights
 photo: london-tower-bridge
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Needed: the Standard Visitor visa, applied for online | Visa fee=£135 for up to 6 months, says GOV.UK | Decision=Usually within 3 weeks after your visa centre appointment | Apply=Up to 3 months before you travel | UK ETA=Not open to Indian passports | Direct flights=To London from Delhi, Mumbai, Bengaluru, Hyderabad, Chennai, Ahmedabad and Amritsar | Weather in December=London about 8 °C by day and 3 °C at night | Time=India is 5 hours 30 minutes ahead of the UK in winter, 4 hours 30 minutes in summer | Money=Pound sterling (£, GBP)
 ---
 The UK is one of the most popular long-haul trips from India: London's palaces, museums and the Thames, the colleges of Oxford, the castle and old town of Edinburgh, and green countryside a short train ride away. Many Indians also have family and friends there. Indians need a visa, applied for online with an appointment at a visa centre in India, and the decision usually takes about 3 weeks. This guide covers the visa, documents, flights, a 7-day plan, the weather by month, getting around London and food for vegetarians.
+
+**In short:** Indians need a UK Standard Visitor visa: £135 for up to 6 months, applied for online, at the earliest 3 months before you travel (GOV.UK, checked 1 Dec 2026). Seven days covers London, Oxford and Edinburgh, and May to September has the longest days and mildest weather.
 
 Packing for the trip? Use our [checklist for trips abroad](../tools/packing-list-maker.html#abroad), and for a winter trip our guide to [winter clothes for snow and hill trips](../guides/winter-clothes-for-hill-trips.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html).
 
@@ -63,7 +66,15 @@ Compare flights to the UK:
 
 [[fly:UK]]
 
-## A 7-day UK itinerary: London, Oxford and Edinburgh
+## UK trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and are usually highest in the summer holidays and around Christmas. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family. The visa is the one fixed cost:
+
+- **UK visa fee:** a Standard Visitor visa costs £135 for up to 6 months, says GOV.UK (checked 1 Dec 2026). If you visit the UK often, you can apply for a long-term visitor visa instead, which costs more.
+
+The big costs are flights, hotels in London and trains. Check the bag allowance on the [British Airways](../baggage/british-airways.html) and [Air India international](../baggage/air-india-international.html) baggage pages before you book, and pack the right plug with our [UK travel adapter guide](../guides/travel-adapter-for-uk.html).
+
+## UK trip plan: a 7-day London, Oxford and Edinburgh itinerary
 
 Most first trips from India spend 4 or 5 days in London. With a week, add a day trip and Edinburgh, a long train ride north.
 
@@ -90,7 +101,7 @@ Prefer a package with hotels, trains and sightseeing booked for you? Compare pac
 
 [[activities:UK]]
 
-## UK weather by month, and the best time to go
+## Best time to visit the UK from India, and the weather by month
 
 Long-term averages from the UK's Met Office, published by the World Meteorological Organization:
 
@@ -216,6 +227,18 @@ Usually, yes. TfL says most contactless cards issued outside the UK work for pay
 
 India is 5 hours 30 minutes ahead of the UK in winter, and 4 hours 30 minutes ahead during British Summer Time, from late March to late October.
 
+### How much does a UK trip from India cost?
+
+It depends on the season, your hotels in London and how much you travel by train, so we don't quote a price. The Standard Visitor visa costs £135 for up to 6 months. Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html), for one person or a couple.
+
+### What is the cheapest time to visit the UK from India?
+
+We don't track fares, so check them for your dates. Flights and London hotels are usually busiest in the summer school holidays and around Christmas, so spring (April and May) and autumn (September and October) are often easier to book, with mild weather.
+
+### Can I get a UK visa for 2 years or more?
+
+Yes. If you visit the UK regularly, you can apply for a long-term Standard Visitor visa instead of the 6-month one, says GOV.UK. It costs more than the £135 visa; check the fee on GOV.UK when you apply.
+
 ## Sources
 
-Checked on 21 Nov 2026: GOV.UK: [Visit the UK as a Standard Visitor](https://www.gov.uk/standard-visitor) and [Apply for a Standard Visitor visa](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa) (£135 for up to 6 months, apply up to 3 months before, decision usually within 3 weeks, eVisa), UKVI's [visa processing times](https://www.gov.uk/visa-processing-times) (Standard Visitor 3 weeks, updated 9 September 2026), and [who can get an ETA](https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta) (updated 9 April 2026, India not listed); TfL on [pay as you go](https://tfl.gov.uk/how-to-pay/pay-as-you-go) and [how to pay using contactless](https://tfl.gov.uk/how-to-pay/contactless-card-or-device/how-to-pay-using-contactless); averages for [London](https://worldweather.wmo.int/en/city.html?cityId=32) and [Edinburgh](https://worldweather.wmo.int/en/city.html?cityId=33) from the Met Office on the WMO's World Weather Information Service; flights from the Wikipedia pages of [Heathrow](https://en.wikipedia.org/wiki/Heathrow_Airport), [Gatwick](https://en.wikipedia.org/wiki/Gatwick_Airport) and [Birmingham](https://en.wikipedia.org/wiki/Birmingham_Airport) airports; the [High Commission of India, London](https://www.hcilondon.gov.in/). Not confirmed on an official page: the cost and speed of priority visa services, and flight schedules on the airlines' own sites. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [GOV.UK: Standard Visitor visa](https://www.gov.uk/standard-visitor) (£135 for up to 6 months, apply online at the earliest 3 months before you travel, long-term visitor visa option). Checked on 21 Nov 2026: GOV.UK: [Visit the UK as a Standard Visitor](https://www.gov.uk/standard-visitor) and [Apply for a Standard Visitor visa](https://www.gov.uk/standard-visitor/apply-standard-visitor-visa) (£135 for up to 6 months, apply up to 3 months before, decision usually within 3 weeks, eVisa), UKVI's [visa processing times](https://www.gov.uk/visa-processing-times) (Standard Visitor 3 weeks, updated 9 September 2026), and [who can get an ETA](https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta) (updated 9 April 2026, India not listed); TfL on [pay as you go](https://tfl.gov.uk/how-to-pay/pay-as-you-go) and [how to pay using contactless](https://tfl.gov.uk/how-to-pay/contactless-card-or-device/how-to-pay-using-contactless); averages for [London](https://worldweather.wmo.int/en/city.html?cityId=32) and [Edinburgh](https://worldweather.wmo.int/en/city.html?cityId=33) from the Met Office on the WMO's World Weather Information Service; flights from the Wikipedia pages of [Heathrow](https://en.wikipedia.org/wiki/Heathrow_Airport), [Gatwick](https://en.wikipedia.org/wiki/Gatwick_Airport) and [Birmingham](https://en.wikipedia.org/wiki/Birmingham_Airport) airports; the [High Commission of India, London](https://www.hcilondon.gov.in/). Not confirmed on an official page: the cost and speed of priority visa services, and flight schedules on the airlines' own sites. Rules change, so check before you travel.

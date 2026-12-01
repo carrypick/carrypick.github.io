@@ -1,8 +1,9 @@
 ---
-seo_title: Hong Kong trip from India 2026: PAR visa, 4-day plan, Disney
+seo_title: Hong Kong trip from India 2026: cost, visa, 4-day plan
 title: Hong Kong trip from India: pre-arrival registration, a 4-day plan with Disneyland and the weather in December
 description: Plan a Hong Kong trip from India: the free pre-arrival registration (PAR) that lets Indians visit for up to 14 days without a visa, direct flights from Delhi, Mumbai, Bengaluru, Chennai and Hyderabad, a 4-day itinerary with Disneyland, Ocean Park and Macau, the weather in December, the Octopus card, and veg food tips.
 date: 2026-11-21
+updated: 2026-12-01
 place: Hong Kong
 best: October to December is dry, sunny and cooler; June to September is hot, wet and the typhoon season
 photo: hong-kong-victoria-harbour
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Not needed for up to 14 days, after a free online pre-arrival registration (PAR) | PAR=Free, result shown at once, valid for 6 months and several visits | Carry=The signed PAR slip printed on A4 paper, and the same passport | Passport=Valid for at least 6 months | Weather in December=About 20 °C by day and 16 °C at night, rain on about 5 days | Time=2 hours 30 minutes ahead of India | Money=Hong Kong dollar (HK$) | Direct flights=From Delhi, Mumbai, Bengaluru, Chennai and Hyderabad
 ---
 Hong Kong is a short, easy city trip from India: about 5 hours by direct flight from Delhi, no visa for a short stay, and fast trains that reach almost everything. Families come for Hong Kong Disneyland and Ocean Park; couples and friends for the harbour views, Victoria Peak, markets and food. Indians don't need a visa for up to 14 days, but must complete a free online pre-arrival registration (PAR) first. This guide covers the PAR, flights, a 4-day itinerary with Disneyland, the weather in December, the Octopus card and food for vegetarians.
+
+**In short:** Indians don't need a visa for up to 14 days, but must first complete a free online pre-arrival registration (PAR), with a passport valid for at least 6 months (Hong Kong Immigration Department, checked 1 Dec 2026). Four days covers the city, Disneyland and Ocean Park, and October to December is the best time.
 
 There's no Hong Kong packing list on CarryPick yet. Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html). Going on to Korea? See our [South Korea trip guide](south-korea-trip-from-india.html).
 
@@ -54,7 +57,15 @@ Compare flights to Hong Kong:
 
 [[fly:Hong Kong]]
 
-## A 4-day Hong Kong itinerary with Disneyland
+## Hong Kong trip cost from India: what to budget for
+
+We don't list package, hotel, theme park or flight prices. They change by season and are usually highest around Christmas, Chinese New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family. There's no visa fee:
+
+- **Pre-arrival registration (PAR):** free of charge, says the Hong Kong Immigration Department (checked 1 Dec 2026).
+
+The big costs are flights, hotels and park tickets for Disneyland or Ocean Park. Load an Octopus card for the MTR (see below). Check the bag allowance on the [Cathay Pacific](../baggage/cathay-pacific.html) and [IndiGo international](../baggage/indigo-international.html) baggage pages before you book.
+
+## Hong Kong trip plan: a 4-day itinerary with Disneyland
 
 Most first trips from India spend 4 days: two in the city, one at Disneyland or Ocean Park, and one for Lantau or Macau.
 
@@ -78,7 +89,7 @@ Prefer a package with hotels, transfers and Disneyland tickets booked for you? C
 
 [[activities:Hong Kong]]
 
-## Hong Kong weather in December, and the best time to go
+## Best time to visit Hong Kong from India, and the weather in December
 
 Long-term averages (1991–2020) from the Hong Kong Observatory:
 
@@ -203,6 +214,18 @@ Yes, with a little care. Look for Buddhist vegetarian restaurants and the many I
 
 Hong Kong is 2 hours 30 minutes ahead of India.
 
+### How much does a Hong Kong trip from India cost?
+
+It depends on the season, your hotel and whether you visit Disneyland or Ocean Park, so we don't quote a price. The pre-arrival registration is free. Add your own flight, hotel and ticket quotes to our [trip budget calculator](../tools/trip-budget-calculator.html), for a couple or a family.
+
+### Which month is best to visit Hong Kong from India?
+
+October to December, when it's dry, sunny and cooler. June to September is hot and wet, and it's the typhoon season.
+
+### Is there a visa on arrival in Hong Kong for Indians?
+
+Not as such. Indians can visit visa-free for up to 14 days, but only after completing the free online pre-arrival registration before they travel. For a longer stay or another purpose, such as work or study, you need a visa from the Immigration Department.
+
 ## Sources
 
-Checked on 21 Nov 2026: [Hong Kong Immigration Department: pre-arrival registration for Indian nationals](https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_indian_nationals.html) (page dated 5 Nov 2026: 14 days, free, 6-month passport, A4 slip, valid 6 months for several visits, airport transit, visa if refused); the [Hong Kong Observatory: monthly meteorological normals 1991–2020](https://www.hko.gov.hk/en/cis/normal/1991_2020/normals.htm) (temperature, rain, rain days and tropical cyclone signals); the [Octopus website](https://www.octopus.com.hk/en/consumer/index.html) (Tourist Octopus); direct flights from the Wikipedia page of [Hong Kong International Airport](https://en.wikipedia.org/wiki/Hong_Kong_International_Airport); the [Consulate General of India, Hong Kong](https://www.cgihk.gov.in/). Cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Hong Kong Immigration Department: pre-arrival registration for Indian nationals](https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_indian_nationals.html) (free of charge, passport valid at least 6 months, stays up to 14 days, a visa for longer stays). Checked on 21 Nov 2026: [Hong Kong Immigration Department: pre-arrival registration for Indian nationals](https://www.immd.gov.hk/eng/services/visas/pre-arrival_registration_for_indian_nationals.html) (page dated 5 Nov 2026: 14 days, free, 6-month passport, A4 slip, valid 6 months for several visits, airport transit, visa if refused); the [Hong Kong Observatory: monthly meteorological normals 1991–2020](https://www.hko.gov.hk/en/cis/normal/1991_2020/normals.htm) (temperature, rain, rain days and tropical cyclone signals); the [Octopus website](https://www.octopus.com.hk/en/consumer/index.html) (Tourist Octopus); direct flights from the Wikipedia page of [Hong Kong International Airport](https://en.wikipedia.org/wiki/Hong_Kong_International_Airport); the [Consulate General of India, Hong Kong](https://www.cgihk.gov.in/). Cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Rules change, so check before you travel.

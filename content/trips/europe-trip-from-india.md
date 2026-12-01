@@ -1,8 +1,9 @@
 ---
-seo_title: Europe trip from India 2026: Schengen visa and 10-day plan
+seo_title: Europe trip from India 2026: cost, Schengen visa, 10-day plan
 title: Europe trip from India: the Schengen visa, a 10-day Switzerland, Paris and Italy plan, and the best time to go
 description: Plan your first Europe trip from India: the Schengen visa for Indians (which country to apply to, documents, travel insurance, the €90 fee and the 15-day processing time), the multi-year visa rule for Indians, direct flights from Indian cities to Zurich, Paris, Milan and Rome, a 10-day Switzerland, France and Italy itinerary, the Swiss Travel Pass, the weather by month and veg food tips.
 date: 2026-11-21
+updated: 2026-12-01
 place: Europe
 best: May, June and September for mild weather; December for Christmas markets and snow in the Alps
 photo: lauterbrunnen-valley
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Schengen short-stay visa, up to 90 days in any 180 days | Visa fee=€90 for adults, €45 for children aged 6 to 12 (EU) | When to apply=At least 15 days and not more than 6 months before you travel | Processing=Normally 15 days, up to 45 days | Must have=Travel medical insurance, flight and hotel bookings, proof of money | Direct flights=Delhi, Mumbai and Bengaluru to Zurich and Paris; Delhi to Milan and Rome | Time=Central Europe is 4 hours 30 minutes behind India in winter, 3 hours 30 minutes in summer
 ---
 A first Europe trip is a big dream for many Indian families and couples, and the most popular first plan is Switzerland, Paris and Italy in about 10 days. You need one visa for all three: the Schengen visa, which covers France, Italy, Switzerland and most of Europe. This guide covers which country to apply to, the documents, the multi-year visa rule for Indians, direct flights, a 10-day itinerary, the Swiss Travel Pass, the weather by month and food for vegetarians.
+
+**In short:** Indians need one Schengen visa for France, Switzerland, Italy and most of Europe: EUR 90 for adults and EUR 45 for children aged 6 to 12, normally decided in 15 days (European Commission, checked 1 Dec 2026). Ten days covers Paris, Switzerland and Italy, and May, June and September are the best months for mild weather.
 
 Packing for the trip? Read our [Europe packing list](../guides/europe-packing-list.html), with what to wear in winter, plugs and EU customs limits. You can also use our [checklist for trips abroad](../tools/packing-list-maker.html#abroad) and the [international baggage rules](../baggage/international.html). Going in winter? See our [winter clothes guide](../guides/winter-clothes-for-hill-trips.html). On your honeymoon? See our [honeymoon packing list](../guides/honeymoon-packing-list.html). Comparing countries? See all our [international trips from India](international-trips-from-india.html), and the entry rules in our [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html#schengen).
 
@@ -87,7 +90,16 @@ Compare flights to Europe:
 
 [[fly:Europe]]
 
-## A 10-day Switzerland, Paris and Italy itinerary
+## Europe trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and are highest in the summer holidays and around Christmas. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family of four. The fixed costs are small:
+
+- **Schengen visa fee:** EUR 90 for adults and EUR 45 for children aged 6 to 12, says the European Commission (checked 1 Dec 2026). A visa centre may add its own service fee.
+- **Travel medical insurance** is a must for the visa (see the documents list above), so add it to your budget.
+
+The big costs are flights, hotels and trains: see the Swiss Travel Pass section below before you buy single tickets. Check the bag allowance on the [Air India international](../baggage/air-india-international.html), [Lufthansa](../baggage/lufthansa.html) or [Emirates](../baggage/emirates.html) baggage pages before you book, and pack for the season with our [Europe packing list](../guides/europe-packing-list.html).
+
+## Europe trip plan: a 10-day Switzerland, Paris and Italy itinerary
 
 This is the classic first Europe trip from India: 3 nights in Paris, 4 nights in Switzerland and 3 nights in Italy. It uses trains between countries, so there are no airport queues in the middle of the trip.
 
@@ -129,7 +141,7 @@ Switzerland's trains, buses and lake boats work as one network, and the **Swiss 
 
 On our plan you are in Switzerland for 4 days (days 4 to 7), so a 4-day pass fits. It's most useful when you take several long trains and lake boats. If you will stay in one town and take only one or two trains, single tickets may cost less: compare both on the official SBB or Switzerland Tourism site before you buy, and add the total to our [trip budget calculator](../tools/trip-budget-calculator.html).
 
-## Europe weather by month and the best time to go
+## Best time to visit Europe from India, and the weather by month
 
 Long-term averages from MeteoSwiss, Météo-France and the Italian Air Force Meteorological Service, published by the World Meteorological Organization:
 
@@ -259,6 +271,18 @@ No. ETIAS is for travellers who don't need a visa. Indians need a Schengen visa 
 
 It's worth it if you take several trains, buses and lake boats in Switzerland. It also gives free entry to more than 500 museums and up to 50% off most mountain railways. If you stay in one place, compare single tickets first.
 
+### How much does a Europe trip from India cost?
+
+It depends on the season, the countries, your hotels and how you travel between cities, so we don't quote a price. The Schengen visa fee is EUR 90 for adults and EUR 45 for children aged 6 to 12. Add your own flight, hotel and train quotes to our [trip budget calculator](../tools/trip-budget-calculator.html), which also works for a couple or a family.
+
+### Which month is best to visit Europe from India?
+
+May, June and September, for mild weather and green mountains. July and August are the busiest months. December is good for Christmas markets and snow in the Alps, but it's cold and the days are short.
+
+### How do I plan a Europe trip from India?
+
+Pick your countries and dates first, then the Schengen country to apply to (the one where you spend the most nights). Book refundable flights and hotels, buy travel medical insurance, and apply between 6 months and 15 days before you travel. Then plan trains between cities and pack with our [Europe packing list](../guides/europe-packing-list.html).
+
 ## Sources
 
-Checked on 21 Nov 2026: [European Commission, Migration and Home Affairs: applying for a Schengen visa](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en) (90 days in 180, where to apply, when to apply, documents, insurance, fee, processing time, ETIAS for visa-exempt travellers); [EU Delegation to India: more favourable Schengen visa rules for Indians](https://www.eeas.europa.eu/delegations/india/european-union-adopts-more-favourable-schengen-visa-rules-indians_en) (22 Apr 2024); [Switzerland Tourism: which services does the Swiss Travel Pass include?](https://help.myswitzerland.com/hc/en-us/articles/213124709-Which-services-does-the-Swiss-Travel-Pass-include) (updated 20 Nov 2026); long-term averages on the WMO's World Weather Information Service from [MeteoSwiss for Zurich](https://worldweather.wmo.int/en/city.html?cityId=312), [Météo-France for Paris](https://worldweather.wmo.int/en/city.html?cityId=194) and [the Italian Air Force Meteorological Service for Rome](https://worldweather.wmo.int/en/city.html?cityId=201); direct flights from the Wikipedia pages of [Zurich Airport](https://en.wikipedia.org/wiki/Zurich_Airport), [Paris Charles de Gaulle Airport](https://en.wikipedia.org/wiki/Paris_Charles_de_Gaulle_Airport), [Milan Malpensa Airport](https://en.wikipedia.org/wiki/Milan_Malpensa_Airport) and [Rome Fiumicino Airport](https://en.wikipedia.org/wiki/Rome_Fiumicino_Airport); the [Embassy of India, Paris](https://www.eoiparis.gov.in/). RBI cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Rules change, so check the consulate's own visa page before you apply.
+Checked on 1 Dec 2026: [European Commission: applying for a Schengen visa](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en) (EUR 90 adults, EUR 45 children aged 6 to 12, a possible visa centre fee, 15-day normal processing). Checked on 21 Nov 2026: [European Commission, Migration and Home Affairs: applying for a Schengen visa](https://home-affairs.ec.europa.eu/policies/schengen-borders-and-visa/visa-policy/applying-schengen-visa_en) (90 days in 180, where to apply, when to apply, documents, insurance, fee, processing time, ETIAS for visa-exempt travellers); [EU Delegation to India: more favourable Schengen visa rules for Indians](https://www.eeas.europa.eu/delegations/india/european-union-adopts-more-favourable-schengen-visa-rules-indians_en) (22 Apr 2024); [Switzerland Tourism: which services does the Swiss Travel Pass include?](https://help.myswitzerland.com/hc/en-us/articles/213124709-Which-services-does-the-Swiss-Travel-Pass-include) (updated 20 Nov 2026); long-term averages on the WMO's World Weather Information Service from [MeteoSwiss for Zurich](https://worldweather.wmo.int/en/city.html?cityId=312), [Météo-France for Paris](https://worldweather.wmo.int/en/city.html?cityId=194) and [the Italian Air Force Meteorological Service for Rome](https://worldweather.wmo.int/en/city.html?cityId=201); direct flights from the Wikipedia pages of [Zurich Airport](https://en.wikipedia.org/wiki/Zurich_Airport), [Paris Charles de Gaulle Airport](https://en.wikipedia.org/wiki/Paris_Charles_de_Gaulle_Airport), [Milan Malpensa Airport](https://en.wikipedia.org/wiki/Milan_Malpensa_Airport) and [Rome Fiumicino Airport](https://en.wikipedia.org/wiki/Rome_Fiumicino_Airport); the [Embassy of India, Paris](https://www.eoiparis.gov.in/). RBI cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Rules change, so check the consulate's own visa page before you apply.

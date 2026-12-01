@@ -1,8 +1,9 @@
 ---
-seo_title: Turkey trip from India 2026: visa, flights, 7-day itinerary
+seo_title: Turkey trip from India 2026: cost, visa, 7-day itinerary
 title: Turkey trip from India: the visa, direct flights, a 7-day plan and Cappadocia
 description: Plan a Turkey (Türkiye) trip from India: the visa for Indians, the one-month e-visa for Indians with a valid US, UK, Schengen or Irish visa or residence permit, direct flights from Delhi and Mumbai to Istanbul, a 7-day Istanbul and Cappadocia plan, hot air balloons, the weather in December, and veg food tips.
 date: 2026-11-21
+updated: 2026-12-01
 place: Turkey
 best: April to June and September to October for sightseeing; Istanbul is cool and rainy from November to February, and Cappadocia goes below freezing at night
 photo: cappadocia-balloon
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Needed: a visa from a Turkish mission in India | With a US, UK, Schengen or Irish visa=A single-entry e-visa online, valid for one month | Direct flights=Delhi and Mumbai to Istanbul, with IndiGo and Turkish Airlines | Weather in December=Istanbul about 11 °C by day and 5 °C at night, often rainy | Cappadocia in December=About 6 °C by day and below freezing at night | Time=India is 2 hours 30 minutes ahead of Turkey | Money=Turkish lira (₺, TRY)
 ---
 Turkey, officially Türkiye, sits where Europe meets Asia: the mosques and bazaars of Istanbul on the Bosphorus, the hot air balloons and cave hotels of Cappadocia, and beaches on the Mediterranean. It's one of the few places in Europe with direct flights from India. Most Indians need a visa from a Turkish mission, but those with a valid US, UK, Schengen or Irish visa or residence permit can get an e-visa online. This guide covers the visa, flights, a 7-day plan, Cappadocia's balloons, the weather by month, getting around and food for vegetarians.
+
+**In short:** Most Indians need a visa from a Turkish mission; with a valid US, UK, Schengen or Irish visa or residence permit, you can get a one-month single-entry e-visa at evisa.gov.tr instead (Turkey's foreign ministry, checked 1 Dec 2026). Seven days covers Istanbul and Cappadocia, and April to June or September to October are the best months.
 
 Packing for the trip? Use our [checklist for trips abroad](../tools/packing-list-maker.html#abroad), and for a winter trip our guide to [winter clothes for snow and hill trips](../guides/winter-clothes-for-hill-trips.html). Checking other countries? See which ones let Indians in without a visa in our [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html). Comparing trips abroad? See all our [international trips from India](international-trips-from-india.html).
 
@@ -43,7 +46,13 @@ Compare flights to Turkey:
 
 [[fly:Turkey]]
 
-## A 7-day Turkey itinerary: Istanbul and Cappadocia
+## Turkey trip cost from India: what to budget for
+
+We don't list package, hotel, balloon or flight prices. They change by season and are highest from April to October. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family. The visa fee isn't confirmed on an official page we could open (see above), so check it when you apply.
+
+The big costs are flights, hotels (cave hotels in Cappadocia cost more), the domestic flight between Istanbul and Cappadocia, and a balloon ride if you want one. Check the bag allowance on the [Turkish Airlines](../baggage/turkish-airlines.html) and [IndiGo international](../baggage/indigo-international.html) baggage pages before you book, and use our [checklist for trips abroad](../tools/packing-list-maker.html#abroad).
+
+## Turkey trip plan: a 7-day Istanbul and Cappadocia itinerary
 
 Most first trips from India spend a week: 3 or 4 days in Istanbul and 2 or 3 in Cappadocia. This plan keeps one flight inside Turkey.
 
@@ -70,7 +79,7 @@ Prefer a package with hotels, flights inside Turkey and transfers booked for you
 
 [[activities:Turkey]]
 
-## Turkey weather in December, and the best time to go
+## Best time to visit Turkey from India, and the weather in December
 
 Long-term averages from the Turkish State Meteorological Service, published by the World Meteorological Organization:
 
@@ -190,6 +199,18 @@ Yes, with care. Lentil soup, gözleme, cheese börek and pide, menemen and veget
 
 India is 2 hours 30 minutes ahead of Turkey.
 
+### How much does a Turkey trip from India cost?
+
+It depends on the season, your hotels and whether you take a balloon ride, so we don't quote a price. Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html), for one person, a couple or a family, and check the visa fee on the official site when you apply.
+
+### Which month is best to visit Turkey from India?
+
+April to June and September to October, for sightseeing in mild weather. Istanbul is cool and rainy from November to February, and Cappadocia goes below freezing at night.
+
+### Is Turkey safe for Indian tourists?
+
+Turkey is a popular trip for Indian couples and families. Plan for the cold in winter, use a taxi app or agree the fare before you get in if there is no meter, and keep your passport and visa safe. Save the emergency number (112) and the contact details of the Consulate General of India in Istanbul.
+
 ## Sources
 
-Checked on 21 Nov 2026: [Turkey Ministry of Foreign Affairs: visa information for foreigners](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) (India: visa needed for ordinary passports; single-entry one-month e-visa with a valid Schengen, US, UK or Irish visa or residence permit); Turkey's official [e-visa site](https://www.evisa.gov.tr/en/) (its India page didn't load for us); averages for [Istanbul](https://worldweather.wmo.int/en/city.html?cityId=47), [Nevşehir](https://worldweather.wmo.int/en/city.html?cityId=1367) and [Antalya](https://worldweather.wmo.int/en/city.html?cityId=51) from the Turkish State Meteorological Service on the WMO's World Weather Information Service; flights from the Wikipedia page of [Istanbul Airport](https://en.wikipedia.org/wiki/Istanbul_Airport); the [Consulate General of India, Istanbul](https://www.cgiistanbul.gov.in/). Not confirmed on an official page: the e-visa fee and its exact conditions, the fee and processing time of a visa from a Turkish mission in India. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Turkey Ministry of Foreign Affairs: visa information for foreigners](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) (India: visa needed for ordinary passports; one-month single-entry e-visa with a valid Schengen, US, UK or Irish visa or residence permit). Checked on 21 Nov 2026: [Turkey Ministry of Foreign Affairs: visa information for foreigners](https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa) (India: visa needed for ordinary passports; single-entry one-month e-visa with a valid Schengen, US, UK or Irish visa or residence permit); Turkey's official [e-visa site](https://www.evisa.gov.tr/en/) (its India page didn't load for us); averages for [Istanbul](https://worldweather.wmo.int/en/city.html?cityId=47), [Nevşehir](https://worldweather.wmo.int/en/city.html?cityId=1367) and [Antalya](https://worldweather.wmo.int/en/city.html?cityId=51) from the Turkish State Meteorological Service on the WMO's World Weather Information Service; flights from the Wikipedia page of [Istanbul Airport](https://en.wikipedia.org/wiki/Istanbul_Airport); the [Consulate General of India, Istanbul](https://www.cgiistanbul.gov.in/). Not confirmed on an official page: the e-visa fee and its exact conditions, the fee and processing time of a visa from a Turkish mission in India. Rules change, so check before you travel.
