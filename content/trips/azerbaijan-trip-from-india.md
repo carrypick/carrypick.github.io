@@ -3,6 +3,7 @@ seo_title: Azerbaijan trip from India 2026: e-visa and Baku itinerary
 title: Azerbaijan trip from India: the e-visa, a 5-day Baku plan and Baku in December
 description: Plan an Azerbaijan trip from India: the Azerbaijan e-visa for Indians (30 days' stay, standard in 3 working days or urgent in 3 hours), registration if you stay over 15 days, flights from India to Baku, a 5-day Baku, Gobustan and Absheron plan, Baku's weather in December, combining Baku with Georgia, and veg food tips.
 date: 2026-11-21
+updated: 2026-12-01
 place: Azerbaijan
 best: April to June and September to October for mild weather; July and August are hot, and December to February is cool and windy in Baku
 photo: baku-flame-towers
@@ -30,6 +31,7 @@ Indians need a visa for Azerbaijan, and India is on the list of countries that c
 - **A family application** can cover 2 to 10 people.
 - **With a US, UK or Schengen visa:** the portal and the conditions page say nothing about a different rule for holders of these visas, so apply for the e-visa as usual.
 - **You can't get the e-visa on arrival.** Apply before you travel.
+- **We couldn't recheck the portal on 1 Dec 2026:** it blocks automated reading. The facts above are as read on 21 Nov 2026, so check the official site before you apply.
 
 ### Staying more than 15 days: register
 
@@ -203,4 +205,4 @@ India is 1 hour 30 minutes ahead of Azerbaijan.
 
 ## Sources
 
-Checked on 21 Nov 2026: Azerbaijan's official [e-visa portal (ASAN Visa)](https://evisa.gov.az/en/): its [conditions for issuing e-visas](https://evisa.gov.az/en/conditions) (3 working days or 3 hours, 90 days' validity, 30 days' stay, single entry, passport, registration after 15 days, no refund), [FAQ](https://evisa.gov.az/en/apply-faq) (card payment, no visa on arrival, registration after 10 days), [information page](https://evisa.gov.az/en/information) and [list of eligible countries](https://evisa.gov.az/en/countries) (India is on it); the [Embassy of India, Baku: advisories](https://www.indianembassybaku.gov.in/page/advisory/) (registration after 15 days, medical insurance, items not to carry); [Baku averages from Azerbaijan's National Hydrometeorological Service](https://worldweather.wmo.int/en/city.html?cityId=18) on the WMO's World Weather Information Service; flights from the Wikipedia page of [Heydar Aliyev International Airport](https://en.wikipedia.org/wiki/Heydar_Aliyev_International_Airport). Not confirmed on an official page: the e-visa fee for Indians, whether direct flights from India are running, whether the land borders are open to tourists and the mountain resorts' season dates. Rules change, so check before you travel.
+Checked on 21 Nov 2026: Azerbaijan's official [e-visa portal (ASAN Visa)](https://evisa.gov.az/en/): its [conditions for issuing e-visas](https://evisa.gov.az/en/conditions) (3 working days or 3 hours, 90 days' validity, 30 days' stay, single entry, passport, registration after 15 days, no refund), [FAQ](https://evisa.gov.az/en/apply-faq) (card payment, no visa on arrival, registration after 10 days), [information page](https://evisa.gov.az/en/information) and [list of eligible countries](https://evisa.gov.az/en/countries) (India is on it); the [Embassy of India, Baku: advisories](https://www.indianembassybaku.gov.in/page/advisory/) (registration after 15 days, medical insurance, items not to carry); [Baku averages from Azerbaijan's National Hydrometeorological Service](https://worldweather.wmo.int/en/city.html?cityId=18) on the WMO's World Weather Information Service; flights from the Wikipedia page of [Heydar Aliyev International Airport](https://en.wikipedia.org/wiki/Heydar_Aliyev_International_Airport). Not confirmed on an official page: the e-visa fee for Indians, whether direct flights from India are running, whether the land borders are open to tourists and the mountain resorts' season dates. Rules change, so check before you travel. On 1 Dec 2026 the e-visa portal blocked our recheck, so check the official site before you apply.
