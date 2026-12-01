@@ -1,8 +1,9 @@
 ---
-seo_title: Japan trip from India 2026: visa, 7-day itinerary, December
+seo_title: Japan trip from India 2026: cost, visa, 7-day itinerary
 title: Japan trip from India: visa, a 7-day plan, December weather and cherry blossom
 description: Plan a Japan trip from India: the Japan eVISA for Indians through VFS (₹500 visa fee from 1 July 2026, plus the VFS fee), direct flights from Delhi, Mumbai and Bengaluru to Tokyo, a 7-day Tokyo, Kyoto and Osaka itinerary, the Japan Rail Pass, the weather in December, cherry blossom dates, and veg food tips.
 date: 2026-11-21
+updated: 2026-12-01
 place: Japan
 best: Late March to May for cherry blossom and spring; October and November for autumn colours; December to February is cold but mostly dry in Tokyo
 photo: mount-fuji-kawaguchiko
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Needed: a Japan eVISA, applied for through VFS | Visa fee=₹500 for Indians from 1 July 2026, plus the VFS service fee | Apply=From 3 months before you travel; processing times vary, so apply early | Weather in December=Tokyo about 12 °C by day and 4 °C at night, mostly dry | Cherry blossom=Usually starts around 24 March in Tokyo and 26 March in Kyoto | Time=3 hours 30 minutes ahead of India | Money=Japanese yen (¥) | Direct flights=From Delhi, Mumbai and Bengaluru to Tokyo
 ---
 Japan is on many Indian travellers' wish lists: bullet trains, Mount Fuji, Kyoto's temples, Tokyo's lights and the cherry blossom in spring. It's a longer trip than Southeast Asia, about 8 hours by direct flight from Delhi, and Indians need a visa. But the visa is now an eVISA through VFS, the fee for Indians is small, and trains make it easy to see a lot in a week. This guide covers the visa, flights, a 7-day itinerary, the Japan Rail Pass, the weather in December, cherry blossom dates and food for vegetarians.
+
+**In short:** Indians need a Japan eVISA through VFS; the visa fee is ₹500 from 1 July 2026, plus the VFS service fee (Embassy of Japan in India, checked 1 Dec 2026). Seven days covers Tokyo, Mount Fuji, Kyoto and Osaka, and late March to May or October and November are the best times.
 
 Packing for winter? Read our [Japan packing list](../guides/japan-packing-list.html), with what to wear, the plug, medicine rules and customs limits. You can also use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html) for Japan's cold winter. Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html). Going on to Korea? See our [South Korea trip guide](south-korea-trip-from-india.html).
 
@@ -57,7 +60,15 @@ Compare flights to Japan:
 
 [[fly:Japan]]
 
-## A 7-day Japan itinerary: Tokyo, Mount Fuji, Kyoto and Osaka
+## Japan trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and are highest in cherry blossom season (late March to early April) and in autumn. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family. The visa is cheap for Indians:
+
+- **Visa fee:** ₹500 for a single or multiple visa for Indians from 1 July 2026, plus the VFS service fee, says the Embassy of Japan in India (checked 1 Dec 2026).
+
+The big costs are flights, hotels and trains: compare the Japan Rail Pass with single tickets for your route (see below). Check the bag allowance on the [Air India international](../baggage/air-india-international.html) baggage page before you book, and pack for the season with our [Japan packing list](../guides/japan-packing-list.html).
+
+## Japan trip plan: a 7-day itinerary (Tokyo, Mount Fuji, Kyoto, Osaka)
 
 Most first trips from India spend 7 days on Japan's "golden route": Tokyo, a day near Mount Fuji, then Kyoto and Osaka by bullet train.
 
@@ -93,7 +104,7 @@ Prefer a package with hotels, trains and tickets booked for you? Compare Japan p
 - **Is it worth it?** For only Tokyo to Kyoto and Osaka and back, single tickets may cost less. For a longer route (Hiroshima, northern Japan or several long trips), the pass often pays off. Add your real train fares in the [trip budget calculator](../tools/trip-budget-calculator.html) and compare.
 - **Only buy from the official site or a JR-approved agency.** Buying online on the official site lets you book reserved seats before you pick up the pass.
 
-## Japan weather in December, and the best time to go
+## Best time to visit Japan from India, and the weather in December
 
 Long-term averages (1991–2020) from the Japan Meteorological Agency:
 
@@ -241,6 +252,22 @@ It's harder than most of Asia, because many dishes use dashi (fish stock). Look 
 
 Japan is 3 hours 30 minutes ahead of India.
 
+### How much does a Japan trip from India cost?
+
+It depends on the season, your city, the hotels and how far you travel by train, so we don't quote a price. The visa fee for Indians is ₹500 plus the VFS service fee. Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Which month is best to visit Japan from India?
+
+Late March to May, for cherry blossom and spring, or October and November, for autumn colours. Both are busy. December to February is cold but mostly dry in Tokyo, Kyoto and Osaka, and June to early July is the rainy season.
+
+### Is Japan safe for Indian tourists?
+
+Japan is popular with Indian families and solo travellers, and its trains and streets are easy to use. The main things to plan for are the weather (typhoons are possible from summer to autumn) and the food rules: you can't bring meat, fruit or vegetables in. Save the police number (110) and the ambulance and fire number (119).
+
+### What should I wear in Japan in winter?
+
+A warm jacket, gloves, layers and comfortable walking shoes: Tokyo averages about 12 °C by day and 4 °C at night in December. See our [Japan packing list](../guides/japan-packing-list.html) for the full list.
+
 ## Sources
 
-Checked on 21 Nov 2026: the [Embassy of Japan in India: visa](https://www.in.emb-japan.go.jp/itpr_en/Visa.html) (visa fee from 1 July 2026, VFS, 3 months before travel, processing times, no meat, fruit or vegetables, travel insurance, hotline) and [the JAPAN eVISA system](https://www.in.emb-japan.go.jp/itpr_ja/11_000001_01148.html) (eVISA from 1 April 2024, single-entry tourist visa up to 90 days, show the notice on a phone); the [Ministry of Foreign Affairs of Japan: the JAPAN eVISA system](https://www.mofa.go.jp/j_info/visit/visa/visaonline.html) (dated 15 May 2026); [Visit Japan Web](https://www.vjw.digital.go.jp/); the [official Japan Rail Pass site](https://japanrailpass.net/en/) and its [types and prices](https://japanrailpass.net/en/purchase/price/); the Japan Meteorological Agency's 1991–2020 normals for [Tokyo](https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47662&year=&month=&day=&view=), [Kyoto](https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=61&block_no=47759&year=&month=&day=&view=), [Osaka](https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=62&block_no=47772&year=&month=&day=&view=) and [Sapporo](https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=14&block_no=47412&year=&month=&day=&view=), and its [cherry blossom first-bloom dates 2021–2026](https://www.data.jma.go.jp/sakura/data/sakura003_07.html) (in Japanese); direct flights from the Wikipedia pages of [Haneda Airport](https://en.wikipedia.org/wiki/Haneda_Airport), [Narita International Airport](https://en.wikipedia.org/wiki/Narita_International_Airport) and [Kansai International Airport](https://en.wikipedia.org/wiki/Kansai_International_Airport); the [Embassy of India, Tokyo](https://www.indembassy-tokyo.gov.in/). Cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Rules change, so check before you travel.
+Checked on 1 Dec 2026: the [Embassy of Japan in India: visa](https://www.in.emb-japan.go.jp/itpr_en/Visa.html) (₹500 for Indians from 1 July 2026, plus the VFS fee). Checked on 21 Nov 2026: the [Embassy of Japan in India: visa](https://www.in.emb-japan.go.jp/itpr_en/Visa.html) (visa fee from 1 July 2026, VFS, 3 months before travel, processing times, no meat, fruit or vegetables, travel insurance, hotline) and [the JAPAN eVISA system](https://www.in.emb-japan.go.jp/itpr_ja/11_000001_01148.html) (eVISA from 1 April 2024, single-entry tourist visa up to 90 days, show the notice on a phone); the [Ministry of Foreign Affairs of Japan: the JAPAN eVISA system](https://www.mofa.go.jp/j_info/visit/visa/visaonline.html) (dated 15 May 2026); [Visit Japan Web](https://www.vjw.digital.go.jp/); the [official Japan Rail Pass site](https://japanrailpass.net/en/) and its [types and prices](https://japanrailpass.net/en/purchase/price/); the Japan Meteorological Agency's 1991–2020 normals for [Tokyo](https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47662&year=&month=&day=&view=), [Kyoto](https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=61&block_no=47759&year=&month=&day=&view=), [Osaka](https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=62&block_no=47772&year=&month=&day=&view=) and [Sapporo](https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=14&block_no=47412&year=&month=&day=&view=), and its [cherry blossom first-bloom dates 2021–2026](https://www.data.jma.go.jp/sakura/data/sakura003_07.html) (in Japanese); direct flights from the Wikipedia pages of [Haneda Airport](https://en.wikipedia.org/wiki/Haneda_Airport), [Narita International Airport](https://en.wikipedia.org/wiki/Narita_International_Airport) and [Kansai International Airport](https://en.wikipedia.org/wiki/Kansai_International_Airport); the [Embassy of India, Tokyo](https://www.indembassy-tokyo.gov.in/). Cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Rules change, so check before you travel.

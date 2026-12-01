@@ -1,8 +1,9 @@
 ---
-seo_title: Sri Lanka trip from India 2026: free ETA, 6-day itinerary
+seo_title: Sri Lanka trip from India 2026: cost, free visa, 6-day plan
 title: Sri Lanka trip from India: free ETA, a 6-day itinerary and the Ramayana trail
 description: Plan a Sri Lanka trip from India: the free ETA for Indians (30 days, apply online before you fly), direct flights from Indian cities, a 6-day itinerary with Colombo, Sigiriya, Kandy, Nuwara Eliya and Ella or Galle, the Ramayana sites, the weather in December and January, trains, food and emergency numbers.
 date: 2026-11-21
+updated: 2026-12-01
 place: Sri Lanka
 best: January to March for the west and south coasts and the hills; May to September for the east coast
 photo: sri-lanka-sigiriya
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Free ETA (tourist visa) for 30 days, double entry. Apply online before you fly | Where to apply=eta.gov.lk, the official site of Sri Lanka's Department of Immigration and Emigration | Weather in December=Colombo about 30 °C by day and 23 °C at night; Nuwara Eliya about 19 °C and 11 °C | Driest on the west coast=January and February | Ramayana sites=Over 50 places, says Sri Lanka Tourism; many near Nuwara Eliya | Time=Same as India (UTC +5:30) | Money=Sri Lankan rupee (LKR); declare foreign cash over US$15,000 | Emergency=Police 119, ambulance 1990
 ---
 Sri Lanka is one of the closest trips abroad from India. Direct flights leave from many Indian cities, the clock is the same as India's, and Indians get a free tourist visa (ETA) for 30 days. In one week you can see an old rock fortress, the Temple of the Tooth in Kandy, tea hills, a famous train ride and the beaches of the south. This guide covers the free ETA, flights, a 6-day itinerary, the Ramayana sites, the weather by month, getting around, food and the rules to know.
+
+**In short:** Indians get a free 30-day tourist visa (ETA) for Sri Lanka, but must apply online on eta.gov.lk before they fly (checked 1 Dec 2026). Six or seven days covers Sigiriya, Kandy, the hills and the south coast, and January to March is the best time for the west and south.
 
 Packing for the trip? Use our [Sri Lanka packing list](../guides/sri-lanka-packing-list.html) for temple clothes, rain gear, a warm layer for the hills, bag limits and what you can't bring in (cigarettes and beedis). Still choosing a winter trip? Compare places in [where to go in December and January](where-to-go-in-december-january.html). Want another trip abroad? See the [Singapore trip guide](singapore-trip-from-india.html) or [Nepal in December](nepal-in-december.html).
 
@@ -49,7 +52,15 @@ Compare flights to Colombo:
 
 [[fly:Colombo]]
 
-## A simple 6-day Sri Lanka itinerary
+## Sri Lanka trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise from December to March. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family. The visa costs nothing:
+
+- **ETA (tourist visa):** free of charge for Indians, for 30 days with double entry, says Sri Lanka's official ETA site (checked 1 Dec 2026). You still have to apply online before you fly.
+
+The big costs are flights, hotels, a car and driver, and entry tickets to sites like Sigiriya and the Temple of the Tooth. Check the bag allowance before you compare fares on the [IndiGo international](../baggage/indigo-international.html) and [Air India international](../baggage/air-india-international.html) baggage pages, and pack with our [Sri Lanka packing list](../guides/sri-lanka-packing-list.html).
+
+## Sri Lanka trip plan: a simple 6-day itinerary
 
 This plan makes a loop from Colombo through the Cultural Triangle and the hills. The roads are slow and winding, so start each day early and don't plan too much.
 
@@ -92,7 +103,7 @@ Sri Lanka Tourism says the island keeps the memories of the Ramayana in over 50 
 - **Trincomalee and Ussangoda are far** from the Kandy hills. Add them only on a longer trip.
 - **Dress modestly** at temples, and take off your shoes where asked.
 
-## Sri Lanka weather by month
+## Best time to visit Sri Lanka from India: weather by month
 
 Long-term averages (1961–1990) from Sri Lanka's National Meteorological Centre, published by the World Meteorological Organization:
 
@@ -214,6 +225,18 @@ No. Sri Lanka uses UTC +5:30, the same as India.
 
 No. Sri Lanka Customs says cigarettes, cigars, beedis and snuff can't be brought in as personal baggage.
 
+### How much does a Sri Lanka trip from India cost?
+
+It depends on the season, your city, the hotels and whether you hire a car and driver, so we don't quote a price. The visa is free for Indians. Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Is Sri Lanka safe for Indian tourists?
+
+Sri Lanka is one of the closest trips abroad from India and popular with Indian families and pilgrims. The main risks are the weather: October and November bring heavy rain, and sometimes floods and landslides. Don't carry cigarettes or beedis, which are banned. Save the police number (119) and the ambulance number (1990).
+
+### What should I wear in Sri Lanka?
+
+Light cotton clothes, clothes that cover shoulders and legs for temples, rain gear, and a warm layer for Nuwara Eliya and Ella at night. See our [Sri Lanka packing list](../guides/sri-lanka-packing-list.html).
+
 ## Sources
 
-Checked on 21 Nov 2026: [Sri Lanka ETA, Department of Immigration and Emigration](https://www.eta.gov.lk/slvisa/) (notice effective from 25 May 2026: free 30-day tourist ETA for 40 countries including India) and its [ETA information page](https://www.eta.gov.lk/slvisa/visainfo/center.jsp?locale=en_US); the [High Commission of Sri Lanka in New Delhi](https://www.hc-newdelhi.gov.lk/en) (visa service links to eta.gov.lk); National Meteorological Centre averages on the WMO's World Weather Information Service for [Colombo](https://worldweather.wmo.int/en/city.html?cityId=227), [Kandy](https://worldweather.wmo.int/en/city.html?cityId=342), [Nuwara Eliya](https://worldweather.wmo.int/en/city.html?cityId=343) and [Galle](https://worldweather.wmo.int/en/city.html?cityId=340); [Ministry of Foreign Affairs: national profile and geography](https://www.mfa.gov.lk/en/national-profile-and-geography) (monsoons, time zone); [Sri Lanka Tourism: Ramayanaya](https://www.srilanka.travel/ramayanaya) and its [list of Ramayana places](https://www.srilanka.travel/ramayanaya/attractions); [Sri Dalada Maligawa (Temple of the Tooth): FAQ](https://sridaladamaligawa.lk/faq/) (hours, tickets, dress); [Central Cultural Fund eTicket site](https://eservices.ccf.gov.lk/) (SAARC relief tickets); [Sri Lanka Railways seat reservation](https://seatreservation.railway.gov.lk/mtktwebslr/) (refund rules); [Sri Lanka Customs: Passenger Services Directorate](https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate/) (tobacco, alcohol, cash); [Sri Lanka Police](https://www.police.lk/) (119); [1990 Suwa Seriya](https://www.1990.lk/); direct flights from [Bandaranaike International Airport on Wikipedia](https://en.wikipedia.org/wiki/Bandaranaike_International_Airport). Checked on 18 Nov 2026 for our packing list: the Climate Change Secretariat's [National Adaptation Plan](http://env.gov.lk/web/images/pdf/divisions/climate_change_division/publications/new/3_nap_for_sri_lanka_2016_2025.pdf) (October–November rains), [Sri Lanka Tourism: travel tips](https://www.srilanka.travel/travel-tips) (temples, water, drones) and the Central Cultural Fund's Sigiriya rules. Baggage rules come from our airline pages. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [Sri Lanka ETA](https://www.eta.gov.lk/slvisa/) (free visa for Indians, 30 days, double entry). Checked on 21 Nov 2026: [Sri Lanka ETA, Department of Immigration and Emigration](https://www.eta.gov.lk/slvisa/) (notice effective from 25 May 2026: free 30-day tourist ETA for 40 countries including India) and its [ETA information page](https://www.eta.gov.lk/slvisa/visainfo/center.jsp?locale=en_US); the [High Commission of Sri Lanka in New Delhi](https://www.hc-newdelhi.gov.lk/en) (visa service links to eta.gov.lk); National Meteorological Centre averages on the WMO's World Weather Information Service for [Colombo](https://worldweather.wmo.int/en/city.html?cityId=227), [Kandy](https://worldweather.wmo.int/en/city.html?cityId=342), [Nuwara Eliya](https://worldweather.wmo.int/en/city.html?cityId=343) and [Galle](https://worldweather.wmo.int/en/city.html?cityId=340); [Ministry of Foreign Affairs: national profile and geography](https://www.mfa.gov.lk/en/national-profile-and-geography) (monsoons, time zone); [Sri Lanka Tourism: Ramayanaya](https://www.srilanka.travel/ramayanaya) and its [list of Ramayana places](https://www.srilanka.travel/ramayanaya/attractions); [Sri Dalada Maligawa (Temple of the Tooth): FAQ](https://sridaladamaligawa.lk/faq/) (hours, tickets, dress); [Central Cultural Fund eTicket site](https://eservices.ccf.gov.lk/) (SAARC relief tickets); [Sri Lanka Railways seat reservation](https://seatreservation.railway.gov.lk/mtktwebslr/) (refund rules); [Sri Lanka Customs: Passenger Services Directorate](https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate/) (tobacco, alcohol, cash); [Sri Lanka Police](https://www.police.lk/) (119); [1990 Suwa Seriya](https://www.1990.lk/); direct flights from [Bandaranaike International Airport on Wikipedia](https://en.wikipedia.org/wiki/Bandaranaike_International_Airport). Checked on 18 Nov 2026 for our packing list: the Climate Change Secretariat's [National Adaptation Plan](http://env.gov.lk/web/images/pdf/divisions/climate_change_division/publications/new/3_nap_for_sri_lanka_2016_2025.pdf) (October–November rains), [Sri Lanka Tourism: travel tips](https://www.srilanka.travel/travel-tips) (temples, water, drones) and the Central Cultural Fund's Sigiriya rules. Baggage rules come from our airline pages. Rules change, so check before you travel.

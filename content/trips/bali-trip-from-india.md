@@ -1,8 +1,9 @@
 ---
-seo_title: Bali trip from India 2026: visa, 6-day itinerary, honeymoon
+seo_title: Bali trip from India 2026: cost, visa, 6-day honeymoon plan
 title: Bali trip from India: visa, a 6-day itinerary, honeymoon tips and the weather
 description: Plan a Bali trip from India: the visa on arrival for Indians (Rp 500,000 for 30 days, also online as an e-VOA), the All Indonesia arrival card, the Rp 150,000 Bali tourist levy, direct flights from Delhi and Bengaluru, a 5 or 6-day plan for Ubud, Seminyak, Uluwatu and Nusa Penida, honeymoon tips, the weather in December, veg food and getting around.
 date: 2026-11-21
+updated: 2026-12-01
 place: Bali
 best: April to October is drier; December to February is the wettest
 photo: bali-rice-terraces
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Visa on arrival, Rp 500,000 for up to 30 days; also online as an e-VOA | Extend=Once, for another 30 days | Arrival card=All Indonesia, free, within 3 days before you land | Bali tourist levy=Rp 150,000 per person, once per trip | Weather in December=About 33 °C by day and 24 °C at night, rain on about 22 days | Time=2 hours 30 minutes ahead of India | Direct flights=From Delhi (Air India, IndiGo) and Bengaluru (IndiGo) | Money=Indonesian rupiah (Rp); use licensed money changers
 ---
 Bali is one of the most popular trips abroad from India, and a favourite for honeymoons. You get rice terraces and temples in Ubud, beaches and sunsets in Seminyak and Uluwatu, and cliffs on Nusa Penida, all a short drive or boat ride apart. Indians get a visa on arrival for 30 days, and you can also buy it online before you fly. This guide covers the visa, the arrival card, the Bali tourist levy, flights from India, a 5 or 6-day plan, honeymoon tips, the weather in December, getting around and veg food.
+
+**In short:** Indians get Bali's visa on arrival (Rp 500,000 for 30 days) and pay the Bali tourist levy of Rp 150,000 once per trip (Love Bali, checked 1 Dec 2026). Five to seven days is enough for Ubud and the beaches, and April to October is the drier time.
 
 Going in January? Read our [Bali in January guide](bali-in-january.html) for the wettest month, Galungan on 13 January and rough seas to Nusa Penida.
 
@@ -57,7 +60,17 @@ Compare flights to Bali:
 
 [[fly:Bali]]
 
-## A 6-day Bali itinerary
+## Bali trip cost from India: what to budget for
+
+We don't list package, villa or flight prices. They change by season and are highest from Christmas to New Year and from June to September. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for a couple, one person or a family. These official fees are fixed:
+
+- **Visa on arrival:** Rp 500,000 for up to 30 days, also sold online as an e-VOA, says Indonesia's official e-Visa website (checked 1 Dec 2026).
+- **Bali tourist levy:** Rp 150,000 per person, paid once per trip, says the Love Bali FAQ (checked 1 Dec 2026).
+- **All Indonesia arrival card:** free on the official immigration site.
+
+The big costs are flights, the hotel or villa, drivers and day trips like Nusa Penida. Check the bag allowance before you compare fares on the [IndiGo international](../baggage/indigo-international.html) and [Air India international](../baggage/air-india-international.html) baggage pages, and pack with our [Bali packing list](../guides/bali-packing-list.html).
+
+## Bali trip plan: a 6-day itinerary
 
 Most first trips from India spend 5 or 6 days. Bali's roads are slow, so this plan changes hotels once: 3 nights in Ubud, then 3 nights near the beach.
 
@@ -94,7 +107,7 @@ Prefer a package with hotels, transfers and day trips booked for you? Compare Ba
 - **For the photos,** pack one outfit for a temple and one for a nice dinner. See what to pack in our [honeymoon packing list](../guides/honeymoon-packing-list.html#beach-honeymoon-maldives-bali-goa-and-kerala).
 - **Rules for photos:** Bali's rules for tourists ban climbing sacred trees or monuments and taking nude or improper photos at holy places.
 
-## Bali weather in December and the best time to go
+## Best time to visit Bali from India, and the weather in December
 
 Long-term averages for Denpasar from Indonesia's weather agency BMKG, published by the World Meteorological Organization:
 
@@ -175,9 +188,9 @@ For our picks, see the [Bali packing list](../guides/bali-packing-list.html), th
 
 ## Questions
 
-### Do Indians need a visa for Bali?
+### Is Bali visa free for Indians?
 
-Yes, but it's easy. Indians can get Indonesia's visa on arrival (B1) for Rp 500,000, for a stay of up to 30 days, says Indonesia's official e-Visa website. You can buy it online before you fly as an e-VOA on evisa.imigrasi.go.id.
+No, but it's easy. Indians can get Indonesia's visa on arrival (B1) for Rp 500,000, for a stay of up to 30 days, says Indonesia's official e-Visa website. You can buy it online before you fly as an e-VOA on evisa.imigrasi.go.id.
 
 ### What is the Bali visa fee for Indians?
 
@@ -219,6 +232,18 @@ Bali is 2 hours 30 minutes ahead of India.
 
 Yes, in the tourist areas. Look for gado-gado, tempeh and tofu dishes, and fried rice made without egg or meat, and ask for no shrimp paste. Indian restaurants are common in Kuta, Seminyak and Ubud.
 
+### How much does a Bali trip from India cost?
+
+It depends on the season, your city, the villa or hotel and the day trips you add, so we don't quote a price. Fixed costs are the visa on arrival (Rp 500,000) and the tourist levy (Rp 150,000 per person). Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Which month is best to visit Bali from India?
+
+June to September is the driest time, with rain on only 4–8 days a month, but also the busiest. April, May and October are drier too. December to February is the wettest.
+
+### Is Bali safe for Indian tourists?
+
+Bali is a popular honeymoon and family trip from India. Most trouble comes from things you can avoid: riding a scooter without a valid licence and helmet, rough seas on boats to Nusa Penida, and breaking the temple and dress rules. Buy travel insurance that covers medical care and water sports, and keep the Consulate General of India in Bali's contact details on your phone.
+
 ## Sources
 
-Checked on 21 Nov 2026: [Indonesia's official e-Visa website](https://evisa.imigrasi.go.id/) (B1 visa on arrival for Indian passports: fee, stay, extension, documents, validity, and the arrival card rule); [All Indonesia](https://allindonesia.imigrasi.go.id); [Love Bali: tourist levy](https://lovebali.baliprov.go.id/) and its [FAQ](https://lovebali.baliprov.go.id/faq); the [Bali Government Tourism Office: the governor's 2025 rules for tourists](https://disparda.baliprov.go.id/bali-cracks-down-on-unruly-tourists-governor-koster-issues-new-regulations/); [Indonesia Travel: temples in Bali](https://www.indonesia.travel/us/en/travel-ideas/heritage/6-must-visit-temples-in-bali-to-experience-bliss); [BMKG averages for Denpasar on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=649); [Indonesian Customs: passenger goods](https://www.beacukai.go.id/barang-penumpang); direct flights from [Ngurah Rai International Airport on Wikipedia](https://en.wikipedia.org/wiki/Ngurah_Rai_International_Airport). Customs, cash and baggage facts come from our [Bali packing list](../guides/bali-packing-list.html), checked on 16 Nov 2026, and our airline pages. Rules change, so check before you travel.
+Checked on 1 Dec 2026: the [Love Bali FAQ](https://lovebali.baliprov.go.id/faq) (levy Rp 150,000, paid once per trip). Checked on 21 Nov 2026: [Indonesia's official e-Visa website](https://evisa.imigrasi.go.id/) (B1 visa on arrival for Indian passports: fee, stay, extension, documents, validity, and the arrival card rule); [All Indonesia](https://allindonesia.imigrasi.go.id); [Love Bali: tourist levy](https://lovebali.baliprov.go.id/) and its [FAQ](https://lovebali.baliprov.go.id/faq); the [Bali Government Tourism Office: the governor's 2025 rules for tourists](https://disparda.baliprov.go.id/bali-cracks-down-on-unruly-tourists-governor-koster-issues-new-regulations/); [Indonesia Travel: temples in Bali](https://www.indonesia.travel/us/en/travel-ideas/heritage/6-must-visit-temples-in-bali-to-experience-bliss); [BMKG averages for Denpasar on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=649); [Indonesian Customs: passenger goods](https://www.beacukai.go.id/barang-penumpang); direct flights from [Ngurah Rai International Airport on Wikipedia](https://en.wikipedia.org/wiki/Ngurah_Rai_International_Airport). Customs, cash and baggage facts come from our [Bali packing list](../guides/bali-packing-list.html), checked on 16 Nov 2026, and our airline pages. Rules change, so check before you travel.

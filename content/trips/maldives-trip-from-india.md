@@ -1,8 +1,9 @@
 ---
-seo_title: Maldives trip from India 2026: visa, resort vs local island
+seo_title: Maldives trip from India 2026: cost, visa, resort or local island
 title: Maldives trip from India: visa, resort or local island, a 5-day plan and honeymoon tips
 description: Plan a Maldives trip from India: the free visa on arrival and what Maldives Immigration asks for, the IMUGA traveller declaration, direct flights from Indian cities, resort vs local-island stays, speedboat and seaplane transfers, the green tax (US$12 or US$6 a night), a 5-day plan, honeymoon tips, the weather in December, veg food and rules on alcohol and idols.
 date: 2026-11-21
+updated: 2026-12-01
 place: Maldives
 best: January to April is driest around Malé; May to November is wetter
 photo: maldives-island-aerial
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Tourist visa on arrival, no pre-approval needed | Bring=Return ticket, paid hotel booking, passport valid for at least 1 month | IMUGA declaration=Free, online, within 96 hours before you land and again before you leave | Green tax=US$12 a night at resorts, US$6 at small guesthouses on local islands | Weather in December=About 30 °C by day and 25 °C at night; rain on about 12 days in Malé | Time=30 minutes behind India | Direct flights=From Bengaluru, Delhi, Mumbai, Kochi, Thiruvananthapuram and more | Emergency=Police 911
 ---
 The Maldives is India's favourite beach honeymoon abroad: white sand, clear blue water, and islands that are a short flight from South India. Indians get a tourist visa on arrival, with no pre-approval, as long as they carry a return ticket and a paid booking. The big choice is where to stay: a private resort island, or a guesthouse on a local island, which costs much less but has stricter rules. This guide covers the visa and the IMUGA form, flights, resort vs local island, transfers by speedboat and seaplane, a 5-day plan, honeymoon tips, the weather and the rules to know.
+
+**In short:** Indians get a free tourist visa on arrival in the Maldives with a return ticket and a paid hotel booking. A resort adds a green tax of US$12 a night, a small guesthouse on a local island US$6 (MIRA, checked 1 Dec 2026). Four or five nights is enough, and January to April is the driest time.
 
 Packing for the trip? Use our [Maldives packing list](../guides/maldives-packing-list.html) for beach and modest clothes, seaplane bag limits and what you can't bring in (alcohol, idols, vapes). On your honeymoon? See our [honeymoon packing list](../guides/honeymoon-packing-list.html), and compare the Maldives with other [honeymoon destinations outside India](honeymoon-destinations-outside-india.html). Checking other countries? See which ones let Indians in without a visa in our [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html#maldives). Comparing beach honeymoons? See our [Bali trip guide](bali-trip-from-india.html), or compare winter trips in [where to go in December and January](where-to-go-in-december-january.html).
 
@@ -85,7 +88,16 @@ Your resort or guesthouse usually books the transfer from the airport. Ask which
 
 The full bag limits are in our [Maldives packing list](../guides/maldives-packing-list.html#which-bag-to-take).
 
-## A 5-day Maldives plan
+## Maldives trip cost from India: what to budget for
+
+We don't list resort, package or flight prices. They change a lot by season and by island, and are highest from Christmas to New Year. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for a couple or a family. These official costs are fixed:
+
+- **Visa:** the tourist visa on arrival is free, as long as you meet the entry rules, says Maldives Immigration.
+- **Green tax:** US$12 per person per night at resorts and large hotels, and US$6 at small hotels and guesthouses (50 rooms or fewer) on inhabited islands, says the Maldives Inland Revenue Authority (rates from 1 January 2025, checked 1 Dec 2026).
+
+The big costs are the room, the transfer from Malé (speedboat or seaplane) and meals at a resort. Seaplanes have strict bag limits, so check them in our [Maldives packing list](../guides/maldives-packing-list.html), and compare the [IndiGo international](../baggage/indigo-international.html) and [Air India international](../baggage/air-india-international.html) baggage rules for the flight.
+
+## Maldives trip plan: a 5-day itinerary
 
 Most trips from India are 4 or 5 nights. This plan works at a resort or a guesthouse.
 
@@ -117,7 +129,7 @@ Prefer a package with the resort, transfers and meals booked for you? Compare Ma
 - **Plan one special evening:** a beach dinner, a sunset cruise or a spa for two.
 - **For the photos,** pack bright or white outfits. See our [honeymoon packing list](../guides/honeymoon-packing-list.html#beach-honeymoon-maldives-bali-goa-and-kerala) and the couples section of the [Maldives packing list](../guides/maldives-packing-list.html#what-to-pack-for-couples-and-a-honeymoon).
 
-## Maldives weather in December and the best time to go
+## Best time to visit Maldives from India, and the weather in December
 
 Long-term averages from the Maldives Meteorological Service, published by the World Meteorological Organization:
 
@@ -243,6 +255,22 @@ No. Alcohol bought on the way is taken away when you land. You can drink only at
 
 The Maldives is 30 minutes behind India.
 
+### How much does a Maldives trip from India cost?
+
+It depends on the season, the resort or guesthouse, the transfer and the meal plan, so we don't quote a price. A local island guesthouse costs much less than a resort. The visa is free; the green tax is US$12 a night at resorts and US$6 at small guesthouses. Add your quotes to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Which month is best to visit the Maldives from India?
+
+February to April is the driest time around Malé, and January is drier than December. May to November is wetter. It's hot all year, about 30–32 °C by day.
+
+### Is the Maldives safe for Indian tourists?
+
+The Maldives is a popular honeymoon and family trip from India. The main rules to know: alcohol, idols for worship and vapes can't be brought in, and in Malé and on local islands you should cover your shoulders and knees away from the beach. Save the police number (911).
+
+### What should I carry for a Maldives trip?
+
+Swimwear, light cotton clothes, clothes that cover shoulders and knees for Malé and local islands, sunscreen and a waterproof phone pouch. See our [Maldives packing list](../guides/maldives-packing-list.html) for the full list and the seaplane bag limits.
+
 ## Sources
 
-Checked on 21 Nov 2026: [Maldives Immigration: tourist visa](https://immigration.gov.mv/visa/tourist-visa) (updated 10 Sep 2026: entry rules, IMUGA, yellow fever); Maldives Immigration's [Traveller Declaration (IMUGA)](https://imuga.immigration.gov.mv/); the [Maldives Inland Revenue Authority: green tax](https://www.mira.gov.mv/Pages/View/whatisgreentax) (rates from 1 January 2025); the [Maldives Police Service](https://www.police.gov.mv/) (emergency number); direct flights from [Velana International Airport on Wikipedia](https://en.wikipedia.org/wiki/Velana_International_Airport). Weather, transfer bag limits, customs, cash and rules on alcohol, idols, vapes and tobacco come from our [Maldives packing list](../guides/maldives-packing-list.html), checked on 18 Nov 2026 against the Maldives Meteorological Service averages on the WMO's World Weather Information Service, Velana International Airport, Trans Maldivian Airways, Maldivian, the Ministry of Health, the Civil Aviation Authority and the Maldives Monetary Authority. Rules change, so check before you travel.
+Checked on 1 Dec 2026: the [Maldives Inland Revenue Authority: green tax](https://www.mira.gov.mv/Pages/View/whatisgreentax) (US$12 and US$6 a night from 1 January 2025). Checked on 21 Nov 2026: [Maldives Immigration: tourist visa](https://immigration.gov.mv/visa/tourist-visa) (updated 10 Sep 2026: entry rules, IMUGA, yellow fever); Maldives Immigration's [Traveller Declaration (IMUGA)](https://imuga.immigration.gov.mv/); the [Maldives Inland Revenue Authority: green tax](https://www.mira.gov.mv/Pages/View/whatisgreentax) (rates from 1 January 2025); the [Maldives Police Service](https://www.police.gov.mv/) (emergency number); direct flights from [Velana International Airport on Wikipedia](https://en.wikipedia.org/wiki/Velana_International_Airport). Weather, transfer bag limits, customs, cash and rules on alcohol, idols, vapes and tobacco come from our [Maldives packing list](../guides/maldives-packing-list.html), checked on 18 Nov 2026 against the Maldives Meteorological Service averages on the WMO's World Weather Information Service, Velana International Airport, Trans Maldivian Airways, Maldivian, the Ministry of Health, the Civil Aviation Authority and the Maldives Monetary Authority. Rules change, so check before you travel.

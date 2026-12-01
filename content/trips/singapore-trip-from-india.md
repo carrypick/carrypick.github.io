@@ -1,8 +1,9 @@
 ---
-seo_title: Singapore trip from India 2026: visa and a 4–5 day itinerary
+seo_title: Singapore trip from India 2026: cost, visa, 5-day itinerary
 title: Singapore trip from India: visa, a 5-day itinerary and the weather in December
 description: Plan a Singapore trip from India: the visa for Indians (₹2,100 fee plus up to ₹1,300 agent fee, 3 to 5 working days), the SG Arrival Card, direct flights from Indian cities, a 4 or 5-day itinerary, the weather in December, Christmas events, the MRT, GST refunds and emergency numbers.
 date: 2026-11-21
+updated: 2026-12-01
 place: Singapore
 best: February to April is driest; November to January is the wettest
 photo: singapore-supertrees
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Needed, through an authorised visa agent. Fee ₹2,100, plus up to ₹1,300 agent fee | Visa time=Usually 3 to 5 working days | SG Arrival Card=Free, online, within 3 days before you land | Weather in December=About 30 °C by day and 24 °C at night, rain on about 19 days | Christmas=Orchard Road lights 17 Nov 2026 to 3 Jan 2027 | Time=2 hours 30 minutes ahead of India | Money=Singapore dollar (S$); cards work almost everywhere | Emergency=Police 999, ambulance and fire 995
 ---
 Singapore is one of the easiest trips abroad from India. Direct flights leave from many Indian cities, the city is clean and safe, and the MRT trains take you almost everywhere. Indians need a visa, but it is applied for through an agent in India and usually comes in 3 to 5 working days. This guide covers the visa, the SG Arrival Card, flights, a simple 4 or 5-day itinerary, the weather in December, Christmas events, getting around and the rules to know.
+
+**In short:** Indians need a Singapore visa, applied for through an authorised agent: the fee is ₹2,100, and the agent may charge up to ₹1,300 more (High Commission of Singapore, checked 1 Dec 2026). Four or five days is enough, and February to April is the driest time.
 
 Packing for the trip? Use our [Singapore packing list](../guides/singapore-packing-list.html) for clothes, the bag limits by airline and what not to carry (chewing gum, vapes, duty-free cigarettes). Still choosing a winter trip? Compare places in [where to go in December and January](where-to-go-in-december-january.html). Want a trip abroad without a visa? See [Bhutan in December](bhutan-in-december.html) or [Nepal in December](nepal-in-december.html). Adding Malaysia to the trip? See our [Malaysia trip from India](malaysia-trip-from-india.html) guide: Indians don't need a visa there until 31 December 2026.
 
@@ -68,7 +71,17 @@ Compare flights to Singapore:
 
 [[fly:Singapore]]
 
-## A simple 5-day Singapore itinerary
+## Singapore trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise in the school holidays and from Christmas to New Year. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for a family of 4, a couple or one person. These official fees are fixed:
+
+- **Visa fee:** ₹2,100 per application, not refunded even if the visa is refused, says the High Commission of Singapore in New Delhi (checked 1 Dec 2026).
+- **Agent fee:** authorised visa agents may charge a service fee of up to ₹1,300 on top, says the High Commission (checked 1 Dec 2026).
+- **SG Arrival Card:** free on ICA's official site.
+
+The big costs are flights, the hotel and attraction tickets. Check the bag allowance before you compare fares on the [Singapore Airlines](../baggage/singapore-airlines.html) and [IndiGo international](../baggage/indigo-international.html) baggage pages, and pack with our [Singapore packing list](../guides/singapore-packing-list.html).
+
+## Singapore trip plan: a simple 5-day itinerary
 
 Most first trips from India spend 4 or 5 days. This plan keeps one area per day, so you spend less time on trains.
 
@@ -94,7 +107,7 @@ Prefer a package with hotels, transfers and tickets booked for you? Compare pack
 
 [[activities:Singapore]]
 
-## Singapore weather in December
+## Best time to visit Singapore from India, and the weather in December
 
 Long-term averages (1991–2020) at Changi from the Meteorological Service Singapore:
 
@@ -181,9 +194,9 @@ For our picks, see the [Singapore packing list](../guides/singapore-packing-list
 
 ## Questions
 
-### Do Indians need a visa for Singapore?
+### Is Singapore visa free for Indians?
 
-Yes. Indian passport holders need a visa, says ICA. Apply through an authorised visa agent appointed by the High Commission of Singapore in New Delhi. You can't get one on arrival.
+No. Indian passport holders need a visa, says ICA. Apply through an authorised visa agent appointed by the High Commission of Singapore in New Delhi. You can't get one on arrival.
 
 ### What is the Singapore visa fee for Indians?
 
@@ -221,6 +234,22 @@ Delhi, Mumbai, Bengaluru, Chennai, Hyderabad, Kolkata, Ahmedabad, Kochi, Coimbat
 
 An online form every visitor must submit within 3 days before arriving in Singapore. It's free on ICA's website and the MyICA app. Don't pay sites that offer to file it for you.
 
+### How much does a Singapore trip from India cost?
+
+It depends on the season, your city, the hotel and the attractions you book, so we don't quote a price. The fixed cost is the visa: ₹2,100, plus up to ₹1,300 for the agent. Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Which month is best to visit Singapore from India?
+
+Singapore is warm all year, so any month works. February to April is the driest time, and November to January the wettest, with short, heavy showers. December has the Christmas lights on Orchard Road.
+
+### Is Singapore safe for Indian families and women?
+
+Singapore is known for being clean and orderly, and it is popular with Indian families. Its rules are strict: no chewing gum to bring in, no vapes, and fines for littering and eating on the MRT. Save the police number (999) and the ambulance and fire number (995).
+
+### What should I wear in Singapore?
+
+Light cotton or linen clothes, an umbrella for the rain, and one light layer for the cold malls and MRT. See our [Singapore packing list](../guides/singapore-packing-list.html) for the full list.
+
 ## Sources
 
-Checked on 21 Nov 2026: the [High Commission of Singapore in New Delhi: visa information](https://www.mfa.gov.sg/Overseas-Mission/New-Delhi/Consular-Services/Visa-Information) (fees, documents, processing time); [ICA: visa guidelines](https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements), [ICA: SG Arrival Card](https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card), [ICA: 96-hour Visa Free Transit Facility](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements/visa-free-transit-facility) (updated 28 Oct 2026) and [ICA: travelling with cash](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/immigration-and-clearance/travelling-with-cash); [Singapore Customs: controlled and prohibited goods](https://www.customs.gov.sg/doing-business/import-operations/import-procedures/controlled-and-prohibited-goods-for-imports/) and [duty-free concession](https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/); [Meteorological Service Singapore: climate of Singapore](https://www.weather.gov.sg/climate-climate-of-singapore/); [Orchard Road Business Association: Christmas on A Great Street 2026](https://www.orchardroad.org/christmas); [Christmas Wonderland FAQ](https://christmaswonderland.sg/event-info/faq/); [Marina Bay Singapore Countdown](https://www.marinabaycountdown.gov.sg/); [Gardens by the Bay: calendar and advisories](https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html) (marathon closures); [IRAS: Tourist Refund Scheme](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/tourist-refund-scheme); [Singapore Police Force: contact us](https://www.police.gov.sg/contact-us); [SCDF](https://www.scdf.gov.sg/); [SimplyGo](https://www.simplygo.com.sg/) and its [travel cards](https://www.simplygo.com.sg/travel-cards/) page (Tourist Pass and EZ-Link prices); [LTA: plan your journey](https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/plan_your_journey.html) (updated 2 Nov 2026, admin fee on foreign cards); [Changi Airport: leaving the airport](https://www.changiairport.com/in/en/at-changi/transport-and-directions/leaving-the-airport.html) (MRT and taxi); direct flights from [Singapore Changi Airport on Wikipedia](https://en.wikipedia.org/wiki/Singapore_Changi_Airport). Baggage rules come from our airline pages. Rules change, so check before you travel.
+Checked on 1 Dec 2026: the [High Commission of Singapore in New Delhi: visa information](https://www.mfa.gov.sg/Overseas-Mission/New-Delhi/Consular-Services/Visa-Information) (fee ₹2,100, agent fee up to ₹1,300). Checked on 21 Nov 2026: the [High Commission of Singapore in New Delhi: visa information](https://www.mfa.gov.sg/Overseas-Mission/New-Delhi/Consular-Services/Visa-Information) (fees, documents, processing time); [ICA: visa guidelines](https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements), [ICA: SG Arrival Card](https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card), [ICA: 96-hour Visa Free Transit Facility](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements/visa-free-transit-facility) (updated 28 Oct 2026) and [ICA: travelling with cash](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/immigration-and-clearance/travelling-with-cash); [Singapore Customs: controlled and prohibited goods](https://www.customs.gov.sg/doing-business/import-operations/import-procedures/controlled-and-prohibited-goods-for-imports/) and [duty-free concession](https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/); [Meteorological Service Singapore: climate of Singapore](https://www.weather.gov.sg/climate-climate-of-singapore/); [Orchard Road Business Association: Christmas on A Great Street 2026](https://www.orchardroad.org/christmas); [Christmas Wonderland FAQ](https://christmaswonderland.sg/event-info/faq/); [Marina Bay Singapore Countdown](https://www.marinabaycountdown.gov.sg/); [Gardens by the Bay: calendar and advisories](https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events.html) (marathon closures); [IRAS: Tourist Refund Scheme](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/tourist-refund-scheme); [Singapore Police Force: contact us](https://www.police.gov.sg/contact-us); [SCDF](https://www.scdf.gov.sg/); [SimplyGo](https://www.simplygo.com.sg/) and its [travel cards](https://www.simplygo.com.sg/travel-cards/) page (Tourist Pass and EZ-Link prices); [LTA: plan your journey](https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/plan_your_journey.html) (updated 2 Nov 2026, admin fee on foreign cards); [Changi Airport: leaving the airport](https://www.changiairport.com/in/en/at-changi/transport-and-directions/leaving-the-airport.html) (MRT and taxi); direct flights from [Singapore Changi Airport on Wikipedia](https://en.wikipedia.org/wiki/Singapore_Changi_Airport). Baggage rules come from our airline pages. Rules change, so check before you travel.

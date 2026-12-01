@@ -1,8 +1,9 @@
 ---
-seo_title: Dubai trip from India 2026: visa, 5-day plan with Abu Dhabi
+seo_title: Dubai trip from India 2026: cost, visa, 5-day family plan
 title: Dubai trip from India: visa, a 5-day plan with an Abu Dhabi day trip, and the weather in December
 description: Plan a Dubai trip from India: how Indians get a UAE tourist visa (AED 200 for 30 days through a tourism company), the visa on arrival for Indians with a US, UK or EU visa or residence, direct flights from Indian cities, a 5-day plan with an Abu Dhabi day trip, the weather in December, the metro and nol card, food, VAT refunds and emergency numbers.
 date: 2026-11-21
+updated: 2026-12-01
 place: Dubai
 best: November to March is warm, not hot; May to September is very hot
 photo: dubai-marina
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Needed before you fly, through a tourism company, airline or hotel. GDRFA lists AED 200 for 30 days and AED 300 for 60 days, plus VAT | Visa on arrival=Only for Indians with a US green card or visa, or a UK or EU residence visa, and some other residence permits | Weather in December=About 26 °C by day and 15 °C at night; rain on about 2 days | Time=1 hour 30 minutes behind India | Metro=nol Silver card AED 25, with AED 19 of credit | Money=UAE dirham (AED); declare over AED 60,000 in cash or gold | Emergency=Police 999, ambulance 998, fire 997
 ---
 Dubai is the most popular trip abroad from India. Direct flights leave from more than 20 Indian cities, the flight is short, and the city is easy for families: big malls, beaches, a desert safari, Indian food everywhere and a metro from the airport. Most Indians need a visa before they fly, usually through a tourism company, an airline or a hotel. This guide covers the visa, the visa on arrival for Indians with a US, UK or EU visa, flights, a 5-day plan with an Abu Dhabi day trip, the weather in December, the metro, food and the rules to know.
+
+**In short:** most Indians need a UAE visa before they fly (AED 200 for 30 days plus 5% VAT, says GDRFA Dubai, checked 1 Dec 2026). Four or five days is enough for a first trip, and November to March is the best time to go.
 
 Going in January? Read our [Dubai in January guide](dubai-in-january.html) for the coolest month, the Shopping Festival until 17 January and the Dubai Marathon.
 
@@ -63,7 +66,17 @@ Compare flights to Dubai:
 
 [[fly:Dubai]]
 
-## A simple 5-day Dubai plan with an Abu Dhabi day trip
+## Dubai trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. These official fees don't change with the season:
+
+- **Visa:** AED 200 for 30 days or AED 300 for 60 days, plus 5% VAT, says GDRFA Dubai (checked 1 Dec 2026). The company that applies for you may add its own charges.
+- **Metro:** a nol Silver card costs AED 25 with AED 19 of credit, and trips cost AED 3, 5 or 7.50, says RTA (checked 21 Nov 2026).
+- **Sheikh Zayed Grand Mosque:** AED 10 for visitors from outside the UAE, says the mosque's FAQ (checked 21 Nov 2026).
+
+The big costs are flights, the hotel, the desert safari and theme park tickets. Check the bag allowance before you compare fares: a cheap ticket may have no checked bag. See the [flydubai](../baggage/flydubai.html) and [Emirates](../baggage/emirates.html) baggage rules, and pack with our [Dubai packing list](../guides/dubai-packing-list.html).
+
+## Dubai trip plan: a 5-day itinerary with an Abu Dhabi day trip
 
 Most first trips from India spend 4 to 6 days. This plan keeps one area per day and puts the desert and Abu Dhabi in the middle, when you've rested from the flight.
 
@@ -98,7 +111,7 @@ Prefer a package with the visa, hotel, transfers and the desert safari booked fo
 
 [[activities:Dubai]]
 
-## Dubai weather in December
+## Best time to visit Dubai from India, and the weather in December
 
 Long-term averages from the UAE's National Center of Meteorology, published by the World Meteorological Organization:
 
@@ -188,9 +201,9 @@ For our picks, see the [Dubai packing list](../guides/dubai-packing-list.html), 
 
 ## Questions
 
-### Do Indians need a visa for Dubai?
+### Is Dubai visa free for Indians?
 
-Yes, most do. The UAE's visa on arrival for Indians is only for those holding a US green card or visa, a UK or EU residence visa, or a residence permit from a few other countries. Everyone else needs a UAE visit visa before the flight, usually through a tourism company, airline or hotel.
+No, not for most Indians. The UAE's visa on arrival for Indians is only for those holding a US green card or visa, a UK or EU residence visa, or a residence permit from a few other countries. Everyone else needs a UAE visit visa before the flight, usually through a tourism company, airline or hotel.
 
 ### What is the Dubai visa fee for Indians?
 
@@ -228,6 +241,22 @@ By RTA's E100 bus from Al Ghubaiba (about 2 hours 10 minutes, AED 30 on RTA's jo
 
 A nol Silver card costs AED 25, with AED 19 of credit on it, says RTA. Trips cost AED 3, 5 or 7.50 depending on the zones you cross.
 
+### How much does a Dubai trip from India cost?
+
+It depends on the season, your city, the hotel and how many of you travel, so we don't quote a price. Fixed costs include the visa (AED 200 for 30 days plus 5% VAT, says GDRFA Dubai) and the nol metro card (AED 25). Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Which month is best to visit Dubai from India?
+
+November to March. December averages about 26 °C by day and 15 °C at night, and January about 24 °C, on long-term averages from the UAE's National Center of Meteorology. May to September is very hot, about 37–41 °C by day.
+
+### Is Dubai safe for Indian families?
+
+Dubai is a popular family trip from India, with a metro, malls and Indian food everywhere. Most trouble for visitors comes from breaking local rules: banned items like paan and poppy seeds, controlled medicines, and photographing people without asking. Save the police number (999) and the Indian Consulate's help desk (800 46342), and check your airline's travel updates before you fly.
+
+### What should I wear and carry for a Dubai trip?
+
+Light cotton clothes for the day, a light jacket for winter evenings and the desert, and clothes that cover shoulders and knees for malls and souks. See our [Dubai packing list](../guides/dubai-packing-list.html) for the full list and the bag limits by airline.
+
 ## Sources
 
-Checked on 21 Nov 2026: [GDRFA Dubai: visa on arrival for Indians](https://www.gdrfad.gov.ae/en/services/727c91b1-52eb-11ea-0320-0050569629e8) and [GDRFA Dubai: tourist visa](https://www.gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8); ICP's visa on arrival for Indian nationals, [14 days](https://icp.gov.ae/en/services-details/?serviceid=68e3532c5ae59b0011738404) and [60 days](https://icp.gov.ae/en/services-details/?serviceid=68f5bcdb8c587a0011cb16d5) (last updated 11 Dec 2024), and [ICP's news of 25 June 2026](https://icp.gov.ae/en/media-center/icp-expands-eligibility-for-uae-entry-visa-for-nationals-of-certain-countries/) adding six nationalities; [UAE National Center of Meteorology averages for Dubai, on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=1190); [RTA: nol cards](https://www.rta.ae/wps/portal/rta/ae/public-transport/Nol-Home) and [fares](https://www.rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares), [RTA: Dubai Metro](https://www.rta.ae/wps/portal/rta/ae/public-transport/metro) (fines), [RTA: intercity buses](https://www.rta.ae/wps/portal/rta/ae/home/promotion/intercity-e-ticketing) and RTA's [journey planner](https://wojhati.rta.ae/) (E100 bus); [Dubai Airports: metro](https://dubaiairports.ae/transport/metro) (hours, luggage); [Sheikh Zayed Grand Mosque Centre: FAQ](https://szgmc.gov.ae/en/worshippers/en-v-faqs) (fee, hours), [visiting hours](https://www.szgmc.gov.ae/en/worshippers/en-to-visiting-hours) and [mosque manners](https://www.szgmc.gov.ae/en/worshippers/en-v-mosque-manners-details) (dress code, tours); [Federal Tax Authority: VAT refunds for tourists](https://tax.gov.ae/en/services/tourist.vat.refunds.aspx) (updated 25 Aug 2026); [UAE government portal: handling emergencies](https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/handling-emergencies) (updated 1 Oct 2026) and its [fact sheet](https://u.ae/en/about-the-uae/fact-sheet) (time zone); [Consulate General of India, Dubai](https://www.cgidubai.gov.in/) (updated 5 May 2026); direct flights from [Dubai International Airport on Wikipedia](https://en.wikipedia.org/wiki/Dubai_International_Airport). Customs, cash and medicine rules come from our [UAE customs page](../baggage/customs/uae-dubai.html), checked against official UAE sources on 16 Nov 2026. Clothing advice comes from Visit Dubai, via our [Dubai packing list](../guides/dubai-packing-list.html). Baggage rules come from our airline pages. Rules change, so check before you travel.
+Checked on 1 Dec 2026: [GDRFA Dubai: tourist visa](https://www.gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8) (AED 200 and AED 300, plus 5% VAT). Checked on 21 Nov 2026: [GDRFA Dubai: visa on arrival for Indians](https://www.gdrfad.gov.ae/en/services/727c91b1-52eb-11ea-0320-0050569629e8) and [GDRFA Dubai: tourist visa](https://www.gdrfad.gov.ae/en/services/f9e586fe-0642-11ec-0320-0050569629e8); ICP's visa on arrival for Indian nationals, [14 days](https://icp.gov.ae/en/services-details/?serviceid=68e3532c5ae59b0011738404) and [60 days](https://icp.gov.ae/en/services-details/?serviceid=68f5bcdb8c587a0011cb16d5) (last updated 11 Dec 2024), and [ICP's news of 25 June 2026](https://icp.gov.ae/en/media-center/icp-expands-eligibility-for-uae-entry-visa-for-nationals-of-certain-countries/) adding six nationalities; [UAE National Center of Meteorology averages for Dubai, on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=1190); [RTA: nol cards](https://www.rta.ae/wps/portal/rta/ae/public-transport/Nol-Home) and [fares](https://www.rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares), [RTA: Dubai Metro](https://www.rta.ae/wps/portal/rta/ae/public-transport/metro) (fines), [RTA: intercity buses](https://www.rta.ae/wps/portal/rta/ae/home/promotion/intercity-e-ticketing) and RTA's [journey planner](https://wojhati.rta.ae/) (E100 bus); [Dubai Airports: metro](https://dubaiairports.ae/transport/metro) (hours, luggage); [Sheikh Zayed Grand Mosque Centre: FAQ](https://szgmc.gov.ae/en/worshippers/en-v-faqs) (fee, hours), [visiting hours](https://www.szgmc.gov.ae/en/worshippers/en-to-visiting-hours) and [mosque manners](https://www.szgmc.gov.ae/en/worshippers/en-v-mosque-manners-details) (dress code, tours); [Federal Tax Authority: VAT refunds for tourists](https://tax.gov.ae/en/services/tourist.vat.refunds.aspx) (updated 25 Aug 2026); [UAE government portal: handling emergencies](https://u.ae/en/information-and-services/justice-safety-and-the-law/Safety/handling-emergencies) (updated 1 Oct 2026) and its [fact sheet](https://u.ae/en/about-the-uae/fact-sheet) (time zone); [Consulate General of India, Dubai](https://www.cgidubai.gov.in/) (updated 5 May 2026); direct flights from [Dubai International Airport on Wikipedia](https://en.wikipedia.org/wiki/Dubai_International_Airport). Customs, cash and medicine rules come from our [UAE customs page](../baggage/customs/uae-dubai.html), checked against official UAE sources on 16 Nov 2026. Clothing advice comes from Visit Dubai, via our [Dubai packing list](../guides/dubai-packing-list.html). Baggage rules come from our airline pages. Rules change, so check before you travel.

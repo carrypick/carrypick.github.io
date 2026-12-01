@@ -77,7 +77,7 @@ Cruise departures are stopped by the port authority when the weather is unsafe. 
 - **Ho Chi Minh City and the Mekong Delta** for the war museums, the Cu Chi tunnels and boat trips on the delta.
 - **Phu Quoc** for a beach holiday in January. If you fly straight to Phu Quoc and stay only on the island, you can stay up to 30 days without a visa, says Vietnam's tourism authority. For the mainland, you need the e-visa.
 
-**A 7 to 9-day route in January:** fly into Hanoi (2 nights), Ha Long Bay (1 night on a cruise), fly to Da Nang for Hoi An (2 nights), then fly to Ho Chi Minh City (2 nights) or Phu Quoc (2 nights) to end in the sun. Our [Vietnam trip guide](vietnam-trip-from-india.html#a-7-day-vietnam-itinerary-hanoi-ha-long-bay-hoi-an-and-ho-chi-minh-city) has the day-by-day plan.
+**A 7 to 9-day route in January:** fly into Hanoi (2 nights), Ha Long Bay (1 night on a cruise), fly to Da Nang for Hoi An (2 nights), then fly to Ho Chi Minh City (2 nights) or Phu Quoc (2 nights) to end in the sun. Our [Vietnam trip guide](vietnam-trip-from-india.html#vietnam-trip-plan-a-7-day-itinerary-hanoi-ha-long-bay-hoi-an-ho-chi-minh-city) has the day-by-day plan.
 
 Prefer a package with hotels, the Ha Long cruise and domestic flights booked for you? Compare Vietnam packages and day tours, and check what each includes before you pay:
 

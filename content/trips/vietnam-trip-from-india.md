@@ -1,8 +1,9 @@
 ---
-seo_title: Vietnam trip from India 2026: e-visa and 7-day itinerary
+seo_title: Vietnam trip from India 2026: cost, e-visa, 7-day itinerary
 title: Vietnam trip from India: e-visa, a 7-day itinerary and the weather in December
 description: Plan a Vietnam trip from India: the e-visa for Indians (US$25 single entry, up to 90 days), the pre-arrival form, direct flights from Indian cities to Hanoi and Ho Chi Minh City, a 5 or 7-day itinerary with Ha Long Bay and Hoi An, the weather in December by region, getting around, and veg and Jain food tips.
 date: 2026-11-21
+updated: 2026-12-01
 place: Vietnam
 best: March to May for the whole country; December to April for the south; February to August for Hoi An
 photo: ha-long-bay-titov
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Needed: apply for the e-visa online before you fly | e-Visa fee=US$25 single entry, US$50 multiple entry, not refunded if refused | Stay=Up to 90 days | Pre-arrival form=Free, online, within 3 days before you land | Weather in December=Hanoi about 22 °C by day and 15 °C at night; Da Nang rainy; Ho Chi Minh City about 32 °C and dry | Time=1 hour 30 minutes ahead of India | Money=Vietnamese dong (₫)
 ---
 Vietnam has become one of the most popular trips abroad from India. There are direct flights from several Indian cities, and the country packs a lot into one week: Hanoi's old streets, the limestone islands of Ha Long Bay, the lantern-lit old town of Hoi An and busy Ho Chi Minh City. Indians need a visa, but it's an e-visa you apply for online. This guide covers the e-visa, the pre-arrival form, flights, a 5 or 7-day itinerary, the weather in December, getting around and food for vegetarians.
+
+**In short:** Indians need an e-visa for Vietnam, applied for online before the flight (US$25 for single entry on the official portal, checked 21 Nov 2026). Seven days covers Hanoi, Ha Long Bay, Hoi An and Ho Chi Minh City, and March to May has the best weather for the whole country.
 
 Going in January? Read our [Vietnam in January guide](vietnam-in-january.html) for the weather north to south, Tet on 6 February 2027 and the rush before it.
 
@@ -65,7 +68,16 @@ Compare flights to Vietnam:
 
 [[fly:Vietnam]]
 
-## A 7-day Vietnam itinerary: Hanoi, Ha Long Bay, Hoi An and Ho Chi Minh City
+## Vietnam trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Christmas, New Year and Tet. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family of 4. The official visa fee is small:
+
+- **e-Visa:** US$25 for single entry or US$50 for multiple entry, not refunded if refused, says Vietnam's official e-visa portal (checked 21 Nov 2026; the portal didn't load for us on 1 Dec 2026). Apply only on the official portal.
+- **Pre-arrival form:** free.
+
+The big costs are flights, hotels, the Ha Long Bay cruise and internal flights between the north and south. Check the bag allowance before you compare fares on the [VietJet](../baggage/vietjet.html) and [IndiGo international](../baggage/indigo-international.html) baggage pages, and pack with our [Vietnam packing list](../guides/vietnam-packing-list.html).
+
+## Vietnam trip plan: a 7-day itinerary (Hanoi, Ha Long Bay, Hoi An, Ho Chi Minh City)
 
 Vietnam is long, so a first trip of 7 days works best north to south, with two short domestic flights.
 
@@ -93,7 +105,7 @@ Prefer a package with hotels, transfers, cruises and tickets booked for you? Com
 
 [[activities:Vietnam]]
 
-## Vietnam weather in December and the best time to go
+## Best time to visit Vietnam from India, and the weather in December
 
 Long-term averages (1991–2020) for December from Viet Nam's Meteorological and Hydrological Administration, published by the World Meteorological Organization:
 
@@ -180,9 +192,9 @@ For our picks, see the [Vietnam packing list](../guides/vietnam-packing-list.htm
 
 ## Questions
 
-### Do Indians need a visa for Vietnam?
+### Is Vietnam visa free for Indians?
 
-Yes. Indian ordinary passport holders need a visa; only diplomatic and official passports are visa-exempt. Apply for the e-visa online on Vietnam's official portal, evisa.gov.vn, before you fly.
+No. Indian ordinary passport holders need a visa; only diplomatic and official passports are visa-exempt. Apply for the e-visa online on Vietnam's official portal, evisa.gov.vn, before you fly.
 
 ### What is the Vietnam e-visa fee for Indians?
 
@@ -219,6 +231,22 @@ Yes, if you look for "chay" (vegetarian) restaurants, which cook without meat or
 ### What is the time difference between India and Vietnam?
 
 Vietnam is 1 hour 30 minutes ahead of India.
+
+### How much does a Vietnam trip from India cost?
+
+It depends on the season, your city, the hotels and how many internal flights you take, so we don't quote a price. The fixed cost is the e-visa: US$25 for single entry. Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Which month is best to visit Vietnam from India?
+
+March to May has the best weather for the whole country, says Vietnam's tourism authority. December to April is dry in the south, but the north is cool and Hoi An is wet until December.
+
+### Is Vietnam safe for Indian tourists?
+
+Vietnam is a popular trip from India, also for solo travellers. Vietnam's tourism authority warns about bag snatching from motorbikes in big cities: keep your phone and bag on the side away from the road. Use only the official e-visa portal, and keep the Embassy of India in Hanoi's contact details on your phone.
+
+### What should I wear in Vietnam?
+
+It depends on where you go: a warm jacket for Hanoi in winter, a poncho for Hoi An and summer clothes for Ho Chi Minh City, plus clothes that cover shoulders and knees for temples. See our [Vietnam packing list](../guides/vietnam-packing-list.html).
 
 ## Sources
 

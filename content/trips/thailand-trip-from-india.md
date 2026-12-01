@@ -1,8 +1,9 @@
 ---
-seo_title: Thailand trip from India 2026: visa, 5 to 7-day itinerary
+seo_title: Thailand trip from India 2026: cost, visa free, 7-day plan
 title: Thailand trip from India: visa, a 5 to 7-day plan and the weather in December
 description: Plan a Thailand trip from India: the 30-day visa exemption for Indians (from 15 Sep 2026), the free TDAC arrival card, direct flights from Indian cities to Bangkok, Phuket and Krabi, a 5 to 7-day itinerary, the weather in December, getting around, and veg and Jain food tips.
 date: 2026-11-21
+updated: 2026-12-01
 place: Thailand
 best: November to February is cooler and mostly dry; May to October is the rainy season
 photo: krabi-phra-nang
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Not needed for tourism, up to 30 days (since 15 Sep 2026) | Longer stay=Thai e-visa: tourist visa ₹3,000, up to 60 days | TDAC arrival card=Free, online, within 3 days before you land | Weather in December=Bangkok about 31 °C by day and 21 °C at night, almost no rain | Time=1 hour 30 minutes ahead of India | Money=Thai baht (฿) | Direct flights=From many Indian cities to Bangkok, and some to Phuket and Krabi
 ---
 Thailand is one of the cheapest and easiest trips abroad from India. Flights are short, there are direct flights from many Indian cities, and Indians don't need a visa for a holiday of up to 30 days. Most first trips mix Bangkok's temples and markets with a few days on the beaches of Phuket, Krabi or Pattaya. This guide covers the visa, the TDAC arrival card, flights, a 5 to 7-day itinerary, the weather in December, getting around and food for vegetarians.
+
+**In short:** Indians can visit Thailand without a visa for up to 30 days, says the Royal Thai Embassy in New Delhi (checked 1 Dec 2026); just fill in the free TDAC arrival card. Five to seven days covers Bangkok and one beach, and November to February is the best time.
 
 Going in January? Read our [Thailand in January guide](thailand-in-january.html) for the weather by region, the Bo Sang Umbrella Festival and which coast is drier.
 
@@ -65,7 +68,17 @@ Compare flights to Thailand:
 
 [[fly:Thailand]]
 
-## A 5 to 7-day Thailand itinerary
+## Thailand trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and are highest from November to February and around Christmas and New Year. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) for one person, a couple or a family. The official entry costs are small:
+
+- **Visa:** none for a holiday of up to 30 days, says the Royal Thai Embassy in New Delhi (checked 1 Dec 2026).
+- **Longer stay:** a Thai e-visa for tourism costs ₹3,000 for one entry and up to 60 days, says the embassy (checked 1 Dec 2026).
+- **TDAC arrival card:** free on the official Immigration Bureau site.
+
+The big costs are flights, hotels, island boat trips and tours. Low-cost tickets often have no checked bag, so compare the [AirAsia](../baggage/airasia.html), [Thai Airways](../baggage/thai-airways.html) and [IndiGo international](../baggage/indigo-international.html) baggage rules before you book, and pack light with our [Thailand packing list](../guides/thailand-packing-list.html).
+
+## Thailand trip plan: a 5 to 7-day itinerary
 
 Most first trips from India spend 5 to 7 days: 2 or 3 in Bangkok, then the beach. This plan keeps one area per day.
 
@@ -93,7 +106,7 @@ Prefer a package with hotels, transfers and tickets booked for you? Compare pack
 
 [[activities:Thailand]]
 
-## Thailand weather in December and the best time to go
+## Best time to visit Thailand from India, and the weather in December
 
 Long-term averages from the Thai Meteorological Department, published by the World Meteorological Organization:
 
@@ -223,6 +236,22 @@ Yes, with a little care. Look for "jay" food (Thai vegan, often without garlic o
 
 Thailand is 1 hour 30 minutes ahead of India.
 
+### How much does a Thailand trip from India cost?
+
+It depends on the season, your city, the hotels and the islands you add, so we don't quote a price. Indians pay no visa fee for up to 30 days, and the TDAC is free. Add your own flight and hotel quotes to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Which month is best to visit Thailand from India?
+
+November to February, when Bangkok is almost dry and the nights are cooler. It's also the busiest and costliest time. March to May is very hot, and May to October is the rainy season.
+
+### Is Thailand safe for Indian tourists?
+
+Thailand gets many Indian tourists, families and solo women among them. Most trouble comes from things you can avoid: vapes, which are illegal; renting a scooter without a valid licence and helmet; and rough seas on island boats in the rainy season. Keep the Embassy of India in Bangkok's contact details and your travel insurance papers on your phone, and follow local news.
+
+### What should I wear in Thailand?
+
+Light cotton clothes for the heat, and one outfit that covers shoulders and knees for temples like the Grand Palace. See our [Thailand packing list](../guides/thailand-packing-list.html) for the full list.
+
 ## Sources
 
-Checked on 21 Nov 2026: the [Royal Thai Embassy in New Delhi: visa](https://newdelhi.thaiembassy.org/en/page/visa) (updated 11 Nov 2026; visa exemption, e-visa and fees) and its announcement [the revision of Thailand's visa exemption and VoA schemes, 2026](https://newdelhi.thaiembassy.org/en/content/the-revision-of-thailand-s-visa-exemption-and-voa) (15 Sep 2026); the [Thai e-Visa official website](https://www.thaievisa.go.th/) (Ministry of Foreign Affairs of Thailand); [Thailand Digital Arrival Card](https://tdac.immigration.go.th/) (Immigration Bureau); [Thai Meteorological Department averages for Bangkok on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=233); direct flights from the Wikipedia pages of [Suvarnabhumi Airport](https://en.wikipedia.org/wiki/Suvarnabhumi_Airport), [Don Mueang International Airport](https://en.wikipedia.org/wiki/Don_Mueang_International_Airport), [Phuket International Airport](https://en.wikipedia.org/wiki/Phuket_International_Airport) and [Krabi International Airport](https://en.wikipedia.org/wiki/Krabi_International_Airport); the [Embassy of India, Bangkok](https://embassyofindiabangkok.gov.in/). Checked on 16 Nov 2026 for our [Thailand packing list](../guides/thailand-packing-list.html): Phuket and Pattaya weather (Thai Meteorological Department on the WMO's site), [The Grand Palace: practical information](https://www.royalgrandpalace.th/en/visit/practical-information), [Thai Customs: guidelines for airport passengers](https://www.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160905_01&lang=en&left_menu=menu_individual_submenu_01_160421_01), [Bank of Thailand: exchange control](https://www.bot.or.th/en/our-roles/financial-markets/foreign-exchange-regulations/exchange-control-regulation.html), [Tourism Authority of Thailand: e-cigarettes are illegal](https://www.tatnews.org/2017/09/electronic-cigarettes-are-illegal-in-thailand/) and [Thai FDA guidelines for personal health products](https://www.tatnews.org/2024/11/thailand-fda-issues-traveller-friendly-guidelines-for-importing-personal-health-products/). Baggage rules come from our airline pages. Rules change, so check before you travel.
+Checked on 1 Dec 2026: the [Royal Thai Embassy in New Delhi: visa](https://newdelhi.thaiembassy.org/en/page/visa) (30-day visa exemption "until further announcement"; tourist visa ₹3,000). Checked on 21 Nov 2026: the [Royal Thai Embassy in New Delhi: visa](https://newdelhi.thaiembassy.org/en/page/visa) (updated 11 Nov 2026; visa exemption, e-visa and fees) and its announcement [the revision of Thailand's visa exemption and VoA schemes, 2026](https://newdelhi.thaiembassy.org/en/content/the-revision-of-thailand-s-visa-exemption-and-voa) (15 Sep 2026); the [Thai e-Visa official website](https://www.thaievisa.go.th/) (Ministry of Foreign Affairs of Thailand); [Thailand Digital Arrival Card](https://tdac.immigration.go.th/) (Immigration Bureau); [Thai Meteorological Department averages for Bangkok on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=233); direct flights from the Wikipedia pages of [Suvarnabhumi Airport](https://en.wikipedia.org/wiki/Suvarnabhumi_Airport), [Don Mueang International Airport](https://en.wikipedia.org/wiki/Don_Mueang_International_Airport), [Phuket International Airport](https://en.wikipedia.org/wiki/Phuket_International_Airport) and [Krabi International Airport](https://en.wikipedia.org/wiki/Krabi_International_Airport); the [Embassy of India, Bangkok](https://embassyofindiabangkok.gov.in/). Checked on 16 Nov 2026 for our [Thailand packing list](../guides/thailand-packing-list.html): Phuket and Pattaya weather (Thai Meteorological Department on the WMO's site), [The Grand Palace: practical information](https://www.royalgrandpalace.th/en/visit/practical-information), [Thai Customs: guidelines for airport passengers](https://www.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160905_01&lang=en&left_menu=menu_individual_submenu_01_160421_01), [Bank of Thailand: exchange control](https://www.bot.or.th/en/our-roles/financial-markets/foreign-exchange-regulations/exchange-control-regulation.html), [Tourism Authority of Thailand: e-cigarettes are illegal](https://www.tatnews.org/2017/09/electronic-cigarettes-are-illegal-in-thailand/) and [Thai FDA guidelines for personal health products](https://www.tatnews.org/2024/11/thailand-fda-issues-traveller-friendly-guidelines-for-importing-personal-health-products/). Baggage rules come from our airline pages. Rules change, so check before you travel.
