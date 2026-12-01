@@ -1,8 +1,9 @@
 ---
-seo_title: Lightest cabin trolley bags, by empty weight
+seo_title: Lightest cabin trolley bag in India: empty weights, 7 kg check
 title: Lightest cabin trolley bags and lightweight luggage: empty weights compared
-description: The bag's own weight counts against your 7 kg cabin allowance. We sorted our cabin, medium and large trolleys by the empty weight their listings state.
+description: The bag's own weight counts against your 7 kg cabin allowance. Our cabin, medium and large trolleys sorted by listed empty weight, which light bag fits 55 x 40 x 20 cm, and which fits 22 international airlines.
 date: 2026-11-23
+updated: 2026-12-01
 category: luggage
 photo: cabin-bag-airport
 ---
@@ -15,6 +16,7 @@ Airlines weigh the bag, not just your things. A hard cabin trolley usually weigh
 - **Lightest medium trolley:** 2.52 kg, the [Kamiliant Rock-Lite 68 cm](../picks/B0GNSKLF5Z.html).
 - **Lightest large trolley:** 3.3 kg, the soft [it luggage Census 81 cm](../picks/B0BLNY575N.html). The lightest hard one is 3.5 kg.
 - **Light isn't everything.** A light cabin bag that is too wide for your airline still gets sent to check-in.
+- **Flying abroad?** Only the 2.2 kg Liftoff+ Small fits Air India and Air Arabia (55 x 40 x 20 cm). Gulf Air allows just 6 kg, and no 55 cm trolley here fits Qatar Airways or flydubai. See the [international table](#lightest-cabin-trolley-for-international-flights).
 
 [[toppicks:Light bags we picked|Compare the lightest picks|#our-picks]]
 [[top:B0F5HGLC5Q|Light and fits Air India|2.2 kg empty and listed at 55 x 40 x 20 cm, with a TSA lock and a 3-year international warranty.]]
@@ -41,6 +43,33 @@ These are our cabin picks, lightest first, as each listing states them. "Fits" u
 [[diagram:cabin-limits]]
 
 The lightest bags here are a little too wide or too deep for every one of the five, by their listed size. Staff don't measure every bag, but they can. If you fly IndiGo often, 0.7 kg more for a bag that fits is usually the better deal. Need the very lightest cabin bag? A soft backpack weighs far less: see our [laptop backpack guide](laptop-backpack-guide.html).
+
+## Lightest cabin trolley for international flights
+
+Most international airlines also allow 7 kg in the cabin, but their sizes differ more than Indian airlines' do. This table uses the cabin limits we read on each airline's own site between 26 and 29 Nov 2026, and the same fit rule as above. "Lightest that fits" is the lightest of our seven cabin picks that is within that airline's limit by its listed size.
+
+| Airline | Cabin limit | Size limit | Lightest of our picks that fits | Left for your things |
+|---|---|---|---|---|
+| [Emirates](../baggage/emirates.html) | 7 kg | 55 x 38 x 22 cm, 115 cm total | Skybags Trooper, 2.45 kg | 4.55 kg |
+| [Qatar Airways](../baggage/qatar-airways.html) | 7 kg | 50 x 37 x 25 cm | None (all are 55 cm or taller) | – |
+| [Etihad](../baggage/etihad.html) | 7 kg | 56 x 36 x 23 cm | Safari Astra Neo, 2.3 kg | 4.7 kg |
+| [flydubai](../baggage/flydubai.html) | 7 kg | 55 x 38 x 20 cm | None | – |
+| [Air Arabia](../baggage/air-arabia.html) | 7 kg | 55 x 40 x 20 cm | Liftoff+ Small, 2.2 kg | 4.8 kg |
+| [Saudia](../baggage/saudia.html), [Kuwait Airways](../baggage/kuwait-airways.html) | 7 kg | 56 x 45 (Kuwait 46) x 25 cm | American Tourister Splash, 2 kg | 5 kg |
+| [Oman Air](../baggage/oman-air.html), [Singapore Airlines](../baggage/singapore-airlines.html) | 7 kg | 115 cm total | Liftoff+ Small, 2.2 kg | 4.8 kg |
+| [Thai Airways](../baggage/thai-airways.html) | 7 kg | 56 x 45 x 25 cm, 115 cm total | Liftoff+ Small, 2.2 kg | 4.8 kg |
+| [Gulf Air](../baggage/gulf-air.html) | 6 kg | 45 x 40 x 30 cm | None | – |
+| [Cathay Pacific](../baggage/cathay-pacific.html), [Malaysia Airlines](../baggage/malaysia-airlines.html), [AirAsia](../baggage/airasia.html), [Batik Air](../baggage/batik-air.html), [Vietjet](../baggage/vietjet.html) | 7 kg, small item included | 56 x 36 x 23 cm | Safari Astra Neo, 2.3 kg | 4.7 kg, minus the small item |
+| [Lufthansa](../baggage/lufthansa.html), [Turkish Airlines](../baggage/turkish-airlines.html) | 8 kg | 55 x 40 x 23 cm | Liftoff+ Small, 2.2 kg | 5.8 kg |
+| [British Airways](../baggage/british-airways.html) | No weight limit (lift it yourself) | 56 x 45 x 25 cm | American Tourister Splash, 2 kg | – |
+| [IndiGo international](../baggage/indigo-international.html) | 7 kg | 55 x 35 x 25 cm, 115 cm total | Safari 55 cm, 2.7 kg | 4.3 kg |
+| [Air India international](../baggage/air-india-international.html) | 7 kg | 55 x 40 x 20 cm, 115 cm total | Liftoff+ Small, 2.2 kg | 4.8 kg |
+| [Air India Express international](../baggage/air-india-express-international.html) | 7 kg for two items | 56 x 36 x 23 cm | Safari Astra Neo, 2.3 kg | 4.7 kg, minus the second item |
+
+Two things stand out:
+
+- **The 55 x 40 x 20 cm Liftoff+ Small is the most useful light bag abroad.** It fits Air India, Air Arabia, Lufthansa, Turkish, Thai, Oman Air and Singapore Airlines by listed size.
+- **Qatar Airways, flydubai and Gulf Air need a smaller bag.** For them a soft cabin bag or a [40 L backpack](travel-backpack-40l-carry-on.html) is often the lighter answer. More sizes in [carry-on size by airline](carry-on-size-by-airline.html) and the [22 inch trolley guide](22-inch-trolley-bag-size.html).
 
 ## Lightest medium and large trolleys
 
@@ -108,6 +137,18 @@ Choosing a brand? See [VIP vs American Tourister](vip-vs-american-tourister.html
 
 Of our picks, the American Tourister Splash 55 cm, listed at 2 kg. The Kamiliant Rock-Lite 55 cm is close at 2.03 kg. Neither fits IndiGo or Air India by its listed size.
 
+### Which is the lightest cabin bag that is 55 x 40 x 20 cm?
+
+Of our picks, the American Tourister Liftoff+ Small, listed at 2.2 kg and exactly 55 x 40 x 20 cm. That size fits Air India, Air India international and Air Arabia, and the 23 cm-deep limits of Lufthansa and Turkish Airlines.
+
+### Which is the lightest cabin bag with 4 wheels?
+
+The American Tourister Splash, listed at 2 kg with 4 spinner wheels. The Skybags Trooper (2.45 kg) also has 4 wheels and fits Emirates by listed size. Most of our other light picks have 8 wheels. See [4 wheel vs 8 wheel trolleys](4-wheel-vs-8-wheel-trolley.html).
+
+### Which light cabin bag fits Emirates?
+
+Of our picks, only the Skybags Trooper (55 x 38 x 21 cm, 2.45 kg) is within Emirates' 55 x 38 x 22 cm and 115 cm. See [Emirates baggage rules](../baggage/emirates.html).
+
 ### How heavy should a cabin bag be when empty?
 
 Aim for 2.5 kg or less. On a 7 kg allowance that leaves at least 4.5 kg for your things. Our light picks are 2 to 2.7 kg.
@@ -126,6 +167,6 @@ Yes. The cabin and check-in limits are for the bag and everything in it.
 
 ## Sources
 
-Empty weights, sizes and materials as stated on each pick's Amazon.in listing, read between 3 and 23 Nov 2026. Sellers don't always say whether the weight includes the wheels and handle, and listings can change. Cabin and check-in limits: our [baggage rules for Indian airlines](../baggage/index.html), checked against each airline's website.
+Empty weights, sizes and materials as stated on each pick's Amazon.in listing, read between 3 and 23 Nov 2026. Sellers don't always say whether the weight includes the wheels and handle, and listings can change. Cabin and check-in limits: our [baggage rules for Indian airlines](../baggage/index.html), checked against each airline's website. International cabin limits from each airline's own baggage page, read between 26 and 29 Nov 2026 (dates on each airline page); the international table was built on 1 Dec 2026. Wheel counts from the same Amazon.in listings.
 
 [[next:#our-picks=Compare our light picks|cabin-luggage-guide.html=How to pick a cabin trolley|../tools/bag-weight.html=Check your packed weight against your fare]]

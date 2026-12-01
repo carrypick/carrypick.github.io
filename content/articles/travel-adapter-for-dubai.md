@@ -1,8 +1,9 @@
 ---
-seo_title: Travel adapter for Dubai from India: type G plug, 230 V
+seo_title: Dubai plug type G: travel adapter for Dubai from India, UK, US
 title: Which travel adapter do I need for Dubai and the UAE?
 description: Dubai and the UAE use the UK-style type G plug (three rectangular pins) at 230 V and 50 Hz. Indian plugs don't fit, but Indian chargers work. Which adapter to pack from India, the USA or Europe, with two picks.
 date: 2026-11-23
+updated: 2026-12-01
 category: travel-tech
 subcategory: travel-adapters
 photo: dubai-burj-khalifa
@@ -36,6 +37,20 @@ We chose these by their listed specs. We haven't tested them, and we don't rank 
 | Converter needed from India? | No | – |
 
 Hotels in Dubai often have one or two "universal" sockets near the desk or a shaver socket in the bathroom, but don't count on them. A shaver socket is for low-power shavers and toothbrushes only, not hair dryers.
+
+## Is the Dubai plug the same as the UK, India, Singapore or Malaysia?
+
+| Country | Plug | Voltage | Fits a Dubai socket? |
+|---|---|---|---|
+| [UK](travel-adapter-for-uk.html), Ireland | G | 230 V | Yes, same plug |
+| [Singapore, Malaysia](travel-adapter-for-singapore.html), Hong Kong | G (and others) | 230 V | Yes, their type G plugs fit |
+| Saudi Arabia, Oman, Bahrain | G | 230-240 V | Yes |
+| India | C, D, M | 230 V | No: take an adapter |
+| Europe | C, E, F | 230 V | No: take an adapter |
+| [USA, Canada](travel-adapter-for-usa.html) | A, B | 120 V | No: adapter, and check the voltage label |
+| [Australia, New Zealand](travel-adapter-for-australia.html) | I | 230 V | No: take an adapter |
+
+So a traveller from the UK, Singapore or Malaysia needs nothing, and everyone else needs a type G adapter.
 
 ## Which adapter to buy for Dubai
 
@@ -97,6 +112,14 @@ No. India and the UAE both use 230 V and 50 Hz.
 
 Yes, but buying one before you fly means you can charge your phone as soon as you land. If you forget, ask at your hotel's front desk.
 
+### Is the Dubai plug the same as India?
+
+No. The voltage is the same (230 V), but Dubai uses type G sockets with three rectangular pins, and Indian plugs have round pins. Take a type G adapter.
+
+### Which adapter do I need for Dubai from Australia?
+
+A type I-to-type G adapter, or a universal one. Both countries use 230 V, so Australian chargers and hair dryers work without a converter.
+
 ### Is the Dubai plug the same as the UK plug?
 
 Yes, both use type G (BS 1363). A UK adapter works in Dubai.
@@ -107,6 +130,6 @@ A type G adapter or a universal one. Check that your chargers say 100-240V, sinc
 
 ## Sources
 
-Plug types and voltages from Wikipedia's [mains electricity by country](https://en.wikipedia.org/wiki/Mains_electricity_by_country) table (last edited 19 Oct 2026), read on 23 Nov 2026. We use it as a fallback because the IEC's world plugs guide was [retired](https://www.iec.ch/world-plugs) and the official Visit Dubai guide was down for maintenance when we checked. Singapore's [Consumer Product Safety Office](https://www.consumerproductsafety.gov.sg/consumers/product-safety-tips/home-appliances-furniture-and-indoor-product-safety/types-of-mains-plugs-suitable-for-use-in-singapore/) (updated 10 Jul 2026) confirms the same type G plug is used in Singapore, Malaysia, Hong Kong and the UK. Product details from each Amazon.in listing, read on 20 and 23 Nov 2026.
+Plug types and voltages from Wikipedia's [mains electricity by country](https://en.wikipedia.org/wiki/Mains_electricity_by_country) table (last edited 19 Oct 2026), read on 23 Nov 2026. We use it as a fallback because the IEC's world plugs guide was [retired](https://www.iec.ch/world-plugs) and the official Visit Dubai guide was down for maintenance on 23 Nov and gave an error again on 1 Dec 2026 (its search listing still describes 220/240 V and UK-style three-pin sockets). Singapore's [Consumer Product Safety Office](https://www.consumerproductsafety.gov.sg/consumers/product-safety-tips/home-appliances-furniture-and-indoor-product-safety/types-of-mains-plugs-suitable-for-use-in-singapore/) (updated 10 Jul 2026) confirms the same type G plug is used in Singapore, Malaysia, Hong Kong and the UK. Product details from each Amazon.in listing, read on 20 and 23 Nov 2026.
 
 [[next:#our-picks-for-dubai=Compare the two adapters|dubai-packing-list.html=Dubai packing list|travel-adapter-by-country.html=Adapters for 45 countries]]
