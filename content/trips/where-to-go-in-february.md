@@ -15,7 +15,7 @@ February is the last cool month for most of India, and one of the best months of
 
 **February 2027 update (checked 1 Dec 2026):**
 
-- **Malaysia needs a visa from January.** Malaysia's Immigration Department says the visa-free entry for Indians ends on **31 December 2026**. From **1 January 2027**, Indians need a visa before they arrive, and applications open online from 1 December 2026 (the department's statement of 17 November 2026, as quoted by news reports).
+- **Malaysia needs a visa from January.** Malaysia's Immigration Department says the visa-free entry for Indians ends on **31 December 2026**. From **1 January 2027**, Indians need a visa before they arrive, and applications open online from 1 December 2026 (the department's notice of 17 November 2026 on its [MyVISA portal](https://malaysiavisa.imi.gov.my/), read 1 Dec 2026).
 - **Festival dates still stand.** On 1 Dec 2026, Rajasthan Tourism's list still showed the Udaipur World Music Festival on 9–11 February, the Nagaur Fair on 12–15 February and the Jaisalmer Desert Festival on 18–20 February 2027.
 - **Goa Carnival:** Goa Tourism's calendar still says only "February 2027". It's held in the days before Ash Wednesday (10 February), so expect it around **6 to 9 February**.
 - **Kerala:** the Attukal Pongala in Thiruvananthapuram is expected on **22 February 2027** (news report; the temple trust hadn't confirmed it).

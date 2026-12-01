@@ -31,11 +31,11 @@
     {
       "slug": "malaysia", "name": "Malaysia", "aka": "Kuala Lumpur, Langkawi, Penang",
       "status": "visa-free", "stay": "30 days",
-      "until": "31 Dec 2026. Travelling from 1 Jan 2027? Check Malaysia's immigration site before you book: the exemption may not be extended.",
+      "until": "31 Dec 2026 (arrival date). From 1 Jan 2027 Indians need a visa before they arrive: apply on Malaysia's MyVISA portal, open from 1 Dec 2026.",
       "conditions": ["Social visits only (holiday, family), not work or study.", "Malaysia's immigration site links to the online Malaysia Digital Arrival Card (MDAC): fill it in before you arrive."],
-      "say": "Yes, until 31 December 2026: Malaysia's immigration department exempts Indian nationals from the visa for social visits, for up to 30 days. For trips from 1 January 2027, check Malaysia's official visa site before you book, because the exemption has an end date.",
-      "sources": [{"label": "Malaysia Immigration: visa by country", "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/"}, {"label": "Malaysia eVISA terms", "url": "https://malaysiavisa.imi.gov.my/terms-and-conditions/"}],
-      "checked": "2026-11-21"
+      "say": "Only if you arrive by 31 December 2026: until then Malaysia exempts Indian nationals from the visa for social visits of up to 30 days. From 1 January 2027 Indians need a visa before they arrive, says the Immigration Department of Malaysia (notice of 17 November 2026); apply online on the MyVISA portal, open from 1 December 2026.",
+      "sources": [{"label": "Malaysia Immigration: notice on visa facility for Indian nationals (17 Nov 2026)", "url": "https://malaysiavisa.imi.gov.my/"}, {"label": "Malaysia Immigration: visa by country", "url": "https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/"}, {"label": "Malaysia eVISA terms", "url": "https://malaysiavisa.imi.gov.my/terms-and-conditions/"}],
+      "checked": "2026-12-01"
     },
     {
       "slug": "indonesia", "name": "Indonesia", "aka": "Bali, Jakarta",

@@ -5,6 +5,9 @@ the Hindi words for each country are in data/hindi_visa_words.json. "h" in that 
 text the Hindi was written from: when someone changes the English row, the build prints a warning (like the other
 Hindi pages) so the Hindi is updated at the same time. A row with no Hindi yet shows its English text.
 The search box and filter use the same static/visa-india.js, with Hindi words from a JSON block on the page.
+Since 1 Dec 2026 the page is built from data/hindi_visa_frozen.json, a copy of data/visa_india.json as it was on
+24 Nov 2026, so English fact updates don't change it: the owner asked on 21 Nov 2026 to leave the existing Hindi pages
+as they are (memory english-only-no-hindi). Delete that file to build from the English data again.
 """
 
 import hashlib
@@ -17,6 +20,7 @@ import visa_india as V
 from common import ROOT
 
 WORDS_FILE = ROOT / "data" / "hindi_visa_words.json"
+FROZEN_FILE = ROOT / "data" / "hindi_visa_frozen.json"
 HI_PATH = "hi/guides/visa-free-countries-for-indians.html"
 PUBLISHED = "2026-11-21"
 FIELDS = ("name", "status", "stay", "fee", "conditions", "with_visa", "until", "say")
@@ -53,7 +57,7 @@ def _link(B, m):
 
 
 def build(B, cfg, pages, lastmod):
-    data = V.load()
+    data = json.loads(FROZEN_FILE.read_text(encoding="utf-8")) if FROZEN_FILE.exists() else V.load()
     words = json.loads(WORDS_FILE.read_text(encoding="utf-8"))
     cs = data["countries"]
     by = {k: [c for c in cs if c["status"] == k] for k in V.STATUS}

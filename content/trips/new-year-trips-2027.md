@@ -3,7 +3,7 @@ seo_title: New Year trips 2027: where to go for New Year in India and abroad
 title: Where to go for New Year 2027: the best New Year trips in India and abroad
 description: New Year trip ideas for 2027: Goa, Kerala, Andaman, Udaipur, Jaipur, Rishikesh, Coorg, Meghalaya, Manali, Shimla and Kashmir in India, and Dubai, Thailand, Bali, Singapore, Vietnam, Sri Lanka, the Maldives and Malaysia abroad. Weather, New Year's Eve events, visas and when to book.
 date: 2026-11-22
-updated: 2026-11-29
+updated: 2026-12-01
 place: New Year 2027
 best: 31 Dec 2026 – 3 Jan 2027
 hub_title: no
@@ -19,7 +19,7 @@ New Year's Eve 2027 falls on a **Thursday**, and New Year's Day on **Friday 1 Ja
 - Goa allows loudspeakers until midnight on 24 and 25 December and from 26 to 31 December 2026, with permission, says Goa's Department of Information and Publicity. Sunburn 2026 is in Mumbai (18–19 December), not Goa, say news reports.
 - Dubai: Emaar's release of 17 November 2026 says Cirque du Soleil joins the Burj Khalifa countdown this year. The Dubai Shopping Festival runs from 4 December 2026 to 17 January 2027.
 - Singapore announced its ONE Countdown 2027 on 19 November 2026. Marina Bay's fireworks show starts at 10:30 PM and builds to midnight, says Mothership (19 Nov 2026).
-- Malaysia's visa-free entry for Indians still ends on 31 December 2026, says Business Standard (19 Nov 2026). If you arrive on or after 1 January 2027, check Malaysia's immigration site.
+- Malaysia's visa-free entry for Indians ends on 31 December 2026. The Immigration Department of Malaysia's notice of 17 Nov 2026 on its [MyVISA portal](https://malaysiavisa.imi.gov.my/) says Indians arriving from 1 January 2027 need a visa before they arrive; applications open from 1 Dec 2026 (read 1 Dec 2026).
 - Not announced yet as of 29 Nov 2026: Goa's New Year traffic plan, Dubai's metro timings, the Cochin Carnival programme, and any fog-season train cancellations in north India. We found no official or dated report of snow in Manali town yet this season.
 
 Planning other breaks in 2027? See every [long weekend in 2027](../tools/long-weekends-2027.html), from the official holiday list. Want more choice for the whole winter? Compare places in [where to go in December and January](where-to-go-in-december-january.html).
@@ -55,7 +55,7 @@ Plan your budget with our [trip budget calculator](../tools/trip-budget-calculat
 | [Vietnam](vietnam-trip-from-india.html) | Hanoi, Ha Long Bay, Ho Chi Minh City | Hanoi about 22 °C by day; Ho Chi Minh City about 32 °C and dry | e-visa |
 | [Sri Lanka](sri-lanka-trip-from-india.html) | Beaches, tea hills and Kandy | Colombo about 30 °C by day; some rain in December | Free online ETA |
 | [Maldives](maldives-trip-from-india.html) | A resort island for two | About 30 °C; short showers | Visa on arrival |
-| [Malaysia](malaysia-trip-from-india.html) | Kuala Lumpur, Langkawi and Penang | Langkawi and Penang turn drier; the east coast is rainy | Not needed until 31 December 2026; check the rule after that |
+| [Malaysia](malaysia-trip-from-india.html) | Kuala Lumpur, Langkawi and Penang | Langkawi and Penang turn drier; the east coast is rainy | Not needed if you arrive by 31 December 2026; needed from 1 January 2027 |
 
 Weather figures are averages from each guide's official sources.
 
@@ -140,7 +140,7 @@ Read the [Singapore trip guide](singapore-trip-from-india.html).
 - **Maldives:** a resort island for a couple's New Year. Short showers in December, and the costliest time of year. See the [Maldives guide](maldives-trip-from-india.html).
 - **Sri Lanka:** a free online ETA for Indians, the same clock as India, and drier weather from January. See the [Sri Lanka guide](sri-lanka-trip-from-india.html).
 - **Vietnam:** a cool Hanoi and Ha Long Bay in the north, warm and dry Ho Chi Minh City in the south. You need an e-visa. See the [Vietnam guide](vietnam-trip-from-india.html).
-- **Malaysia:** Kuala Lumpur, Langkawi and Penang. Indians don't need a visa for up to 30 days until 31 December 2026. On 19 November 2026, Business Standard reported that Malaysia's official sites still show that end date, so if you arrive on or after 1 January 2027, check the rule first. See the [Malaysia guide](malaysia-trip-from-india.html).
+- **Malaysia:** Kuala Lumpur, Langkawi and Penang. Indians don't need a visa for up to 30 days if they arrive by 31 December 2026. From 1 January 2027 a visa is needed before you arrive, says the Immigration Department of Malaysia (notice of 17 Nov 2026), so a trip that lands on 1 January needs one. See the [Malaysia guide](malaysia-trip-from-india.html).
 
 Compare all our [international trips from India](international-trips-from-india.html) by flight time, best months and visa type.
 

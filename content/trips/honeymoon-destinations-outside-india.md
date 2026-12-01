@@ -3,13 +3,13 @@ seo_title: Honeymoon destinations abroad from India 2026–27, by month
 title: Honeymoon destinations outside India: the best trips abroad for Indian couples
 description: The best international honeymoon destinations from India for the wedding season: the Maldives, Bali, Thailand, Mauritius, the Seychelles, Sri Lanka, Dubai, Singapore, Malaysia, Vietnam, Turkey, Europe, Bhutan and Nepal, sorted by month (November to February), by visa ease for Indians, by flight time from Delhi and Mumbai, and by style, with links to our full trip guides.
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-01
 place: Honeymoon abroad
 best: Depends on the country: see the table
 hub_title: no
 photo: mauritius-le-morne-lagoon
 priority: 1
-glance: Beach and islands=The [Maldives](maldives-trip-from-india.html), [Mauritius](mauritius-trip-from-india.html), [Bali](bali-trip-from-india.html) or [Thailand](thailand-trip-from-india.html) | Shortest flights=[Nepal](nepal-in-december.html), [Bhutan](bhutan-in-december.html), [Sri Lanka](sri-lanka-trip-from-india.html) and the [Maldives](maldives-trip-from-india.html) | No visa needed now=[Nepal](nepal-in-december.html), [Bhutan](bhutan-in-december.html), [Mauritius](mauritius-trip-from-india.html), [Thailand](thailand-trip-from-india.html) and [Malaysia](malaysia-trip-from-india.html) (until 31 Dec 2026) | Snow and mountains=[Europe](europe-trip-from-india.html) (the Swiss Alps), [Nepal](nepal-in-december.html) or [Bhutan](bhutan-in-december.html) | Best in December=The [Maldives](maldives-trip-from-india.html), [Thailand](thailand-trip-from-india.html), [Dubai](dubai-trip-from-india.html), [Mauritius](mauritius-trip-from-india.html) or [Sri Lanka](sri-lanka-trip-from-india.html) | Honeymoon in India?=[Honeymoon destinations in India](honeymoon-destinations-in-india.html)
+glance: Beach and islands=The [Maldives](maldives-trip-from-india.html), [Mauritius](mauritius-trip-from-india.html), [Bali](bali-trip-from-india.html) or [Thailand](thailand-trip-from-india.html) | Shortest flights=[Nepal](nepal-in-december.html), [Bhutan](bhutan-in-december.html), [Sri Lanka](sri-lanka-trip-from-india.html) and the [Maldives](maldives-trip-from-india.html) | No visa needed now=[Nepal](nepal-in-december.html), [Bhutan](bhutan-in-december.html), [Mauritius](mauritius-trip-from-india.html), [Thailand](thailand-trip-from-india.html) and [Malaysia](malaysia-trip-from-india.html) (arrive by 31 Dec 2026; visa needed from 1 Jan 2027) | Snow and mountains=[Europe](europe-trip-from-india.html) (the Swiss Alps), [Nepal](nepal-in-december.html) or [Bhutan](bhutan-in-december.html) | Best in December=The [Maldives](maldives-trip-from-india.html), [Thailand](thailand-trip-from-india.html), [Dubai](dubai-trip-from-india.html), [Mauritius](mauritius-trip-from-india.html) or [Sri Lanka](sri-lanka-trip-from-india.html) | Honeymoon in India?=[Honeymoon destinations in India](honeymoon-destinations-in-india.html)
 ---
 Most Indian weddings fall between November and February, and many couples want their honeymoon abroad. The good news: some of the most romantic trips are a short flight away, and several need no visa at all for an Indian passport. This page compares the best international honeymoon destinations from India by month, visa, flight time and style, with links to our full trip guide for each country.
 
@@ -30,7 +30,7 @@ The flying time is a rough guide for a direct flight from Delhi or Mumbai, which
 | [Dubai](dubai-trip-from-india.html) | City break and the desert | About 3 hours | November to March | [Visa before you fly](../guides/visa-free-countries-for-indians.html#uae) |
 | [Thailand](thailand-trip-from-india.html) | Islands and beaches | About 4 hours | November to February | [No visa for 30 days](../guides/visa-free-countries-for-indians.html#thailand) |
 | [Vietnam](vietnam-trip-from-india.html) | Ha Long Bay cruises, Hoi An | About 4 to 5 hours | December to April in the south | [e-visa online](../guides/visa-free-countries-for-indians.html#vietnam) |
-| [Malaysia](malaysia-trip-from-india.html) | Langkawi's beaches | About 5 hours | December to February for Langkawi and Penang | [No visa for 30 days until 31 Dec 2026](../guides/visa-free-countries-for-indians.html#malaysia) |
+| [Malaysia](malaysia-trip-from-india.html) | Langkawi's beaches | About 5 hours | December to February for Langkawi and Penang | [No visa if you arrive by 31 Dec 2026; visa needed from 1 Jan 2027](../guides/visa-free-countries-for-indians.html#malaysia) |
 | [Singapore](singapore-trip-from-india.html) | City break | About 5½ hours | February to April | [Visa through an agent](../guides/visa-free-countries-for-indians.html#singapore) |
 | [Turkey](turkey-trip-from-india.html) | Istanbul and Cappadocia balloons | About 6 hours from Delhi | April to June; September and October | [Visa from a Turkish mission](../guides/visa-free-countries-for-indians.html#turkey), or an e-visa with a US, UK, Schengen or Irish visa |
 | [Seychelles](seychelles-trip-from-india.html) | Granite beaches and island resorts | About 4½ hours from Mumbai | Warm all year; June to September has the least rain | [No visa](../guides/visa-free-countries-for-indians.html#seychelles): paid Travel Authorisation online first |
@@ -73,7 +73,7 @@ Not sure what to wear for your month? Our [what-to-wear helper](../tools/what-to
 Right after a wedding there's little time for a visa office. These are the simplest for an Indian passport right now, from our [visa guide](../guides/visa-free-countries-for-indians.html):
 
 - **No visa at all:** [Nepal](nepal-in-december.html), [Bhutan](bhutan-in-december.html) (with an entry permit and a daily Sustainable Development Fee) [Mauritius](mauritius-trip-from-india.html) (carry a return ticket and a hotel booking, and fill in the free travel form online) and the [Seychelles](seychelles-trip-from-india.html) (a free visitor's permit on arrival, but a paid Travel Authorisation online before you fly).
-- **No visa for a short tourist stay:** [Thailand](thailand-trip-from-india.html) (up to 30 days) and [Malaysia](malaysia-trip-from-india.html) (up to 30 days, until 31 December 2026).
+- **No visa for a short tourist stay:** [Thailand](thailand-trip-from-india.html) (up to 30 days) and [Malaysia](malaysia-trip-from-india.html) (up to 30 days, only if you arrive by 31 December 2026; from 1 January 2027 a visa is needed).
 - **A free visa online, or a visa on arrival:** [Sri Lanka](sri-lanka-trip-from-india.html) (free ETA), the [Maldives](maldives-trip-from-india.html) and [Bali](bali-trip-from-india.html) (visa on arrival; Bali also sells it online as an e-VOA).
 - **Apply before you fly:** [Vietnam](vietnam-trip-from-india.html) (e-visa online), [Dubai](dubai-trip-from-india.html) (through a tourism company, airline or hotel), [Singapore](singapore-trip-from-india.html) (through an agent in India), [Turkey](turkey-trip-from-india.html) (a Turkish mission, or an e-visa if you hold a US, UK, Schengen or Irish visa) and [Europe](europe-trip-from-india.html) (a Schengen visa, applied for at least 15 days before you fly).
 
@@ -158,7 +158,7 @@ The Maldives and Sri Lanka are at their best from January, and Thailand, Dubai, 
 
 ### Which honeymoon destinations near India need no visa?
 
-Nepal and Bhutan need no visa (Bhutan has an entry permit and a daily fee), and Mauritius and the Seychelles need none (the Seychelles ask for a paid Travel Authorisation online first). Thailand needs no visa for up to 30 days, and Malaysia for up to 30 days until 31 December 2026. Sri Lanka has a free ETA online, and the Maldives a visa on arrival.
+Nepal and Bhutan need no visa (Bhutan has an entry permit and a daily fee), and Mauritius and the Seychelles need none (the Seychelles ask for a paid Travel Authorisation online first). Thailand needs no visa for up to 30 days, and Malaysia for up to 30 days only if you arrive by 31 December 2026 (a visa is needed from 1 January 2027). Sri Lanka has a free ETA online, and the Maldives a visa on arrival.
 
 ### What is the nearest honeymoon destination abroad from India?
 

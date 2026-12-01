@@ -65,8 +65,8 @@ def _simple(name):
     return get
 
 
-def _visa():
-    d = _load("visa_india.json")
+def _visa(name="visa_india.json"):
+    d = _load(name)
     seen, src = set(), []
     for c in d.get("countries", []):
         for s in c.get("sources", []):
@@ -115,6 +115,10 @@ HI_TOOLS = {
     "hi/guides/visa-free-countries-for-indians.html": ("guides/visa-free-countries-for-indians.html", "भारतीयों के लिए वीज़ा गाइड (वीज़ा-फ़्री देश)"),
     "hi/what-to-wear.html": ("tools/what-to-wear.html", "क्या पहनें हेल्पर"),
 }
+# Hindi pages frozen on older data (owner, 21 Nov 2026: leave the existing Hindi pages as they are). The Hindi visa page is
+# built from data/hindi_visa_frozen.json (see hindi_visa.py), so its sources box reads the same file.
+HI_OWN = {"hi/guides/visa-free-countries-for-indians.html":
+          lambda: _visa("hindi_visa_frozen.json") if (DATA / "hindi_visa_frozen.json").exists() else _visa()}
 HI_WORDS = {"head": "इस टूल का हवाला दें या लिंक करें",
             "lead": "अपने ब्लॉग, स्कूल प्रोजेक्ट या ट्रैवल गाइड से मुफ़्त में लिंक करें। न साइन-अप, न एम्बेड कोड।",
             "title": "नाम", "url": "URL", "checked": "आख़िरी बार जाँचा", "copy": "यह लिंक कॉपी करें (सादा HTML):",
@@ -149,7 +153,7 @@ def box(cfg, path, title, lang="en"):
     en_path = HI_TOOLS[path][0] if hi else path
     if en_path not in TOOLS:
         return ""
-    checked, sources = TOOLS[en_path]()
+    checked, sources = HI_OWN[path]() if hi and path in HI_OWN else TOOLS[en_path]()
     url = cfg["base_url"].rstrip("/") + "/" + path
     if hi:
         name = HI_TOOLS[path][1]

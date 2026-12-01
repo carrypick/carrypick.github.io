@@ -1,8 +1,9 @@
 ---
 seo_title: Malaysia packing list from India (2026): what to pack, wear
 title: Malaysia packing list: what to pack and wear for a trip from India
-description: What to pack for Malaysia from India: light clothes for heat and rain, an umbrella, modest clothes and a scarf for mosques and Batu Caves, a type G plug adapter, the visa waiver to 31 December 2026 and the MDAC, Malaysian customs allowances, and the right bag for IndiGo, Malaysia Airlines, AirAsia or Air India.
+description: What to pack for Malaysia from India: light clothes for heat and rain, an umbrella, modest clothes and a scarf for mosques and Batu Caves, a type G plug adapter, the visa needed from 1 January 2027 and the MDAC, Malaysian customs allowances, and the right bag for IndiGo, Malaysia Airlines, AirAsia or Air India.
 date: 2026-11-25
+updated: 2026-12-01
 category: travel-gear
 photo: kuala-lumpur-petronas
 ---
@@ -51,7 +52,7 @@ If you pack only these, you'll be fine:
 
 ## Documents and money
 
-- **Visa.** Indians don't need a visa for Malaysia for stays of up to 30 days **until 31 December 2026**, says the High Commission of Malaysia in New Delhi. Travelling in January 2027 or later? On 21 Nov 2026 no official page said the waiver will be extended, so check before you book. Our [visa guide for Indian passport holders](visa-free-countries-for-indians.html#malaysia) shows the rule, the source and the date we checked it.
+- **Visa.** Indians who arrive by 31 December 2026 don't need a visa for stays of up to 30 days, says the High Commission of Malaysia in New Delhi. **From 1 January 2027 you need a visa before you fly:** the Immigration Department of Malaysia's notice of 17 Nov 2026 says so, and you apply online on the [MyVISA portal](https://malaysiavisa.imi.gov.my/) (open from 1 Dec 2026). Our [visa guide for Indian passport holders](visa-free-countries-for-indians.html#malaysia) shows the rule, the source and the date we checked it.
 - **What the immigration officer can ask for:** a passport valid for at least 6 months, a confirmed return ticket, a confirmed hotel booking and your MDAC. Print them or keep them on your phone.
 - **MDAC.** All foreign visitors, Indians included, fill in the Malaysia Digital Arrival Card online within 3 days before arrival, on the official site that ends in imi.gov.my. It's free, so ignore sites that charge a fee.
 - **Passport.** Keep it on you, not in your check-in bag. Carry a photocopy and a photo of it on your phone.
@@ -291,7 +292,7 @@ No. Malaysia uses type G plugs with three rectangular pins, like the UK and Sing
 
 ### Do Indians need a visa for Malaysia?
 
-Not until 31 December 2026, for stays of up to 30 days. You need a passport valid for 6 months, a return ticket, a hotel booking and the MDAC. For trips from January 2027, check the official rule before you book.
+Yes, from 1 January 2027. If you arrive by 31 December 2026 you can stay up to 30 days without a visa; from 1 January 2027 you need a visa from the MyVISA portal before you arrive (Immigration Department of Malaysia, notice of 17 Nov 2026). You also need a passport valid for 6 months, a return ticket, a hotel booking and the MDAC.
 
 ### How much alcohol and how many cigarettes can I take to Malaysia?
 
@@ -304,4 +305,4 @@ By air, up to 1 litre of wine, spirits or beer duty free. There's no duty-free a
 
 ## Sources
 
-Checked on 25 Nov 2026: the [Royal Malaysian Customs Department: Traveler's Guide](https://www.customs.gov.my/en/individu/pengembara/travelers-guide) (duty-free goods by air and by land or sea, cash declaration on Customs Form No. 7, drugs and prescription medicines, green and red lanes; page last updated 5 Jan 2026); MetMalaysia's monthly climate averages for [Kuala Lumpur](https://worldweather.wmo.int/en/city.html?cityId=82), [Langkawi](https://worldweather.wmo.int/en/city.html?cityId=85), [Penang](https://worldweather.wmo.int/en/city.html?cityId=89), [Cameron Highlands](https://worldweather.wmo.int/en/city.html?cityId=76) and [Kota Bharu](https://worldweather.wmo.int/en/city.html?cityId=79), published by the WMO World Weather Information Service; and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Visa, MDAC and climate notes come from our [Malaysia trip guide](../trips/malaysia-trip-from-india.html), checked on 21 Nov 2026 against the High Commission of Malaysia in New Delhi, the Immigration Department of Malaysia and MetMalaysia. Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.
+Checked on 1 Dec 2026: the [Immigration Department of Malaysia: notice on visa facility for Indian nationals](https://malaysiavisa.imi.gov.my/) (visa needed from 1 Jan 2027). Checked on 25 Nov 2026: the [Royal Malaysian Customs Department: Traveler's Guide](https://www.customs.gov.my/en/individu/pengembara/travelers-guide) (duty-free goods by air and by land or sea, cash declaration on Customs Form No. 7, drugs and prescription medicines, green and red lanes; page last updated 5 Jan 2026); MetMalaysia's monthly climate averages for [Kuala Lumpur](https://worldweather.wmo.int/en/city.html?cityId=82), [Langkawi](https://worldweather.wmo.int/en/city.html?cityId=85), [Penang](https://worldweather.wmo.int/en/city.html?cityId=89), [Cameron Highlands](https://worldweather.wmo.int/en/city.html?cityId=76) and [Kota Bharu](https://worldweather.wmo.int/en/city.html?cityId=79), published by the WMO World Weather Information Service; and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Visa, MDAC and climate notes come from our [Malaysia trip guide](../trips/malaysia-trip-from-india.html), checked on 21 Nov 2026 against the High Commission of Malaysia in New Delhi, the Immigration Department of Malaysia and MetMalaysia. Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.

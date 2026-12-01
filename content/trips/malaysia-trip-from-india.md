@@ -1,15 +1,16 @@
 ---
-seo_title: Malaysia trip from India 2026: visa-free, MDAC, 5-day plan
-title: Malaysia trip from India: visa-free entry, the MDAC, a 5-day plan and the weather in December
-description: Plan a Malaysia trip from India: visa-free stays of up to 30 days for Indians until 31 December 2026, the free MDAC arrival card, direct flights from Indian cities, a 5-day plan for Kuala Lumpur, Genting and Langkawi or Penang, the weather in December, a Singapore + Malaysia combo, getting around and Indian food.
+seo_title: Malaysia trip from India: 2027 visa rule, MDAC, 5-day plan
+title: Malaysia trip from India: the visa from 1 January 2027, the MDAC, a 5-day plan and the weather
+description: Plan a Malaysia trip from India: visa-free entry for Indians ends on 31 December 2026 and a visa is needed from 1 January 2027 (apply on MyVISA from 1 December 2026), the free MDAC arrival card, direct flights from Indian cities, a 5-day plan for Kuala Lumpur, Genting and Langkawi or Penang, the weather in December, a Singapore + Malaysia combo, getting around and Indian food.
 date: 2026-11-21
+updated: 2026-12-01
 place: Malaysia
 best: December to February for Langkawi and Penang; avoid the east coast islands from November to January
 photo: kuala-lumpur-petronas
 packing: abroad
-glance: Visa for Indians=Not needed for up to 30 days, until 31 December 2026 | Documents at the airport=Passport valid 6 months, return ticket, hotel booking | MDAC arrival card=Free, online, within 3 days before you land | Weather in December=Langkawi and Penang turn drier; the east coast gets heavy monsoon rain | Time=2 hours 30 minutes ahead of India | Money=Malaysian ringgit (RM) | Emergency=999
+glance: Visa for Indians=Not needed if you arrive by 31 December 2026 (up to 30 days); needed from 1 January 2027, apply online on MyVISA | Documents at the airport=Passport valid 6 months, return ticket, hotel booking | MDAC arrival card=Free, online, within 3 days before you land | Weather in December=Langkawi and Penang turn drier; the east coast gets heavy monsoon rain | Time=2 hours 30 minutes ahead of India | Money=Malaysian ringgit (RM) | Emergency=999
 ---
-Malaysia is one of the easiest trips abroad from India right now. Indians don't need a visa for stays of up to 30 days until 31 December 2026, direct flights leave from many Indian cities, and Kuala Lumpur has a big Indian community, so vegetarian and South Indian food is easy to find. This guide covers the visa rules, the MDAC arrival card, flights, a 5-day plan, the best time to go, a Singapore + Malaysia combo, getting around and food.
+Malaysia is one of the easiest trips abroad from India: direct flights leave from many Indian cities, and Kuala Lumpur has a big Indian community, so vegetarian and South Indian food is easy to find. **The visa rule changes on 1 January 2027.** Indians who arrive by 31 December 2026 need no visa for up to 30 days, but from 1 January 2027 you need a visa before you fly. This guide covers the visa rules, the MDAC arrival card, flights, a 5-day plan, the best time to go, a Singapore + Malaysia combo, getting around and food.
 
 Packing for the trip? Read our [Malaysia packing list](../guides/malaysia-packing-list.html): clothes for heat and rain, what to wear at mosques, the type G plug adapter and Malaysia's customs allowances. Or make a list for your dates with the [packing list maker](../tools/packing-list-maker.html). Comparing countries? See all our [international trips from India](international-trips-from-india.html).
 
@@ -19,7 +20,10 @@ Plan your budget with our [trip budget calculator](../tools/trip-budget-calculat
 
 ## Malaysia visa for Indians
 
-Indians can visit Malaysia without a visa for now. The High Commission of Malaysia in New Delhi says the visa waiver for Indian nationals runs **until 31 December 2026, for stays of up to 30 days**, for business, tourism, social or transit visits (page updated 1 Nov 2026). Malaysia's Immigration Department also lists India with the note "visa exempts until 31st December 2026" (checked 21 Nov 2026).
+**From 1 January 2027, Indians need a visa for Malaysia.** On 17 November 2026 the Immigration Department of Malaysia (JIM) posted a notice on its MyVISA portal: the visa exemption for Indian nationals "will no longer be available" from 1 January 2027, and Indians entering Malaysia from that date must get a valid visa before they arrive. Visa applications open on the [MyVISA portal](https://malaysiavisa.imi.gov.my/) from 1 December 2026 (read 1 Dec 2026). The notice also says visa fees are not refunded, even if your plans change.
+
+- **Arriving by 31 December 2026:** no visa needed. The High Commission of Malaysia in New Delhi says Indians can stay up to 30 days without a visa for business, tourism, social or transit visits until 31 December 2026 (page updated 1 Nov 2026).
+- **Arriving on or after 1 January 2027:** apply for the visa on MyVISA before you pay for flights and hotels that can't be refunded. The notice gives no fee or processing time; the portal shows them when you apply.
 
 At the airport you must show:
 
@@ -30,7 +34,7 @@ At the airport you must show:
 
 The officer may also ask how you will pay for the trip, so carry a card or some cash.
 
-- **Travelling after 31 December 2026?** On 21 Nov 2026 no official page said the waiver will be extended. If it isn't, Indians will need a visa again. Malaysia's eVISA is applied for online at [malaysiavisa.imi.gov.my](https://malaysiavisa.imi.gov.my/), says the High Commission. Check [the Immigration Department's visa page](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/) before you book a trip for January or later.
+- **Arriving in December and staying into January?** The notice is about the day you enter Malaysia. It doesn't say what happens to a visa-free stay that runs past 31 December 2026, so ask the High Commission before you book dates that cross into 2027.
 - **Working or studying?** The visa-free rule is only for short visits. Work and study need a visa.
 
 ### MDAC: the Malaysia Digital Arrival Card
@@ -108,13 +112,13 @@ Malaysia is warm all year, and the temperature changes by less than 2 °C over t
 - **Good for:** Langkawi and Penang (drier weather starts), Kuala Lumpur shopping and Christmas lights in the malls, and Genting.
 - **Not good for:** the east coast islands, where the monsoon is at its peak.
 - **Christmas and New Year are busy and costly.** Book flights and hotels early, especially in Langkawi.
-- **The visa waiver ends on 31 December 2026,** unless it is extended. A trip that starts before the end date but runs into January is not clearly covered by any official page we read, so check with the High Commission if your dates cross into 2027.
+- **The visa-free rule ends on 31 December 2026.** If you arrive on or after 1 January 2027 you need a visa from the MyVISA portal. A trip that starts in December and runs into January isn't covered by the notice, so check with the High Commission.
 
 ## Singapore + Malaysia combo
 
 Many Indians see both countries in one trip of 6 to 8 days. Singapore and Malaysia share a land border, so you can go by road, by train or by a short flight.
 
-- **The visas are different.** Malaysia is visa-free for Indians until 31 December 2026, but Singapore needs a visa through an agent in India. See our [Singapore trip from India](singapore-trip-from-india.html) guide for the fee, documents and the SG Arrival Card.
+- **The visas are different.** Malaysia is visa-free for Indians who arrive by 31 December 2026 and needs a visa from 1 January 2027 (MyVISA portal). Singapore needs a visa through an agent in India. See our [Singapore trip from India](singapore-trip-from-india.html) guide for the fee, documents and the SG Arrival Card.
 - **Fly into one country and home from the other.** For example, fly Delhi to Kuala Lumpur and Singapore to Delhi. You don't go back the way you came, and you save a day.
 - **Fill in both arrival cards:** the MDAC for Malaysia and the SG Arrival Card for Singapore. If you go back into Malaysia from Singapore, you need a new MDAC for that entry.
 - **A simple 7-day plan:** 2 days in Kuala Lumpur, 1 day in Genting or Malacca, then go to Singapore for 3 days and fly home.
@@ -174,11 +178,11 @@ Not sure what to pack? Try the [what to wear helper](../tools/what-to-wear.html)
 
 ### Do Indians need a visa for Malaysia?
 
-Not until 31 December 2026. Indian passport holders can visit Malaysia without a visa for up to 30 days, for tourism, business, social or transit visits, says the High Commission of Malaysia in New Delhi. You must fill in the MDAC online and carry a return ticket and a hotel booking.
+Yes, from 1 January 2027. Indians who arrive on or before 31 December 2026 can stay up to 30 days without a visa, says the High Commission of Malaysia in New Delhi. From 1 January 2027 the Immigration Department of Malaysia says Indians need a valid visa before they arrive; apply on the MyVISA portal, open from 1 December 2026. You also fill in the MDAC online and carry a return ticket and a hotel booking.
 
 ### Is Malaysia visa-free for Indians in 2027?
 
-On 21 Nov 2026 no official page said the waiver will continue after 31 December 2026. If it isn't extended, Indians will need a visa again, applied for online as an eVISA. Check the Immigration Department of Malaysia's website before you book a 2027 trip.
+No. The Immigration Department of Malaysia's notice of 17 November 2026 says the visa exemption for Indian nationals ends from 1 January 2027, so Indians entering Malaysia from that date need a visa before they arrive. You apply online on the MyVISA portal (malaysiavisa.imi.gov.my), open from 1 December 2026.
 
 ### What is the MDAC for Malaysia?
 
@@ -198,7 +202,7 @@ Yes for Kuala Lumpur, Langkawi and Penang, where drier weather starts. No for th
 
 ### Can I do Singapore and Malaysia in one trip?
 
-Yes. Fly into one country and home from the other. Malaysia is visa-free for Indians until 31 December 2026, but you need a Singapore visa through an agent in India, and an arrival card for each country.
+Yes. Fly into one country and home from the other. You need a Singapore visa through an agent in India, and from 1 January 2027 a Malaysian visa too (MyVISA portal); before that date Malaysia is visa-free for Indians. You also fill in an arrival card for each country.
 
 ### Which cities in India have direct flights to Malaysia?
 
@@ -214,4 +218,4 @@ Malaysia is 2 hours 30 minutes ahead of India.
 
 ## Sources
 
-Checked on 21 Nov 2026: the [High Commission of Malaysia in New Delhi: requirements for foreigners](https://www.kln.gov.my/web/ind_new-delhi/requirement_foreigner) (visa waiver to 31 Dec 2026, 30 days, documents, MDAC, eVISA; page updated 1 Nov 2026, read through its Wayback Machine copy of that date because the site didn't load); [Immigration Department of Malaysia: visa requirement by country](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/); [Malaysia Digital Arrival Card (MDAC)](https://imigresen-online.imi.gov.my/mdac/main) and its "who is eligible" and "how to register" infographics (cash declaration, 3 days before arrival, exemptions); [MetMalaysia: Malaysia's climate](https://www.met.gov.my/en/pendidikan/iklim-malaysia/) (rainfall by region and month, temperature, sunshine; read through its Wayback Machine copy of 4 Nov 2026 because the site didn't load); [KLIA Ekspres: products and fares](https://www.kliaekspres.com/products-fares/klia-ekspres/) (journey time and fares); [MyGOV: MERS 999 emergency line](https://www.malaysia.gov.my/en/topics/mers-999-emergency-line); direct flights from Wikipedia's [Kuala Lumpur International Airport](https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport), [Penang International Airport](https://en.wikipedia.org/wiki/Penang_International_Airport) and [Langkawi International Airport](https://en.wikipedia.org/wiki/Langkawi_International_Airport) pages. Rules change, so check before you travel.
+Checked on 1 Dec 2026: the [Immigration Department of Malaysia: notice on visa facility for Indian nationals, 17 Nov 2026](https://malaysiavisa.imi.gov.my/) on the MyVISA portal (visa needed from 1 Jan 2027, applications from 1 Dec 2026, fees not refunded). Checked on 21 Nov 2026: the [High Commission of Malaysia in New Delhi: requirements for foreigners](https://www.kln.gov.my/web/ind_new-delhi/requirement_foreigner) (visa waiver to 31 Dec 2026, 30 days, documents, MDAC, eVISA; page updated 1 Nov 2026, read through its Wayback Machine copy of that date because the site didn't load); [Immigration Department of Malaysia: visa requirement by country](https://www.imi.gov.my/index.php/en/main-services/visa/visa-requirement-by-country/); [Malaysia Digital Arrival Card (MDAC)](https://imigresen-online.imi.gov.my/mdac/main) and its "who is eligible" and "how to register" infographics (cash declaration, 3 days before arrival, exemptions); [MetMalaysia: Malaysia's climate](https://www.met.gov.my/en/pendidikan/iklim-malaysia/) (rainfall by region and month, temperature, sunshine; read through its Wayback Machine copy of 4 Nov 2026 because the site didn't load); [KLIA Ekspres: products and fares](https://www.kliaekspres.com/products-fares/klia-ekspres/) (journey time and fares); [MyGOV: MERS 999 emergency line](https://www.malaysia.gov.my/en/topics/mers-999-emergency-line); direct flights from Wikipedia's [Kuala Lumpur International Airport](https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport), [Penang International Airport](https://en.wikipedia.org/wiki/Penang_International_Airport) and [Langkawi International Airport](https://en.wikipedia.org/wiki/Langkawi_International_Airport) pages. Rules change, so check before you travel.
