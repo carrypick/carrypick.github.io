@@ -1,8 +1,9 @@
 ---
-seo_title: Kenya safari from India 2026: eTA, flights, 7-day Masai Mara
+seo_title: Kenya safari cost from India 2026: eTA, park fees, 7 days
 title: Kenya safari from India: the eTA, direct flights, a 7-day Masai Mara plan and the best time to go
 description: Plan a Kenya safari from India: the Kenya eTA for Indians (from US$30, usually within 3 working days) on the official site, the documents you need, direct flights from Mumbai to Nairobi, a 7-day Nairobi, Masai Mara, Lake Nakuru and Amboseli plan, Kenya Wildlife Service park fees, the dry and rainy seasons by month, and the yellow fever card rule for coming home to India.
 date: 2026-11-23
+updated: 2026-12-02
 place: Kenya
 best: Late June to October is the long dry season and the usual time of the wildebeest migration in the Masai Mara; January and February are also dry; April and May are the long rains
 photo: masai-mara-elephant
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=An eTA (electronic travel authorisation), applied for online before you travel | eTA fee=From US$30; US$100 more for an urgent one, says Kenya's official eTA site | Processing=Usually within 3 working days (72 hours) | Apply only on=etakenya.go.ke or the official "Kenya Travel Authorisation" app | Direct flights=Mumbai to Nairobi (Kenya Airways, IndiGo) | Weather in December=Nairobi about 23 °C by day and 13 °C at night; the short rains ease | Time=India is 2 hours 30 minutes ahead of Kenya, all year | Money=Kenyan shilling (KSh, KES)
 ---
 Kenya is Africa's classic safari, and one of the closest from India: lions, elephants, cheetahs and giraffes on the open grass of the Masai Mara, the wildebeest migration and its river crossings, flamingos and rhinos at Lake Nakuru, and elephants under Mount Kilimanjaro at Amboseli. Mumbai has direct flights to Nairobi, about 6 hours, and Indians apply for an eTA online. This guide covers the eTA, flights, a 7-day safari plan, park fees, the dry and rainy seasons, health rules, getting around and food for vegetarians.
+
+**In short:** Indians need Kenya's eTA before they fly: from US$30 on etakenya.go.ke, usually within 3 working days (checked 2 Dec 2026). Kenya Wildlife Service park fees are US$80 to US$90 per non-resident adult for the main parks. A week covers the Masai Mara, Lake Nakuru and Amboseli, and late June to October is the classic migration season.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html).
 
@@ -58,7 +61,7 @@ Compare flights to Kenya:
 
 [[fly:Kenya]]
 
-## A 7-day Kenya safari itinerary: Nairobi, Masai Mara, Lake Nakuru and Amboseli
+## Kenya safari plan: a 7-day Nairobi, Masai Mara, Lake Nakuru and Amboseli itinerary
 
 Most first safaris from India use a week, with a driver-guide in a pop-up-roof safari vehicle. This plan uses 7 days.
 
@@ -84,9 +87,22 @@ Most Indians book a safari as a package, with the vehicle, driver-guide, park fe
 
 [[activities:Kenya]]
 
-## Park fees: Kenya Wildlife Service and the Masai Mara
+## Kenya safari cost from India: park fees and what to budget for
 
-Kenya's national parks charge a conservation fee for each person. For non-residents, Kenya Wildlife Service's 2025 conservation fee table (read 23 Nov 2026) lists:
+We don't list safari package, lodge or flight prices. They change by season, and the migration months (July to October) and Christmas are the busiest. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. The fixed costs per person come from official pages:
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| Kenya eTA | From US$30; US$100 more for an expedited one | etakenya.go.ke FAQ (checked 2 Dec 2026) |
+| Amboseli or Lake Nakuru National Park | US$90 per non-resident adult, US$45 per child or student | KWS conservation fees (checked 2 Dec 2026) |
+| Nairobi National Park | US$80 adult, US$40 child or student | KWS conservation fees (checked 2 Dec 2026) |
+| Masai Mara National Reserve | Set by Narok County; no fee table on an official page we could find | Ask your operator for the official amount |
+
+The big costs are the flight, the safari vehicle and driver-guide, and the lodges or camps. Check the [IndiGo international](../baggage/indigo-international.html), [Emirates](../baggage/emirates.html) or [Etihad](../baggage/etihad.html) baggage rules, and remember small safari planes ask for soft bags with low weight limits. Pack with our [Kenya safari packing list](../guides/kenya-safari-packing-list.html).
+
+### Kenya Wildlife Service park fees
+
+Kenya's national parks charge a conservation fee for each person. For non-residents, Kenya Wildlife Service's 2025 conservation fee table (rechecked 2 Dec 2026) lists:
 
 | Park | Non-resident adult | Non-resident child or student |
 |---|---|---|
@@ -95,10 +111,10 @@ Kenya's national parks charge a conservation fee for each person. For non-reside
 | Tsavo East and Tsavo West National Parks | US$80 | US$40 |
 
 - **Check the full table** on [KWS's website](https://www.kws.go.ke/parks/) for other parks, vehicle charges and camping.
-- **The Masai Mara is not a KWS park.** It's the Maasai Mara National Reserve, run by the county government. We couldn't find its entry fees on an official page, so ask your safari operator to show the official fee, and whether it's included in your package.
+- **The Masai Mara is not a KWS park.** It's the Maasai Mara National Reserve, run by the county government. We couldn't find its entry fees on an official page (Narok County's website had no fee table on 2 Dec 2026), so ask your safari operator to show the official fee, and whether it's included in your package.
 - **On a package, park fees are usually included,** but check, because they add up to a big part of a safari.
 
-## Kenya weather by month, and the best time to go
+## Best time to visit Kenya and the Masai Mara from India: weather by month
 
 Kenya is on the equator, so it's warm by day all year, with cool nights in the highlands. The seasons are dry and rainy, not summer and winter. Long-term averages from the Kenya Meteorological Department, published by the World Meteorological Organization (Narok is the nearest town to the Masai Mara):
 
@@ -190,9 +206,9 @@ For the full list, with Kenya Wildlife Service's own packing advice and the soft
 
 ## Questions
 
-### Do Indians need a visa for Kenya?
+### Is Kenya visa free for Indians?
 
-Indians need an eTA (electronic travel authorisation), applied for online before they travel on etakenya.go.ke. All visitors need one, including children, and India isn't on the exempt list.
+No. Indians need an eTA (electronic travel authorisation), applied for online before they travel on etakenya.go.ke. All visitors need one, including children, and India isn't on the exempt list.
 
 ### What is the Kenya eTA fee for Indians?
 
@@ -226,6 +242,22 @@ Kenya Wildlife Service's 2025 table lists US$90 per non-resident adult for Ambos
 
 India is 2 hours 30 minutes ahead of Kenya all year.
 
+### How much does a Kenya safari from India cost for a couple?
+
+It depends on the season, your city, the lodges and how many parks you visit, so we don't quote a price. Fixed costs per person are the eTA (from US$30) and the park fees: US$90 per non-resident adult for Amboseli or Lake Nakuru, and the Masai Mara's own county fee. Add your own quotes for two to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### What is the Masai Mara entry fee?
+
+The Maasai Mara National Reserve is run by Narok County, not Kenya Wildlife Service, and we couldn't find its fee table on an official page (checked 2 Dec 2026). On a package, the reserve fee is usually included: ask your operator to show the official amount on your quote.
+
+### Is Kenya safe for Indian tourists?
+
+Kenya is a popular safari trip from India. Book with a licensed operator, travel between parks in daylight, keep valuables out of sight in Nairobi, and follow your guide's rules on game drives. The emergency numbers are 999 and 112, and the [High Commission of India, Nairobi](https://www.hcinairobi.gov.in/) can help Indian citizens.
+
+### What should I wear on a Kenya safari?
+
+Neutral colours like khaki, beige and olive, layers with a fleece for cold early-morning drives, long sleeves in the evening against mosquitoes, a hat, sunglasses and closed shoes. Avoid dark blue and black, which attract tsetse flies. See our [Kenya safari packing list](../guides/kenya-safari-packing-list.html).
+
 ## Sources
 
-Checked on 23 Nov 2026: Kenya's Directorate of Immigration Services, official eTA site: [FAQs](https://etakenya.go.ke/faqs) (what the eTA is, one per traveller, apply only on the site or app, documents, about 3 working days, from US$30, expedited US$100 more) and [how to apply](https://etakenya.go.ke/how-to-apply) (all visitors including children, exempt countries and transit passengers); Kenya Wildlife Service, [conservation fees 2025](https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf) (non-resident park fees); averages for [Nairobi](https://worldweather.wmo.int/en/city.html?cityId=251), [Narok](https://worldweather.wmo.int/en/city.html?cityId=2947) and [Mombasa](https://worldweather.wmo.int/en/city.html?cityId=520) from the Kenya Meteorological Department on the WMO's World Weather Information Service; India's [e-Visa site](https://indianvisaonline.gov.in/evisa/tvoa.html) (yellow fever card rule for arrivals in India); flights from the Wikipedia page of [Jomo Kenyatta International Airport](https://en.wikipedia.org/wiki/Jomo_Kenyatta_International_Airport); the [High Commission of India, Nairobi](https://www.hcinairobi.gov.in/). Not confirmed on an official page: the length of stay on an eTA, Masai Mara reserve fees, whether Kenya is on India's current yellow fever list (the Health Ministry's list didn't open), migration dates (they change every year), the plastic bag ban rules, and flight times. Rules change, so check before you travel.
+Checked on 2 Dec 2026: [Kenya eTA FAQs](https://etakenya.go.ke/faqs) (normal eTA "starting at $30", expedited "an addition $100"), [KWS conservation fees](https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf) (non-resident adult US$90 Amboseli and Lake Nakuru, US$80 Nairobi and Tsavo) and the [Narok County Government website](https://narok.go.ke/) (no Masai Mara fee table found). Checked on 23 Nov 2026: Kenya's Directorate of Immigration Services, official eTA site: [FAQs](https://etakenya.go.ke/faqs) (what the eTA is, one per traveller, apply only on the site or app, documents, about 3 working days, from US$30, expedited US$100 more) and [how to apply](https://etakenya.go.ke/how-to-apply) (all visitors including children, exempt countries and transit passengers); Kenya Wildlife Service, [conservation fees 2025](https://kws.go.ke/wp-content/uploads/2026/05/KWS-Conservation-Fee-October-2025.pdf) (non-resident park fees); averages for [Nairobi](https://worldweather.wmo.int/en/city.html?cityId=251), [Narok](https://worldweather.wmo.int/en/city.html?cityId=2947) and [Mombasa](https://worldweather.wmo.int/en/city.html?cityId=520) from the Kenya Meteorological Department on the WMO's World Weather Information Service; India's [e-Visa site](https://indianvisaonline.gov.in/evisa/tvoa.html) (yellow fever card rule for arrivals in India); flights from the Wikipedia page of [Jomo Kenyatta International Airport](https://en.wikipedia.org/wiki/Jomo_Kenyatta_International_Airport); the [High Commission of India, Nairobi](https://www.hcinairobi.gov.in/). Not confirmed on an official page: the length of stay on an eTA, Masai Mara reserve fees, whether Kenya is on India's current yellow fever list (the Health Ministry's list didn't open), migration dates (they change every year), the plastic bag ban rules, and flight times. Rules change, so check before you travel.

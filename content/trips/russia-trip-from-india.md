@@ -1,8 +1,9 @@
 ---
-seo_title: Russia trip from India 2026: e-visa, flights, 7-day plan
+seo_title: Russia trip cost from India 2026: e-visa, visa fee, 7 days
 title: Russia trip from India: the e-visa for Indians, direct flights to Moscow, a 7-day plan and the best time to go
 description: Plan a Russia trip from India: the unified e-visa for Indians from the Russian Foreign Ministry's portal (one trip of up to 16 days within 60 days, no invitation or voucher), the regular tourist visa and its fee from the Russian Embassy in India, direct Aeroflot flights from Delhi to Moscow, a 7-day Moscow and St Petersburg plan, snow, white nights and the weather by month, and food tips for vegetarians.
 date: 2026-11-24
+updated: 2026-12-02
 place: Russia
 best: May to September for Moscow and St Petersburg, with the white nights in June; December to February for snow, when Moscow is about −4 to −6 °C by day and −9 to −12 °C at night
 photo: moscow-st-basils
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=A unified e-visa online, for one trip of up to 16 days within 60 days of issue | Apply only on=evisa.kdmid.ru, the Russian Foreign Ministry's portal; the embassy warns against agents | Longer trips=A regular tourist visa through a Russian Visa Center in Delhi, Mumbai, Chennai or Kolkata | Direct flights=Delhi to Moscow (Aeroflot); Goa to Moscow in season | Weather in December=Moscow about −4 °C by day and −9 °C at night, with snow | Time=India is 2 hours 30 minutes ahead of Moscow | Money=Russian rouble (RUB)
 ---
 Russia is a big trip that is easier to plan than many Indians think. Moscow has Red Square, the Kremlin and the painted domes of St. Basil's Cathedral, and a metro with stations like palaces. St Petersburg has the Hermitage, canals, the fountains of Peterhof and summer nights that never get dark. Indians can apply for a short-trip e-visa online, with no invitation, and Aeroflot flies direct from Delhi to Moscow. This guide covers the visa, flights, a 7-day plan, the weather by month, getting around, food for vegetarians, and the rules to know.
+
+**In short:** Russia isn't visa free for Indians. For a holiday of up to 16 days, apply yourself for the unified e-visa on evisa.kdmid.ru; for longer trips, a regular single-entry visa costs US$80 (₹7,760) in consular fees, says the Russian Embassy's tariff table (checked 2 Dec 2026). A week covers Moscow and St Petersburg. May to September is best for sightseeing, and December to February for snow.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html) and compare all our [international trips from India](international-trips-from-india.html).
 
@@ -29,7 +32,7 @@ India is one of the countries whose citizens can get Russia's **unified e-visa**
 - **No extra documents:** no tourist voucher, hotel confirmation or invitation. You need the online form, a photo, and your passport's photo page with the machine-readable lines.
 - **One trip of up to 16 days,** within 60 days from the date the e-visa is issued. You must leave Russia by the 60th day.
 - **Single entry.** It is valid for tourism, business, private visits and events, all over Russia.
-- **The fee** is paid online and can't be refunded, says the embassy. The amount is shown on the portal; we couldn't open the portal on 24 Nov 2026, so we don't quote it.
+- **The fee** is paid online by bank card and can't be refunded, say the embassy and the portal. The portal's public pages (read 2 Dec 2026) don't show the amount before you apply, so we don't quote it.
 
 ### Russia tourist visa for Indians: for longer trips
 
@@ -62,7 +65,19 @@ Compare flights to Russia:
 
 [[fly:Russia]]
 
-## A 7-day Russia itinerary: Moscow and St Petersburg
+## Russia trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around the New Year, the white nights in June and the Indian school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. The official fixed costs:
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| Unified e-visa (up to 16 days) | Shown when you pay on evisa.kdmid.ru; not refundable | Russian Foreign Ministry e-visa portal (checked 2 Dec 2026) |
+| Regular single-entry visa, issued in 4 to 20 working days | US$80 (₹7,760) in total, plus the Visa Center's service fee | Russian Embassy in India, tariffs (checked 2 Dec 2026) |
+| Regular single-entry visa, issued in 3 working days | US$320 (₹31,040) in total, plus the Visa Center's service fee | Russian Embassy in India, tariffs (checked 2 Dec 2026) |
+
+The big costs are flights, hotels and the train between Moscow and St Petersburg. Check the [Emirates](../baggage/emirates.html), [Etihad](../baggage/etihad.html) or [Turkish Airlines](../baggage/turkish-airlines.html) baggage rules if you fly one-stop. Going in winter? Pack with our [snow trip packing list](../guides/snow-trip-packing-list.html).
+
+## Russia trip plan: a 7-day Moscow and St Petersburg itinerary
 
 Most first trips from India spend 3 or 4 days in Moscow and 3 days in St Petersburg, joined by a fast train or a short flight.
 
@@ -86,7 +101,7 @@ Prefer a package with hotels, the train and guides booked for you? Compare packa
 
 [[tours:Russia]]
 
-## Russia weather by month, and the best time to go
+## Best time to visit Russia from India: weather by month
 
 Long-term averages from Russia's Federal Service for Hydrometeorology (Roshydromet), published by the World Meteorological Organization:
 
@@ -174,7 +189,7 @@ Up to 16 days, on one trip, within 60 days from the date the e-visa is issued. Y
 
 ### What is the Russia visa fee for Indians?
 
-The e-visa fee is shown on the Foreign Ministry's portal when you apply, and it isn't refundable; we couldn't open the portal to confirm it. For a regular single-entry visa, the embassy's tariff table lists US$80 (₹7,760) in total for issue in 4 to 20 working days, plus the Visa Center's service fee.
+The e-visa fee is shown on the Foreign Ministry's portal when you pay, and it isn't refundable; the portal's public pages don't list the amount. For a regular single-entry visa, the embassy's tariff table lists US$80 (₹7,760) in total for issue in 4 to 20 working days, plus the Visa Center's service fee.
 
 ### Do I need an invitation for the Russia e-visa?
 
@@ -200,6 +215,18 @@ It's manageable. The big cities have Indian restaurants, and blini, syrniki, mus
 
 India is 2 hours 30 minutes ahead of Moscow and St Petersburg. Russia is very wide, so the far east of the country is ahead of India.
 
+### How much does a Russia trip from India cost for a couple?
+
+It depends on the season, your city and the hotels, so we don't quote a price. The fixed cost per person is the visa: the e-visa fee shown on evisa.kdmid.ru, or US$80 (₹7,760) for a regular single-entry visa plus the Visa Center's fee. Add your own quotes for two to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Is Russia safe for Indian tourists?
+
+Check the latest travel advisories from the [Embassy of India, Moscow](https://www.indianembassy-moscow.gov.in/) before you book. In Russia, carry your passport with your visa or e-visa at all times, don't photograph military sites, police or government buildings, and ask your bank how you'll pay before you go. The emergency number is 112.
+
+### What should I wear in Russia in winter?
+
+A thermal layer, a warm padded coat, a woollen cap, gloves, a scarf and waterproof boots with a good grip for ice. Women should carry a scarf for churches. See our [snow trip packing list](../guides/snow-trip-packing-list.html).
+
 ## Sources
 
-Checked on 24 Nov 2026: the Russian Embassy in India, [Visa to Russia](https://india.mid.ru/en/consular-affairs/visa/) (Indians need a visa; visa-free only for diplomatic and official passports and crews; unified e-visa for India; e-visa fee non-refundable; Visa Centers in New Delhi, Chennai, Kolkata and Mumbai; decision may take up to 30 days), [Unified e-visa](https://india.mid.ru/en/consular-affairs/unified_e_visa/) (no voucher or invitation; form, photo and passport page; one trip of up to 16 days within 60 days of issue; apply directly, not through agents), [FAQ](https://india.mid.ru/en/consular-affairs/faq/) (documents for a regular visa; 24-hour airport transit without a visa; consular fees in cash only; medicines and customs) and [Tariffs](https://india.mid.ru/en/consular-affairs/tariffs/) (common single-entry visa US$80 / ₹7,760 in 4 to 20 working days, US$320 / ₹31,040 in 3 working days); the Russian Foreign Ministry's [e-visa portal](https://evisa.kdmid.ru/), which didn't open for us; averages for [Moscow](https://worldweather.wmo.int/en/city.html?cityId=206), [St Petersburg](https://worldweather.wmo.int/en/city.html?cityId=203) and [Murmansk](https://worldweather.wmo.int/en/city.html?cityId=967) from Roshydromet on the WMO's World Weather Information Service; flights from the Wikipedia pages of [Indira Gandhi International Airport](https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport) and [Sheremetyevo International Airport](https://en.wikipedia.org/wiki/Sheremetyevo_International_Airport); the [Embassy of India, Moscow](https://www.indianembassy-moscow.gov.in/). RBI cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Not confirmed on an official page: the e-visa fee and processing time, the registration rules, whether Indian cards work in Russia, train times and flight times. Rules change, so check before you travel.
+Checked on 2 Dec 2026: the Russian Embassy in India, [Tariffs](https://india.mid.ru/en/consular-affairs/tariffs/) ("Common single entry visas of other types": US$80 / ₹7,760 in 4 to 20 working days, US$320 / ₹31,040 in 3 working days), and the Russian Foreign Ministry's [e-visa portal](https://evisa.kdmid.ru/) (fee paid by bank card, non-refundable; no amount on the public pages). Checked on 24 Nov 2026: the Russian Embassy in India, [Visa to Russia](https://india.mid.ru/en/consular-affairs/visa/) (Indians need a visa; visa-free only for diplomatic and official passports and crews; unified e-visa for India; e-visa fee non-refundable; Visa Centers in New Delhi, Chennai, Kolkata and Mumbai; decision may take up to 30 days), [Unified e-visa](https://india.mid.ru/en/consular-affairs/unified_e_visa/) (no voucher or invitation; form, photo and passport page; one trip of up to 16 days within 60 days of issue; apply directly, not through agents), [FAQ](https://india.mid.ru/en/consular-affairs/faq/) (documents for a regular visa; 24-hour airport transit without a visa; consular fees in cash only; medicines and customs) and [Tariffs](https://india.mid.ru/en/consular-affairs/tariffs/) (common single-entry visa US$80 / ₹7,760 in 4 to 20 working days, US$320 / ₹31,040 in 3 working days); the Russian Foreign Ministry's [e-visa portal](https://evisa.kdmid.ru/), which didn't open for us; averages for [Moscow](https://worldweather.wmo.int/en/city.html?cityId=206), [St Petersburg](https://worldweather.wmo.int/en/city.html?cityId=203) and [Murmansk](https://worldweather.wmo.int/en/city.html?cityId=967) from Roshydromet on the WMO's World Weather Information Service; flights from the Wikipedia pages of [Indira Gandhi International Airport](https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport) and [Sheremetyevo International Airport](https://en.wikipedia.org/wiki/Sheremetyevo_International_Airport); the [Embassy of India, Moscow](https://www.indianembassy-moscow.gov.in/). RBI cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Not confirmed on an official page: the e-visa fee and processing time, the registration rules, whether Indian cards work in Russia, train times and flight times. Rules change, so check before you travel.

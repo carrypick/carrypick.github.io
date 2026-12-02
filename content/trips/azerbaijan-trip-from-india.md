@@ -1,9 +1,9 @@
 ---
-seo_title: Azerbaijan trip from India 2026: e-visa and Baku itinerary
+seo_title: Azerbaijan trip cost from India 2026: e-visa, 5-day Baku plan
 title: Azerbaijan trip from India: the e-visa, a 5-day Baku plan and Baku in December
 description: Plan an Azerbaijan trip from India: the Azerbaijan e-visa for Indians (30 days' stay, standard in 3 working days or urgent in 3 hours), registration if you stay over 15 days, flights from India to Baku, a 5-day Baku, Gobustan and Absheron plan, Baku's weather in December, combining Baku with Georgia, and veg food tips.
 date: 2026-11-21
-updated: 2026-12-01
+updated: 2026-12-02
 place: Azerbaijan
 best: April to June and September to October for mild weather; July and August are hot, and December to February is cool and windy in Baku
 photo: baku-flame-towers
@@ -11,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=Azerbaijan e-visa online at evisa.gov.az | Stay=Up to 30 days, single entry, within the e-visa's 90 days of validity | Decision time=Standard e-visa in 3 working days; urgent e-visa in 3 hours | Staying over 15 days=Register with the State Migration Service | Weather in December=Baku about 10 °C by day and 5 °C at night | Time=India is 1 hour 30 minutes ahead of Azerbaijan | Money=Azerbaijani manat (₼, AZN)
 ---
 Azerbaijan, on the Caspian Sea, has become a short trip abroad for Indians: the old walled city of Baku next to glass towers, the Flame Towers lit up at night, fire temples and burning hillsides, mud volcanoes and mountain villages. Indians apply for an e-visa online, and a standard one takes 3 working days. This guide covers the visa, flights, a 5-day plan, Baku's weather by month, adding Georgia, getting around and food for vegetarians.
+
+**In short:** Indians need an Azerbaijan e-visa, applied for online at evisa.gov.az before you fly (standard in 3 working days, urgent in 3 hours, for a stay of up to 30 days). Four to six days covers Baku, Gobustan and the Absheron fire sites. April to June and September to October have the mildest weather; December in Baku is cool and windy, not snowy.
 
 Packing for the trip? Use our [checklist for trips abroad](../tools/packing-list-maker.html#abroad), and for a winter trip our guide to [winter clothes for snow and hill trips](../guides/winter-clothes-for-hill-trips.html). Checking other countries? See which ones let Indians in without a visa in our [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html). Comparing trips abroad? See all our [international trips from India](international-trips-from-india.html).
 
@@ -53,7 +55,18 @@ Compare flights to Azerbaijan:
 
 [[fly:Azerbaijan]]
 
-## A 5-day Azerbaijan itinerary: Baku, Gobustan and Absheron
+## Azerbaijan trip cost from India: what to budget for
+
+We don't list package, hotel or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. The fixed costs:
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| e-Visa | Shown on the portal when you apply, paid by Visa or Mastercard, not refunded if refused | evisa.gov.az (it blocked our check on 2 Dec 2026, so check the official site) |
+| Registration if you stay over 15 days | Free; your hotel or host does it | evisa.gov.az conditions page (read 21 Nov 2026) |
+
+The big costs are flights (usually one stop, through the Gulf or Istanbul), hotels and day tours to Gobustan, Absheron or the mountains. Low-cost fares to the Gulf may have no checked bag, so check the [flydubai](../baggage/flydubai.html), [Air Arabia](../baggage/air-arabia.html) or [Turkish Airlines](../baggage/turkish-airlines.html) baggage rules before you compare. Going in winter? Pack with our [snow trip packing list](../guides/snow-trip-packing-list.html).
+
+## Azerbaijan trip plan: a 5-day Baku, Gobustan and Absheron itinerary
 
 Most first trips from India spend 4 to 6 days, with Baku as the base. This plan keeps the day trips on separate days.
 
@@ -87,7 +100,7 @@ Many trips from India combine Baku with Georgia's Tbilisi.
 - **We couldn't confirm on an official page whether Azerbaijan's land borders are open to tourists,** so plan to fly unless your tour company confirms the road route.
 - **You need both visas:** an Azerbaijan e-visa and a Georgian e-visa, or no Georgian visa if you hold a valid US, UK, EU or Schengen visa or residence permit. See our [Georgia trip guide](georgia-trip-from-india.html).
 
-## Baku weather in December, and the best time to go
+## Best time to visit Azerbaijan from India, and Baku in December
 
 Long-term averages for Baku from Azerbaijan's National Hydrometeorological Service, published by the World Meteorological Organization:
 
@@ -167,9 +180,9 @@ For what to buy, see our guide to [winter clothes for snow and hill trips](../gu
 
 ## Questions
 
-### Do Indians need a visa for Azerbaijan?
+### Is Azerbaijan visa free for Indians?
 
-Yes. Indians need a visa, but India is on the list of countries that can apply for an e-visa online on Azerbaijan's official portal, evisa.gov.az, before they travel.
+No. Indians need a visa, but India is on the list of countries that can apply for an e-visa online on Azerbaijan's official portal, evisa.gov.az, before they travel.
 
 ### How long does an Azerbaijan e-visa take for Indians?
 
@@ -203,6 +216,18 @@ Rarely in the city: Baku averages about 10 °C by day and 5 °C at night in Dece
 
 India is 1 hour 30 minutes ahead of Azerbaijan.
 
+### How much does an Azerbaijan trip from India cost for a couple?
+
+It depends on the season, your city, the hotels and the tours, so we don't quote a price. The fixed cost per person is the e-visa fee, shown on evisa.gov.az when you apply. Add your own quotes for two to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Is Azerbaijan safe for Indian tourists?
+
+Azerbaijan is a popular short trip from India. Carry your passport or a copy, as police can ask for ID, keep a copy of your medical insurance, as India's embassy in Baku advises, and register if you stay over 15 days. Save the contact details of the [Embassy of India, Baku](https://www.indianembassybaku.gov.in/).
+
+### What should I wear in Azerbaijan in December?
+
+A warm, windproof jacket, a sweater or fleece, gloves and a cap for Baku's wind. Add thermal innerwear and snow boots for the mountains, and women should carry a scarf for mosques. See our [snow trip packing list](../guides/snow-trip-packing-list.html).
+
 ## Sources
 
-Checked on 21 Nov 2026: Azerbaijan's official [e-visa portal (ASAN Visa)](https://evisa.gov.az/en/): its [conditions for issuing e-visas](https://evisa.gov.az/en/conditions) (3 working days or 3 hours, 90 days' validity, 30 days' stay, single entry, passport, registration after 15 days, no refund), [FAQ](https://evisa.gov.az/en/apply-faq) (card payment, no visa on arrival, registration after 10 days), [information page](https://evisa.gov.az/en/information) and [list of eligible countries](https://evisa.gov.az/en/countries) (India is on it); the [Embassy of India, Baku: advisories](https://www.indianembassybaku.gov.in/page/advisory/) (registration after 15 days, medical insurance, items not to carry); [Baku averages from Azerbaijan's National Hydrometeorological Service](https://worldweather.wmo.int/en/city.html?cityId=18) on the WMO's World Weather Information Service; flights from the Wikipedia page of [Heydar Aliyev International Airport](https://en.wikipedia.org/wiki/Heydar_Aliyev_International_Airport). Not confirmed on an official page: the e-visa fee for Indians, whether direct flights from India are running, whether the land borders are open to tourists and the mountain resorts' season dates. Rules change, so check before you travel. On 1 Dec 2026 the e-visa portal blocked our recheck, so check the official site before you apply.
+Checked on 21 Nov 2026: Azerbaijan's official [e-visa portal (ASAN Visa)](https://evisa.gov.az/en/): its [conditions for issuing e-visas](https://evisa.gov.az/en/conditions) (3 working days or 3 hours, 90 days' validity, 30 days' stay, single entry, passport, registration after 15 days, no refund), [FAQ](https://evisa.gov.az/en/apply-faq) (card payment, no visa on arrival, registration after 10 days), [information page](https://evisa.gov.az/en/information) and [list of eligible countries](https://evisa.gov.az/en/countries) (India is on it); the [Embassy of India, Baku: advisories](https://www.indianembassybaku.gov.in/page/advisory/) (registration after 15 days, medical insurance, items not to carry); [Baku averages from Azerbaijan's National Hydrometeorological Service](https://worldweather.wmo.int/en/city.html?cityId=18) on the WMO's World Weather Information Service; flights from the Wikipedia page of [Heydar Aliyev International Airport](https://en.wikipedia.org/wiki/Heydar_Aliyev_International_Airport). Not confirmed on an official page: the e-visa fee for Indians, whether direct flights from India are running, whether the land borders are open to tourists and the mountain resorts' season dates. Rules change, so check before you travel. On 1 Dec and again on 2 Dec 2026 the e-visa portal blocked our recheck with a bot check, so check the official site before you apply.

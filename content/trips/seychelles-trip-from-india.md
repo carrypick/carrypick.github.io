@@ -1,8 +1,9 @@
 ---
-seo_title: Seychelles trip from India 2026: no visa, flights, 7-day plan
+seo_title: Seychelles trip cost from India 2026: no visa, 7-day plan
 title: Seychelles trip from India: no visa, the Travel Authorisation, direct flights, a 7-day island plan and the best time to go
 description: Plan a Seychelles trip or honeymoon from India: no visa for Indians, a free visitor's permit on arrival for up to 3 months, the paid Travel Authorisation you must get online first (standard 24 hours, premium 6 hours), the documents to carry, direct IndiGo flights from Mumbai to Mahé, a 7-day Mahé, Praslin and La Digue plan, the Seychelles Meteorological Authority's rain and temperature averages, and food tips for vegetarians.
 date: 2026-11-24
+updated: 2026-12-02
 place: Seychelles
 best: Warm all year, about 28 to 32 °C by day; June to September has the least rain in Victoria, and December and January the most
 photo: seychelles-anse-source-dargent
@@ -10,6 +11,8 @@ packing: abroad
 glance: Visa for Indians=None: a free visitor's permit on arrival for up to 3 months | Before you fly=A paid Travel Authorisation on seychelles.govtas.com or the Seychelles e-Border app, up to 30 days before travel | Processing=Standard 24 hours, premium 6 hours | Carry=A return ticket, a confirmed hotel booking and enough money | Direct flights=Mumbai to Mahé (IndiGo) | Weather in December=Victoria about 30 °C by day and 24 °C at night, rain on about 21 days | Time=India is 1 hour 30 minutes ahead of Seychelles | Money=Seychelles rupee (SCR)
 ---
 The Seychelles are 115 islands in the Indian Ocean, and one of the easiest beach trips abroad for Indians: no visa, and a direct flight from Mumbai to Mahé. Think granite boulders on white sand at Anse Source d'Argent, the coco de mer palms of the Vallée de Mai on Praslin, bicycles on La Digue, and warm, clear water all year. It's a favourite honeymoon. This guide covers the entry rules and the Travel Authorisation, flights, a 7-day plan across three islands, the weather by month, getting around, food for vegetarians, and money.
+
+**In short:** the Seychelles are visa free for Indians: you get a free visitor's permit on arrival for up to 3 months, but you must get a paid Travel Authorisation online before you fly (checked 2 Dec 2026). IndiGo flies direct from Mumbai to Mahé. Six or seven days covers Mahé, Praslin and La Digue, and it's warm all year; June to September is the least rainy.
 
 Packing for the trip? Use our [full travel packing checklist](../packing/index.html), make a list for your dates with the [packing list maker](../tools/packing-list-maker.html#abroad), or ask the [what to wear helper](../tools/what-to-wear.html). Checking other countries? See the [visa guide for Indian passport holders](../guides/visa-free-countries-for-indians.html), compare all our [international trips from India](international-trips-from-india.html), or see more [honeymoon destinations outside India](honeymoon-destinations-outside-india.html).
 
@@ -60,7 +63,20 @@ Compare flights to the Seychelles:
 
 [[fly:Seychelles]]
 
-## A 7-day Seychelles itinerary: Mahé, Praslin and La Digue
+## Seychelles trip cost from India: what to budget for
+
+We don't list package, resort or flight prices. They change by season and rise around Diwali, Christmas, New Year and the school holidays. Add your own quotes to our [trip budget calculator](../tools/trip-budget-calculator.html) to see the cost for one person, a couple or a family of 4. The official fixed costs (checked 2 Dec 2026):
+
+| Fixed cost | Amount | Official source |
+|---|---|---|
+| Visa | None for any traveller | seychelles.govtas.com |
+| Visitor's permit, first 3 months | Free, given on arrival | Seychelles Immigration (ics.gov.sc) |
+| Visitor's permit extension | SCR 5,000 for each extra 3 months, up to 12 months in all | Seychelles Immigration (ics.gov.sc) |
+| Travel Authorisation | Paid by every visitor; the total depends on the processing speed and is shown when you apply, not on a public page | seychelles.govtas.com |
+
+The big costs are flights, the resort or guesthouse, and the ferries or short flights between Mahé, Praslin and La Digue. Check the [IndiGo international](../baggage/indigo-international.html), [Emirates](../baggage/emirates.html) or [Qatar Airways](../baggage/qatar-airways.html) baggage rules before you compare fares. Packing for the beach? Use our [beach trip checklist](../packing/index.html#beach) and the [honeymoon packing list](../guides/honeymoon-packing-list.html#beach-honeymoon-maldives-bali-goa-and-kerala).
+
+## Seychelles trip plan: a 7-day Mahé, Praslin and La Digue itinerary
 
 Most trips from India split the week between Mahé, where you land, and Praslin and La Digue, a ferry ride away. Honeymooners often spend all seven nights on one or two islands instead.
 
@@ -84,7 +100,7 @@ Prefer a package with hotels, ferries and transfers booked for you? Compare pack
 
 [[tours:Seychelles]]
 
-## Seychelles weather by month, and the best time to go
+## Best time to visit Seychelles from India: the weather by month
 
 Long-term averages for Victoria, on Mahé, from the Seychelles Meteorological Authority (1981–2010), published by the World Meteorological Organization:
 
@@ -168,9 +184,9 @@ For what to buy, see the [full travel packing checklist](../packing/index.html).
 
 ## Questions
 
-### Do Indians need a visa for the Seychelles?
+### Is Seychelles visa free for Indians?
 
-No. No traveller needs a visa for the Seychelles. Indians get a free visitor's permit on arrival for up to 3 months, but must get a Travel Authorisation online before they leave.
+Yes. No traveller needs a visa for the Seychelles. Indians get a free visitor's permit on arrival for up to 3 months, but must get a Travel Authorisation online before they leave.
 
 ### Is the Seychelles Travel Authorisation free?
 
@@ -208,6 +224,18 @@ Yes. It's one of the most popular honeymoon trips from India: quiet beaches, res
 
 India is 1 hour 30 minutes ahead of the Seychelles, all year.
 
+### How much does a Seychelles trip from India cost for a couple?
+
+It depends on the season, your city, the resort and the islands you add, so we don't quote a price. There's no visa fee and the visitor's permit is free for 3 months; each of you pays for the Travel Authorisation, and the total depends on the processing speed you choose. Add your own quotes for two to our [trip budget calculator](../tools/trip-budget-calculator.html).
+
+### Is Seychelles safe for Indian tourists?
+
+The Seychelles are a popular honeymoon and beach trip from India. Carry your passport or a copy and your hotel booking, don't stand on coral or swim where signs say not to, and keep your Travel Authorisation on your phone. The emergency number is 999, and the [High Commission of India, Victoria](https://www.hciseychelles.gov.in/) can help Indian citizens.
+
+### What should I wear in the Seychelles?
+
+Light cotton and linen clothes, swimwear with a cover-up, sandals and water shoes, a hat, sunglasses and reef-safe sunscreen, and a light rain jacket. In town and at temples or churches, cover your shoulders and knees. See our [beach trip checklist](../packing/index.html#beach).
+
 ## Sources
 
-Checked on 24 Nov 2026: Seychelles Immigration and Civil Status, [Visitor's Permit](https://www.ics.gov.sc/permits/visitors-permit) (issued on arrival; return or onward ticket, confirmed accommodation and enough money; up to 3 months, extendable 3 months at a time to 12 months; free for the first 3 months, SCR 5,000 for each extension; Travel Authorisation needed before departure); the Seychelles Electronic Border System, [home page](https://seychelles.govtas.com/) and [FAQ](https://seychelles.govtas.com/en/FAQ) (no visa for any traveller; apply up to 30 days before travel; paid by all non-citizens, cost depends on processing speed; standard 24 hours, premium 6 hours; passport page, photo and hotel booking; one journey only; yellow fever certificate only from endemic countries); averages for [Victoria](https://worldweather.wmo.int/en/city.html?cityId=253) from the Seychelles Meteorological Authority (1981–2010) on the WMO's World Weather Information Service; flights from the Wikipedia page of [Seychelles International Airport](https://en.wikipedia.org/wiki/Seychelles_International_Airport); the [High Commission of India, Victoria](https://www.hciseychelles.gov.in/). RBI cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Not confirmed on an official page: the Travel Authorisation fee, ferry and flight times. Rules change, so check before you travel.
+Checked on 2 Dec 2026: Seychelles Immigration, [Visitor's Permit](https://www.ics.gov.sc/permits/visitors-permit) ("issued free of charge for the first three months"; SCR 5,000 for each extra three months), and the [Seychelles Electronic Border System FAQ](https://seychelles.govtas.com/en/FAQ) (no Travel Authorisation fee on the public pages). Checked on 24 Nov 2026: Seychelles Immigration and Civil Status, [Visitor's Permit](https://www.ics.gov.sc/permits/visitors-permit) (issued on arrival; return or onward ticket, confirmed accommodation and enough money; up to 3 months, extendable 3 months at a time to 12 months; free for the first 3 months, SCR 5,000 for each extension; Travel Authorisation needed before departure); the Seychelles Electronic Border System, [home page](https://seychelles.govtas.com/) and [FAQ](https://seychelles.govtas.com/en/FAQ) (no visa for any traveller; apply up to 30 days before travel; paid by all non-citizens, cost depends on processing speed; standard 24 hours, premium 6 hours; passport page, photo and hotel booking; one journey only; yellow fever certificate only from endemic countries); averages for [Victoria](https://worldweather.wmo.int/en/city.html?cityId=253) from the Seychelles Meteorological Authority (1981–2010) on the WMO's World Weather Information Service; flights from the Wikipedia page of [Seychelles International Airport](https://en.wikipedia.org/wiki/Seychelles_International_Airport); the [High Commission of India, Victoria](https://www.hciseychelles.gov.in/). RBI cash limits come from our [cash and currency page](../baggage/customs/cash-and-currency.html). Not confirmed on an official page: the Travel Authorisation fee, ferry and flight times. Rules change, so check before you travel.

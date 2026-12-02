@@ -1,8 +1,9 @@
 ---
-seo_title: Weekend getaways from Bangalore 2026–27: 11 trips by distance
+seo_title: Weekend getaways from Bangalore within 100, 200 and 300 km
 title: Weekend getaways from Bangalore: 11 trips for 2 or 3 days
 description: Weekend getaways from Bangalore (Bengaluru), with the distance and travel time by road, train or flight: Nandi Hills, Mysuru, Coorg, Chikkamagaluru, Ooty, Wayanad, Puducherry, Hampi, Gokarna, Munnar and Kerala, and Goa. Trips within 100, 200 and 300 km, best months, December trips, forest-road night closures and the 2027 long weekends.
 date: 2026-11-23
+updated: 2026-12-02
 place: Weekend getaways from Bangalore
 hub_title: no
 best: October to March for most; hill towns all year
@@ -12,7 +13,9 @@ glance: Within 100 km=[Nandi Hills](#weekend-getaways-from-bangalore-within-100-
 ---
 Want to get out of Bangalore for two or three days? This page puts the most popular weekend getaways from Bangalore (Bengaluru) in one table: how far each one is, how long it takes by road, train or flight, the best months, and what to do there. Where we have a full trip guide, tap the name for the day-by-day plan, weather, rules and packing list.
 
-**How we got the numbers.** For Mysuru, Hampi, Gokarna and Nandi Hills we use the distances on the [Karnataka Tourism](https://karnatakatourism.org/) website. For Coorg and Ooty we use the district figures in our own guides. The other road distances are **our estimates** from an OpenStreetMap route from central Bangalore, rounded, and road times are **our estimates** for a car in normal traffic. Getting out of the city on a Friday evening can add an hour or two. For train times, always check the [IRCTC site](https://www.irctc.co.in/), and book state buses on [KSRTC](https://ksrtc.in/). Going by train? See [things to carry in a train journey](../guides/things-to-carry-in-train-journey.html) and the [train luggage rules](../baggage/train-luggage-rules.html).
+**In short:** within 100 km of Bangalore, go to Nandi Hills (about 60 km), Ramanagara or Skandagiri for a day trip; within 200 km, Mysuru and Srirangapatna; and within 300 km, Coorg, Chikkamagaluru, Wayanad or Ooty for 2 days. For 3 days, take an overnight train to Hampi or fly to Kochi or Goa.
+
+**How we got the numbers.** For Mysuru, Hampi, Gokarna and Nandi Hills we use the distances on the [Karnataka Tourism](https://karnatakatourism.org/) website. For Coorg and Ooty we use the district figures in our own guides. The other road distances are **our estimates** from an OpenStreetMap route from central Bangalore (MG Road), rounded; we re-ran every route on 2 Dec 2026. Road times are **our estimates** for a car in normal traffic. Getting out of the city on a Friday evening can add an hour or two. For train times, always check the [IRCTC site](https://www.irctc.co.in/), and book state buses on [KSRTC](https://ksrtc.in/). Going by train? See [things to carry in a train journey](../guides/things-to-carry-in-train-journey.html) and the [train luggage rules](../baggage/train-luggage-rules.html).
 
 Driving? Work out the fuel and tolls with our [road trip fuel cost calculator](../tools/road-trip-cost-calculator.html). Plan the whole trip, and split the bill with friends, in the [trip budget calculator](../tools/trip-budget-calculator.html), where you add your own amounts. Not sure what to pack? Our [what-to-wear helper](../tools/what-to-wear.html) suggests clothes for the place and month.
 
@@ -28,11 +31,26 @@ Not in Bangalore? See [weekend getaways from Delhi](weekend-getaways-from-delhi.
 | [Coorg](coorg-in-december.html) | About 257 km (Kodagu district, in our guide) | About 5–6 hours (our estimate) | No train: go to Mysuru, then about 121 km by road | October to March | Coffee estates, waterfalls, homestays |
 | [Wayanad](#weekend-getaways-from-bangalore-within-300-km) | About 280 km (our estimate) | About 6–7 hours (our estimate); forest road shut at night | No railway in Wayanad | October to May | Forests, caves, waterfalls |
 | [Ooty](ooty-in-december.html) | About 290 km (Nilgiris district, in our guide) | About 7–8 hours (our estimate); forest road shut at night | No train from Bangalore: train to Coimbatore, then 89 km by road | October to June; frosty in December and January | Tea hills, the toy train |
-| [Puducherry](#beaches-and-heritage-for-a-3-day-weekend) | About 310–330 km (our estimate) | About 6–7 hours (our estimate) | Few direct trains; most people drive or take a bus | December to March | The French Quarter, Auroville, cafés |
-| [Hampi](#beaches-and-heritage-for-a-3-day-weekend) | About 340 km (Karnataka Tourism) | About 6–7 hours (our estimate) | Overnight trains to Hosapete Junction, 13 km away | October to February | UNESCO temple ruins, boulder hills |
+| [Puducherry](pondicherry-in-december.html) | About 335 km (our estimate) | About 6–7 hours (our estimate) | Few direct trains; most people drive or take a bus | December to March | The French Quarter, Auroville, cafés |
+| [Hampi](hampi-in-december.html) | About 340 km (Karnataka Tourism) | About 6–7 hours (our estimate) | Overnight trains to Hosapete Junction, 13 km away | October to February | UNESCO temple ruins, boulder hills |
 | [Gokarna](#beaches-and-heritage-for-a-3-day-weekend) | About 485 km (Karnataka Tourism) | About 9–10 hours; bus 10–12 hours (Karnataka Tourism) | Gokarna Road station, 10 km from town | October to March (Karnataka Tourism) | Quiet beaches, for 3 days |
-| [Munnar and Kerala](#longer-weekends-kerala-and-goa) | Munnar about 430 km by road (our estimate) | Long; better to fly | Fly to Kochi (COK): Munnar is about 108 km away (our guide); overnight trains to Ernakulam | September to March | Tea hills, backwaters |
+| [Munnar](munnar-in-december.html) and [Kerala](kerala.html) | Munnar about 430 km by road (our estimate) | Long; better to fly | Fly to Kochi (COK): Munnar is about 108 km away (our guide); overnight trains to Ernakulam | September to March | Tea hills, backwaters |
 | [Goa](goa.html) | About 632 km (our guide) | About 11–12 hours (our estimate) | Short direct flights; overnight trains (check IRCTC) | November to February | Beaches, for a 3-day weekend |
+
+## One day trips from Bangalore within 50 to 150 km
+
+Short on time? These are easy one day trips from Bangalore by car or KSRTC bus. Leave early: the city's traffic is the slowest part of the drive.
+
+| Day trip | Distance from Bangalore | Good for |
+|---|---|---|
+| Ramanagara | About 48 km (our estimate) | Rocky hills for trekking, rock climbing and rappelling, made famous by the film *Sholay* (Karnataka Tourism) |
+| [Nandi Hills](#weekend-getaways-from-bangalore-within-100-and-200-km) | About 60 km (Karnataka Tourism) | Sunrise above the clouds |
+| Skandagiri | About 60 km (our estimate) | A hill near Nandi Hills, listed by Karnataka Tourism among Chikkaballapur's main sights |
+| Srirangapatna | About 130 km (Karnataka Tourism) | Tipu Sultan's island town on the Kaveri, and Ranganathittu Bird Sanctuary 3 km away |
+
+- **Srirangapatna:** Karnataka Tourism says it is 130 km from Bangalore and 5 km from Mysore, best from October to March, and needs one full day. Ranganathittu Bird Sanctuary, 3 km away, is best from October to June. [Karnataka Tourism: Srirangapatna](https://karnatakatourism.org/en/destinations/srirangapatna/).
+- **Ramanagara and Skandagiri:** see [Karnataka Tourism: Ramanagara](https://karnatakatourism.org/en/destinations/ramanagara/) and [Chikkaballapur](https://karnatakatourism.org/en/destinations/chikkaballapur/). Trek only with a group or a guide, and check whether a forest permit is needed.
+- **Driving?** Work out the fuel and tolls in the [road trip fuel cost calculator](../tools/road-trip-cost-calculator.html).
 
 ## Weekend getaways from Bangalore within 100 and 200 km
 
@@ -79,7 +97,7 @@ Our guide says Ooty is about 290 km from Bangalore, via Mysore and the Bandipur 
 
 ### Puducherry: the French Quarter and Auroville
 
-- **Distance:** about 310–330 km by road, about 6 to 7 hours (our estimates). Few direct trains run, so most people drive or take a bus.
+- **Distance:** about 335 km by road, about 6 to 7 hours (our estimates). Few direct trains run, so most people drive or take a bus.
 - **Best months:** December to March. October and November bring the northeast monsoon rains to this coast.
 - **What to do:** walk the French Quarter and the Promenade at sunrise, visit Auroville and the Matrimandir viewing point, and eat at the cafés.
 - **Official info:** [Government of Puducherry](https://py.gov.in/).
@@ -163,6 +181,22 @@ No. The forest roads through Bandipur and Mudumalai are shut to traffic from 9 P
 
 Ooty or Munnar for cold, frosty mornings, Coorg for cool, dry days, Hampi or Mysuru for sightseeing, and Goa or Gokarna for the beach.
 
+### Which weekend getaways from Bangalore are within 100 km?
+
+Nandi Hills, about 60 km away by Karnataka Tourism's figure, Ramanagara (about 48 km) and Skandagiri (about 60 km) by our OpenStreetMap estimates. All three work as one day trips; start before sunrise for Nandi Hills.
+
+### What are the best one day trips from Bangalore?
+
+Nandi Hills for the sunrise, Ramanagara for rocky hills and treks, and Mysuru with Srirangapatna (about 130 km) for a long day of palaces and history. Mysuru has frequent trains, so you don't have to drive.
+
+### Which weekend getaways from Bangalore are good for couples?
+
+Coorg and Chikkamagaluru for coffee-estate homestays, Nandi Hills for a sunrise, Mysuru for the palace, and Puducherry or Gokarna for the sea on a 3-day weekend.
+
 ### Is a 2-day trip from Bangalore by car or by bus better?
 
 By car, you can stop on the way and split the fuel with friends: work it out in our [road trip fuel cost calculator](../tools/road-trip-cost-calculator.html). KSRTC buses, including overnight services, run to Mysuru, Coorg, Chikkamagaluru, Ooty and Hampi, so you skip the driving.
+
+## Sources
+
+Checked on 2 Dec 2026: [Karnataka Tourism: Srirangapatna](https://karnatakatourism.org/en/destinations/srirangapatna/) (130 km from Bangalore, best October to March, one full day; Ranganathittu 3 km, best October to June), [Karnataka Tourism: Chikkaballapur](https://karnatakatourism.org/en/destinations/chikkaballapur/) (around 60 km from Bengaluru; Nandi Hills and Skandagiri Hills) and [Karnataka Tourism: Ramanagara](https://karnatakatourism.org/en/destinations/ramanagara/) (trekking, rock climbing and rappelling, *Sholay*). Road distances marked "our estimate" come from an OpenStreetMap (OSRM) driving route from MG Road, re-run on 2 Dec 2026 and rounded. Other figures are from the Karnataka Tourism, Kerala Tourism and district pages linked above, and from our trip guides, where each source is dated. Roads, closures and train times change, so check before you travel.

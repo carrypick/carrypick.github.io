@@ -1,8 +1,9 @@
 ---
-seo_title: Weekend getaways from Delhi 2026–27: 12 trips within 200 km+
+seo_title: Weekend getaways from Delhi within 100, 200 and 300 km
 title: Weekend getaways from Delhi: 12 trips for 2 or 3 days
 description: Weekend getaways from Delhi, with the distance and travel time by road, train or flight: Agra, Mathura and Vrindavan, Jaipur, Rishikesh, Mussoorie, Nainital, Shimla, Amritsar, Manali, Udaipur, Varanasi and Kashmir. Best months, what to do, trips within 200 km, mountains or not, December trips and the 2027 long weekends that suit each one.
 date: 2026-11-23
+updated: 2026-12-02
 place: Weekend getaways from Delhi
 hub_title: no
 best: October to March for most; hills from March to June too
@@ -12,7 +13,9 @@ glance: Within 200 km=[Agra](#weekend-getaways-from-delhi-within-200-km) and [Ma
 ---
 Got two or three days off and want to leave Delhi? This page puts the most popular weekend getaways from Delhi in one table: how far each one is, how long it takes by road, train or flight, the best months, and what to do there. Where we have a full trip guide, tap the name for the day-by-day plan, weather, rules and packing list.
 
-**How we got the numbers.** Where one of our trip guides gives an official figure (a state tourism site, the district or a news report it names), we use it and say so. The other road distances are **our estimates** from an OpenStreetMap route from central Delhi, rounded, and road times are **our estimates** for a car in normal traffic. Weekends, holidays and winter fog can add hours, so check a maps app before you leave. For train times, always check the [IRCTC site](https://www.irctc.co.in/), because timetables change. Going by train? See [things to carry in a train journey](../guides/things-to-carry-in-train-journey.html) and the [train luggage rules](../baggage/train-luggage-rules.html).
+**In short:** within 100 km of Delhi, Sultanpur National Park (46 km) and Surajkund make easy day trips; within 200 km, Mathura and Vrindavan or Agra; and within 300 km, Rishikesh, Mussoorie, Nainital and Jaipur for 2 days. Shimla, Manali, Udaipur, Varanasi and Kashmir suit a 3 or 4 day long weekend.
+
+**How we got the numbers.** Where one of our trip guides gives an official figure (a state tourism site, the district or a news report it names), we use it and say so. The other road distances are **our estimates** from an OpenStreetMap route from central Delhi (Connaught Place), rounded and re-run on 2 Dec 2026, and road times are **our estimates** for a car in normal traffic. Weekends, holidays and winter fog can add hours, so check a maps app before you leave. For train times, always check the [IRCTC site](https://www.irctc.co.in/), because timetables change. Going by train? See [things to carry in a train journey](../guides/things-to-carry-in-train-journey.html) and the [train luggage rules](../baggage/train-luggage-rules.html).
 
 Driving? Work out the fuel and tolls with our [road trip fuel cost calculator](../tools/road-trip-cost-calculator.html). Plan the whole trip, and split the bill with friends, in the [trip budget calculator](../tools/trip-budget-calculator.html), where you add your own amounts. Not sure what to pack? Our [what-to-wear helper](../tools/what-to-wear.html) suggests clothes for the place and month.
 
@@ -23,17 +26,30 @@ Not in Delhi? See [weekend getaways from Mumbai](weekend-getaways-from-mumbai.ht
 | Getaway | Distance from Delhi | By road | By train or flight | Best months | Good for |
 |---|---|---|---|---|---|
 | [Mathura and Vrindavan](#weekend-getaways-from-delhi-within-200-km) | About 150 km (our estimate) | About 2½–3½ hours (our estimate) | Trains to Mathura Junction | October to March; Holi in March | Temples, Holi |
-| [Agra](#weekend-getaways-from-delhi-within-200-km) | About 210 km (our estimate) | About 3–4 hours on the Yamuna Expressway (our estimate) | Fast trains to Agra Cantt | October to March | The Taj Mahal, a day trip or one night |
+| [Agra](#weekend-getaways-from-delhi-within-200-km) | About 205 km (our estimate) | About 3–4 hours on the Yamuna Expressway (our estimate) | Fast trains to Agra Cantt | October to March | The Taj Mahal, a day trip or one night |
 | [Rishikesh](rishikesh-in-december.html) | About 240 km (our guide) | About 4–5 hours with the new expressway (our estimate) | Fast trains to Haridwar, or fly to Dehradun (DED) | October to March; rafting September to June | Ganga aarti, yoga, rafting |
-| [Mussoorie](#weekend-getaways-from-delhi-to-the-mountains) | About 260 km (our estimate) | About 5–6 hours (our estimate) | Trains to Dehradun, then up by road | March to June; September to November | Hill views, Mall Road walks |
-| [Nainital](#weekend-getaways-from-delhi-to-the-mountains) | About 280 km (our estimate) | About 6–7 hours (our estimate) | Trains to Kathgodam, then up by road | March to June; October to December | The lake, boating, viewpoints |
-| [Jaipur](jaipur.html) | About 280–310 km (our estimate) | About 3½–5 hours (our guide) | Shatabdi and other trains to Jaipur Junction; flights to JAI | October to March | Forts, palaces, markets |
+| [Mussoorie](mussoorie-in-december.html) | About 260 km (our estimate) | About 5–6 hours (our estimate) | Trains to Dehradun, then up by road | March to June; September to November | Hill views, Mall Road walks |
+| [Nainital](nainital-in-december.html) | About 280 km (our estimate) | About 6–7 hours (our estimate) | Trains to Kathgodam, then up by road | March to June; October to December | The lake, boating, viewpoints |
+| [Jaipur](jaipur.html) | About 300 km (our estimate) | About 3½–5 hours (our guide) | Shatabdi and other trains to Jaipur Junction; flights to JAI | October to March | Forts, palaces, markets |
 | [Shimla](shimla-in-december.html) | About 350 km (our guide) | About 7–8 hours (our estimate); overnight Volvo buses | Overnight Kalka Mail, then the toy train | December to February for snow; March to June for mild days | The toy train, an easy hill trip |
 | [Amritsar](#weekend-getaways-from-delhi-that-are-not-mountains) | About 470 km (our estimate) | About 7–8 hours (our estimate) | Fast trains and direct flights to Amritsar (ATQ) | October to March | The Golden Temple, Wagah border |
 | [Manali](manali.html) | About 550–570 km (our guide) | Overnight Volvo buses, about 10–12 hours (news reports) | No direct train; fly to Chandigarh and drive about 300 km | December to February for snow; March to June | Snow and mountains, for a 3–4 day weekend |
 | [Udaipur](udaipur.html) | About 680 km by road (our estimate) | Bus about 11 hours (City Palace museum) | Overnight Mewar Express or Chetak Express; flight about 1 hour 20 minutes | September to March | Lakes and palaces |
 | [Varanasi](varanasi-in-december.html) | About 780 km by road (our estimate) | Too far for a weekend drive | Vande Bharat about 8 hours; direct flights to VNS | October to March | The ghats, Ganga aarti, Sarnath |
 | [Kashmir](kashmir-in-december.html) | Too far by road for a weekend | Not for a weekend | Direct flights to Srinagar (SXR); or a train to Jammu Tawi or Katra, then Vande Bharat to Srinagar | December to February for snow; April to October for meadows | Snow in Gulmarg, Dal Lake |
+
+## One day trips from Delhi within 100 km
+
+Only want a day out? These two are within an hour or so of central Delhi, outside the rush hours.
+
+| Day trip | Distance from Delhi | Good for |
+|---|---|---|
+| Sultanpur National Park, Gurugram | 46 km (Haryana Tourism) | Bird watching: about 90 migratory species arrive every winter |
+| Surajkund, Faridabad | About 22 km (our estimate) | An artificial lake below the Aravalli hills |
+
+- **Sultanpur National Park and Bird Sanctuary:** Haryana Tourism says it is 46 km from Delhi and 15 km from Gurgaon, on the Gurgaon–Farukh Nagar road, with four watch towers, parking, toilets and drinking water. Winter is the season for migratory birds, so go in winter, early in the morning, and take binoculars. [Haryana Tourism: Sultanpur Bird Sanctuary](https://haryanatourism.gov.in/places_of_interest/sultanpur-bird-sanctuary/).
+- **Surajkund:** Haryana Tourism describes it as an artificial lake, the "Lake of the Sun", built against the backdrop of the Aravalli hills. [Haryana Tourism: Surajkund](https://haryanatourism.gov.in/places_of_interest/surajkund/).
+- **A longer day:** Mathura and Vrindavan (about 150 km) and Agra (about 205 km) are also done as day trips on the Yamuna Expressway, but they're easier with one night.
 
 ## Weekend getaways from Delhi within 200 km
 
@@ -48,7 +64,7 @@ Only two of our picks are within about 200 km of central Delhi by road, and both
 
 ### Agra: the Taj Mahal and the fort
 
-- **Distance:** about 210 km by road, about 3 to 4 hours on the Yamuna Expressway (our estimates). The fastest trains to Agra Cantt take under 2 hours; check times on IRCTC.
+- **Distance:** about 205 km by road, about 3 to 4 hours on the Yamuna Expressway (our estimates). The fastest trains to Agra Cantt take under 2 hours; check times on IRCTC.
 - **Best months:** October to March, when the days are mild. Summer afternoons are very hot.
 - **What to do:** the Taj Mahal at sunrise, Agra Fort, and Mehtab Bagh across the river for a sunset view of the Taj. Fatehpur Sikri, on the Jaipur road, makes a good stop on day two. The Taj Mahal is closed on Fridays.
 - **Official info:** [UP Tourism: Agra](https://www.uptourism.gov.in/en/page/agra).
@@ -175,6 +191,26 @@ Only just. The overnight bus takes about 10–12 hours each way, so a 2-day week
 
 Jaipur, Udaipur, Agra and Rishikesh for sunny days, or Shimla and Manali for a chance of snow. Leave room for fog, which delays trains and flights from late December.
 
+### Which weekend getaways from Delhi are within 100 km?
+
+Sultanpur National Park, 46 km away by Haryana Tourism's figure, is best for birds in winter, and Surajkund, in Faridabad, is about 22 km away by our estimate. Both are day trips.
+
+### What are the best one day trips from Delhi?
+
+Sultanpur for birds and Surajkund for a short outing; Agra for the Taj Mahal (closed on Fridays) and Mathura and Vrindavan for the temples, by car on the Yamuna Expressway or by fast train. Leave early, because Delhi's traffic and winter fog add hours.
+
+### Which weekend getaways from Delhi are within 300 km?
+
+Mathura and Vrindavan (about 150 km), Agra (about 205 km), Rishikesh (about 240 km), Mussoorie (about 260 km), Nainital (about 280 km) and Jaipur (about 300 km).
+
+### Which weekend getaways from Delhi are good for couples?
+
+Rishikesh for the Ganga and riverside camps, Mussoorie and Nainital for the hills, Jaipur and Udaipur for palaces, and Shimla for the toy train. For snow, take a long weekend in Manali or Kashmir.
+
 ### Is a 2-day trip from Delhi by car better than by train?
 
 By car, you can stop where you like and split the fuel with friends: work it out in our [road trip fuel cost calculator](../tools/road-trip-cost-calculator.html). By train, you skip the traffic and fog on the roads: Agra, Jaipur, Haridwar for Rishikesh, Dehradun for Mussoorie and Kathgodam for Nainital all have fast or overnight trains.
+
+## Sources
+
+Checked on 2 Dec 2026: [Haryana Tourism: Sultanpur Bird Sanctuary](https://haryanatourism.gov.in/places_of_interest/sultanpur-bird-sanctuary/) (46 km from Delhi, 15 km from Gurgaon; four watch towers; about 90 migratory bird species every winter) and [Haryana Tourism: Surajkund](https://haryanatourism.gov.in/places_of_interest/surajkund/). Road distances marked "our estimate" come from an OpenStreetMap (OSRM) driving route from Connaught Place, re-run on 2 Dec 2026 and rounded. Other figures are from the state tourism and district pages linked above, and from our trip guides, where each source is dated. Roads, closures and train times change, so check before you travel.
