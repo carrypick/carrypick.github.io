@@ -1,13 +1,15 @@
 ---
-seo_title: Japan packing list for winter (2026): clothes, plugs, medicine
-title: Japan packing list: what to pack for a winter trip from India
-description: What to pack for Japan in December and January: what to wear for Tokyo, Kyoto and Osaka weather, slip-off shoes, the 100 V Type A plug, Japan's rules for medicines (cold and ADHD medicines can need permission), Japan Customs limits and the ¥1 million cash declaration, cabin bag limits, and lists for men, women and kids.
+seo_title: Japan trip packing list for winter (2026): what to wear
+title: Japan trip packing list: what to pack and wear for winter, from India
+description: Japan trip packing list for December and January: what to wear in Tokyo, Kyoto and Osaka (JMA averages), slip-off shoes, the Type A plug, Japan's rules for medicines, the ¥1 million cash declaration, trip essentials, and packing lists for men, women and kids, with a free PDF.
 date: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-02
 category: travel-gear
 photo: japan-kinkakuji-frozen-pond
 ---
 Japan in winter is cold but dry and sunny in Tokyo, Kyoto and Osaka, and trains and shops are warm. That makes it a trip about layers. Three things catch travellers from India out: Japan's sockets and voltage are different from India's, some everyday medicines are restricted, and you take your shoes off in many places. This list covers what to wear, what to plug in, what to leave at home and which bag to take.
+
+**In short:** for Japan in winter, carry thermals, two sweaters or fleeces, a warm jacket, a cap and gloves, socks without holes, comfortable shoes you can slip off, a Type A adapter, your medicines in original packs (check Japan's rules first) and your eVISA. Tokyo's nights are about 1–4 °C in December and January (JMA). There's a free printable checklist (PDF) to tick off as you pack.
 
 Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html) and the [hill trip checklist](../packing/hills.html), which covers cold-weather layers. For how to layer winter clothes, see [what to wear on a winter hill trip](winter-clothes-for-hill-trips.html). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html). Still planning? See our [Japan trip guide](../trips/japan-trip-from-india.html) for the eVISA, flights and a 7-day plan.
 
@@ -63,7 +65,7 @@ If you pack only these, you'll be fine:
 
 [[pick:B0BHC41KYN]]
 
-## What to wear in Japan in winter
+## What to wear in Japan in December and January
 
 - **Base layer:** thermals under your clothes from December to February. Choose a thin set, because shops, trains and hotels are warm.
 - **Middle layer:** a sweater or fleece. Take two, so one can dry.
@@ -162,7 +164,7 @@ A power bank with a built-in cable, within the cabin limit:
 
 Want a hard case or a smaller pouch instead? Compare five in our [gadget organiser guide](gadget-organiser.html).
 
-## What to pack for women
+## Japan packing list for women
 
 - Thermal top and lower, two sets
 - Two or three full-sleeve tops, and two sweaters or a sweater and a fleece
@@ -175,7 +177,7 @@ Want a hard case or a smaller pouch instead? Compare five in our [gadget organis
 
 [[pick:B0F5GS19M1]]
 
-## What to pack for men
+## Japan packing list for men
 
 - Thermal top and bottom, two sets
 - Two or three full-sleeve shirts or T-shirts, and two sweaters or fleeces
@@ -299,6 +301,22 @@ Duty free, an adult can bring 3 bottles of alcohol (about 760 ml each), 200 ciga
 ### What cabin bag can I take to Japan?
 
 It depends on your airline and fare. Singapore Airlines, Thai Airways and Cathay Pacific each allow 7 kg in the cabin in Economy. For Air India, ANA and JAL, check the baggage shown for your fare before you pay.
+
+### What to pack for Japan in January?
+
+January is Tokyo's coldest month, with nights near 1 °C (JMA). Pack two thermal sets, two sweaters or fleeces, a warm windproof jacket, a cap, gloves and warm socks. Add a Type A adapter and your eVISA printout. Trains and shops are heated, so wear layers you can take off.
+
+### Is there a Japan packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Japan extras from this page: thermals, slip-off shoes and a Type A adapter.
+
+### What are the Japan trip essentials from India?
+
+Your passport and eVISA, tickets and hotel bookings, insurance papers, warm layers, comfortable slip-on shoes, a Type A adapter, medicines in original packs with the prescription, a card that works abroad and some yen. The short list near the top has all ten.
+
+### What to wear in Japan as a woman or a man?
+
+The same layers suit both: thermals, a sweater, a warm jacket, long trousers and shoes that slip off easily. See the lists for women and for men above for the small extras.
 
 ## Sources
 

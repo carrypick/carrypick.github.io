@@ -1,13 +1,15 @@
 ---
-seo_title: Umrah packing list from India (2026), with Zamzam rules
+seo_title: Umrah packing list for ladies and men (2026), with PDF
 title: Umrah packing list: what to carry for Umrah from India, for ladies, men and kids
-description: What to pack for Umrah from India: ihram for men, modest clothes for ladies, kids' things, unscented toiletries, slippers, a small zip bag, medicines and the vaccine certificate, Makkah and Madinah weather by month, which bag fits your airline, Zamzam water rules by airline, and what not to carry.
+description: Umrah packing list from India for ladies, men and kids: ihram, modest clothes, unscented toiletries, slippers, a small zip bag, medicines and the vaccine certificate, Makkah and Madinah weather, Umrah essentials, the right bag for your airline, Zamzam water rules, with a free printable PDF checklist.
 date: 2026-11-25
-updated: 2026-11-28
+updated: 2026-12-02
 category: travel-gear
 photo: umrah-medina-umbrellas
 ---
 Umrah means many hours of walking in crowds, in clean clothes, without perfume while you are in ihram. Good packing makes it easier. This list covers what to carry for Umrah from India: for men, for ladies and for kids, plus the documents, medicines, bags and the Zamzam water rules on the flight home. We are a luggage and travel gear site, not a religious authority: for the rites and any rule of ihram, follow your scholar or your Umrah group.
+
+**In short:** for Umrah from India, men carry two or three sets of ihram, a belt and pins; ladies carry loose modest clothes and two or three scarves. Everyone carries slippers, unscented toiletries, a small zip bag, medicines in original packs, the vaccine certificate, a type G adapter and a power bank. Makkah's days are about 31–32 °C in December and January (WMO). There's a free printable PDF checklist.
 
 Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html), or make a list for your dates, kids and all, with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -316,6 +318,22 @@ It depends on your airline and fare: IndiGo gives 30 kg on regular fares, Air In
 ### What is the weather in Makkah in December and January?
 
 Warm days of about 31–32 °C and mild nights of about 19–20 °C. Madinah is slightly cooler. Pack light cotton clothes and a shawl for the air-conditioning.
+
+### What to wear for Umrah for ladies?
+
+Loose, modest clothes that cover the body, and two or three scarves. Pick light cotton that dries quickly. See the packing list for ladies above, and follow your scholar or Umrah group for the rules of ihram.
+
+### What are the Umrah essentials?
+
+Passport, visa, tickets, hotel bookings and your permit in the Nusuk app; the vaccine certificate; ihram for men or modest clothes for ladies; slippers; unscented toiletries; a small zip bag; medicines; an adapter and a power bank. The short list above has all of them.
+
+### Is there an Umrah packing list PDF?
+
+Yes. Our free Umrah checklist is on this page: use the PDF link to download it and tick items off as you pack, for ladies, men and kids.
+
+### What to pack for Umrah in December?
+
+December days in Makkah are about 32 °C and nights about 20 °C (WMO), so pack light cotton. Add a light shawl or sweater for air-conditioned mosques, hotels and buses.
 
 ## Sources
 

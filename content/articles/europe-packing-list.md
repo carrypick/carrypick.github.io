@@ -1,13 +1,15 @@
 ---
-seo_title: Europe packing list for winter (2026): clothes, plugs, customs
-title: Europe packing list: what to pack for a winter trip from India
-description: What to pack for Europe in December and January: what to wear for Zurich, Paris and Rome weather, shoes for wet streets, the Type C and F plug and voltage, the EU's customs limits and the no meat or dairy rule, cabin bag sizes on Lufthansa, Air France, KLM and British Airways, and lists for men, women and kids.
+seo_title: Europe trip packing list for winter (2026): what to wear
+title: Europe trip packing list for winter: what to pack and wear, from India
+description: Europe trip packing list for December and January: what to wear in Zurich, Paris and Rome, shoes for wet streets, the Type C plug, EU customs limits and the no meat or dairy rule, cabin bag sizes, trip essentials, and packing lists for men, women and kids, with a free PDF.
 date: 2026-11-21
-updated: 2026-11-28
+updated: 2026-12-02
 category: travel-gear
 photo: europe-strasbourg-christmas-market
 ---
 Europe in December means Christmas markets, lights and snow in the Alps, and also cold, damp days that surprise many first-time travellers from India. This list tells you what to wear, which shoes and plug to take, what the EU lets you carry in, and which bag to choose. It works for the classic Switzerland, Paris and Italy trip, and for most of western Europe.
+
+**In short:** for Europe in winter, carry a warm windproof jacket with a hood, thermals, two sweaters or fleeces, a cap, gloves, waterproof shoes with grip, a Type C adapter, your medicines in original packs, your insurance papers and your Schengen visa. Zurich stays near freezing all day, Paris is about 7–8 °C and Rome about 12–13 °C by day (WMO). There's a free printable checklist (PDF) to tick off as you pack.
 
 Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html) and the [hill trip checklist](../packing/hills.html), which covers cold-weather layers. For how to layer winter clothes, see [what to wear on a winter hill trip](winter-clothes-for-hill-trips.html), and to choose a jacket, our [winter jacket for travel guide](winter-jacket-for-travel.html). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html). Still planning? See our [Europe trip guide](../trips/europe-trip-from-india.html) for the Schengen visa, flights and a 10-day plan.
 
@@ -59,7 +61,7 @@ If you pack only these, you'll be fine:
 
 [[pick:B0BHC41KYN]]
 
-## What to wear in Europe in winter
+## What to wear in Europe in December and January
 
 You'll be outside a lot, walking from stations to sights and standing in market queues. Layers beat one thick coat, because trains, shops and hotels are heated and warm.
 
@@ -145,7 +147,7 @@ A power bank with a built-in cable, within the cabin limit:
 
 Want a hard case or a smaller pouch instead? Compare five in our [gadget organiser guide](gadget-organiser.html).
 
-## What to pack for women
+## Europe packing list for women
 
 - Thermal top and lower, two sets
 - Two or three full-sleeve tops, two sweaters or a sweater and a fleece
@@ -158,7 +160,7 @@ Want a hard case or a smaller pouch instead? Compare five in our [gadget organis
 
 [[pick:B0F5GS19M1]]
 
-## What to pack for men
+## Europe packing list for men
 
 - Thermal top and bottom, two sets
 - Two or three full-sleeve shirts or T-shirts, and two sweaters or fleeces
@@ -278,6 +280,22 @@ Free of tax: 4 litres of still wine and 16 litres of beer, plus 1 litre of spiri
 ### What cabin bag can I take to Europe?
 
 On long-haul economy fares from India, Lufthansa allows 8 kg and 55 x 40 x 23 cm, and Air France and KLM 12 kg in total with a 55 x 35 x 25 cm bag. British Airways gives a 56 x 45 x 25 cm bag with no weight limit. Low-cost airlines inside Europe allow only a small bag free.
+
+### What to pack for Europe in winter?
+
+A warm windproof jacket, thermals, two sweaters or fleeces, warm trousers, a cap, gloves, a scarf, woollen socks and waterproof shoes with grip. Add a Type C adapter, insurance papers and your visa. Switzerland needs a Type J too.
+
+### What to wear in Europe in December?
+
+Zurich is about 3 °C by day, Paris about 8 °C and Rome about 13 °C (WMO). Layer: thermals, a sweater, a windproof jacket, a scarf and gloves. Paris and Rome are damp, so take waterproof shoes.
+
+### Is there a Europe packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Europe extras from this page: a warm jacket, waterproof shoes and a Type C adapter.
+
+### What should men and women pack for Europe in winter?
+
+The same base layers suit both: thermals, sweaters, a windproof jacket, gloves, a cap and waterproof shoes. See the Europe packing lists for women and for men above for the small extras.
 
 ## Sources
 

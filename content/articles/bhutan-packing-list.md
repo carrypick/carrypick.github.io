@@ -1,12 +1,15 @@
 ---
-seo_title: Bhutan packing list from India (2026): documents and clothes
-title: Bhutan packing list: things to carry for a trip from India
-description: What to carry for Bhutan from India: passport or voter ID, the SDF of Nu 1,200 a night, warm layers for December and January, what to wear to dzongs and temples, shoes for Tiger's Nest, plugs, cash rules and the bag limits on Drukair and Bhutan Airlines.
+seo_title: Bhutan trip packing list from India (2026): what to carry
+title: Bhutan trip packing list: things to carry and what to wear, from India
+description: Bhutan trip packing list from India: documents (passport or voter ID), the SDF, what to wear in Bhutan in December and March, dress for dzongs and temples, shoes for Tiger's Nest, plugs, cash rules, trip essentials and the bag limits on Drukair and Bhutan Airlines.
 date: 2026-11-18
+updated: 2026-12-02
 category: travel-gear
 photo: bhutan-tigers-nest
 ---
 Bhutan is a mountain country, so it's cool most of the year and cold in winter. Paro and Thimphu go below freezing on December and January nights, but the days are often sunny. Indians don't need a visa, but you do need the right ID and you pay a daily fee. This list tells you what documents to carry, what to wear, and which bag to take, for a trip from India. For the weather, festivals and a day-by-day plan, see [Bhutan in December and January](../trips/bhutan-in-december.html).
+
+**In short:** for Bhutan from India, carry your passport (or original voter ID), 2 photos, your SDF and hotel bookings, thermals and a warm jacket for December to February, long sleeves and long trousers or a long skirt for dzongs and temples, shoes with grip for Tiger's Nest, adapters, rupees in ₹500 notes or smaller and your medicines. Thimphu's winter nights are about −1 to −2 °C (NCHM).
 
 Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html) and the [hill trip checklist](../packing/hills.html). For how to layer winter clothes, see [what to wear on a winter hill trip](winter-clothes-for-hill-trips.html). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -77,7 +80,7 @@ Going somewhere else too? Our [visa guide for Indian passport holders](visa-free
 - **Cards:** ATMs and banks accept Visa and Mastercard, mostly in towns. Carry cash for small shops and villages.
 - **Cash limit:** you can bring cash worth up to US$10,000 into Bhutan. Declare it at customs. For rules on leaving India with cash, see [how much cash you can carry abroad](../baggage/customs/cash-and-currency.html).
 
-## What to wear in Bhutan
+## What to wear in Bhutan: dzongs, temples and every season
 
 The Department of Tourism says there are no rules on what visitors wear in general. For sacred places, it asks for more:
 
@@ -149,7 +152,7 @@ Waterproof hiking shoes for women:
 
 Want a hard case or a smaller pouch instead? Compare five in our [gadget organiser guide](gadget-organiser.html).
 
-## What to pack for women
+## Bhutan packing list for women
 
 - Thermal top and lower
 - Two or three full-sleeve tops, and a sweater or fleece
@@ -162,7 +165,7 @@ Want a hard case or a smaller pouch instead? Compare five in our [gadget organis
 
 [[pick:B0F5GS19M1]]
 
-## What to pack for men
+## Bhutan packing list for men
 
 - Thermal top and bottom
 - Two or three full-sleeve shirts or T-shirts, and a sweater or fleece
@@ -274,6 +277,22 @@ It can, but it isn't certain. Thimphu gets light snow showers in some winters. N
 ### How much baggage is allowed on Drukair?
 
 On international flights, 30 kg of checked baggage in economy, and a 5 kg cabin bag of up to 45 x 35 x 20 cm. No single bag may weigh more than 32 kg. Bhutan Airlines allows a 7 kg cabin bag of 55 x 40 x 20 cm and 30 kg checked.
+
+### What to wear in Bhutan in December for ladies?
+
+Thermals, a sweater or fleece and a warm jacket, with long trousers or a long skirt and long sleeves for dzongs and temples. Days are mild and sunny (Paro about 15 °C) but nights are near freezing (NCHM), so add a cap and gloves.
+
+### What to wear in Bhutan in March?
+
+Winter runs to February (Department of Tourism), and March nights can still be cold in the high valleys, so carry a warm jacket, a sweater and a light rain layer. We have not tabled March figures, so check the forecast for your dates.
+
+### Is there a Bhutan trip packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Bhutan extras from this page: warm layers, long clothes for dzongs and shoes for Tiger's Nest.
+
+### What are the Bhutan trip essentials?
+
+Passport or original voter ID, 2 photos, SDF payment proof, bookings, warm layers, modest long clothes, hiking shoes with grip, adapters, small-note rupees, sunscreen, lip balm and a power bank. The short list above has all ten.
 
 ## Related guides
 

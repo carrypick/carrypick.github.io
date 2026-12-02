@@ -1,14 +1,16 @@
 ---
-seo_title: Canada packing list for winter (2026), from India
-title: Canada packing list for winter: what to pack for Canada in December and January
-description: What to pack for Canada in winter: Toronto, Vancouver and Banff temperatures in December and January (Environment Canada averages), how to layer, a warm jacket, thermals, gloves and boots with grip, the 120 V plug, the CAN$10,000 cash rule, cabin bag limits, and lists for men, women and kids.
+seo_title: Canada trip packing list for winter (2026): what to wear
+title: Canada trip packing list for winter: what to pack and wear in December and January
+description: Canada trip packing list for December and January: what to wear in Toronto, Vancouver and Banff (Environment Canada averages), how to layer, a warm jacket, boots with grip, the 120 V plug, the CAN$10,000 cash rule, cabin bag limits, trip essentials, and lists for men, women and kids, with a free PDF.
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-02
 category: travel-gear
 photo: lake-louise-frozen
 feature_until: 2027-02-28
 ---
 Canada in winter is much colder than anything most of us know from India. Toronto's nights are about −4 °C in December, Banff's are about −13 °C, and the wind makes it feel colder still. But homes, malls, trains and cars are heated, so the trick is layers you can take off indoors, not one huge coat. This list covers what to wear, what to plug in, what to leave at home and which bag to take, whether you're visiting family in Toronto, seeing the snow in Banff or spending Christmas in Vancouver.
+
+**In short:** for Canada in winter, carry a warm windproof jacket with a hood, two thermal sets, two sweaters or fleeces, gloves, a woolly cap that covers your ears, a neck warmer, waterproof boots with grip, warm socks, a flat-pin adapter, travel insurance and your visa. Toronto's January nights are about −7 °C and Banff's about −14 °C (WMO). There's a free printable checklist (PDF) to tick off as you pack.
 
 Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html), or make a list for your dates, kids and all, with the [packing list maker](../tools/packing-list-maker.html). Choosing a jacket? Read our [winter jacket for travel guide](winter-jacket-for-travel.html). Still planning? See our [Canada trip guide](../trips/canada-trip-from-india.html) for the visitor visa, biometrics, flights and a 10-day plan.
 
@@ -60,7 +62,7 @@ If you pack only these, you'll be fine:
 
 [[pick:B0BHC41KYN]]
 
-## How to dress for a Canadian winter: three layers
+## What to wear in Canada in December and January: three layers
 
 1. **Base layer:** thermals next to your skin, top and bottom. For days outdoors in Banff, or if you walk a lot, a synthetic set dries faster than cotton.
 2. **Middle layer:** a sweater or fleece. This is what holds in most of the heat. Take two.
@@ -149,7 +151,7 @@ Winter boots for men:
 
 [[pick:B0DWSS3Q5K]]
 
-## What to pack for women
+## Canada packing list for women
 
 - Two thermal sets, and leggings to wear under trousers or dresses
 - Two sweaters or a sweater and a fleece
@@ -161,7 +163,7 @@ Winter boots for men:
 
 [[pick:B0F5GS19M1]]
 
-## What to pack for men
+## Canada packing list for men
 
 - Two thermal sets
 - Two or three full-sleeve shirts or T-shirts, and two sweaters or fleeces
@@ -244,6 +246,22 @@ Yes. Canada uses 120 V and flat two-pin or three-pin plugs. Phone and laptop cha
 ### How much cash can I carry to Canada?
 
 Any amount, but you must declare CAN$10,000 or more when you enter or leave Canada, says the Canada Border Services Agency. RBI lets you buy up to US$3,000 in foreign currency notes per trip, so carry a card or a forex card too.
+
+### What to wear in Canada in December?
+
+Toronto is about 2 °C by day and −4 °C at night, Vancouver about 6 °C and wet, and Banff about −5 °C by day (WMO averages). Wear three layers: thermals, a fleece or sweater and a windproof jacket, plus gloves, a cap and boots with grip.
+
+### What to wear in Canada in winter as a woman or a man?
+
+The same three layers suit both: thermals, a fleece or sweater and a windproof jacket, with warm trousers, a cap, gloves and waterproof boots. See the lists for women and for men above.
+
+### Is there a Canada packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Canada extras from this page: a warm jacket, boots with grip and a flat-pin adapter.
+
+### What are the Canada trip essentials?
+
+Your passport with the visitor visa, tickets and bookings, travel insurance with medical cover, a warm windproof jacket, thermals, gloves, a cap, waterproof boots, an adapter and a power bank. The short list above has all ten.
 
 ## Related guides
 

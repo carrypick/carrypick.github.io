@@ -97,7 +97,7 @@ LINKS = {
     "guides/study-abroad-packing-list.html": ["study-abroad-packing-checklist"],
 }
 # Country packing lists have no PDF of their own: they link the international trip list ("pdf" searches, 2 Dec 2026).
-for _c in ("bali", "dubai", "thailand", "maldives", "sri-lanka", "vietnam", "singapore"):
+for _c in ("bali", "dubai", "thailand", "maldives", "sri-lanka", "vietnam", "singapore", "japan", "south-korea", "europe", "bhutan", "malaysia", "canada"):
     LINKS["guides/%s-packing-list.html" % _c] = ["packing-checklist-international-trip"]
 SHORT = {"packing-checklist-week": "week-long trip", "packing-checklist-international-trip": "international trip",
          "packing-checklist-train-journey": "train journey", "goa-packing-checklist": "Goa", "umrah-packing-checklist": "Umrah",

@@ -1,14 +1,16 @@
 ---
-seo_title: South Korea packing list for winter (2026), from India
-title: South Korea packing list for winter: what to pack for Seoul and Busan in December and January
-description: What to pack for South Korea in winter: Seoul, Busan and Jeju temperatures in December and January (Korea Meteorological Administration averages), how to layer for Seoul's freezing nights and wind, a padded or down jacket, thermals, gloves, comfortable shoes for metro stairs, the plug, Korea's food and customs rules, and lists for men, women and kids.
+seo_title: South Korea packing list for winter (2026): what to wear
+title: South Korea trip packing list for winter: what to pack and wear in Seoul and Busan
+description: South Korea trip packing list for December and January: what to wear in Seoul, Busan and Jeju (KMA averages), how to layer for freezing nights and wind, thermals, gloves, shoes for metro stairs, the plug, Korea's food and customs rules, trip essentials, and lists for men, women and kids, with a free PDF.
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-02
 category: travel-gear
 photo: gyeongbokgung-snow
 feature_until: 2027-02-28
 ---
 South Korea in winter is cold, dry and often sunny. Seoul's nights are below freezing from December to February, and a wind off the river makes it feel colder, but the metro, cafés and shops are warm. So you need a properly warm jacket for outdoors, and thin layers underneath that you can take off. You'll also walk a lot, up and down many metro stairs, so your shoes matter as much as your coat. This list covers what to wear, what to plug in, what to leave at home and which bag to take.
+
+**In short:** for South Korea in winter, carry a warm windproof jacket with a hood, thermals, two sweaters or fleeces, gloves, a cap that covers your ears, a neck warmer, broken-in walking shoes you can slip off, your medicines in original packs, a card and your T-money card. Seoul's nights are about −3 °C in December and −6 °C in January (KMA). There's a free printable checklist (PDF) to tick off as you pack.
 
 Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html), or make a list for your dates, kids and all, with the [packing list maker](../tools/packing-list-maker.html). Choosing a jacket? Read our [winter jacket for travel guide](winter-jacket-for-travel.html). Still planning? See our [South Korea trip guide](../trips/south-korea-trip-from-india.html) for the visa, flights and a 7-day Seoul, Gyeongju and Busan plan.
 
@@ -60,7 +62,7 @@ If you pack only these, you'll be fine:
 
 [[pick:B0BHC41KYN]]
 
-## What to wear in South Korea in winter
+## What to wear in South Korea in December and January
 
 - **Base layer:** thermals under your clothes from December to February. A thin synthetic or blended set is best, because the metro and shops are warm and you'll sweat in thick cotton.
 - **Middle layer:** a sweater, a fleece or a thin hoodie. Take two.
@@ -148,7 +150,7 @@ Waterproof hiking shoes for snow, for men and women:
 
 [[pick:B0DWSS3Q5K]]
 
-## What to pack for women
+## South Korea packing list for women
 
 - Two thermal sets, and leggings
 - Two or three full-sleeve tops, and two sweaters or a sweater and a fleece
@@ -160,7 +162,7 @@ Waterproof hiking shoes for snow, for men and women:
 
 [[pick:B0F5GS19M1]]
 
-## What to pack for men
+## South Korea packing list for men
 
 - Two thermal sets
 - Two or three full-sleeve shirts or T-shirts, and two sweaters or fleeces
@@ -236,6 +238,22 @@ Korea uses 220 V and round two-pin sockets (Types C and F). Slim two-pin Indian 
 ### Can I take Indian food to South Korea?
 
 Packed, ready-to-eat snacks are common, but don't pack meat, fruit, vegetables or plant products: Korea restricts them and takes banned items away at the airport. Check our [can I carry it on a flight?](../baggage/can-i-carry.html) list.
+
+### What to wear in Korea in December?
+
+In Seoul, days are about 4 °C and nights about −3 °C (KMA), with wind. Wear thermals, a sweater or fleece and a windproof jacket with a hood, plus gloves, a cap and a neck warmer. Busan and Jeju are milder, about 10–11 °C by day.
+
+### What to pack for Seoul in winter?
+
+A warm windproof jacket, thermals, two sweaters or fleeces, warm trousers, gloves, a cap that covers your ears, a neck warmer, warm socks and broken-in shoes with grip. Indoors is heated, so layers that come off are best.
+
+### Is there a South Korea packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Korea extras from this page: a windproof jacket, thermals and gloves.
+
+### What are the South Korea trip essentials?
+
+Your passport and Korean visa, tickets, hotel addresses in Korean on your phone, insurance papers, warm layers, comfortable shoes, medicines in original packs, a card that works abroad, won for street food and a power bank. The short list above has all ten.
 
 ## Related guides
 
