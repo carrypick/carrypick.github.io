@@ -1,5 +1,65 @@
 [
   {
+    "asin": "B0DG2PMF76",
+    "added_at": "2026-12-02T09:09:48+05:30",
+    "title": "Aristocrat Airpro Plus 55 cm Cabin Trolley, Hard Polypropylene, 30 L",
+    "category": "luggage",
+    "subcategory": "cabin-trolleys",
+    "highlights": [
+      "Hard polypropylene shell",
+      "8 spinner wheels",
+      "TSA lock and anti-theft zip",
+      "3-year warranty"
+    ],
+    "note": "A simple hard-shell Aristocrat case for short trips.",
+    "brand": "Aristocrat",
+    "colour": "Lime Green",
+    "best_for": [
+      "Short trips",
+      "Weekend trips"
+    ],
+    "specs": {
+      "Size": "55.5 x 38 x 22 cm (115.5 cm total)",
+      "Capacity": "30 L",
+      "Weight": "2.5 kg",
+      "Shell": "Polypropylene",
+      "Lock": "TSA combination lock",
+      "Warranty": "3 years"
+    },
+    "skip_if": "you need a sure-fit cabin bag: at 55.5 x 38 x 22 cm it is a little over the 55 x 35 x 25 cm limit of IndiGo, Akasa and SpiceJet.",
+    "deal_seen_at": "2026-12-02T09:09:00+05:30"
+  },
+  {
+    "asin": "B07SNC1BZQ",
+    "added_at": "2026-12-02T09:09:48+05:30",
+    "title": "Titan Karishma Brown Dial Men's Watch, Two-Tone Silver and Rose Gold Steel Strap (NT1824KM01)",
+    "category": "watches",
+    "subcategory": "mens-watches",
+    "highlights": [
+      "Textured brown dial with day and date",
+      "Fluted rose gold bezel",
+      "Two-tone silver and rose gold steel strap",
+      "Quartz movement, water resistant to 30 m"
+    ],
+    "note": "A dressy two-tone Titan for office wear, weddings and gifts.",
+    "brand": "Titan",
+    "colour": "Rose Gold",
+    "best_for": [
+      "Office",
+      "Gift"
+    ],
+    "specs": {
+      "Case size": "47.7 mm",
+      "Case thickness": "9.25 mm",
+      "Strap": "Stainless steel, 22 mm, push button clasp",
+      "Movement": "Quartz",
+      "Glass": "Mineral",
+      "Water resistance": "30 m"
+    },
+    "skip_if": "you have a thin wrist or like a plain watch: the case is a big 47.7 mm and the look is shiny.",
+    "deal_seen_at": "2026-12-02T09:08:00+05:30"
+  },
+  {
     "asin": "B0FDG7HRNS",
     "added_at": "2026-12-01T09:08:57+05:30",
     "title": "Safari Sprinter 55 cm Cabin Duffle Trolley Bag, Soft, 43 L",
