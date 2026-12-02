@@ -1,12 +1,15 @@
 ---
-seo_title: Vietnam packing list from India (2026): December clothes
+seo_title: Vietnam packing list: what to pack for December and January
 title: Vietnam packing list: what to pack and wear for a trip from India
 description: What to pack for Vietnam from India: warm layers for Hanoi and Sa Pa in winter, light clothes for Ho Chi Minh City, rain gear for Da Nang and Hoi An, the right bag for Vietjet or IndiGo, what not to carry and lists for women and men.
 date: 2026-11-18
+updated: 2026-12-02
 category: travel-gear
 photo: vietnam-trang-an
 ---
 Vietnam is long, so the weather changes a lot from north to south. In December and January, Hanoi and the north are cool, Da Nang and Hoi An are often rainy, and Ho Chi Minh City is hot and dry. So you may need a jacket, a rain poncho and summer clothes on the same trip. This list tells you what to pack and why, for a trip from India.
+
+**In short:** for Vietnam from November to February, pack summer clothes for Ho Chi Minh City, a light jacket, long trousers and full-sleeved tops for Hanoi (about 15 °C at night), a warm jacket for Sa Pa, a rain poncho for Da Nang and Hoi An, one temple outfit, walking shoes and mosquito repellent. Leave any vape at home: Vietnam has banned e-cigarettes. Want it on paper? Print the free one-page international trip checklist (PDF) linked above.
 
 Still planning the trip? Read our [Vietnam trip guide](../trips/vietnam-trip-from-india.html) for the e-visa, flights, a 7-day itinerary and the weather by region. Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html). Going to the beaches too? Add our [beach trip checklist](../packing/index.html#beach). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -16,7 +19,7 @@ Still planning the trip? Read our [Vietnam trip guide](../trips/vietnam-trip-fro
 [[top:B09XJ2D8VM|Rain poncho for Da Nang and Hoi An|Long enough to cover you and a backpack, and folds to 27 x 10 x 9 cm.]]
 [[top:B0BHC41KYN|Passport holder|Holds your passport, cards, SIM cards and boarding pass together, with RFID blocking.]]
 
-## Vietnam weather from November to February
+## What to pack for Vietnam by month: November to February weather
 
 Long-term averages (1991–2020) from Viet Nam's Meteorological and Hydrological Administration, published by the World Meteorological Organization:
 
@@ -30,9 +33,10 @@ Long-term averages (1991–2020) from Viet Nam's Meteorological and Hydrological
 - **Sa Pa is much colder.** The tourism authority says Sa Pa is much cooler than the rest of the country from late December to March, with occasional snowfall in January. Take a warm jacket if you go.
 - **Da Nang and Hoi An are wet from September to December.** October is the wettest month in Da Nang, at about 658 mm, and November and December still bring rain on about 21 days. February to April is much drier.
 - **Ho Chi Minh City is hot all year.** December to April is the dry season, with only about 1–5 rainy days a month. May to October is the rainy season.
+- **What to pack by month:** in November, Hanoi is mild (about 26 °C by day and 19 °C at night), Da Nang is at its wettest after October (about 486 mm), and Ho Chi Minh City still gets some rain (about 128 mm on 9 days), so take a poncho. In January, Hanoi is coldest (about 20 °C by day and 15 °C at night), Da Nang is drier (about 83 mm), and Ho Chi Minh City is dry (about 12 mm).
 - **Hanoi is hot and wet in summer.** From June to August, days are about 33 °C, with about 230–335 mm of rain a month.
 
-## The short list
+## Vietnam trip essentials: the short list
 
 If you pack only these, you'll be fine:
 
@@ -237,6 +241,18 @@ Light cotton clothes for the south, a light jacket and long trousers for Hanoi a
 
 It depends on where you go. Hanoi is cool, about 22 °C in the day and 15 °C at night, so wear trousers, full-sleeved tops and a light jacket. Sa Pa is colder. Da Nang and Hoi An are mild but rainy, so take a poncho. Ho Chi Minh City is hot, about 32 °C, so pack summer clothes.
 
+### What should I pack for Vietnam in November?
+
+Light clothes for the south and the centre, a light jacket or sweater for Hanoi's evenings of about 19 °C, and a poncho and quick-dry clothes for Da Nang and Hoi An, which average about 486 mm of rain on about 21 days in November. Add sandals that can get wet.
+
+### What should I pack for Vietnam in January?
+
+A light jacket or sweater, jeans or long trousers and full-sleeved tops for Hanoi, where January is the coldest month at about 20 °C by day and 15 °C at night. Take a warm jacket for Sa Pa. For Ho Chi Minh City, summer clothes: it's about 32 °C and dry.
+
+### Is there a Vietnam packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Vietnam extras from this page: a warm layer for the north, a poncho and a temple outfit.
+
 ### Is Vietnam cold in December?
 
 The north is. Hanoi averages about 15 °C at night in December and January, and Vietnam's tourism authority calls December to March cool to cold in Hanoi and Ha Long Bay, with cold winters in Sa Pa. The south stays hot, at about 32 °C in Ho Chi Minh City.
@@ -271,4 +287,4 @@ IndiGo gives 30 kg to Vietnam on regular fares, and Air India 25–35 kg by fare
 
 ## Sources
 
-Checked on 18 Nov 2026: Viet Nam Meteorological and Hydrological Administration averages on the WMO's World Weather Information Service for [Hanoi](https://worldweather.wmo.int/en/city.html?cityId=308), [Da Nang](https://worldweather.wmo.int/en/city.html?cityId=656) and [Ho Chi Minh City](https://worldweather.wmo.int/en/city.html?cityId=309); the Vietnam National Authority of Tourism's [travel FAQs](https://vietnam.travel/faqs/) (dress code, central Vietnam storms, dengue, motorbikes and bag snatching), [weather and climate](https://vietnam.travel/things-to-do/weather-and-climate-vietnam/), [Sa Pa](https://vietnam.travel/place-to-go/northern-midlands-mountains/sapa/), [health and safety](https://vietnam.travel/plan-your-trip/health-safety/) and [currency and payments](https://vietnam.travel/things-to-do/currency-and-payments-vietnam/) pages; Vietnam's official gazette on [duty-free allowances (Decree 134/2016)](https://congbao.chinhphu.vn/noi-dung-van-ban-so-134-2016-nd-cp-21147) and [personal medicines (Decree 163/2025)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-163-2025-nd-cp-45343/57280.htm); the State Bank of Vietnam's [cash declaration rule (Circular 15/2011)](https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=152210) and the [government portal on cash and gold declarations](https://xaydungchinhsach.chinhphu.vn/muc-phat-voi-nguoi-xuat-nhap-canh-khong-khai-khai-sai-so-tien-mat-vang-mang-theo-vuot-muc-quy-dinh-119260520111349618.htm); the Ministry of Public Security on the [pre-arrival information system](https://en.bocongan.gov.vn/article/immigration-department-launches-pre-arrival-information-system-1778670404) and [Vietjet's pre-arrival notice](https://newweb.vietjetair.com/en/news/travel-advisory-1703142776627/pre-arrival-information-declaration-for-entry-to-vietnam-1781142398718); VNAT's [Hanoi heritage sites](https://vietnam.travel/things-to-do/hanoi-six-heritage-sites/) (Mausoleum rules); IndiGo's [Hanoi routes](https://www.goindigo.in/press-releases/indigo-strengthens-connectivity-to-hanoi.html) and [Air India's Hanoi service](https://www.airindia.com/in/en/newsroom/press-release/air-india-lands-at-hanoi-beginning-services-to-its-second-gateway-in-vietnam.html); the government portal on the [fine for using e-cigarettes](https://baochinhphu.vn/siet-chat-quan-ly-thuoc-la-dien-tu-thuoc-la-nung-nong-de-chan-he-luy-lau-dai-102260127124125379.htm); and the Vietnamese Government News portal on the e-cigarette ban ([National Assembly decision](https://en.baochinhphu.vn/viet-nam-to-ban-e-cigarettes-from-2025-111241201154851979.htm), [Resolution 173/2024/QH15](https://en.baochinhphu.vn/who-welcomes-national-assemblys-strong-stance-on-banned-e-cigarettes-and-heated-tobacco-products-111251211145742441.htm)). Cash rules come from our [cash and currency page](../baggage/customs/cash-and-currency.html), based on RBI rules. Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.
+Checked on 2 Dec 2026: Viet Nam Meteorological and Hydrological Administration averages on the WMO's World Weather Information Service for [Hanoi](https://worldweather.wmo.int/en/city.html?cityId=308), [Da Nang](https://worldweather.wmo.int/en/city.html?cityId=656) and [Ho Chi Minh City](https://worldweather.wmo.int/en/city.html?cityId=309). Checked on 18 Nov 2026: The Vietnam National Authority of Tourism's [travel FAQs](https://vietnam.travel/faqs/) (dress code, central Vietnam storms, dengue, motorbikes and bag snatching), [weather and climate](https://vietnam.travel/things-to-do/weather-and-climate-vietnam/), [Sa Pa](https://vietnam.travel/place-to-go/northern-midlands-mountains/sapa/), [health and safety](https://vietnam.travel/plan-your-trip/health-safety/) and [currency and payments](https://vietnam.travel/things-to-do/currency-and-payments-vietnam/) pages; Vietnam's official gazette on [duty-free allowances (Decree 134/2016)](https://congbao.chinhphu.vn/noi-dung-van-ban-so-134-2016-nd-cp-21147) and [personal medicines (Decree 163/2025)](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-163-2025-nd-cp-45343/57280.htm); the State Bank of Vietnam's [cash declaration rule (Circular 15/2011)](https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=152210) and the [government portal on cash and gold declarations](https://xaydungchinhsach.chinhphu.vn/muc-phat-voi-nguoi-xuat-nhap-canh-khong-khai-khai-sai-so-tien-mat-vang-mang-theo-vuot-muc-quy-dinh-119260520111349618.htm); the Ministry of Public Security on the [pre-arrival information system](https://en.bocongan.gov.vn/article/immigration-department-launches-pre-arrival-information-system-1778670404) and [Vietjet's pre-arrival notice](https://newweb.vietjetair.com/en/news/travel-advisory-1703142776627/pre-arrival-information-declaration-for-entry-to-vietnam-1781142398718); VNAT's [Hanoi heritage sites](https://vietnam.travel/things-to-do/hanoi-six-heritage-sites/) (Mausoleum rules); IndiGo's [Hanoi routes](https://www.goindigo.in/press-releases/indigo-strengthens-connectivity-to-hanoi.html) and [Air India's Hanoi service](https://www.airindia.com/in/en/newsroom/press-release/air-india-lands-at-hanoi-beginning-services-to-its-second-gateway-in-vietnam.html); the government portal on the [fine for using e-cigarettes](https://baochinhphu.vn/siet-chat-quan-ly-thuoc-la-dien-tu-thuoc-la-nung-nong-de-chan-he-luy-lau-dai-102260127124125379.htm); and the Vietnamese Government News portal on the e-cigarette ban ([National Assembly decision](https://en.baochinhphu.vn/viet-nam-to-ban-e-cigarettes-from-2025-111241201154851979.htm), [Resolution 173/2024/QH15](https://en.baochinhphu.vn/who-welcomes-national-assemblys-strong-stance-on-banned-e-cigarettes-and-heated-tobacco-products-111251211145742441.htm)). Cash rules come from our [cash and currency page](../baggage/customs/cash-and-currency.html), based on RBI rules. Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.

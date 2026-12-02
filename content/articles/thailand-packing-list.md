@@ -1,12 +1,15 @@
 ---
-seo_title: Thailand packing list from India (2026): what to pack, wear
+seo_title: Thailand trip packing list: what to pack and wear by month
 title: Thailand packing list: what to pack and wear for a trip from India
 description: What to pack for Thailand from India: light clothes, one temple outfit, shoes, rain gear for Phuket, the right cabin bag for IndiGo or Thai Airways, plugs, what not to carry and lists for men, women and kids.
 date: 2026-11-16
+updated: 2026-12-02
 category: travel-gear
 photo: bangkok-wat-arun
 ---
 Thailand is hot all year. From December to February it's also mostly dry in Bangkok, Pattaya and Chiang Mai, and the north gets cool at night. So pack light clothes, good sun care, one outfit for temples and one light jacket. This list tells you what to pack and why, for a trip from India.
+
+**In short:** for Thailand, pack light cotton clothes, one temple outfit that covers shoulders and knees, swimwear, a light jacket for the north and cold flights, flip-flops and walking shoes, SPF 30+ sunscreen, a rain poncho from May to November, and a power bank in your cabin bag. Leave any vape at home: e-cigarettes are illegal there. Want it on paper? Print the free one-page international trip checklist (PDF) linked above.
 
 Still planning the trip? Read our [Thailand trip guide](../trips/thailand-trip-from-india.html) for the visa, the TDAC arrival card, flights and a 5 to 7-day itinerary. Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html). Going to the islands? Add our [beach trip checklist](../packing/index.html#beach). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -30,9 +33,10 @@ Long-term averages from the Thai Meteorological Department, published by the Wor
 - **It's hot everywhere.** Days are 28–33 °C from November to February. Pack for the sun.
 - **Phuket still gets showers in November and December.** November averages about 174 mm of rain on about 16 days, December about 62 mm. January and February are drier.
 - **Chiang Mai is cool at night.** January nights average about 14 °C, so take a light jacket or sweater for the north.
+- **What to pack by month in Bangkok:** October is still rainy (about 242 mm on about 14 days), so take a poncho. November is mostly dry (about 48 mm on about 5 days). December and January are the driest and coolest, with nights of about 21 °C. From March to May days reach about 34–35 °C: pack your lightest clothes.
 - **May to October is the rainy season.** Bangkok's wettest month is September, at about 344 mm, and Phuket's is September too, at about 387 mm. Pack a rain poncho or umbrella if you travel then. A folding umbrella is fine in your cabin bag on Indian airlines ([umbrella rules](../baggage/can-i-carry/umbrella.html)).
 
-## The short list
+## Thailand trip essentials: the short list
 
 If you pack only these, you'll be fine:
 
@@ -255,6 +259,18 @@ No. Bangkok averages about 31 °C in the day and 21 °C at night in December. Ch
 
 Yes, sometimes. Phuket averages about 174 mm of rain on about 16 days in November, and about 62 mm on about 8 days in December. Pack a poncho or small umbrella.
 
+### What should I pack for Thailand in November?
+
+Light clothes and sun care, plus a poncho or small umbrella for the beaches. Bangkok averages about 32 °C in the day and 23 °C at night in November, with about 48 mm of rain on about 5 days. Phuket is wetter, so pack rain gear if you're going to the islands.
+
+### What should I pack for Thailand in January?
+
+Light clothes for days of about 32 °C in Bangkok, one temple outfit, and a light jacket or sweater if you're going to Chiang Mai, where nights average about 14 °C. January is one of the driest months, so you can leave heavy rain gear at home.
+
+### Is there a Thailand packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Thailand extras from this page: a temple outfit, a light jacket for the north and a waterproof phone pouch.
+
 ### Can I take a vape to Thailand?
 
 No. E-cigarettes are illegal in Thailand, and the Tourism Authority of Thailand warns of jail or a heavy fine. Don't bring the liquid either.
@@ -265,4 +281,4 @@ On IndiGo, 20 kg on regular fares (25 kg on UpFront). Thai Airways gives one 23 
 
 ## Sources
 
-Checked on 16 Nov 2026: [Thai Meteorological Department averages on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=233) (Bangkok, with the Pattaya, Phuket and Chiang Mai pages), [The Grand Palace: practical information](https://www.royalgrandpalace.th/en/visit/practical-information), [Tourism Authority of Thailand: temple etiquette](https://www.tatnews.org/2018/08/observing-temple-and-sacred-site-etiquette-while-in-thailand/), [Tourism Authority of Thailand: e-cigarettes are illegal](https://www.tatnews.org/2017/09/electronic-cigarettes-are-illegal-in-thailand/), [Royal Thai Consulate-General, Kolkata: e-cigarettes](https://kolkata.thaiembassy.org/en/content/89188-electronic-cigarettes-and-baraku-illegal-in-thailand?page=5d74fe1915e39c20c4000826&menu=5d74fe1a15e39c20c40008cb), [Thai Customs: guidelines for airport passengers](https://www.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160905_01&lang=en&left_menu=menu_individual_submenu_01_160421_01), [Bank of Thailand: exchange control](https://www.bot.or.th/en/our-roles/financial-markets/foreign-exchange-regulations/exchange-control-regulation.html), [Suvarnabhumi Airport: health product rules for travellers](https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/HealthProductsRegulationsforTravelers), [Tourism Authority of Thailand: Thai FDA guidelines for personal health products](https://www.tatnews.org/2024/11/thailand-fda-issues-traveller-friendly-guidelines-for-importing-personal-health-products/) and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.
+Checked on 2 Dec 2026: [Thai Meteorological Department averages on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=233) (Bangkok, with the Pattaya, Phuket and Chiang Mai pages). Checked on 16 Nov 2026: [The Grand Palace: practical information](https://www.royalgrandpalace.th/en/visit/practical-information), [Tourism Authority of Thailand: temple etiquette](https://www.tatnews.org/2018/08/observing-temple-and-sacred-site-etiquette-while-in-thailand/), [Tourism Authority of Thailand: e-cigarettes are illegal](https://www.tatnews.org/2017/09/electronic-cigarettes-are-illegal-in-thailand/), [Royal Thai Consulate-General, Kolkata: e-cigarettes](https://kolkata.thaiembassy.org/en/content/89188-electronic-cigarettes-and-baraku-illegal-in-thailand?page=5d74fe1915e39c20c4000826&menu=5d74fe1a15e39c20c40008cb), [Thai Customs: guidelines for airport passengers](https://www.customs.go.th/list_strc_simple_neted.php?ini_content=individual_160503_03_160905_01&lang=en&left_menu=menu_individual_submenu_01_160421_01), [Bank of Thailand: exchange control](https://www.bot.or.th/en/our-roles/financial-markets/foreign-exchange-regulations/exchange-control-regulation.html), [Suvarnabhumi Airport: health product rules for travellers](https://suvarnabhumi.airportthai.co.th/service/airport-guide/detail/HealthProductsRegulationsforTravelers), [Tourism Authority of Thailand: Thai FDA guidelines for personal health products](https://www.tatnews.org/2024/11/thailand-fda-issues-traveller-friendly-guidelines-for-importing-personal-health-products/) and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.

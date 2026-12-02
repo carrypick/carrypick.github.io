@@ -1,12 +1,15 @@
 ---
-seo_title: Sri Lanka packing list from India (2026): what to pack, wear
+seo_title: Sri Lanka packing list: what to pack and wear in December
 title: Sri Lanka packing list: what to pack and wear for a trip from India
-description: What to pack for Sri Lanka from India: light clothes for the coast, a warm layer for Nuwara Eliya and Ella, white or modest clothes for temples, rain gear for the monsoon, the right bag for IndiGo or Air India, what you can't bring in (cigarettes, beedis, fruit) and and lists for women and men.
+description: What to pack for Sri Lanka from India: light clothes for the coast, a warm layer for Nuwara Eliya and Ella, white or modest clothes for temples, rain gear for the monsoon, the right bag for IndiGo or Air India, what you can't bring in (cigarettes, beedis, fruit) and lists for women and men.
 date: 2026-11-18
+updated: 2026-12-02
 category: travel-gear
 photo: sri-lanka-ella-train
 ---
 Sri Lanka is small, but its weather changes a lot from the coast to the hills. The beaches are hot all year, the hill country around Nuwara Eliya and Ella is cool at night, and the two monsoons bring rain to different coasts at different times. Sri Lanka Tourism's own advice is to pack lightweight clothing, rain protection, comfortable footwear and an extra layer for the hills. This list tells you what to pack and why, for a trip from India.
+
+**In short:** for Sri Lanka, pack light cotton clothes, a warm layer for Nuwara Eliya and Ella, one or two outfits that cover shoulders and legs for temples, swimwear, walking shoes, slip-on sandals, a rain jacket or poncho, sunscreen and mosquito repellent. Don't bring cigarettes, beedis or fruit: Sri Lanka Customs doesn't allow them in personal baggage. Want it on paper? Print the free one-page international trip checklist (PDF) linked above.
 
 Still planning the trip? Read our [Sri Lanka trip guide](../trips/sri-lanka-trip-from-india.html) for the free ETA, flights, a 6-day itinerary and the Ramayana sites. Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html). Going to the beaches? Add our [beach trip checklist](../packing/index.html#beach). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -16,7 +19,7 @@ Still planning the trip? Read our [Sri Lanka trip guide](../trips/sri-lanka-trip
 [[top:B0GLFM2Z4Z|Body sunscreen for the beach|SPF 50 in a 100 ml bottle, the largest size allowed in a cabin bag.]]
 [[top:B097JLKP8X|Cabin bag for IndiGo|Listed at 55 x 35 x 25 cm, exactly IndiGo's cabin limit, and 115 cm in total.]]
 
-## Sri Lanka weather by place
+## What to pack for Sri Lanka by month and place
 
 Long-term averages from Sri Lanka's National Meteorological Centre, published by the World Meteorological Organization:
 
@@ -32,9 +35,10 @@ Long-term averages from Sri Lanka's National Meteorological Centre, published by
 - **The east coast is the other way round.** Trincomalee gets about 343 mm in November and 365 mm in December, but only about 25 mm in June and 64 mm in July. Go east from May to September.
 - **The hill country is cool.** Nuwara Eliya is about 18–23 °C in the day all year, and about 9–11 °C at night from December to March. Pack a warm layer.
 - **October and November are wet almost everywhere.** Sri Lanka's Climate Change Secretariat says this season brings widespread rain to the whole country, sometimes with floods and landslides. Colombo gets about 365 mm in October and 414 mm in November.
+- **What to pack by month:** in October and November, pack a rain jacket and quick-dry clothes wherever you go. From December to March, pack beach clothes for the west and south coasts and a warm layer for the hills; take a poncho if you're going to the east coast in December. From May to September, the east coast is the drier side.
 - **The monsoons, by month:** Sri Lanka's Ministry of Foreign Affairs lists the south-west monsoon from May to September, an inter-monsoon in October and November, the north-east monsoon from December to February, and another inter-monsoon in March and April.
 
-## The short list
+## Sri Lanka trip essentials: the short list
 
 If you pack only these, you'll be fine:
 
@@ -253,6 +257,18 @@ Light cotton clothes, a light jacket or sweater for Nuwara Eliya and Ella, one o
 
 On the west and south coasts, light cotton clothes and swimwear: Colombo is about 30 °C by day. Take a rain jacket, because December still gets about 175 mm of rain in Colombo and more on the east coast. In Nuwara Eliya, nights are about 11 °C, so pack a warm layer.
 
+### What should I pack for Sri Lanka in October or November?
+
+Rain gear first. Sri Lanka's Climate Change Secretariat says this season brings rain to the whole country, and Colombo averages about 365 mm in October and 414 mm in November. Pack a rain jacket or poncho, quick-dry clothes, sandals that can get wet, a dry bag for your phone, and a warm layer for the hills.
+
+### What should women wear in Sri Lanka in December?
+
+Light dresses, skirts and tops for the coast, where Colombo is about 30 °C by day, and a long skirt or trousers with a top with sleeves for temples. Add a stole for temples and a jacket or sweater for Nuwara Eliya, where nights are about 11 °C. Take a rain jacket, because December still gets rain on about 10 days in Colombo.
+
+### Is there a Sri Lanka packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Sri Lanka extras from this page: a warm layer for the hills, a temple outfit and a rain jacket.
+
 ### What should women wear in Sri Lanka?
 
 Dresses, skirts and shorts are fine at the beaches. For temples, wear a long skirt or trousers and a top with sleeves: the Temple of the Tooth doesn't allow shorts, sleeveless tops or revealing clothes. A light stole helps for temples and cool hill evenings.
@@ -283,4 +299,4 @@ IndiGo gives 30 kg to Colombo on regular fares (35 kg on UpFront) but only 15 kg
 
 ## Sources
 
-Checked on 18 Nov 2026: National Meteorological Centre averages on the WMO's World Weather Information Service for [Colombo](https://worldweather.wmo.int/en/city.html?cityId=227), [Galle](https://worldweather.wmo.int/en/city.html?cityId=340), [Kandy](https://worldweather.wmo.int/en/city.html?cityId=342), [Nuwara Eliya](https://worldweather.wmo.int/en/city.html?cityId=343) and [Trincomalee](https://worldweather.wmo.int/en/city.html?cityId=345); monsoon seasons from the [Ministry of Foreign Affairs](https://www.mfa.gov.lk/en/national-profile-and-geography) and the Climate Change Secretariat's [National Adaptation Plan](http://env.gov.lk/web/images/pdf/divisions/climate_change_division/publications/new/3_nap_for_sri_lanka_2016_2025.pdf); Sri Lanka Tourism's [travel tips](https://www.srilanka.travel/travel-tips), [pilgrimage page](https://www.srilanka.travel/what-to-do/pilgrimage) and [public holidays](https://www.srilanka.travel/public-holidays); the [Temple of the Sacred Tooth Relic's visitor guidelines](https://sridaladamaligawa.lk/faq/); Sri Lanka Customs' [passenger guide](https://www.customs.gov.lk/personal/travellers/), [Passenger Services Directorate](https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate/), [Katunayake directorate](https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate-katunayake/) and [Schedule B](https://www.customs.gov.lk/wp-content/uploads/2021/06/ScheduleB.pdf); the National Authority on Tobacco and Alcohol's [prohibited tobacco products regulations](https://www.nata.gov.lk/images/downloads/1982-33_E.pdf); the NMRA's [instructions for travellers](https://www.nmra.gov.lk/pages/medicines) and [controlled substances](https://www.nmra.gov.lk/pages/controlled-substances); the airport operator's [arrival procedures](https://www.airport.lk/passenger_guide/arrival_info/procedures); the Central Cultural Fund's [e-ticketing terms](https://eservices.ccf.gov.lk/eticketing/landing); the Ministry of Environment's [Adam's Peak Wilderness Reserve](https://www.env.gov.lk/web/images/WFRCD/11_-_Adams_Peak_Wilderness_Reserve.pdf); the [Civil Aviation Authority on drones](https://www.caa.lk/en/drones); IndiGo's [baggage allowance](https://www.goindigo.in/travel-information/en/baggage-allowance.html), [Colombo](https://www.goindigo.in/airport-directory/sri-lanka/colombo-cmb.html) and [Jaffna](https://www.goindigo.in/airport-directory/sri-lanka/jaffna-jaf.html) pages; Air India's [checked baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html) and [cabin baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html) pages; and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Cash rules for leaving India come from our [cash and currency page](../baggage/customs/cash-and-currency.html), based on RBI rules. Rules change, so check before you travel.
+Checked on 2 Dec 2026: National Meteorological Centre averages on the WMO's World Weather Information Service for [Colombo](https://worldweather.wmo.int/en/city.html?cityId=227), [Galle](https://worldweather.wmo.int/en/city.html?cityId=340), [Kandy](https://worldweather.wmo.int/en/city.html?cityId=342), [Nuwara Eliya](https://worldweather.wmo.int/en/city.html?cityId=343) and [Trincomalee](https://worldweather.wmo.int/en/city.html?cityId=345). Checked on 18 Nov 2026: Monsoon seasons from the [Ministry of Foreign Affairs](https://www.mfa.gov.lk/en/national-profile-and-geography) and the Climate Change Secretariat's [National Adaptation Plan](http://env.gov.lk/web/images/pdf/divisions/climate_change_division/publications/new/3_nap_for_sri_lanka_2016_2025.pdf); Sri Lanka Tourism's [travel tips](https://www.srilanka.travel/travel-tips), [pilgrimage page](https://www.srilanka.travel/what-to-do/pilgrimage) and [public holidays](https://www.srilanka.travel/public-holidays); the [Temple of the Sacred Tooth Relic's visitor guidelines](https://sridaladamaligawa.lk/faq/); Sri Lanka Customs' [passenger guide](https://www.customs.gov.lk/personal/travellers/), [Passenger Services Directorate](https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate/), [Katunayake directorate](https://www.customs.gov.lk/about-us/directorates-and-divisions/passenger-services-directorate-katunayake/) and [Schedule B](https://www.customs.gov.lk/wp-content/uploads/2021/06/ScheduleB.pdf); the National Authority on Tobacco and Alcohol's [prohibited tobacco products regulations](https://www.nata.gov.lk/images/downloads/1982-33_E.pdf); the NMRA's [instructions for travellers](https://www.nmra.gov.lk/pages/medicines) and [controlled substances](https://www.nmra.gov.lk/pages/controlled-substances); the airport operator's [arrival procedures](https://www.airport.lk/passenger_guide/arrival_info/procedures); the Central Cultural Fund's [e-ticketing terms](https://eservices.ccf.gov.lk/eticketing/landing); the Ministry of Environment's [Adam's Peak Wilderness Reserve](https://www.env.gov.lk/web/images/WFRCD/11_-_Adams_Peak_Wilderness_Reserve.pdf); the [Civil Aviation Authority on drones](https://www.caa.lk/en/drones); IndiGo's [baggage allowance](https://www.goindigo.in/travel-information/en/baggage-allowance.html), [Colombo](https://www.goindigo.in/airport-directory/sri-lanka/colombo-cmb.html) and [Jaffna](https://www.goindigo.in/airport-directory/sri-lanka/jaffna-jaf.html) pages; Air India's [checked baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html) and [cabin baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html) pages; and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Cash rules for leaving India come from our [cash and currency page](../baggage/customs/cash-and-currency.html), based on RBI rules. Rules change, so check before you travel.

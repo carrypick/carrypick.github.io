@@ -1,12 +1,15 @@
 ---
-seo_title: Dubai packing list from India (2026): what to pack and wear
+seo_title: Dubai trip packing list: what to pack for Dubai in December
 title: Dubai packing list: what to pack and wear for a trip from India
 description: What to pack for Dubai from India: clothes for warm days and cool winter nights, what to wear at malls, mosques and the desert safari, the right cabin bag for Emirates, flydubai or IndiGo, medicines and what not to carry.
 date: 2026-11-16
+updated: 2026-12-02
 category: travel-gear
 photo: dubai-burj-khalifa
 ---
 Dubai is warm and dry from November to March, and very hot from May to September. In winter you need light clothes for the day, one warm layer for the evening and the desert, and a few modest outfits for malls, the souks and mosques. This list tells you what to pack and why, for a trip from India.
+
+**In short:** for Dubai from November to March, pack light cotton clothes for days of about 24–31 °C, a light jacket or sweater for nights of about 14–18 °C and the desert, a few outfits that cover shoulders and knees, a scarf for mosques, sunglasses and sunscreen. You don't need rain gear. Want it on paper? Print the free one-page international trip checklist (PDF) linked above.
 
 Still planning the trip? Read our [Dubai trip guide](../trips/dubai-trip-from-india.html) for the visa, flights, a 5-day plan with an Abu Dhabi day trip and the metro. Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html). Not sure what UAE Customs allows? Read [what you can carry from India to Dubai](../baggage/customs/uae-dubai.html). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -16,7 +19,7 @@ Still planning the trip? Read our [Dubai trip guide](../trips/dubai-trip-from-in
 [[top:B0GX5VFHMS|Check-in bag with room for shopping|A 75 cm trolley listed at 152 cm in total, within the 158 cm most airlines allow for one bag. 3.6 kg empty.]]
 [[top:B07Q822CWX|Luggage scale|Weigh your bag in the hotel before you fly home with shopping. Weighs up to 50 kg.]]
 
-## Dubai weather by month
+## What to pack for Dubai by month: weather
 
 Long-term averages from the UAE's National Center of Meteorology, published by the World Meteorological Organization:
 
@@ -27,6 +30,7 @@ Long-term averages from the UAE's National Center of Meteorology, published by t
 | January | About 24 °C | About 14 °C | About 11 mm |
 | February | About 25 °C | About 15 °C | About 36 mm |
 | March | About 28 °C | About 17 °C | About 22 mm |
+| October | About 35 °C | About 23 °C | Almost none |
 | July | About 41 °C | About 29 °C | Almost none |
 
 - **November to March is warm, not hot.** Pack light clothes for the day.
@@ -34,8 +38,9 @@ Long-term averages from the UAE's National Center of Meteorology, published by t
 - **Malls and the metro are cold** all year because of the AC.
 - **Rain is rare.** Even in winter it rains on fewer than 4 days a month, so you don't need rain gear.
 - **May to September is very hot:** about 37–41 °C in the day. Plan outdoor trips for the morning and evening.
+- **October is still hot,** about 35 °C in the day. Pack summer clothes; a layer is only for the AC. From November, nights cool down.
 
-## The short list
+## Dubai trip essentials: the short list
 
 If you pack only these, you'll be fine:
 
@@ -248,6 +253,18 @@ Most clothes are fine. Long dresses, maxi skirts, loose trousers and tops with s
 
 Cotton shirts, T-shirts and long trousers or chinos for the city. Shorts are fine at the beach, theme parks and the hotel. At a mosque, cover your arms and legs.
 
+### What should I pack for Dubai in November?
+
+Summer clothes for days of about 31 °C, plus one light layer for nights of about 18 °C, the desert and the cold malls. It hardly rains: about 2 mm on average.
+
+### What should I pack for Dubai in January or February?
+
+The same as December: light clothes for days of about 24–25 °C and a light jacket or sweater for nights of about 14–15 °C. A rain shower is possible but rare, on fewer than 4 days a month on average.
+
+### Is there a Dubai packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Dubai extras from this page: a scarf for mosques, a warm layer for the desert and sunglasses.
+
 ### Is Dubai cold in December?
 
 Not in the day: December days average about 26 °C. Nights average about 15 °C, so take a light jacket or sweater, and a warmer one for the desert.
@@ -267,7 +284,8 @@ It depends on the airline and fare. Emirates gives 20–35 kg, IndiGo 30 kg on r
 ## Related guides
 
 - [Packing cubes](packing-cubes.html)
+- [Can I carry it on a flight?](../baggage/can-i-carry.html)
 
 ## Sources
 
-Checked on 16 Nov 2026: [UAE National Center of Meteorology averages for Dubai, on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=1190), [Visit Dubai: what to wear in Dubai](https://www.visitdubai.com/en/articles/what-to-wear-in-dubai-clothing-guide) and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Customs and medicine rules come from our [UAE customs page](../baggage/customs/uae-dubai.html), checked against official UAE government sources. Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.
+Checked on 2 Dec 2026: [UAE National Center of Meteorology averages for Dubai, on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=1190). Checked on 16 Nov 2026: [Visit Dubai: what to wear in Dubai](https://www.visitdubai.com/en/articles/what-to-wear-in-dubai-clothing-guide) and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Customs and medicine rules come from our [UAE customs page](../baggage/customs/uae-dubai.html), checked against official UAE government sources. Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.

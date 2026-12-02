@@ -1,12 +1,15 @@
 ---
-seo_title: Maldives packing list from India (2026): couples, honeymoon
+seo_title: Maldives packing list for couples: what to pack and wear
 title: Maldives packing list: what to pack and wear for a trip from India
 description: What to pack for the Maldives from India: beach clothes, modest outfits for Malé and local islands, what to wear at night, sun care, a waterproof pouch, seaplane bag limits, what you can't bring in (alcohol, idols, vapes) and lists for couples, women, men and families.
 date: 2026-11-18
+updated: 2026-12-02
 category: travel-gear
 photo: maldives-jetty
 ---
 The Maldives is hot all year, at about 30 °C, so you won't need a single sweater. What matters more is where you stay: resorts are relaxed, but Malé and the local islands expect modest clothes. There are also strict rules on what you can bring in, and seaplanes have tight bag limits. This list tells you what to pack and why, for a trip from India.
+
+**In short:** for the Maldives, pack summer clothes only, two swimsuits and a cover-up, modest clothes for Malé and local islands, one or two evening outfits, flip-flops, sunscreen, polarized sunglasses, a waterproof pouch, and a light rain jacket from May to December. Leave alcohol and idols for worship at home: both are banned imports. Want it on paper? Print the free one-page international trip checklist (PDF) linked above.
 
 Still planning the trip? Read our [Maldives trip guide](../trips/maldives-trip-from-india.html) for the visa, resort vs local island, transfers and a 5-day plan. Want to tick things off as you pack? Use our [beach trip checklist](../packing/index.html#beach) and our [checklist for trips abroad](../packing/abroad.html). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -16,25 +19,28 @@ Still planning the trip? Read our [Maldives trip guide](../trips/maldives-trip-f
 [[top:B0999SJPWC|Polarized sunglasses|Polarized lenses cut the glare from water and white sand, in a light 26 g frame.]]
 [[top:B0GNSKLF5Z|Light check-in bag for a 20 kg limit|Listed at 2.52 kg empty, so about 17.5 kg of a 20 kg flight or seaplane allowance is left for your things.]]
 
-## Maldives weather by month
+## What to pack for the Maldives by month: weather
 
 Long-term averages from the Maldives Meteorological Service, published by the World Meteorological Organization:
 
 | Month | Day | Night | Rain in Malé |
 |---|---|---|---|
+| October | About 30 °C | About 25 °C | About 194 mm, on about 15 days |
 | November | About 30 °C | About 25 °C | About 231 mm, on about 13 days |
 | December | About 30 °C | About 25 °C | About 217 mm, on about 12 days |
 | January | About 30 °C | About 26 °C | About 114 mm, on about 6 days |
 | February | About 31 °C | About 26 °C | About 38 mm, on about 3 days |
 | March | About 31 °C | About 26 °C | About 74 mm, on about 5 days |
+| April | About 32 °C | About 27 °C | About 123 mm, on about 9 days |
 | May | About 31 °C | About 26 °C | About 219 mm, on about 15 days |
 
 - **It's hot all year.** Days are about 30–32 °C and nights about 24–27 °C on every atoll. Pack only summer clothes, plus one light layer for the flight.
 - **February to April is the driest time** around Malé. November and December still get rain on about 12–13 days a month, often as short, heavy showers.
 - **The north is drier and the far south wetter in winter.** In December, Hanimaadhoo in the north averages about 117 mm on 7 days, and Gan in Addu Atoll about 236 mm on 15 days.
 - **May to November is wetter,** with rain on about 12–15 days a month in Malé. A light rain jacket or umbrella helps then.
+- **What to pack by month:** the clothes stay the same all year. From May to December, add a light rain jacket and a dry bag for boat trips. From January to April, add extra sunscreen and a hat: there's more sun and less cloud.
 
-## The short list
+## Maldives trip essentials: the short list
 
 If you pack only these, you'll be fine:
 
@@ -274,6 +280,18 @@ Idols for worship are on the Maldives' list of banned imports, so leave them at 
 
 Trans Maldivian Airways allows 25 kg per person: 20 kg of check-in luggage and 5 kg of hand luggage, with extra weight at US$5 per kg. Maldivian's seaplanes allow 15 kg per seat, including carry-on items. Ask your resort which one you'll fly.
 
+### What should I pack for the Maldives in September or October?
+
+Summer clothes and swimwear, plus a light rain jacket and a dry bag. Malé averages about 199 mm of rain on about 15 days in September and about 194 mm on about 15 days in October, with days of about 30 °C. Showers are often short, so you'll still get beach time.
+
+### What should I pack for the Maldives in February or April?
+
+Light clothes, two swimsuits, plenty of sunscreen, a hat and polarized sunglasses. February is the driest month in Malé, at about 38 mm of rain on about 3 days, and April averages about 123 mm on about 9 days, with days of about 31–32 °C.
+
+### Is there a Maldives packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Maldives extras from this page: modest clothes for Malé and local islands, a cover-up and a waterproof pouch.
+
 ### Is it rainy in the Maldives in December?
 
 Sometimes. Malé averages about 217 mm of rain on about 12 days in December, usually as short showers, and about 30 °C in the day. February to April is the driest time.
@@ -284,4 +302,4 @@ Sometimes. Malé averages about 217 mm of rain on about 12 days in December, usu
 
 ## Sources
 
-Checked on 18 Nov 2026: Maldives Meteorological Service averages on the WMO's World Weather Information Service for [Malé](https://worldweather.wmo.int/en/city.html?cityId=228), [Gan](https://worldweather.wmo.int/en/city.html?cityId=589) and [Hanimaadhoo](https://worldweather.wmo.int/en/city.html?cityId=2882); Maldives Immigration's [Traveller Declaration (IMUGA)](https://imuga.immigration.gov.mv/traveller); Velana International Airport (Maldives Airports Company) on [arriving](https://velana.macl.aero/guide/arrival) (banned and restricted items, alcohol, tobacco, medicines) and [security and customs](https://velana.macl.aero/guide/security-customs), and its [Maldives facts](https://velana.macl.aero/maldives) (voltage); the [Maldives Monetary Authority's cash declaration regulation](https://www.mma.gov.mv/documents/Laws/Regulation%20on%20Cross%20Border%20Currency%20Declaration%20Amount%20(english).pdf); the President's Office on the [e-cigarette ban](https://presidency.gov.mv/Press/Article/32159) and the [generational tobacco ban](https://presidency.gov.mv/Press/Article/33779), and the [Ministry of Health's notice](https://health.gov.mv/storage/uploads/kobg5Xw8/c6vxsq6f.pdf); the [Maldives Food and Drug Authority's import guideline](https://health.gov.mv/storage/uploads/50wNdLqA/bixuazbn.pdf) (personal medicines); the [Civil Aviation Authority on drones](https://www.caa.gov.mv/operations/flying-remotely-piloted-aircraft-(drones)-in-the-maldives); Maldivian (Island Aviation) on [what to wear](https://maldivian.aero/flying-with-us/about-maldives/maldives.html), [prohibited items](https://maldivian.aero/flying-with-us/before-you-fly/prohibited-items.html) (corals and shells), [power banks](https://maldivian.aero/flying-with-us/before-you-fly/travel-advisories.html), [baggage](https://maldivian.aero/flying-with-us/faq/general.html) and [seaplanes](https://maldivian.aero/corporate/business-services/maldivian-seaplane.html); [Trans Maldivian Airways' FAQ](https://www.transmaldivian.com/faq/); IndiGo's [baggage allowance](https://www.goindigo.in/travel-information/en/baggage-allowance.html) and [Malé airport page](https://www.goindigo.in/airport-directory/maldives/male-mle.html); and Air India's [checked baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html) and [cabin baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html) pages; plus the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Rules change, so check before you travel.
+Checked on 2 Dec 2026: Maldives Meteorological Service averages on the WMO's World Weather Information Service for [Malé](https://worldweather.wmo.int/en/city.html?cityId=228), [Gan](https://worldweather.wmo.int/en/city.html?cityId=589) and [Hanimaadhoo](https://worldweather.wmo.int/en/city.html?cityId=2882). Checked on 18 Nov 2026: Maldives Immigration's [Traveller Declaration (IMUGA)](https://imuga.immigration.gov.mv/traveller); Velana International Airport (Maldives Airports Company) on [arriving](https://velana.macl.aero/guide/arrival) (banned and restricted items, alcohol, tobacco, medicines) and [security and customs](https://velana.macl.aero/guide/security-customs), and its [Maldives facts](https://velana.macl.aero/maldives) (voltage); the [Maldives Monetary Authority's cash declaration regulation](https://www.mma.gov.mv/documents/Laws/Regulation%20on%20Cross%20Border%20Currency%20Declaration%20Amount%20(english).pdf); the President's Office on the [e-cigarette ban](https://presidency.gov.mv/Press/Article/32159) and the [generational tobacco ban](https://presidency.gov.mv/Press/Article/33779), and the [Ministry of Health's notice](https://health.gov.mv/storage/uploads/kobg5Xw8/c6vxsq6f.pdf); the [Maldives Food and Drug Authority's import guideline](https://health.gov.mv/storage/uploads/50wNdLqA/bixuazbn.pdf) (personal medicines); the [Civil Aviation Authority on drones](https://www.caa.gov.mv/operations/flying-remotely-piloted-aircraft-(drones)-in-the-maldives); Maldivian (Island Aviation) on [what to wear](https://maldivian.aero/flying-with-us/about-maldives/maldives.html), [prohibited items](https://maldivian.aero/flying-with-us/before-you-fly/prohibited-items.html) (corals and shells), [power banks](https://maldivian.aero/flying-with-us/before-you-fly/travel-advisories.html), [baggage](https://maldivian.aero/flying-with-us/faq/general.html) and [seaplanes](https://maldivian.aero/corporate/business-services/maldivian-seaplane.html); [Trans Maldivian Airways' FAQ](https://www.transmaldivian.com/faq/); IndiGo's [baggage allowance](https://www.goindigo.in/travel-information/en/baggage-allowance.html) and [Malé airport page](https://www.goindigo.in/airport-directory/maldives/male-mle.html); and Air India's [checked baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html) and [cabin baggage](https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html) pages; plus the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Rules change, so check before you travel.

@@ -81,6 +81,9 @@ LINKS = {
     "guides/kashmir-packing-list.html": ["kashmir-packing-checklist"],
     "guides/kerala-packing-list.html": ["kerala-packing-checklist"],
 }
+# Country packing lists have no PDF of their own: they link the international trip list ("pdf" searches, 2 Dec 2026).
+for _c in ("bali", "dubai", "thailand", "maldives", "sri-lanka", "vietnam", "singapore"):
+    LINKS["guides/%s-packing-list.html" % _c] = ["packing-checklist-international-trip"]
 SHORT = {"packing-checklist-week": "week-long trip", "packing-checklist-international-trip": "international trip",
          "packing-checklist-train-journey": "train journey", "goa-packing-checklist": "Goa", "umrah-packing-checklist": "Umrah",
          "manali-packing-checklist": "Manali", "kashmir-packing-checklist": "Kashmir", "kerala-packing-checklist": "Kerala"}
@@ -111,8 +114,11 @@ def link_line(path, p):
     if not stems:
         return ""
     if len(stems) == 1:
-        return ('<p class="printable"><a href="%sprintables/%s.pdf">Free printable checklist (PDF)</a>: '
-                'one A4 page with tick boxes, to print and pack with.</p>' % (p, stems[0]))
+        s = stems[0]
+        # A shared list (e.g. the international trip one) on another page says which trip it's for.
+        label = "" if PRINTABLES[s]["kind"] == "guide" or PRINTABLES[s]["from"] == path or path.startswith("packing/") else " for an %s" % SHORT[s]
+        return ('<p class="printable"><a href="%sprintables/%s.pdf">Free printable checklist%s (PDF)</a>: '
+                'one A4 page with tick boxes, to print and pack with.</p>' % (p, s, label))
     return ('<p class="printable">Free printable checklists (PDF), one A4 page each: %s.</p>' % ", ".join(
         '<a href="%sprintables/%s.pdf">%s</a>' % (p, s, e(SHORT[s])) for s in stems))
 

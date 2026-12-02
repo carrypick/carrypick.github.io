@@ -1,12 +1,15 @@
 ---
-seo_title: Singapore packing list from India (2026): what to pack, wear
+seo_title: Singapore trip packing list: what to pack and wear by month
 title: Singapore packing list: what to pack and wear for a trip from India
 description: What to pack for Singapore from India: light clothes for heat and rain, an umbrella, walking shoes, a layer for cold AC, the SG Arrival Card and visa, the right bag for IndiGo, Air India or Singapore Airlines, and what not to carry (chewing gum, vapes, duty-free cigarettes).
 date: 2026-11-21
+updated: 2026-12-02
 category: travel-gear
 photo: singapore-supertrees
 ---
 Singapore is hot and humid all year, and it rains on about half the days. From November to January it rains the most. So pack light clothes, an umbrella, comfortable walking shoes and one layer for the cold air conditioning in malls, trains and theatres. Singapore also has strict rules on chewing gum, vapes and cigarettes. This list tells you what to pack and why, for a trip from India.
+
+**In short:** for Singapore, pack light cotton clothes, a small umbrella or poncho, comfortable walking shoes, one light layer for cold AC, sunscreen, swimwear for the pool or Sentosa and a universal adapter. Don't bring chewing gum or vapes: both are banned. Want it on paper? Print the free one-page international trip checklist (PDF) linked above.
 
 Still planning the trip? Read our [Singapore trip guide](../trips/singapore-trip-from-india.html) for the visa, flights, a 5-day itinerary and December events. Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -16,7 +19,7 @@ Still planning the trip? Read our [Singapore trip guide](../trips/singapore-trip
 [[top:B07VY4YY61|Walking shoes for women|Light mesh pull-on shoes, listed as water resistant, for long days at Sentosa, Gardens by the Bay and the malls.]]
 [[top:B0BHC41KYN|Passport holder|Holds your passport, cards and SIM cards together, with RFID blocking.]]
 
-## Singapore weather by month
+## What to pack for Singapore by month: rain and heat
 
 Long-term averages (1991–2020) at Changi from the Meteorological Service Singapore:
 
@@ -31,8 +34,11 @@ Long-term averages (1991–2020) at Changi from the Meteorological Service Singa
 - **It's humid.** December's average humidity is about 85%. Cotton and linen feel best.
 - **November to January is the wettest time.** The Northeast Monsoon runs from December to early March. Showers are often heavy but short, so an umbrella or poncho is enough.
 - **Malls, the MRT and cinemas are cold.** Carry one light layer.
+- **The rest of the year is a little drier, not dry.** From March to October, monthly rain averages about 125–168 mm, and days are about 31–32 °C. Pack the same light clothes and a small umbrella in any month.
 
-## The short list
+For an outfit list by month, try the [what-to-wear helper](../tools/what-to-wear.html#singapore).
+
+## Singapore trip essentials: the short list
 
 If you pack only these, you'll be fine:
 
@@ -231,6 +237,18 @@ Shorts, T-shirts, polos and cotton shirts for most days. Take one pair of long t
 
 Summer clothes, because it's about 30 °C by day, plus an umbrella or poncho: December is Singapore's wettest month, with about 332 mm of rain on about 19 days. Add shoes that dry fast and one light jacket for AC.
 
+### What should I pack for Singapore in November?
+
+Summer clothes, an umbrella or poncho and shoes that dry fast. November averages about 252 mm of rain on about 19 days at Changi, with days of about 31 °C. Add one light layer for cold malls and the MRT.
+
+### What should I pack for Singapore in January?
+
+The same light clothes and a small umbrella. January is drier than December, at about 222 mm of rain on about 13 days, and days are about 31 °C. February is the driest month, at about 105 mm.
+
+### Is there a Singapore packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Singapore extras from this page: a small umbrella, a light layer for AC and shoes that dry fast.
+
 ### Do Indians need a visa for Singapore?
 
 Yes. ICA lists India among the countries that need a visa. Apply through an authorised visa agent appointed by Singapore's missions in India, or at a Singapore mission. You can't get one on arrival.
@@ -254,4 +272,4 @@ On IndiGo, 30 kg on regular fares (35 kg on UpFront). Singapore Airlines gives 2
 
 ## Sources
 
-Checked on 21 Nov 2026: [ICA: SG Arrival Card](https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card), [ICA: visa guidelines](https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements), [ICA: entry requirements](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements), [ICA: travelling with cash](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/immigration-and-clearance/travelling-with-cash) (updated 27 Oct 2026), [Singapore Customs: duty-free concession and GST relief](https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/) (updated 2 Nov 2026), [Singapore Customs: controlled and prohibited goods](https://www.customs.gov.sg/doing-business/import-operations/import-procedures/controlled-and-prohibited-goods-for-imports/) (updated 24 Feb 2026), [Meteorological Service Singapore: climate of Singapore](https://www.weather.gov.sg/climate-climate-of-singapore/) and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.
+Checked on 2 Dec 2026: [Meteorological Service Singapore: climate of Singapore](https://www.weather.gov.sg/climate-climate-of-singapore/) and [its averages on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=234). Checked on 21 Nov 2026: [ICA: SG Arrival Card](https://www.ica.gov.sg/enter-transit-depart/entering-singapore/sg-arrival-card), [ICA: visa guidelines](https://www.ica.gov.sg/enter-transit-depart/entering-singapore/visa_requirements), [ICA: entry requirements](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements), [ICA: travelling with cash](https://www.ica.gov.sg/information-and-e-services/entry-and-departure/immigration-and-clearance/travelling-with-cash) (updated 27 Oct 2026), [Singapore Customs: duty-free concession and GST relief](https://www.customs.gov.sg/at-customs/arriving-in-singapore/duty-free-concession-gst-relief/) (updated 2 Nov 2026), [Singapore Customs: controlled and prohibited goods](https://www.customs.gov.sg/doing-business/import-operations/import-procedures/controlled-and-prohibited-goods-for-imports/) (updated 24 Feb 2026) and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.

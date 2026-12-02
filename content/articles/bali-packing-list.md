@@ -1,12 +1,15 @@
 ---
-seo_title: Bali packing list from India (2026): what to pack and wear
+seo_title: Bali trip packing list from India: what to pack and wear
 title: Bali packing list: what to pack and wear for a trip from India
 description: What to pack for Bali from India: light clothes, rain gear for the wet season, a sarong for temples, shoes for beaches and waterfalls, the right bag for IndiGo, plugs, what not to carry and lists for men, women and kids.
 date: 2026-11-16
+updated: 2026-12-02
 category: travel-gear
 photo: bali-lake-temple
 ---
 Bali is hot all year. November to March are the wet months, with rain on most days in December and January, so pack light clothes that dry fast, a rain poncho and sandals that can get wet. Add one temple outfit and good sun care. This list tells you what to pack and why, for a trip from India.
+
+**In short:** for Bali, pack light quick-dry clothes, swimwear, one temple outfit that covers shoulders and knees, a rain poncho from November to March, sandals that can get wet, walking shoes, SPF 30+ sunscreen, mosquito repellent and a universal adapter. Want it on paper? Print the free one-page international trip checklist (PDF) linked above.
 
 Still planning the trip? Read our [Bali trip guide](../trips/bali-trip-from-india.html) for the visa, the levy, flights and a 6-day itinerary. Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html) and our [beach trip checklist](../packing/index.html#beach). On your honeymoon? See our [honeymoon packing list](honeymoon-packing-list.html). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -16,12 +19,13 @@ Still planning the trip? Read our [Bali trip guide](../trips/bali-trip-from-indi
 [[top:B09XJ2D8VM|Rain poncho|Covers you and your backpack, and folds to about 27 x 10 x 9 cm.]]
 [[top:B094JBDRKX|Waterproof phone pouch|Two IPX8 pouches for boat trips, waterfalls and rain.]]
 
-## Bali weather by month
+## What to pack for Bali by month: weather and rain
 
 Long-term averages for Denpasar from Indonesia's weather agency BMKG, published by the World Meteorological Organization:
 
 | Month | Day | Night | Rain |
 |---|---|---|---|
+| October | About 34 °C | About 24 °C | About 63 mm, on about 12 days |
 | November | About 33 °C | About 24 °C | About 179 mm, on about 16 days |
 | December | About 33 °C | About 24 °C | About 276 mm, on about 22 days |
 | January | About 33 °C | About 24 °C | About 345 mm, on about 27 days |
@@ -32,9 +36,10 @@ Long-term averages for Denpasar from Indonesia's weather agency BMKG, published 
 - **It's hot all year,** about 30–34 °C in the day and 22–25 °C at night in Denpasar.
 - **December to February is the wettest time.** Expect rain on most days. Pack a poncho, quick-dry clothes and a waterproof pouch.
 - **June to September is the driest time,** with rain on only 4–8 days a month.
+- **October and November are in between:** showers start to build. Pack a poncho or small umbrella from October, and clothes that dry overnight.
 - **Sunrise treks start in the dark.** If you plan one, take a light layer: early mornings up a volcano are cooler than the beach.
 
-## The short list
+## Bali trip essentials: the short list
 
 If you pack only these, you'll be fine:
 
@@ -239,6 +244,18 @@ A top that covers your shoulders, and a sarong (kamen) with a sash over your leg
 
 Yes. Denpasar averages about 276 mm of rain on about 22 days in December, and January is even wetter. Pack a poncho, quick-dry clothes and a waterproof pouch. June to September is the driest time.
 
+### What should I pack for Bali in October or November?
+
+The same light clothes, plus rain gear. Denpasar averages about 63 mm of rain on about 12 days in October and about 179 mm on about 16 days in November, with days of about 33–34 °C. Take a poncho, quick-dry clothes and sandals that can get wet.
+
+### What should I pack for a week or 10 days in Bali?
+
+Clothes for 5 or 6 days, and wash once: quick-dry clothes dry overnight. A cabin trolley or a 30–40 litre backpack is enough for about 5 nights; take a medium trolley for a week or more, and leave space for shopping.
+
+### Is there a Bali packing list PDF?
+
+Yes. Our free international trip checklist is one A4 page with tick boxes: [download the PDF](../printables/packing-checklist-international-trip.pdf). Add the Bali extras from this page: a sarong for temples, a rain poncho and a waterproof phone pouch.
+
 ### Do I need to pay a tourist tax in Bali?
 
 Yes. Foreign tourists pay a Bali levy of Rp 150,000 per person, once per trip. Pay online before you fly on the official Love Bali site, or cashless at a counter at the airport.
@@ -257,4 +274,4 @@ On IndiGo, 20 kg on regular fares (25 kg on UpFront), plus a 7 kg cabin bag. Wit
 
 ## Sources
 
-Checked on 16 Nov 2026: [BMKG averages for Denpasar on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=649), [Indonesia Travel: temples in Bali](https://www.indonesia.travel/us/en/travel-ideas/heritage/6-must-visit-temples-in-bali-to-experience-bliss), [Indonesia Travel: Pura Besakih](https://www.indonesia.travel/jp/en/travel-ideas/pilgrimage/pura-besakih), [Indonesia Travel: Tirta Empul](https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/bali---the-holy-springs-of-tirta-empul), [Bali Government Tourism Office: the governor's 2025 rules for tourists](https://disparda.baliprov.go.id/bali-cracks-down-on-unruly-tourists-governor-koster-issues-new-regulations/), [Love Bali: levy FAQ](https://lovebali.baliprov.go.id/faq), [Indonesian Customs: passenger goods](https://www.beacukai.go.id/barang-penumpang), [Indonesian Customs: electronic customs declaration](https://www.beacukai.go.id/ecd), [BPOM: medicines brought from abroad (FAQ)](https://sertifikasicdob.pom.go.id/wasdisobat/faq/) and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.
+Checked on 2 Dec 2026: [BMKG averages for Denpasar on the WMO's World Weather Information Service](https://worldweather.wmo.int/en/city.html?cityId=649). Checked on 16 Nov 2026: [Indonesia Travel: temples in Bali](https://www.indonesia.travel/us/en/travel-ideas/heritage/6-must-visit-temples-in-bali-to-experience-bliss), [Indonesia Travel: Pura Besakih](https://www.indonesia.travel/jp/en/travel-ideas/pilgrimage/pura-besakih), [Indonesia Travel: Tirta Empul](https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/bali---the-holy-springs-of-tirta-empul), [Bali Government Tourism Office: the governor's 2025 rules for tourists](https://disparda.baliprov.go.id/bali-cracks-down-on-unruly-tourists-governor-koster-issues-new-regulations/), [Love Bali: levy FAQ](https://lovebali.baliprov.go.id/faq), [Indonesian Customs: passenger goods](https://www.beacukai.go.id/barang-penumpang), [Indonesian Customs: electronic customs declaration](https://www.beacukai.go.id/ecd), [BPOM: medicines brought from abroad (FAQ)](https://sertifikasicdob.pom.go.id/wasdisobat/faq/) and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Baggage rules come from our airline pages, checked against each airline's website. Rules change, so check before you travel.
