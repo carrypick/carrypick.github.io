@@ -1,13 +1,15 @@
 ---
-seo_title: Canada packing list for Indian students (2026)
-title: Canada packing list for Indian students going to Canada from India
-description: A packing list for students going to Canada from India: the documents IRCC says to have at the border (passport, port of entry letter of introduction, letter of acceptance, proof of money), student baggage on Air India and Virgin Atlantic, which trolley fits 23 kg, CBSA food rules and Health Canada's 90-day medicine limit, plugs, and clothes for a Canadian winter.
+seo_title: Packing list for students going to Canada from India (2026)
+title: Packing list for students going to Canada from India: things to carry, food and medicines
+description: A packing list for students going to Canada from India: the documents IRCC says to have at the border, food items you can carry (CFIA limits: spices and tea 20 kg, condiments and pickles 20 kg; no eggs, ghee or homemade meat), kitchen items for 120 V, medicines (90 days), student baggage on Air India and Virgin Atlantic, plugs and winter clothes.
 date: 2026-11-23
-updated: 2026-11-28
+updated: 2026-12-02
 category: travel-gear
 photo: toronto-trinity-college-winter
 ---
 Going to Canada to study, maybe for the January intake, in the middle of winter? This list covers what to bring from India: the papers the border officer will ask for, how much baggage students get, which bags fit, what Canada says about Indian food and medicines, and the clothes and small things for your first weeks in the cold.
+
+**In short:** keep your passport, visa, port of entry letter and letter of acceptance in your hand bag; pack winter layers, medicines for up to 90 days in the original packs, a plug adapter and a few kitchen basics. Declare all food. The Canadian Food Inspection Agency allows up to 20 kg each of spices and tea, condiments, snacks and sweets without meat, but no eggs, and only a few dairy products (not ghee or butter).
 
 Going somewhere else? See all our [study abroad packing lists](study-abroad-packing-list.html). Want to tick things off as you pack? Use the [checklist for trips abroad](../packing/abroad.html) or make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -83,7 +85,7 @@ A laptop backpack for the flight, then for classes:
 
 [[pick:B097B2PQTG]]
 
-## What to wear in Canada
+## Winter clothes for Canada: what to wear
 
 A Canadian winter is much colder than anything in India. In January, Toronto averages about −1 °C by day and −7 °C at night, with snow, Vancouver about 6 °C and 1 °C and wet, and Banff about −5 °C and −14 °C (Meteorological Service of Canada averages on the WMO site, as in our [Canada trip guide](../trips/canada-trip-from-india.html)). Cities like Winnipeg and Montreal can be colder.
 
@@ -118,7 +120,7 @@ Waterproof hiking shoes for women:
 
 [[pick:B0DK2RRQD2]]
 
-## Indian food: what to declare
+## Food items to carry to Canada from India
 
 The Canada Border Services Agency (CBSA) says **"You must declare all food, plants, animal and related products"** that you bring into Canada (page modified 25 Nov 2025, read 23 Nov 2026). Not declaring can get your goods taken.
 
@@ -126,7 +128,42 @@ The Canada Border Services Agency (CBSA) says **"You must declare all food, plan
 - **Some foods have quantity or value limits,** above which a high duty applies without a permit.
 - **Declare everything** on your arrival declaration, then let the officer decide. Keep spices and snacks in sealed shop packs, together in one bag.
 
-## Medicines
+The CFIA's page on bringing food into Canada for personal use gives these limits per person for travellers from countries other than the USA (page modified 26 May 2026, read 2 Dec 2026):
+
+| Food | What the CFIA says |
+|---|---|
+| Spices, tea, coffee | Up to 20 kg |
+| Condiments and dressings | Up to 20 kg (or 20 L) |
+| Sweets, snacks, biscuits and baked goods | Up to 20 kg, with no meat in them |
+| Dried, canned or frozen fruit and vegetables | Up to 20 kg (or 20 L) |
+| Grain-based foods, multi-ingredient foods | Up to 20 kg (or 20 L) |
+| Honey | Up to 20 kg |
+| Cooking oil | Up to 50 L |
+| Dairy | Only ice cream, yogurt, kashk and pasteurized cheese |
+| Eggs and egg products | Not permitted |
+| Fresh, dried or cured meat | Not permitted |
+| Nuts, grains, seeds, fresh fruit and vegetables | Check AIRS: it depends on the country |
+
+So ghee, butter and milk powder aren't on the dairy list. Rice and dals are grains and seeds, so check them in AIRS before you pack a big bag.
+
+### Can I bring pickles to Canada from India?
+
+A vegetable pickle such as mango or lime is a condiment or a processed vegetable, which the CFIA allows up to 20 kg. Meat pickles are different: only commercially prepared meat products that are cooked, shelf-stable and in a sealed jar or can, labelled with what they are and where they're from, may come in, and only if you carry them yourself. Beef products are allowed only from certain countries. Homemade meat pickles don't meet these rules. Declare every pickle, and pack jars in your check-in bag.
+
+## Kitchen items to carry to Canada from India
+
+Canada uses 120 V, so most Indian kitchen appliances (mixer, kettle, rice cooker) made for 230 V won't work properly there, even with a plug adapter. Pots and utensils are fine. Most students take a few basics and buy the rest after they arrive:
+
+- **A small pressure cooker** (2–3 litres), packed in your check-in bag with clothes inside it
+- **A non-stick tawa or small kadhai** for rotis and sabzi
+- **A spice box (masala dabba)** with sealed shop packs of your usual masalas
+- **A rolling pin and board,** if you make rotis
+- **A steel plate, bowl, glass and two spoons**
+- **A small lunch box and a steel water bottle**
+
+Keep knives in your check-in bag, and weigh the bag after packing pots and pans.
+
+## Medicines to carry to Canada from India
 
 Health Canada's guidance on bringing health products for personal use (page dated 13 Jul 2026, read 23 Nov 2026) says:
 
@@ -168,9 +205,10 @@ Want a hard case or a smaller pouch instead? Compare five in our [gadget organis
 
 [[pick:B00NIWHQVI]]
 
-## What not to pack
+## What not to carry to Canada from India
 
 - **Undeclared food.** Declare it all.
+- **Eggs, ghee, butter, milk and homemade meat dishes or pickles**
 - **More than a 90-day supply of medicines**
 - **A 32 inch bag** that's over 158 cm: see the [32 inch trolley guide](32-inch-trolley-bag-size.html)
 - **Too many light cotton clothes.** You'll need warm layers more.
@@ -197,7 +235,19 @@ IRCC says to have a valid passport and visa, the port of entry letter of introdu
 
 ### Can I bring Indian food to Canada?
 
-You must declare all food, says CBSA. What's allowed is set by the Canadian Food Inspection Agency's AIRS, and some foods have limits. Declare everything and keep it in sealed packs.
+Yes, within limits, and you must declare all of it, says CBSA. The CFIA allows up to 20 kg each of spices and tea, condiments, and snacks and sweets without meat, but no eggs and only a few dairy products (not ghee). Nuts, grains and seeds depend on AIRS. Keep it all in sealed packs.
+
+### Can I bring pickles to Canada from India?
+
+Vegetable pickles count as condiments or processed vegetables, allowed up to 20 kg. Meat pickles must be commercially made, cooked, shelf-stable and sealed, with a label, and carried by you; homemade ones don't qualify. Declare them.
+
+### What food items can I carry to Canada from India?
+
+Sealed spices, masalas, tea and coffee (up to 20 kg), pickles and sauces, biscuits and snacks without meat, honey and cooking oil, within the CFIA's limits. Leave eggs, ghee, butter and fresh meat at home, and check rice, dals and nuts in AIRS.
+
+### What kitchen items should I carry to Canada?
+
+A small pressure cooker, a tawa or kadhai, a spice box, a rolling pin, a steel plate and bowl, and a lunch box. Leave Indian electric appliances at home: Canada uses 120 V.
 
 ### How many months of medicine can I bring to Canada?
 
@@ -222,4 +272,4 @@ No. Canada uses 120 V and flat-pin plugs. Take a travel adapter, and check that 
 
 ## Sources
 
-Checked on 23 Nov 2026: Immigration, Refugees and Citizenship Canada, [prepare for arrival (study permit)](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare-arrival.html) (documents to have at the border; page dated 28 Aug 2026); the Canada Border Services Agency, [what you can bring and declare](https://www.cbsa-asfc.gc.ca/travel-voyage/declare-eng.html) (declare all food, AIRS, CAN$10,000; modified 25 Nov 2025); Health Canada, [guidance on importing health products for personal use](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/importation-exportation/personal-use-health-products-guidance/document.html) (90-day supply, original package; dated 13 Jul 2026); Air India's [student offer](https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html) and Virgin Atlantic's [student offer from India](https://www.virginatlantic.com/where-we-fly/asia/india/student-offer); other airlines from their own websites through our [international baggage rules](../baggage/international.html) (checked 15–16 Nov 2026); weather averages from the Meteorological Service of Canada on the WMO's World Weather Information Service, as in our [Canada trip guide](../trips/canada-trip-from-india.html); plugs from our Canada trip guide. Rules change, so check before you travel.
+Read 2 Dec 2026: Canadian Food Inspection Agency, [bringing food into Canada for personal use](https://inspection.canada.ca/food-safety-for-consumers/bringing-food-into-canada-for-personal-use/eng/1389630031549/1389630282362) (limits per person from countries other than the USA; modified 26 May 2026), and the CBSA page below again (still modified 25 Nov 2025). Checked on 23 Nov 2026: Immigration, Refugees and Citizenship Canada, [prepare for arrival (study permit)](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare-arrival.html) (documents to have at the border; page dated 28 Aug 2026); the Canada Border Services Agency, [what you can bring and declare](https://www.cbsa-asfc.gc.ca/travel-voyage/declare-eng.html) (declare all food, AIRS, CAN$10,000; modified 25 Nov 2025); Health Canada, [guidance on importing health products for personal use](https://www.canada.ca/en/health-canada/services/drugs-health-products/compliance-enforcement/importation-exportation/personal-use-health-products-guidance/document.html) (90-day supply, original package; dated 13 Jul 2026); Air India's [student offer](https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html) and Virgin Atlantic's [student offer from India](https://www.virginatlantic.com/where-we-fly/asia/india/student-offer); other airlines from their own websites through our [international baggage rules](../baggage/international.html) (checked 15–16 Nov 2026); weather averages from the Meteorological Service of Canada on the WMO's World Weather Information Service, as in our [Canada trip guide](../trips/canada-trip-from-india.html); plugs from our Canada trip guide. Rules change, so check before you travel.

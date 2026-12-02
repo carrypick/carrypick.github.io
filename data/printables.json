@@ -1,4 +1,8 @@
 {
+ "germany-student-packing-checklist": {
+  "font": 10,
+  "html": "c36bb3ddc3f597603f48888219cb7142eb546a83d3020b11c7f120e3753b527e"
+ },
  "goa-packing-checklist": {
   "font": 10,
   "html": "173ce3907a24832016779a56c1a737153cbd1d2e7d31f69a299a47362f51f88c"
@@ -26,6 +30,10 @@
  "packing-checklist-week": {
   "font": 10,
   "html": "9358ae24d74fba9fa5d6cdefa56ae142300149c09a99b314bdd2468909438159"
+ },
+ "study-abroad-packing-checklist": {
+  "font": 10,
+  "html": "e45129415e1821eb9c7bffbd577313d006b6e96db63461ca4bbce899d52255ad"
  },
  "umrah-packing-checklist": {
   "font": 10,

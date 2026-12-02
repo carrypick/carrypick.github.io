@@ -67,6 +67,19 @@ PRINTABLES = {
                                               "What to pack for women", "What to pack for men", "What to pack for kids"],
                                  "skip": ["Read travel essentials for women and solo female travel in India", "Drink plenty of water"],
                                  "from": "guides/kerala-packing-list.html"},
+    # Student packing lists batch 3 (2 Dec 2026): "packing list for indian students going to germany pdf",
+    # "packing list for indian students going abroad pdf".
+    "germany-student-packing-checklist": {"kind": "guide", "slug": "germany-packing-list-for-indian-students",
+                                          "title": "Packing checklist for students going to Germany",
+                                          "sections": ["The short list", "Documents to carry in your hand bag", "Kitchen items to carry from India",
+                                                       "Winter clothes for Germany: what to wear", "Small things students are glad they packed"],
+                                          "from": "guides/germany-packing-list-for-indian-students.html"},
+    "study-abroad-packing-checklist": {"kind": "guide", "slug": "study-abroad-packing-list",
+                                       "title": "Study abroad packing checklist for Indian students",
+                                       "sections": ["In your hand bag, not your check-in bag", "Kitchen items to carry abroad",
+                                                    "Clothes to pack for study abroad", "Small things that help"],
+                                       "skip": ["Pack for your first two or three weeks", "Australia's seasons are the opposite of India's"],
+                                       "from": "guides/study-abroad-packing-list.html"},
 }
 
 # Which pages show which PDFs (path -> stems). The packing hub lists the three packing.json lists.
@@ -80,13 +93,16 @@ LINKS = {
     "guides/manali-packing-list.html": ["manali-packing-checklist"],
     "guides/kashmir-packing-list.html": ["kashmir-packing-checklist"],
     "guides/kerala-packing-list.html": ["kerala-packing-checklist"],
+    "guides/germany-packing-list-for-indian-students.html": ["germany-student-packing-checklist"],
+    "guides/study-abroad-packing-list.html": ["study-abroad-packing-checklist"],
 }
 # Country packing lists have no PDF of their own: they link the international trip list ("pdf" searches, 2 Dec 2026).
 for _c in ("bali", "dubai", "thailand", "maldives", "sri-lanka", "vietnam", "singapore"):
     LINKS["guides/%s-packing-list.html" % _c] = ["packing-checklist-international-trip"]
 SHORT = {"packing-checklist-week": "week-long trip", "packing-checklist-international-trip": "international trip",
          "packing-checklist-train-journey": "train journey", "goa-packing-checklist": "Goa", "umrah-packing-checklist": "Umrah",
-         "manali-packing-checklist": "Manali", "kashmir-packing-checklist": "Kashmir", "kerala-packing-checklist": "Kerala"}
+         "manali-packing-checklist": "Manali", "kashmir-packing-checklist": "Kashmir", "kerala-packing-checklist": "Kerala",
+         "germany-student-packing-checklist": "Germany (students)", "study-abroad-packing-checklist": "study abroad"}
 
 QTY_RULES = {"per_day": lambda n: n, "per_day_plus_1": lambda n: n + 1, "per_day_plus_2": lambda n: n + 2,
              "per_2_days": lambda n: n / 2, "per_3_days": lambda n: n / 3, "six_per_day": lambda n: 6 * n}

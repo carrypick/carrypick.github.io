@@ -1,13 +1,15 @@
 ---
-seo_title: UK packing list for Indian students (2026)
-title: UK packing list for Indian students: what to carry from India
-description: A packing list for Indian students going to the UK: the documents GOV.UK lists for a Student visa (passport, CAS, eVisa), when you can arrive, student baggage on Air India and Virgin Atlantic, which trolley fits 23 kg, the UK's rules on Indian food, sweets and medicines, Type G plugs, and clothes for cold, wet weather.
+seo_title: Packing list for students going to UK from India (2026)
+title: Packing list for students going to the UK from India: things to carry, food and baggage
+description: A packing list for Indian students going to the UK: the documents GOV.UK lists for a Student visa (passport, CAS, eVisa), what food items you can bring from India (no ghee, paneer or meat; rice, sealed spices and honey up to 2 kg), pickles, kitchen items, medicines, student baggage on Air India and Virgin Atlantic, Type G plugs and winter clothes.
 date: 2026-11-23
-updated: 2026-11-28
+updated: 2026-12-02
 category: travel-gear
 photo: oxford-radcliffe-camera
 ---
 Starting a course in the UK, maybe in January? This list covers what to carry from India: the documents for the border, how much baggage students get, which bags fit, what the UK lets you bring in (no ghee, paneer or milk sweets), and the clothes, plugs and small things for a cold, wet first term.
+
+**In short:** keep your passport, CAS and university letters in your hand bag; pack medicines with the prescription, thermals, a waterproof jacket, a Type G adapter and a few kitchen basics. GOV.UK doesn't let you bring meat or milk products from India, so leave ghee, paneer, milk sweets and meat pickles at home. Rice, sealed spices, biscuits and up to 2 kg of honey are fine.
 
 Going somewhere else? See all our [study abroad packing lists](study-abroad-packing-list.html). Want to tick things off as you pack? Use the [checklist for trips abroad](../packing/abroad.html) or make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -86,7 +88,7 @@ A laptop backpack for the flight, then for classes:
 
 [[pick:B0DPKFT27W]]
 
-## What to wear in the UK
+## Winter clothes for the UK: what to wear
 
 The UK is cool and damp more than freezing. London averages about 8 °C by day and 3 °C at night in December and January, and Edinburgh about 7 °C and 1 °C (Met Office averages on the WMO site, as in our [UK trip guide](../trips/uk-trip-from-india.html)). It rains often, in small amounts, and winter days are short.
 
@@ -124,18 +126,38 @@ Waterproof shoes for wet pavements:
 
 [[pick:B0DK2RRQD2]]
 
-## Indian food: what the UK allows
+## Food items allowed to carry to the UK from India
 
-GOV.UK's rules on bringing food into Great Britain (England, Scotland and Wales; Northern Ireland has its own rules) say that from a country like India (read 23 Nov 2026):
+GOV.UK's rules on bringing food into Great Britain (England, Scotland and Wales; Northern Ireland has its own rules) say that from a country like India (read again 2 Dec 2026):
+
+- **Allowed from any country without limits:** bread (not sandwiches with meat or dairy), cakes without fresh cream, biscuits, chocolate and sweets that aren't made with a lot of unprocessed dairy, pasta and noodles without meat, and packaged soup, stocks and flavourings.
 
 - **No meat or meat products.**
 - **No milk or milk-based products.** That means ghee, paneer, khoya and milk sweets stay at home. Powdered infant milk, infant food and special medical food are the exception.
 - **Fish:** up to 20 kg per person.
 - **Honey:** up to 2 kg per person.
 - **Most fresh fruit and vegetables** need a plant health ("phytosanitary") certificate. Some are allowed without one, including mango, banana, dates, guava, curry leaves, coconut, citrus fruit and pineapple, and certain grains such as rice.
-- **Processed and packaged plant products** are allowed, so sealed packs of spices, masalas and dry snacks without meat or milk are usually fine.
+- **Processed and packaged plant products** are allowed, so sealed packs of spices, masalas and dry snacks without meat or milk are usually fine. Peeled, processed nuts are allowed too.
+- **Declare it, or lose it:** if you declare banned food, Border Force takes it away. If you don't, you could be fined up to £5,000 (in England) or prosecuted. Not sure? Use the red channel and ask.
 
-## Medicines
+### Can I carry pickle to the UK?
+
+GOV.UK doesn't name pickles. A vegetable pickle such as mango or lime in a sealed shop jar is a processed, packaged plant product, which is allowed. Chicken, mutton and beef pickles are meat products, which aren't. Pack jars in your check-in bag (more than 100 ml can't go in the cabin bag), and if you're unsure, ask in the red channel.
+
+## Kitchen items to carry to the UK from India
+
+The UK uses 230 V, like India, so small Indian appliances work with a Type G plug adapter. Most students take a few basics and buy the rest there:
+
+- **A small pressure cooker** (2–3 litres), packed in your check-in bag with clothes inside it
+- **A non-stick tawa or small kadhai** for rotis and sabzi
+- **A spice box (masala dabba)** with sealed shop packs of your usual masalas
+- **A rolling pin and board,** if you make rotis
+- **A steel plate, bowl, glass and two spoons**
+- **A small lunch box and a steel water bottle**
+
+Keep knives in your check-in bag, and weigh the bag after packing pots and pans.
+
+## Medicines to carry to the UK from India
 
 GOV.UK's page on taking medicine into the UK covers medicines that contain a **controlled drug**:
 
@@ -178,9 +200,9 @@ Want a hard case or a smaller pouch instead? Compare five in our [gadget organis
 
 [[pick:B0F2237QFM]]
 
-## What not to pack
+## What is not allowed to carry to the UK from India
 
-- **Ghee, paneer, milk sweets and anything with meat**
+- **Ghee, paneer, milk sweets and anything with meat,** including meat pickles
 - **Most fresh fruit and vegetables** (except those listed above)
 - **A 32 inch bag** that's over 158 cm: see the [32 inch trolley guide](32-inch-trolley-bag-size.html)
 - **Too many clothes.** You can buy everyday things in the UK.
@@ -213,6 +235,18 @@ GOV.UK lists a current passport and your CAS for the Student visa, and depending
 
 No, not if they contain milk. GOV.UK says you can't bring meat or milk-based products into Great Britain from countries like India. Sealed spices and dry snacks without meat or milk are usually fine.
 
+### What food items can I bring to the UK from India?
+
+Rice, sealed spices and masalas, biscuits, bread, cakes without fresh cream, chocolate, noodles without meat, peeled processed nuts, up to 2 kg of honey and up to 20 kg of fish, says GOV.UK. Not meat, milk or milk-based products such as ghee and paneer, and not most fresh fruit and vegetables without a plant health certificate.
+
+### Can I carry pickle to the UK?
+
+A vegetable pickle in a sealed shop jar counts as a processed, packaged plant product, which GOV.UK allows. Meat pickles aren't allowed. Pack jars in your check-in bag.
+
+### Can I take medicines to the UK from India?
+
+Yes, for your own use, in the original packs with the prescription. Medicines with a controlled drug need a letter from your doctor, go in your hand luggage, and are limited to 3 months' supply, says GOV.UK.
+
 ### Can I take rice and spices to the UK?
 
 Rice is among the grains GOV.UK allows without a plant health certificate, and processed, packaged plant products are allowed, so sealed spice packs are usually fine.
@@ -236,4 +270,4 @@ No. The UK uses three-pin Type G plugs. The voltage is 230 V, like India, so you
 
 ## Sources
 
-Checked on 23 Nov 2026 (GOV.UK pages show no date in their text): GOV.UK [Student visa](https://www.gov.uk/student-visa) and [documents you must provide](https://www.gov.uk/student-visa/documents-you-must-provide) (passport, CAS, money, ATAS, TB test, eVisa, when you can arrive), [Entering the UK](https://www.gov.uk/uk-border-control/at-border-control) (border checks), [Bringing food into Great Britain: meat, dairy, fish and animal products](https://www.gov.uk/bringing-food-into-great-britain/meat-dairy-fish-animal-products) and [fruit, vegetables, nuts and seeds](https://www.gov.uk/bringing-food-into-great-britain/fruit-vegetables-nuts-seeds), [Bringing goods into the UK for personal use](https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain) (£390 and alcohol and tobacco), [Take cash in and out of the UK](https://www.gov.uk/bringing-cash-into-uk) (£10,000) and [Take medicine in or out of the UK](https://www.gov.uk/travelling-controlled-drugs) (controlled drugs, 3 months); Air India's [student offer](https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html) and Virgin Atlantic's [student offer from India](https://www.virginatlantic.com/where-we-fly/asia/india/student-offer); other airlines from their own websites through our [international baggage rules](../baggage/international.html) (British Airways, Lufthansa and Air India checked 15–16 Nov 2026); weather averages from the Met Office on the WMO's World Weather Information Service, as in our [UK trip guide](../trips/uk-trip-from-india.html); plugs from our [adapter guide](power-bank-and-travel-adapter-guide.html). Rules change, so check before you travel.
+Read 2 Dec 2026: GOV.UK [Bringing food into Great Britain](https://www.gov.uk/bringing-food-into-great-britain) (all sections: no meat or milk products from outside the EU, 2 kg of honey, 20 kg of fish, the fruits and grains allowed without a certificate, foods allowed without limits, the £5,000 fine) and [Take medicine in or out of the UK](https://www.gov.uk/travelling-controlled-drugs) (hand luggage, letter, 3 months). Checked on 23 Nov 2026 (GOV.UK pages show no date in their text): GOV.UK [Student visa](https://www.gov.uk/student-visa) and [documents you must provide](https://www.gov.uk/student-visa/documents-you-must-provide) (passport, CAS, money, ATAS, TB test, eVisa, when you can arrive), [Entering the UK](https://www.gov.uk/uk-border-control/at-border-control) (border checks), [Bringing food into Great Britain: meat, dairy, fish and animal products](https://www.gov.uk/bringing-food-into-great-britain/meat-dairy-fish-animal-products) and [fruit, vegetables, nuts and seeds](https://www.gov.uk/bringing-food-into-great-britain/fruit-vegetables-nuts-seeds), [Bringing goods into the UK for personal use](https://www.gov.uk/bringing-goods-into-uk-personal-use/arriving-in-Great-Britain) (£390 and alcohol and tobacco), [Take cash in and out of the UK](https://www.gov.uk/bringing-cash-into-uk) (£10,000) and [Take medicine in or out of the UK](https://www.gov.uk/travelling-controlled-drugs) (controlled drugs, 3 months); Air India's [student offer](https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html) and Virgin Atlantic's [student offer from India](https://www.virginatlantic.com/where-we-fly/asia/india/student-offer); other airlines from their own websites through our [international baggage rules](../baggage/international.html) (British Airways, Lufthansa and Air India checked 15–16 Nov 2026); weather averages from the Met Office on the WMO's World Weather Information Service, as in our [UK trip guide](../trips/uk-trip-from-india.html); plugs from our [adapter guide](power-bank-and-travel-adapter-guide.html). Rules change, so check before you travel.

@@ -1,13 +1,15 @@
 ---
-seo_title: Australia packing list for Indian students (2026)
-title: Australia packing list for Indian students: what to bring, and what not to
-description: A packing list for international students going to Australia from India: CoE and health cover (OSHC) papers, Australian Border Force rules on declaring Indian food, spices and medicines (3 months, English prescription), duty-free limits, which trolley to take, Type I plugs, and clothes for Australian summer and winter.
+seo_title: Things to carry to Australia from India for students (2026)
+title: Things to carry to Australia from India for students: packing list, food and what not to bring
+description: A packing list for Indian students going to Australia: CoE and OSHC papers, what food you can bring (declare spices, rice and pickles; no homemade food or fresh fruit, per the Australian Border Force), what is not allowed, kitchen items, medicines (3 months, English prescription), student baggage, Type I plugs and clothes for each season.
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-02
 category: travel-gear
 photo: sydney-university-quadrangle
 ---
 Going to Australia to study? Australia has some of the strictest border rules in the world for food, so what you pack matters more than usual. This list covers your documents, what to declare (almost all Indian food), medicines, which bags to take, and clothes for seasons that are the opposite of India's.
+
+**In short:** keep your passport, CoE and OSHC papers in your hand bag; pack medicines for up to three months with an English prescription, clothes for the season you land in, a Type I adapter and a few steel kitchen basics. Declare every food item on your Incoming Passenger Card: spices, rice, pickles and snacks must be declared, and homemade food and fresh fruit shouldn't be brought at all.
 
 Going somewhere else? See all our [study abroad packing lists](study-abroad-packing-list.html). Want to tick things off as you pack? Use the [checklist for trips abroad](../packing/abroad.html) or make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -41,9 +43,9 @@ Australia's Department of Home Affairs page for the Student visa (subclass 500, 
 
 [[pick:B0BHC41KYN]]
 
-## Food: declare it, or leave it at home
+## Food items you can bring to Australia from India
 
-The Australian Border Force (ABF) says **food brought into Australia must be declared on your Incoming Passenger Card**, even small amounts or ingredients for cooking, and biosecurity officers may inspect it (page last updated 9 Oct 2026, read 23 Nov 2026). Its list of common foods:
+The Australian Border Force (ABF) says **food brought into Australia must be declared on your Incoming Passenger Card**, even small amounts or ingredients for cooking, and biosecurity officers may inspect it (page last updated 9 Oct 2026, read 23 Nov and again 2 Dec 2026). Its list of common foods:
 
 | What | ABF says |
 |---|---|
@@ -59,7 +61,23 @@ The Australian Border Force (ABF) says **food brought into Australia must be dec
 
 Not sure about a specific item? The ABF points to the Department of Agriculture's import conditions system (BICON).
 
-## Medicines
+### Can I carry pickle to Australia?
+
+A shop-bought pickle or chutney in a sealed jar: yes, but declare it, as the ABF lists pickles and chutney under "declare it". An officer decides whether it can come in. Homemade pickles, including mango, chicken and fish pickles your family made, are homemade food, which the ABF says not to bring. Pack jars in your check-in bag (more than 100 ml can't go in the cabin bag).
+
+## Kitchen items to carry to Australia from India
+
+Australia uses 230 V, like India, so small Indian appliances work with a Type I plug adapter. Most students take a few basics and buy the rest after they arrive:
+
+- **A small pressure cooker** (2–3 litres), packed in your check-in bag with clothes inside it
+- **A non-stick tawa or small kadhai** for rotis and sabzi
+- **A steel spice box (masala dabba),** with sealed shop packs of masalas that you declare
+- **A steel plate, bowl, glass and two spoons**
+- **A small lunch box and a steel water bottle**
+
+Pack everything clean and dry, keep knives in your check-in bag, and weigh the bag after packing pots and pans.
+
+## Medicines to carry to Australia from India
 
 The ABF says most prescription medicines can come in under a traveller exemption, without a permit, if (page last updated 9 Oct 2026):
 
@@ -103,7 +121,7 @@ A laptop backpack for the flight, then for classes:
 
 [[pick:B0DPKFT27W]]
 
-## What to wear in Australia
+## What to wear in Australia: summer and winter clothes
 
 Australia's seasons are the opposite of India's. Long-term averages from the Bureau of Meteorology, published by the WMO (as in our [Australia trip guide](../trips/australia-trip-from-india.html)):
 
@@ -156,10 +174,10 @@ Want a hard case or a smaller pouch instead? Compare five in our [gadget organis
 
 [[pick:B0BVZPR2KW]]
 
-## What not to bring to Australia
+## What not to bring to Australia from India
 
 - **Fresh fruit**
-- **Homemade food,** including sweets and pickles your family made
+- **Homemade food,** including sweets and pickles your family made (shop-bought sealed ones: declare them)
 - **Food from the plane**
 - **Undeclared food of any kind.** Declare it all on your Incoming Passenger Card.
 - **More than three months of medicines,** or medicines without an English prescription or letter
@@ -188,6 +206,18 @@ Your passport, CoE and OSHC papers in your hand bag, your medicines with an Engl
 
 The Australian Border Force lists fresh fruit, homemade food and food from the plane as items not to bring. Most other foods, including spices, rice, dairy, meat items, nuts and pickles, must be declared and may be inspected.
 
+### Can I carry pickle to Australia from India?
+
+Shop-bought pickles and chutney in sealed jars must be declared, and an officer decides. Homemade pickles count as homemade food, which the ABF says not to bring.
+
+### What food items can I bring to Australia from India?
+
+Biscuits, bread, cakes, chocolate, sweets and oil can be brought without fuss, says the ABF. Spices, rice, noodles, tea, coffee, nuts, dairy, pickles and sauces must be declared and may be inspected. Don't bring fresh fruit, homemade food or food from the plane.
+
+### What kitchen items should I carry to Australia from India?
+
+A small pressure cooker, a tawa or kadhai, a steel spice box, a steel plate and bowl, and a lunch box, all clean and dry. Australia uses 230 V, so Indian appliances work with a Type I plug adapter.
+
 ### Can I take Indian spices to Australia?
 
 Yes, but declare them. The ABF lists spices, pepper, rice, tea and dried herbs as items to declare on your Incoming Passenger Card. An officer checks them and decides.
@@ -215,4 +245,4 @@ No. Australia uses Type I plugs. The voltage is 230 V, like India, so you need o
 
 ## Sources
 
-Checked on 23 Nov 2026: the Australian Border Force, [Can you bring it in?](https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/overview), [food](https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/categories/food) and [medicines and substances](https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/categories/medicines-and-substances) (last updated 9 Oct 2026), and [duty free](https://www.abf.gov.au/entering-and-leaving-australia/duty-free) (last updated 17 Nov 2026); the Department of Home Affairs, [Student visa (subclass 500)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500) (CoE, OSHC from the day you arrive; last updated 9 Nov 2026); Air India's [student offer](https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html); other airlines from their own websites through our [international baggage rules](../baggage/international.html); weather averages from the Bureau of Meteorology on the WMO's World Weather Information Service, as in our [Australia trip guide](../trips/australia-trip-from-india.html); plugs from our [adapter guide](power-bank-and-travel-adapter-guide.html). Rules change, so check before you travel.
+Read again 2 Dec 2026: the ABF food page (still last updated 9 Oct 2026, same list). Checked on 23 Nov 2026: the Australian Border Force, [Can you bring it in?](https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/overview), [food](https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/categories/food) and [medicines and substances](https://www.abf.gov.au/entering-and-leaving-australia/can-you-bring-it-in/categories/medicines-and-substances) (last updated 9 Oct 2026), and [duty free](https://www.abf.gov.au/entering-and-leaving-australia/duty-free) (last updated 17 Nov 2026); the Department of Home Affairs, [Student visa (subclass 500)](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/student-500) (CoE, OSHC from the day you arrive; last updated 9 Nov 2026); Air India's [student offer](https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html); other airlines from their own websites through our [international baggage rules](../baggage/international.html); weather averages from the Bureau of Meteorology on the WMO's World Weather Information Service, as in our [Australia trip guide](../trips/australia-trip-from-india.html); plugs from our [adapter guide](power-bank-and-travel-adapter-guide.html). Rules change, so check before you travel.

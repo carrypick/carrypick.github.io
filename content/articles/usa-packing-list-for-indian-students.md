@@ -1,13 +1,15 @@
 ---
-seo_title: USA packing list for Indian students (2026)
-title: USA packing list for Indian students: what to carry from India
-description: A packing list for Indian students going to the USA: the documents CBP and Study in the States say to keep in your hand bag (passport, F-1 visa, Form I-20), student baggage on Air India and Virgin Atlantic, which trolley fits 23 kg and 158 cm, Indian food and medicine rules at US customs, plugs, and winter clothes.
+seo_title: Packing list for students going to USA from India (2026)
+title: Packing list for students going to the USA from India: things to take, food and medicines
+description: A packing list for Indian students going to the USA: the documents to keep in your hand bag (passport, F-1 visa, Form I-20), food items allowed by US customs (packaged spices, pickles as condiments, tea; no meat; avoid rice), what not to carry, kitchen items for 120 V, medicines (90 days), student baggage on Air India and Virgin Atlantic, plugs and winter clothes.
 date: 2026-11-23
-updated: 2026-11-28
+updated: 2026-12-02
 category: travel-gear
 photo: harvard-yard-autumn
 ---
 Flying to the USA for your studies, maybe for the January intake? This list covers what to carry from India, in the order that matters: the documents you must keep with you, how much baggage students get, which bags fit the airline limits, what US customs says about Indian food and medicines, and the clothes, plugs and small things that make the first weeks easier.
+
+**In short:** keep your passport with the F-1 visa and your Form I-20 in your hand bag, not your check-in bag; pack medicines in their original containers with an English prescription (about 90 days), winter clothes, a US plug adapter and a few kitchen basics. Declare all food: US customs generally allows packaged spices, condiments, oils, honey, tea and coffee, but not meat products, and says to avoid rice.
 
 Going somewhere else? See all our [study abroad packing lists](study-abroad-packing-list.html). Want to tick things off as you pack? Use the [checklist for trips abroad](../packing/abroad.html) or make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -94,7 +96,7 @@ A laptop backpack for the flight, then for classes:
 
 [[pick:B0DPKFT27W]]
 
-## What to wear in the USA
+## Winter clothes for the USA: what to wear
 
 The weather depends on your city. New York averages about 4 °C by day and −3 °C at night in January, and about 6 °C and 0 °C in December. Los Angeles is about 20 °C and 9 °C in January (US National Weather Service averages on the WMO site, as in our [USA trip guide](../trips/usa-trip-from-india.html)). Many university towns in the north and midwest have colder winters with snow.
 
@@ -129,7 +131,7 @@ Waterproof hiking shoes for winter days:
 
 [[pick:B0DK2RRQD2]]
 
-## Indian food: what US customs allows
+## Food items allowed to carry to the USA from India
 
 US Customs and Border Protection (CBP) says **"All agriculture items must be declared"** when you arrive (page last modified 30 Dec 2025, read 23 Nov 2026). Undeclared prohibited items are taken away and can bring a civil penalty. If you declare something that isn't allowed, you can leave it at the airport.
 
@@ -141,13 +143,39 @@ From CBP's prohibited and restricted items page (last modified 14 Mar 2025):
 - **Fresh fruit, vegetables, plants and seeds** may be prohibited or restricted.
 - **Not sure? Declare it.** It costs nothing to declare, and a lot not to.
 
-Pack spices in sealed shop packs, and keep them together in one bag so they're easy to show.
+Pack spices in sealed shop packs, and keep them together in one bag so they're easy to show. CBP re-read on 2 Dec 2026: both pages still show the same dates and rules.
 
-## Medicines
+### Can I carry pickle to the USA?
+
+CBP's pages don't name pickles. They list condiments, vinegars and oils as generally allowed, and a vegetable pickle such as mango or lime in a sealed shop jar is that kind of food. Chicken, mutton and fish pickles are a different case: CBP says almost anything containing meat isn't allowed, so leave meat pickles at home. Declare every pickle you carry, and pack jars in your check-in bag (more than 100 ml can't go in the cabin bag).
+
+### Food items not allowed to carry to the USA from India
+
+- **Meat and anything made with meat,** including meat pickles, soup mixes and bouillon
+- **Fresh fruit, vegetables, plants and seeds,** which may be prohibited or restricted
+- **Rice,** which CBP says is best avoided because it can carry insects
+- **Undeclared food of any kind:** undeclared prohibited items are taken and can bring a fine
+
+## Kitchen items to take to the USA from India
+
+The USA uses 120 V, so most Indian kitchen appliances (mixer, kettle, rice cooker) made for 230 V won't work properly there, even with a plug adapter. Pots and utensils are a different matter. Most students take a few basics and buy the rest after they arrive:
+
+- **A small pressure cooker** (2–3 litres), packed in your check-in bag with clothes inside it
+- **A non-stick tawa or small kadhai** for rotis and sabzi
+- **A spice box (masala dabba)** with sealed shop packs of your usual masalas
+- **A rolling pin and board,** if you make rotis
+- **A steel plate, bowl, glass and two spoons**
+- **A small lunch box and a steel water bottle**
+
+Keep knives in your check-in bag, and weigh the bag after packing pots and pans.
+
+## Medicines to carry to the USA from India
 
 - **Carry them in their original containers,** with the label, says CBP. If you can't, bring a copy of the prescription or a letter from your doctor.
 - **For non-US citizens, CBP asks for a valid prescription or doctor's note in English.**
 - **Bring only what you need for personal use.** CBP's rule of thumb is a 90-day supply.
+- **Staying longer than 90 days?** CBP says more medicine may be sent to you by mail or courier, with papers that show it's for your own use, such as a copy of your visa and passport, a letter from your doctor and a copy of your prescription in English.
+- **Make your list with your doctor:** your regular medicines, plus what you normally use for a fever, a cold or an upset stomach, and a few plasters.
 - **Keep them in your cabin bag,** with the prescription, in case your check-in bag is late.
 - See [can I carry medicines on a flight?](../baggage/can-i-carry/medicines.html)
 
@@ -186,9 +214,9 @@ Want a hard case or a smaller pouch instead? Compare five in our [gadget organis
 
 [[pick:B0BVZPR2KW]]
 
-## What not to pack
+## What not to carry to the USA from India
 
-- **Meat products and homemade food with meat** (see the customs rules above)
+- **Meat products and homemade food with meat,** including meat pickles (see the customs rules above)
 - **Fresh fruit and vegetables**
 - **A 32 inch bag** that's over 158 cm
 - **Too many clothes.** Bags fill up fast, and you can buy most everyday things in the USA.
@@ -224,9 +252,21 @@ Air India's student fare gives 2 bags of 23 kg each in Economy and Premium Econo
 
 Yes, some. You must declare all food. CBP allows packaged spices, condiments, oils, honey, tea, coffee and bakery items, but not meat products. It says it's best to avoid rice. Fresh fruit and vegetables may not be allowed.
 
+### Can I carry pickle to the USA from India?
+
+CBP doesn't name pickles, but it lists condiments, vinegars and oils as generally allowed, so a sealed vegetable pickle is usually fine if you declare it. Meat pickles aren't allowed. Pack the jars in your check-in bag.
+
+### What food items are not allowed to carry to the USA from India?
+
+Meat and anything made with meat (including meat pickles and soup mixes), most fresh fruit, vegetables and seeds, and undeclared food of any kind. CBP also says it's best to avoid bringing rice.
+
+### What kitchen items should I take to the USA from India?
+
+A small pressure cooker, a tawa or small kadhai, a spice box with sealed masalas, a rolling pin, a steel plate and bowl, and a lunch box. Leave Indian electric appliances at home: the USA uses 120 V, and most Indian ones are made for 230 V.
+
 ### Can I take medicines to the USA from India?
 
-Yes, for personal use. CBP asks for the original containers and a valid prescription or doctor's note in English, and gives a 90-day supply as a rule of thumb.
+Yes, for personal use. CBP asks for the original containers and a valid prescription or doctor's note in English, and gives a 90-day supply as a rule of thumb. If you stay longer, more can be sent by mail or courier with your visa, passport, doctor's letter and prescription copies.
 
 ### What size suitcase should I take to the USA?
 
@@ -246,4 +286,4 @@ No. The USA uses 120 V and flat-pin type A and B plugs. Take a travel adapter, a
 
 ## Sources
 
-Checked on 23 Nov 2026: Study in the States (US Department of Homeland Security), [Getting to the United States](https://studyinthestates.dhs.gov/students/travel/getting-to-the-united-states) (documents to carry, copies, secondary inspection, Form I-515A, 30 days before the program start; last updated 25 May 2023); US Customs and Border Protection, [bringing agricultural products into the US](https://www.cbp.gov/travel/international-visitors/agricultural-items) (declare all agriculture items; last modified 30 Dec 2025), [prohibited and restricted items](https://www.cbp.gov/travel/international-visitors/kbyg/prohibited-restricted) (food and medicines; last modified 14 Mar 2025) and [money and monetary instruments](https://www.cbp.gov/travel/international-visitors/money-monetary-instruments) (over US$10,000; last modified 24 Nov 2025); Air India's [student offer](https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html) (baggage, age and documents) and Virgin Atlantic's [student offer from India](https://www.virginatlantic.com/where-we-fly/asia/india/student-offer) (3 x 23 kg); other airlines' allowances from their own websites through our [international baggage rules](../baggage/international.html) (Air India, Lufthansa and British Airways checked 15–16 Nov 2026); weather averages from the US National Weather Service on the WMO's World Weather Information Service, as in our [USA trip guide](../trips/usa-trip-from-india.html); plugs and voltage from our [adapter guide](power-bank-and-travel-adapter-guide.html). Emirates and Qatar Airways student offers: none found on their own sites. Rules change, so check before you travel.
+Read again 2 Dec 2026: CBP's agricultural items page (last modified 30 Dec 2025) and prohibited and restricted items page (last modified 14 Mar 2025), including medicines for non-US citizens and medicines sent by mail. Checked on 23 Nov 2026: Study in the States (US Department of Homeland Security), [Getting to the United States](https://studyinthestates.dhs.gov/students/travel/getting-to-the-united-states) (documents to carry, copies, secondary inspection, Form I-515A, 30 days before the program start; last updated 25 May 2023); US Customs and Border Protection, [bringing agricultural products into the US](https://www.cbp.gov/travel/international-visitors/agricultural-items) (declare all agriculture items; last modified 30 Dec 2025), [prohibited and restricted items](https://www.cbp.gov/travel/international-visitors/kbyg/prohibited-restricted) (food and medicines; last modified 14 Mar 2025) and [money and monetary instruments](https://www.cbp.gov/travel/international-visitors/money-monetary-instruments) (over US$10,000; last modified 24 Nov 2025); Air India's [student offer](https://www.airindia.com/in/en/book/exclusive-deals/student-flight-offer.html) (baggage, age and documents) and Virgin Atlantic's [student offer from India](https://www.virginatlantic.com/where-we-fly/asia/india/student-offer) (3 x 23 kg); other airlines' allowances from their own websites through our [international baggage rules](../baggage/international.html) (Air India, Lufthansa and British Airways checked 15–16 Nov 2026); weather averages from the US National Weather Service on the WMO's World Weather Information Service, as in our [USA trip guide](../trips/usa-trip-from-india.html); plugs and voltage from our [adapter guide](power-bank-and-travel-adapter-guide.html). Emirates and Qatar Airways student offers: none found on their own sites. Rules change, so check before you travel.
