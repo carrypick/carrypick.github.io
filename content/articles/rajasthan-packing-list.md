@@ -1,14 +1,16 @@
 ---
-seo_title: Rajasthan packing list for winter (2026–27): what to wear
-title: Rajasthan packing list: what to pack and wear for Jaipur, Udaipur and Jaisalmer in winter
-description: A Rajasthan packing list for October to March: IMD day and night temperatures for Jaipur, Udaipur and Jaisalmer, what to wear by day and for a cold desert camp night, temple dress, walking shoes, sun care, a scarf for sand, a 7-day list, and lists for women, men and kids.
+seo_title: Rajasthan trip packing list: what to wear in winter (2026)
+title: Rajasthan trip packing list: what to pack and wear for Jaipur, Udaipur and Jaisalmer in winter
+description: A Rajasthan trip packing list for October to March: what to wear in Rajasthan in November, December and January (IMD day and night temperatures), a warm layer for a desert camp night, temple dress, walking shoes, sun care, a 7-day list, and what to wear for women and men.
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-02
 category: travel-gear
 photo: jaisalmer-sam-dunes
 feature_until: 2027-03-15
 ---
 Rajasthan in winter is two trips in one day. The sun is warm and strong at noon, and the nights are cold, colder still in a desert camp outside Jaisalmer. So you pack light cotton for the forts and markets, a real warm layer for the evenings, good walking shoes, and serious sun care. This list covers a 5- to 7-day trip to Jaipur, Udaipur, Jodhpur and Jaisalmer from October to March.
+
+**In short:** for a Rajasthan trip in winter, pack light cotton for the day, a sweater and a warm jacket for the evenings, thermals for a desert camp night, a big scarf or stole, a cap, sunglasses, sunscreen and comfortable walking shoes. Days are about 22–26 °C and nights about 7–11 °C in December and January on IMD's averages.
 
 Want to tick things off as you pack? Use our [one-week trip checklist](../packing/index.html), or make a list for your dates, kids and all, with the [packing list maker](../tools/packing-list-maker.html). Still planning? Read our guides to [Jaipur](../trips/jaipur.html), [Udaipur](../trips/udaipur.html), [Jaisalmer in December](../trips/jaisalmer-in-december.html) and [Rajasthan in January](../trips/rajasthan-in-january.html).
 
@@ -51,7 +53,7 @@ If you pack only these, you'll be fine:
 9. A power bank, a refillable bottle and some cash
 10. Your photo ID, tickets and hotel bookings
 
-## Clothes: hot days, cold nights
+## What to wear in Rajasthan in winter: hot days, cold nights
 
 - **By day:** light cotton or linen, loose and full-sleeved if you burn easily. Long sleeves and long trousers or skirts are cooler in the sun than they sound, and right for temples too.
 - **Evenings:** a sweater or cardigan in Udaipur and Jaipur, a warm jacket after sunset anywhere in January.
@@ -146,6 +148,9 @@ Sandals for men, and soft flip-flops for women:
 
 ## What to pack for women
 
+What to wear in Rajasthan as a woman: cotton kurtas or long dresses by day, a stole for sun and temples, and a warm jacket at night.
+
+
 - Five or six cotton kurtas, tops or shirts, and loose trousers, palazzos or long skirts
 - Leggings and a thermal top for the evenings and a desert night
 - A warm jacket or long cardigan, and a shawl
@@ -155,6 +160,9 @@ Sandals for men, and soft flip-flops for women:
 - Read [travel essentials for women](travel-essentials-for-women.html) and [solo female travel in India](solo-female-travel-india.html)
 
 ## What to pack for men
+
+What men wear on a Rajasthan trip: cotton shirts and chinos by day, a sweater or jacket at night, and long trousers for temples.
+
 
 - Five or six cotton shirts or T-shirts, some full-sleeved
 - Two or three pairs of light trousers or chinos (shorts are fine in the hotel, not at temples)
@@ -236,6 +244,18 @@ Not a snow jacket, but a proper warm one for December and January evenings, earl
 ### How many clothes should I pack for 7 days in Rajasthan?
 
 Six light tops, three trousers or skirts, a sweater, a warm jacket, a thermal set and two scarves, plus walking shoes and sandals. See the 7-day list above.
+
+### What should I wear in Rajasthan in November?
+
+Light cotton by day, and a sweater or light jacket for the evenings. November is warmer than December and January, so a heavy jacket is only needed for a desert camp night.
+
+### What should I wear in Rajasthan in January?
+
+Light layers for the day and a warm jacket for mornings and evenings. January is the coldest month: IMD's averages are about 22.5 °C by day and 8 °C at night in Jaipur, and a few nights drop to 2–3 °C. Take thermals for a desert camp.
+
+### What should men wear on a Rajasthan trip?
+
+Cotton or linen shirts and T-shirts, light trousers or chinos, a sweater and a warm jacket for the evenings, a cap and sunglasses, and walking shoes that are quick to take off at temples.
 
 ## Sources
 

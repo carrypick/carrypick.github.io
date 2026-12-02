@@ -53,6 +53,20 @@ PRINTABLES = {
                                          "Bring only enough for your stay", "Narcotic or psychotropic medicines",
                                          "Indian phone and laptop chargers work"],
                                 "from": "guides/umrah-packing-list.html"},
+    # Packing lists batch 2 (2 Dec 2026): autocomplete shows "<place> trip packing list pdf" for these three.
+    "manali-packing-checklist": {"kind": "guide", "slug": "manali-packing-list", "title": "Manali trip packing checklist (winter)",
+                                 "sections": ["The short list", "For the snow at Solang and Sissu", "Skin, health and medicines",
+                                              "On the overnight Volvo bus", "What to pack for women", "What to pack for men", "What to pack for kids"],
+                                 "from": "guides/manali-packing-list.html"},
+    "kashmir-packing-checklist": {"kind": "guide", "slug": "kashmir-packing-list", "title": "Kashmir trip packing checklist (winter)",
+                                  "sections": ["Kashmir packing list for 7 days", "Skin, health and medicines",
+                                               "What to pack for women", "What to pack for men", "What to pack for kids"],
+                                  "from": "guides/kashmir-packing-list.html"},
+    "kerala-packing-checklist": {"kind": "guide", "slug": "kerala-packing-list", "title": "Kerala trip packing checklist",
+                                 "sections": ["Kerala packing list for 7 days", "Rain, boats and the beach", "Mosquitoes, sun and health",
+                                              "What to pack for women", "What to pack for men", "What to pack for kids"],
+                                 "skip": ["Read travel essentials for women and solo female travel in India", "Drink plenty of water"],
+                                 "from": "guides/kerala-packing-list.html"},
 }
 
 # Which pages show which PDFs (path -> stems). The packing hub lists the three packing.json lists.
@@ -63,9 +77,13 @@ LINKS = {
     "guides/things-to-carry-in-train-journey.html": ["packing-checklist-train-journey"],
     "guides/goa-packing-list.html": ["goa-packing-checklist"],
     "guides/umrah-packing-list.html": ["umrah-packing-checklist"],
+    "guides/manali-packing-list.html": ["manali-packing-checklist"],
+    "guides/kashmir-packing-list.html": ["kashmir-packing-checklist"],
+    "guides/kerala-packing-list.html": ["kerala-packing-checklist"],
 }
 SHORT = {"packing-checklist-week": "week-long trip", "packing-checklist-international-trip": "international trip",
-         "packing-checklist-train-journey": "train journey", "goa-packing-checklist": "Goa", "umrah-packing-checklist": "Umrah"}
+         "packing-checklist-train-journey": "train journey", "goa-packing-checklist": "Goa", "umrah-packing-checklist": "Umrah",
+         "manali-packing-checklist": "Manali", "kashmir-packing-checklist": "Kashmir", "kerala-packing-checklist": "Kerala"}
 
 QTY_RULES = {"per_day": lambda n: n, "per_day_plus_1": lambda n: n + 1, "per_day_plus_2": lambda n: n + 2,
              "per_2_days": lambda n: n / 2, "per_3_days": lambda n: n / 3, "six_per_day": lambda n: 6 * n}

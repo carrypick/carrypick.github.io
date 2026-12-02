@@ -1,14 +1,16 @@
 ---
-seo_title: Rishikesh packing list (2026–27): rafting, camps, temples
-title: Rishikesh packing list: what to pack and wear for rafting, camps and the Ganga aarti
-description: A Rishikesh packing list for October to March: IMD temperatures from Dehradun, the nearest station, what to wear for rafting in cold Ganga water, a riverside camp night, the evening aarti and temples, walking shoes, sun care, a 3-day and 5-day list, and lists for women, men and kids.
+seo_title: Rishikesh trip packing list: what to wear in winter (2026)
+title: Rishikesh trip packing list: what to wear for rafting, camps and the Ganga aarti
+description: A Rishikesh trip packing list for October to March: what to wear in Rishikesh in December, January and February (IMD temperatures from Dehradun), for rafting in cold Ganga water, a riverside camp night, the evening aarti and temples, a 3-day list, and what to wear for women and men.
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-02
 category: travel-gear
 photo: rishikesh-ganga
 feature_until: 2027-03-15
 ---
 Rishikesh in winter is sunny and pleasant at noon and cold in the morning and at night, and the Ganga is icy all season because it comes straight down from the Himalayas. So you pack light layers for the day, a warm jacket for the aarti and the camp, quick-dry clothes for rafting, and modest clothes for temples and ashrams. This list covers a 2- to 5-day trip from October to March.
+
+**In short:** for a Rishikesh trip in winter, pack light layers for sunny afternoons, a warm jacket for the evening aarti and the camp, quick-dry clothes and sandals with a back strap for rafting, modest clothes that cover shoulders and knees for temples, sunscreen and a power bank. Nights are about 7–9 °C from December to February on IMD's Dehradun averages.
 
 Want to tick things off as you pack? Use our [weekend trip checklist](../packing/index.html#weekend), or make a list for your dates, kids and all, with the [packing list maker](../tools/packing-list-maker.html). Still planning? Read [Rishikesh in December and January](../trips/rishikesh-in-december.html) for rafting, the bridges and the Haridwar Kumbh. Going on to the Char Dham temples? See the [Kedarnath packing list](kedarnath-packing-list.html).
 
@@ -79,7 +81,7 @@ Thermals for men and for women, for under your sleepwear:
 
 [[pick:B0DWSS3Q5K]]
 
-## Clothes for the day and the aarti
+## What to wear in Rishikesh: the day and the evening aarti
 
 - **Layers:** a T-shirt or shirt for sunny afternoons, a sweater or fleece, and a warm jacket for the evening aarti at Triveni Ghat or Parmarth Niketan. It gets cold fast after sunset, around 5:30 PM in winter.
 - **A morning safari in Rajaji** or a sunrise at Kunjapuri means your warmest jacket and a cap: it's much colder in an open jeep or up on the hill.
@@ -136,6 +138,9 @@ Single-use plastic items such as plates, cups and straws have been banned across
 
 ## What to pack for women
 
+What women wear in Rishikesh: loose clothes that cover shoulders and knees, and a stole for temples and the aarti.
+
+
 - Three or four tops or kurtas, some full-sleeved, and leggings or loose trousers
 - A sweater or cardigan and a warm jacket
 - Quick-dry clothes for rafting, and a full change for after
@@ -145,6 +150,9 @@ Single-use plastic items such as plates, cups and straws have been banned across
 - Read [travel essentials for women](travel-essentials-for-women.html) and [solo female travel in India](solo-female-travel-india.html)
 
 ## What to pack for men
+
+What men wear in Rishikesh: T-shirts and long trousers or track pants; keep shorts for rafting, not temples.
+
 
 - Three or four T-shirts or shirts, some full-sleeved
 - Two pairs of trousers (shorts are fine for rafting, not for temples)
@@ -223,6 +231,18 @@ Yes, in December and January. Nights can drop close to 5 °C by the river. Take 
 ### Do I need a heavy jacket for Rishikesh?
 
 Not a snow jacket, but a warm one for the evening aarti, early starts and camps. A puffer or quilted jacket over a sweater is enough for most people.
+
+### What should I wear in Rishikesh in January?
+
+Layers: a T-shirt or shirt for the afternoon, a sweater or fleece, and a warm jacket for the morning and the evening aarti. January is the coldest and wettest winter month, about 20 °C by day and 7 °C at night on IMD's Dehradun averages, so add a light rain layer.
+
+### What should I wear in Rishikesh in February?
+
+Much the same as January, but a little warmer: about 23 °C by day and 9 °C at night at Dehradun. Keep a warm jacket for the evening and for a camp night, and a light rain layer.
+
+### What should men wear in Rishikesh?
+
+T-shirts and shirts, long trousers or track pants, a sweater and a warm jacket, and quick-dry shorts for rafting only. Cover your knees at temples: Neelkanth Mahadev asks visitors not to come in shorts.
 
 ## Sources
 

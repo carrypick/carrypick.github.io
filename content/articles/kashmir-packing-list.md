@@ -1,14 +1,16 @@
 ---
-seo_title: Kashmir packing list for winter (2026–27): snow clothes
-title: Kashmir packing list for winter: what to pack for Srinagar, Gulmarg and Pahalgam
-description: A Kashmir packing list for December, January and February: IMD temperatures for Srinagar, Pahalgam and Gulmarg, how to layer for Chillai Kalan, thermals, a warm jacket, waterproof shoes and gloves, woollen socks, sunglasses, a postpaid SIM, a power bank, what to wear at shrines, a 7-day list, and lists for men, women and kids.
+seo_title: Kashmir trip packing list (free PDF): what to carry in winter
+title: Kashmir trip packing list: what to carry for Srinagar, Gulmarg and Pahalgam in winter, with a free PDF
+description: A Kashmir trip packing list with a free printable PDF: what to carry and wear in December, January and February (IMD temperatures for Srinagar, Pahalgam and Gulmarg), thermals, a down jacket, waterproof boots and gloves, a postpaid SIM, a bag packing list, a 7-day list, and lists for women, men and kids.
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-02
 category: travel-gear
 photo: pahalgam-snow-pines
 feature_until: 2027-02-28
 ---
 Kashmir in winter is properly cold. Chillai Kalan, the 40 coldest days, runs from 21 December to the end of January, and IMD's averages put Gulmarg at about −8 °C at night in January. Srinagar is milder but still below freezing at night. This list covers what to wear for the snow, what to carry for the phone and the cold, what to wear at shrines, and which bag to take, for a 5- to 7-day trip to Srinagar, Gulmarg, Pahalgam and Sonamarg.
+
+**In short:** for a Kashmir trip in winter, carry two or three thermal sets, a thick sweater or fleece, a down or heavy puffer jacket, warm and waterproof trousers, waterproof gloves and boots, a woollen cap, woollen socks, sunglasses, a postpaid SIM and a power bank. Gulmarg's January nights average about −8 °C on IMD's figures. There's a free printable checklist (PDF) to tick off as you pack.
 
 Want to tick things off as you pack? Use our [winter hill trip checklist](../packing/hills.html), or make a list for your dates, kids and all, with the [packing list maker](../tools/packing-list-maker.html). Still planning? Read [Kashmir in December](../trips/kashmir-in-december.html), [Kashmir in January](../trips/kashmir-in-january.html) and our Gulmarg guides for [December](../trips/gulmarg-in-december.html) and [January](../trips/gulmarg-in-january.html).
 
@@ -50,7 +52,9 @@ If you pack only these, you'll be fine:
 10. A **postpaid** SIM, a power bank and a small torch
 11. Your photo ID, hotel bookings, gondola tickets and some cash
 
-## How to layer for Chillai Kalan
+## What to wear in Kashmir in December and January
+
+Chillai Kalan, the coldest 40 days, runs from 21 December to the end of January. Wear layers in this order:
 
 1. **Next to your skin:** thermals, top and bottom. Take a spare set.
 2. **Middle:** a thick sweater or fleece, or two thin ones.
@@ -148,6 +152,9 @@ At Hazratbal, Jamia Masjid and other shrines, dress modestly, with arms and legs
 
 ## What to pack for women
 
+What ladies wear in Kashmir in December: warm layers under a long jacket, with a stole for shrines.
+
+
 - Two or three thermal sets, and leggings to wear under trousers or kurtas
 - Two sweaters or fleeces, and a long, warm jacket or down jacket with a hood
 - Warm trousers, and waterproof trousers or a rented snow coat
@@ -192,7 +199,7 @@ Kids' winter jacket and thermals:
 - A stole or scarf, sunglasses, sunscreen, lip balm and moisturiser
 - Postpaid SIM, power bank, torch, charger, ID, cash and your medicines
 
-## Which bag to take
+## Kashmir trip bag packing list: which bag to take
 
 - **5 to 7 days:** a medium trolley or a big duffle, plus a day backpack. Winter clothes are bulky.
 - **Wear your jacket and boots on the flight or train.** They don't count towards your bag's weight.
@@ -241,6 +248,22 @@ For Gulmarg, Pahalgam and Sonamarg in December and January, a down or heavy puff
 ### How many clothes should I pack for a 7-day Kashmir trip?
 
 Three thermal sets, two sweaters, one warm jacket, two pairs of warm trousers and one waterproof pair, four tops and nine pairs of socks. See the 7-day list above.
+
+### What to carry for a Kashmir trip?
+
+Thermals, a thick sweater or fleece, a down or heavy puffer jacket, warm and waterproof trousers, waterproof gloves and boots, a woollen cap, woollen socks, sunglasses, sunscreen, lip balm, a postpaid SIM, a power bank, a torch, your ID, cash and your medicines.
+
+### Is there a Kashmir trip packing list PDF?
+
+Yes. Our [free printable Kashmir checklist (PDF)](../printables/kashmir-packing-checklist.pdf) is one A4 page with tick boxes, made from this list. No sign-up.
+
+### What should ladies wear in Kashmir in December?
+
+Thermals and leggings under warm trousers or a kurta, a thick sweater, and a long down or puffer jacket with a hood. Add a woollen cap, waterproof gloves, woollen socks and waterproof boots, and carry a stole to cover your head at shrines. A pheran, bought in Srinagar, goes over everything.
+
+### Is December a good time to visit Kashmir?
+
+Yes, if you want the cold and a chance of snow. December is a little milder than January: IMD's averages for Srinagar are about 10 °C by day and −1 °C at night. Snow is more likely in January, and heavy snow can close the airport or the highway for a day or two. See [Kashmir in December](../trips/kashmir-in-december.html).
 
 ## Sources
 

@@ -1,13 +1,15 @@
 ---
-seo_title: Nepal packing list from India (2026): documents, currency
-title: Nepal packing list: things to carry for a trip from India
-description: What to carry for Nepal from India: passport or original voter ID (Aadhaar isn't accepted by air), the ₹25,000 limit on ₹200 and ₹500 notes, what to wear in November, December and January, temple dress at Pashupatinath, plugs and bag limits on Buddha Air and other airlines.
+seo_title: Nepal trip packing list from India: documents, money, clothes
+title: Nepal trip packing list: things to carry for Nepal from India
+description: A Nepal trip packing list from India: passport or original voter ID (Aadhaar isn't accepted by air), the ₹25,000 limit on ₹200 and ₹500 notes, what to wear in Nepal in October, November, December and January, a female packing list, temple dress at Pashupatinath, plugs and bag limits on Buddha Air and other airlines.
 date: 2026-11-19
-updated: 2026-11-21
+updated: 2026-12-02
 category: travel-gear
 photo: nepal-boudhanath
 ---
 Nepal is easy for Indians: no visa, and Indian rupees work in many places. But two things catch people out. Only two IDs are accepted on flights, and Indian notes above ₹100 have a limit. This list tells you what documents to carry, what to wear, and which bag to take, for a trip from India.
+
+**In short:** for a Nepal trip from India, carry your passport or original voter ID (Aadhaar isn't accepted for flights), no more than ₹25,000 in ₹200 and ₹500 notes, thermals and a warm jacket for December and January nights, long trousers or skirts for temples, walking shoes that slip off easily and a power bank in your cabin bag.
 
 Want to tick things off as you pack? Use our [checklist for trips abroad](../packing/abroad.html) and the [hill trip checklist](../packing/hills.html). For how to layer winter clothes, see [what to wear on a winter hill trip](winter-clothes-for-hill-trips.html). Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html). Going in winter? See our [Nepal in December and January guide](../trips/nepal-in-december.html) for the weather, festivals, a 6-day plan and trekking rules.
 
@@ -151,7 +153,10 @@ A light 25 litre daypack:
 
 Want a hard case or a smaller pouch instead? Compare five in our [gadget organiser guide](gadget-organiser.html).
 
-## What to pack for women
+## Female packing list for Nepal
+
+What to wear in Nepal as a woman: long trousers or skirts and tops that cover your shoulders, with a shawl for temples and cold evenings.
+
 
 - Thermal top and lower for December and January
 - Two or three full-sleeve tops, and a sweater or fleece
@@ -227,7 +232,7 @@ Not sure about an item on the flight? Search our [can I carry it on a flight?](.
 
 - **Annapurna Conservation Area** entry costs NPR 1,000 for SAARC nationals (including Indians), says the permit office of Nepal's National Trust for Nature Conservation.
 - **Since April 2023, Nepal asks foreign trekkers** to trek with a licensed guide in many areas. Rules for Indians on guides and TIMS cards have changed more than once, so ask a registered trekking agency or the Nepal Tourism Board before you book.
-- **Pack for the trek separately.** It's far colder up high than in Kathmandu.
+- **Pack for the trek separately.** It's far colder up high than in Kathmandu. Your trekking agency will give you a gear list: on top of this list it usually means a down jacket, a sleeping bag, trekking boots you've already walked in, and a rain shell.
 
 ## Coming back to India
 
@@ -276,11 +281,21 @@ No. Nepal uses 230 V and the same round-pin plugs as India (types C, D and M), s
 
 A 5 kg cabin bag of up to 55 x 40 x 20 cm, and 15 to 25 kg of checked baggage, depending on your fare. This covers its flights from Varanasi and Kolkata and its flights inside Nepal.
 
+### What should a woman wear in Nepal?
+
+Long trousers, long skirts or kurtas, and tops that cover your shoulders, with a shawl or stole for temples and cold evenings. Add thermals, a warm jacket, a cap and gloves from December to January, and walking shoes that slip off easily at temples.
+
+### What to pack for Nepal in October or November?
+
+Light layers for warm, sunny days, and a sweater and light jacket for the evenings. In November, Kathmandu averages about 24 °C by day and 8 °C at night (DHM). Carry your passport or voter ID, and pack a warm jacket if you go to Nagarkot or Sarangkot for sunrise.
+
 ## Related guides
 
 - [Travel adapter by country](travel-adapter-by-country.html)
 - [Toiletry bags for travel](toiletry-bag-for-travel.html)
 
 ## Sources
+
+Checked again on 2 Dec 2026: the [Embassy of India in Kathmandu](https://indembkathmandu.gov.in/valid-travel-documents) still lists only a valid Indian passport or an original voter ID with photo for flights between India and Nepal (downloaded or printed voter IDs, Aadhaar, PAN and driving licences are not accepted).
 
 Checked on 19 Nov 2026: the [Embassy of India in Kathmandu](https://indembkathmandu.gov.in/valid-travel-documents) (valid documents, page updated 19 Nov 2026); India's Ministry of Home Affairs [policy on travel to Nepal and Bhutan](https://www.mha.gov.in/sites/default/files/AnnexIGeneralpolicy_20082020.pdf) (children and older travellers); Nepal Rastra Bank's cash notice as reported by [ShareSansar, July 2026](https://www.sharesansar.com/index.php/newsdetail/nrb-reissues-guidelines-on-bringing-foreign-currency-cash-into-and-out-of-nepal-2026-07-24) (₹25,000 limit, US$5,000 declaration); Nepal Tourism Board [customs formalities](https://trade.ntb.gov.np/travel-essentials/custom-formalities) (duty-free and antiques); [Pashupati Area Development Trust](https://www.pashupati.org.np/?p=135) (entry, dress, shoes, photos, drones); [Buddha Air baggage](https://www.buddhaair.com/detail/baggage); IndiGo, Air India and Air India Express limits from our [international baggage rules](../baggage/international.html); NTNC [e-permit portal](https://epermit.ntnc.org.np/) (Annapurna fee); DHM climate averages as tabled on Wikipedia for [Kathmandu](https://en.wikipedia.org/wiki/Kathmandu) and [Pokhara](https://en.wikipedia.org/wiki/Pokhara); plugs from the [CIA World Factbook travel facts](https://www.cia.gov/the-world-factbook/). Rules change, so check before you travel.

@@ -1,14 +1,16 @@
 ---
-seo_title: Kerala packing list (2026–27): what to pack and wear
-title: Kerala packing list: what to pack and wear for Kochi, Munnar, Alleppey and the beaches
-description: A Kerala packing list for November to February: IMD temperatures for Kochi and the coast, cold mornings in Munnar, light cotton for the heat, a warm layer for the hills, mosquito repellent for the backwaters, a waterproof phone pouch, temple dress rules from the Padmanabhaswamy temple, a 7-day list, and lists for women, men and kids.
+seo_title: Kerala trip packing list (free PDF): what to pack and wear
+title: Kerala trip packing list: what to pack and wear for Kochi, Munnar, Alleppey and the beaches, with a free PDF
+description: A Kerala trip packing list with a free printable PDF: what to pack and wear from November to February (IMD temperatures for Kochi and the coast), light cotton, a warm layer for Munnar, mosquito repellent, a waterproof phone pouch, temple dress rules, a bag packing list, a 7-day list, and lists for women, men and kids.
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-02
 category: travel-gear
 photo: kerala-houseboat
 feature_until: 2027-02-28
 ---
 A Kerala trip usually means two climates. The coast, from Kochi to Alleppey, Kumarakom, Varkala and Kovalam, is hot and humid by day, around 32 °C even in January. Up in Munnar and Thekkady the mornings are misty and cold, and some tea valleys touch 0 °C. So you pack light cotton for most of the trip, one real warm layer for the hills, good sun care and mosquito repellent. This list covers a 5- to 7-day trip from November to February.
+
+**In short:** for a Kerala trip, pack light cotton or linen for the coast, one warm jacket or fleece for Munnar, long loose clothes for temples, sunscreen, sunglasses, mosquito repellent, a waterproof phone pouch, sandals and walking shoes. The coast is about 32 °C by day all winter on IMD's averages. There's a free printable checklist (PDF) to tick off as you pack.
 
 Want to tick things off as you pack? Use our [one-week trip checklist](../packing/index.html), or make a list for your dates, kids and all, with the [packing list maker](../tools/packing-list-maker.html). Still planning? Read our [Kerala winter trip guide](../trips/kerala.html), [Kerala in January](../trips/kerala-in-january.html) and [Munnar in December](../trips/munnar-in-december.html).
 
@@ -49,14 +51,14 @@ If you pack only these, you'll be fine:
 9. A cloth bag and a refillable bottle: Kerala has banned single-use plastic
 10. A power bank, your photo ID, bookings and some cash
 
-## Clothes for the coast and the backwaters
+## What to wear in Kerala: the coast and the backwaters
 
 - **Loose cotton or linen,** in light colours. Synthetics feel sticky in the humidity.
 - **Full-sleeved tops and long trousers or skirts** for evenings on a houseboat: they also keep mosquitoes off.
 - **Swimwear for the beach,** and a cover-up for walking back. Varkala's cliff paths and Kovalam's town are not beachwear places.
 - **Swim only in the flagged areas near lifeguards** at Kovalam and Varkala. Our [Kerala guide](../trips/kerala.html#beaches-varkala-and-kovalam) has the beach safety rules.
 
-## Clothes for Munnar and Thekkady
+## What to wear in Munnar and Thekkady
 
 - **A full-sleeve top or thermal, a sweater or fleece, and a warm jacket** for evenings and early mornings.
 - **For a sunrise at Top Station or frost at dawn:** your warmest jacket, a woollen cap, gloves and a muffler.
@@ -132,6 +134,9 @@ Kerala has banned single-use plastic and plastic carry bags since 2020, and Munn
 
 ## What to pack for women
 
+What to wear in Kerala as a woman: loose cotton that covers your shoulders, and a stole for temples.
+
+
 - Five or six loose cotton kurtas, tops or dresses, and light trousers, palazzos or long skirts
 - Leggings and a cardigan or warm jacket for Munnar
 - A stole or dupatta for temples and churches
@@ -173,7 +178,7 @@ Kerala has banned single-use plastic and plastic carry bags since 2020, and Munn
 - Waterproof phone pouch, power bank, charger, steel bottle, cloth bag
 - ID, cash, bookings and your medicines
 
-## Which bag to take
+## Kerala trip bag packing list: which bag to take
 
 - **5 to 7 days, flying:** a cabin trolley is enough for light cotton. Wear your jacket on the flight, and check your fare's cabin bag on our [domestic baggage rules](../baggage/index.html) page.
 - **Houseboats and homestays** have little space. A soft duffle or backpack is easier to carry on and off boats than a big hard trolley.
@@ -224,6 +229,18 @@ Yes, for the backwaters, houseboat evenings and Kochi after sunset. Wear long sl
 ### How many clothes should I pack for 7 days in Kerala?
 
 Six light tops, three trousers or skirts, one temple outfit, one warm layer and a jacket for Munnar, a swimsuit, sandals and walking shoes. See the 7-day list above.
+
+### Is there a Kerala trip packing list PDF?
+
+Yes. Our [free printable Kerala checklist (PDF)](../printables/kerala-packing-checklist.pdf) is one A4 page with tick boxes, made from this list. No sign-up.
+
+### What should I pack for a Kerala trip in November?
+
+The same light cotton clothes, plus a rain poncho or a small umbrella: November and early December can still bring showers. Add a warm layer if you go up to Munnar or Thekkady, where mornings are cold.
+
+### What things should a female carry for a Kerala trip?
+
+Loose cotton kurtas, tops or dresses, light trousers or long skirts, a stole or dupatta for temples, a saree or half-saree if you'll visit the Padmanabhaswamy Temple, swimwear with a cover-up, a cardigan or jacket for Munnar, sunscreen, mosquito repellent, sandals and walking shoes, and a crossbody bag that zips shut.
 
 ## Sources
 

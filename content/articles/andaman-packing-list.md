@@ -1,13 +1,16 @@
 ---
-seo_title: Andaman packing list (2026): what to pack and wear
-title: Andaman packing list: what to pack and wear for Andaman
-description: What to pack for Andaman: light clothes and dresses, swimwear, rain gear for December, shoes that can get wet, a waterproof pouch for ferries, bag limits on flights and ferries, what to wear on a honeymoon and what you can't bring back.
+seo_title: Andaman trip packing list (2026): what to carry and wear
+title: Andaman trip packing list: what to carry and what to wear in Andaman
+description: What to carry for an Andaman trip: light clothes and dresses, what to wear for women, men and a honeymoon, swimwear, rain gear for December, shoes that can get wet, a waterproof pouch for ferries, bag limits on flights and ferries, and what you can't bring back.
 date: 2026-11-18
+updated: 2026-12-02
 category: travel-gear
 photo: andaman-havelock
 feature_until: 2027-02-28
 ---
 Andaman is warm all year, at about 30 °C in the day, and humid. December can still bring showers, and you'll spend hours on ferries and boats. So pack light clothes, good sun care, something for the rain and a waterproof pouch. This list tells you what to pack and why.
+
+**In short:** for an Andaman trip, pack light cotton clothes, swimwear with a cover-up, a long-sleeved top, a light rain jacket for December, floaters or sandals, sunscreen, sunglasses, a hat, a waterproof phone pouch and your photo ID for ferries. You don't need woollens: nights stay at about 24 °C.
 
 Want to tick things off as you pack? Use our [beach trip checklist](../packing/index.html#beach). Still planning? Read our [Andaman in December guide](../trips/andaman-in-december.html) for ferries, permits and things to do. Travelling with kids or a baby, or need it for your exact dates? Make your own list with the [packing list maker](../tools/packing-list-maker.html).
 
@@ -64,7 +67,7 @@ If you pack only these, you'll be fine:
 - **Clothes that dry fast.** December showers are common, and wet clothes stay wet in the humidity.
 - **One nicer outfit** for a dinner or the Cellular Jail light and sound show in the evening.
 
-## What to wear in Andaman in December
+## What to wear in Andaman in December and January
 
 December is warm, with days at about 30–31 °C, but it rains more than in January or February. On top of the usual summer clothes, add:
 
@@ -73,7 +76,9 @@ December is warm, with days at about 30–31 °C, but it rains more than in Janu
 - sandals or floaters, not canvas shoes, which stay wet
 - a zip bag or dry bag for your phone, ID and tickets on the ferry
 
-## Andaman trip dresses for women
+**In January** it's just as warm but much drier (usual rain about 46 mm, against about 113 mm in December), so one light rain layer is enough.
+
+## What to wear in Andaman for women: trip dresses
 
 - Three or four cotton dresses: midi or maxi dresses are cool and look good in beach photos
 - Shorts or skirts with light tops, and one pair of loose trousers
@@ -85,7 +90,7 @@ December is warm, with days at about 30–31 °C, but it rains more than in Janu
 
 [[pick:B0F5GS19M1]]
 
-## What to pack for men
+## What to wear in Andaman for men
 
 - Shorts and T-shirts, plus one or two cotton shirts
 - Swim shorts, and a quick-dry T-shirt for snorkelling
@@ -238,11 +243,25 @@ No. Andaman Tourism says touching, stepping on or collecting coral and seashells
 
 No. Nights stay at about 24–26 °C in December, according to IMD. One light layer for the flight and AC rooms is enough.
 
+### What to take for an Andaman trip?
+
+Light cotton clothes, swimwear and a cover-up, one long-sleeved top and light trousers, a rain jacket or poncho in December, floaters and flip-flops, sunscreen, sunglasses, a hat, mosquito repellent, a waterproof phone pouch, a power bank, your original photo ID and some cash.
+
+### What should men wear in Andaman?
+
+Shorts and T-shirts, one or two cotton shirts, swim shorts, a quick-dry T-shirt for snorkelling, one pair of light trousers for evenings, floaters or strap sandals, a cap and sunglasses.
+
+### What should I wear in Andaman in January?
+
+The same light summer clothes as in December, with days at about 30–31 °C and nights at about 24–25 °C. January is much drier, so one light rain layer is enough.
+
 ## Related guides
 
 - [Packing cubes](packing-cubes.html)
 - [Toiletry bags for travel](toiletry-bag-for-travel.html)
 
 ## Sources
+
+Checked again on 2 Dec 2026: the January rain and temperature figures are the same IMD Port Blair numbers as in the table above. Andaman Tourism's site didn't load for us today (certificate error), so permit rules are as last checked: check the official site before you go.
 
 Checked on 18 Nov 2026: Andaman and Nicobar Tourism's pages on [how to reach](https://tourism.andamannicobar.gov.in/how-to-reach.php), [Radhanagar Beach](https://tourism.andamannicobar.gov.in/beach_details.php?data=m7rNMKmnKOazwJrwSBR8DHHa-LOdTbrYx-RcjOn3SGalGML9jHr9bPd0) (towels, food, sunset, drones and swimming safety), [Jolly Buoy](https://tourism.andamannicobar.gov.in/islands_details.php?data=EjnVAahGhAMP7UBY9Y58jE99qMrmuiJNuymtY4EvVtaW-3TjIYFG6F8) (plastic, visitor limit) and [Wandoor](https://tourism.andamannicobar.gov.in/beach_details.php?data=JPh_h5mUZryTsUdYutZnD2UYmZQhFkw77rrktLHvTDZ7PfKYjljHG2s); the [Directorate of Shipping Services ticket terms](https://dss.andamannicobar.gov.in/ShipETicketingWeb/terms-and-conditions.jsp) (ID, reporting time and ferry baggage); Port Blair weather from IMD's station, published by the A&N statistics department ([2016–19](https://ecostat.andamannicobar.gov.in/basicstatPDF2018_19/2.Climate.pdf), [2021–23](https://ecostat.andamannicobar.gov.in/2023/WeatherReportPB3years.pdf)), and usual rain from the [WMO normals for Port Blair](https://ds.data.jma.go.jp/gmd/tcc/tcc/products/climate/normal/parts/NrmMonth_e.php?stn=43333); and the [American Academy of Dermatology](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen). Permits, coral rules and the ban on filming tribes come from our [Andaman in December guide](../trips/andaman-in-december.html), with its sources. Baggage rules come from our airline pages, checked against each airline's website, and flight rules from our [can I carry it on a flight?](../baggage/can-i-carry.html) list. Rules change, so check before you travel.
