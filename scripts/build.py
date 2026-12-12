@@ -1,11 +1,10 @@
 """Build the static website into docs/ from data/ and content/.
 
 Run:  python3 scripts/build.py
-Amazon rules built in: disclosure on every page, no prices, no ratings,
-no product images, no auto-redirects, a commission line at the top of every page and rel="sponsored" on buy links.
-Free stock photos (data/photos.json) only illustrate guides, categories and
-the home page; pick pages and product cards never show them. Instead each pick
-shows our own drawing, made from its listed size and details (scripts/pick_art.py).
+Amazon rules built in: disclosure on every page, no prices or ratings,
+no auto-redirects, a commission line at the top of every page and rel="sponsored" on buy links.
+Product images are loaded at runtime from the Amazon Creators API image worker;
+the build contains only ASINs and our own drawings as fallbacks.
 """
 
 import json
@@ -14,7 +13,7 @@ import shutil
 import sys
 import urllib.parse
 from datetime import date, datetime, timedelta
-from html import escape as e
+from html import escape as e, unescape
 
 import bag_weight
 import carry_on_guide
@@ -57,6 +56,7 @@ PHOTOS = {}    # filled by build() from data/photos.json
 DIAGRAMS = {}  # filled by build() from scripts/diagrams.py
 PICK_ART = {}  # ASIN -> (svg, alt), our drawing of each pick, filled by build() from scripts/pick_art.py
 PICK_ART_DIR = STATIC_DIR / "picks"  # share images of the drawings, made by scripts/make_pick_images.py
+AMAZON_IMAGES_ENABLED = False  # real product images load from the expiring Creators API image worker
 TOOLS = []     # travel tool pages, filled by build(): (path, short name, eyebrow, title, text, link text, icon, tint, photo)
 SUB_COUNTS = {}  # (category, subcategory) -> number of picks, filled by build()
 SUB_PAGE_MIN = 3  # a subcategory gets its own page only with this many picks (no thin pages)
@@ -249,7 +249,7 @@ def nav_menus(cfg, p):
              if TRIPS_DIR.exists() and (f is None or (TRIPS_DIR / f).exists())]
     tools = [(t[0], t[1]) for t in TOOLS]
     gift = "tools/gift-finder.html" if any(t[0] == "tools/gift-finder.html" for t in TOOLS) else None
-    plain = ([(gift, "Gifts")] if gift else []) + [("baggage/index.html", "Baggage rules"), ("guides/index.html", "Guides")]
+    plain = ([(gift, "Gifts")] if gift else []) + [("baggage/index.html", "Baggage rules"), ("guides/index.html", "Guides"), ("search.html", "Search")]
 
     def links(items, cls="nav-list"):
         return '<ul class="%s">%s</ul>' % (cls, "".join('<li><a href="%s%s">%s</a></li>' % (p, h, e(l)) for h, l in items))
@@ -453,8 +453,9 @@ def page(cfg, title, description, body, depth, path, schema=None, og_type="websi
   </div>
 </header>
 <p class="disclosure-bar"><span class="wrap">We may earn a commission when you buy through links on this site. <span class="notranslate">{DISCLOSURE}</span></span></p>
-<script>window.CARRYPICK_TAGS = {json.dumps(cfg.get("channel_tags", {}))};</script>
+<script>window.CARRYPICK_TAGS = {json.dumps(cfg.get("channel_tags", {}))}; window.CARRYPICK_AMAZON_IMAGE_API = {json.dumps(cfg.get("amazon_images_api", ""))};</script>
 <script src="{p}assets/site.js" defer></script>
+<script src="{p}assets/amazon-images.js" defer></script>
 <main>
 {body}
 </main>
@@ -606,22 +607,40 @@ def cover_alt(deal):
 
 
 def pick_img(deal, p, eager=False, drawing=False):
-    """Our own drawing of a pick, or for a book its real front cover (from the publisher's shop or Open Library,
-    never from Amazon). drawing=True always gives the drawing. Width and height stop the layout from jumping."""
+    """A product illustration fallback, replaced at runtime by an expiring Amazon image when configured."""
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
+    src = f'{p}assets/picks/{deal["asin"]}.svg'
     if deal.get("cover") and not drawing:
-        return (f'<img class="cover-img" src="{p}assets/{deal["cover"]["src"]}" width="{pick_art.W}" height="{pick_art.H}" '
-                f'alt="{e(cover_alt(deal))}" {load}>')
-    return (f'<img src="{p}assets/picks/{deal["asin"]}.svg" width="{pick_art.W}" height="{pick_art.H}" '
-            f'alt="{e(PICK_ART[deal["asin"]][1])}" {load}>')
+        src = f'{p}assets/{deal["cover"]["src"]}'
+        cls, alt = ' class="cover-img"', cover_alt(deal)
+    else:
+        cls, alt = '', PICK_ART[deal["asin"]][1]
+    live = (f' data-amazon-image="{e(deal["asin"])}" data-image-alt="Product photo of {e(deal["title"])}"'
+            if AMAZON_IMAGES_ENABLED and (not drawing or not deal.get("cover")) else '')
+    return (f'<img{cls} src="{src}" width="{pick_art.W}" height="{pick_art.H}" '
+            f'alt="{e(alt)}"{live} {load}>')
 
 
-def cover_figure(d):
+def product_image_href(cfg, deal, p):
+    """Amazon images link to their matching Amazon detail page; illustrations link to our pick page."""
+    return (amazon_link(deal["asin"], cfg["amazon_tag"]) if cfg.get("amazon_images_api")
+            else f'{p}picks/{deal["asin"]}.html')
+
+
+def product_image_link(cfg, deal, p, image):
+    if not cfg.get("amazon_images_api"):
+        return image
+    return (f'<a class="amazon-image-link" href="{e(amazon_link(deal["asin"], cfg["amazon_tag"]))}" '
+            f'{BUY_ATTRS}>{image}</a>')
+
+
+def cover_figure(d, cfg):
     """A book's front cover on its pick page, with where the image comes from."""
     c = d.get("cover")
     if not c:
         return ""
-    return (f'<figure class="pick-cover"><div class="art tint-{d["category"]}">{pick_img(d, "../", eager=True)}</div>'
+    image = product_image_link(cfg, d, "../", pick_img(d, "../", eager=True))
+    return (f'<figure class="pick-cover"><div class="art tint-{d["category"]}">{image}</div>'
             f'<figcaption>Front cover. Image: <a href="{e(c["credit_url"])}" rel="nofollow noopener" target="_blank">{e(c["credit"])}</a>. '
             f'Covers can change between printings.</figcaption></figure>\n  ')
 
@@ -729,8 +748,10 @@ def card(cfg, deal, p, deal_only=False):
     brand = f'<p class="brand-name">{e(deal["brand"])}</p>' if deal.get("brand") else ""
     feats = "".join("<li>%s%s</li>" % (icon("check", "icon icon-check"), e(h)) for h in deal["highlights"][:2])
     hide = f' data-deal-seen="{fresh_deal(deal).isoformat()}" hidden' if deal_only else ""
+    image_href = product_image_href(cfg, deal, p)
+    image_rel = BUY_ATTRS if cfg.get("amazon_images_api") else 'tabindex="-1" aria-hidden="true"'
     return f"""<article class="card"{hide}>
-  <a class="card-media" href="{href}" tabindex="-1" aria-hidden="true"><span class="art tint-{deal['category']}">{pick_img(deal, p)}</span>{badge}{deal_badge(deal)}</a>
+  <a class="card-media" href="{e(image_href)}" {image_rel}><span class="art tint-{deal['category']}">{pick_img(deal, p)}</span>{badge}{deal_badge(deal)}</a>
   <div class="card-body">
     {brand}
     <h3><a href="{href}">{e(deal['title'])}</a></h3>
@@ -748,7 +769,7 @@ def inline_pick(cfg, deal, p):
     items = "".join("<li>%s%s</li>" % (icon("check", "icon icon-check"), e(h)) for h in deal["highlights"][:3])
     brand = f'<p class="brand-name">{e(deal["brand"])}</p>' if deal.get("brand") else ""
     return f"""<aside class="inline-pick">
-  <a class="art inline-art tint-{deal['category']}" href="{p}picks/{deal['asin']}.html" tabindex="-1" aria-hidden="true">{pick_img(deal, p)}</a>
+  <a class="art inline-art tint-{deal['category']}" href="{e(product_image_href(cfg, deal, p))}" {BUY_ATTRS if cfg.get('amazon_images_api') else 'tabindex="-1" aria-hidden="true"'}>{pick_img(deal, p)}</a>
   <div class="inline-body">
     {deal_badge(deal, "deal-badge deal-inline")}
     {brand}
@@ -785,7 +806,7 @@ def top_picks(cfg, rows, p, title=TOP_PICKS_TITLE, more=""):
     if not rows:
         return ""
     items = "".join(f"""<li class="tp">
-  <a class="tp-art art tint-{d['category']}" href="{p}picks/{d['asin']}.html" tabindex="-1" aria-hidden="true">{pick_img(d, p)}</a>
+  <a class="tp-art art tint-{d['category']}" href="{e(product_image_href(cfg, d, p))}" {BUY_ATTRS if cfg.get('amazon_images_api') else 'tabindex="-1" aria-hidden="true"'}>{pick_img(d, p)}</a>
   <div class="tp-body">
     <p class="tp-label">{e(label)}</p>
     <h3 class="tp-title"><a href="{p}picks/{d['asin']}.html">{e(d['title'])}</a></h3>
@@ -3204,10 +3225,9 @@ def build_size_chart(cfg, deals_by_asin, airlines, pages, lastmod, intl=None):
                           ("checker.html", "Check your own bag against every airline")],
                          "Found your size? Pick a bag", "See the bags we picked for that size, with each one's listed size, weight and the airlines it fits.")
     size_fig = diagram_figure("luggage-sizes", "../") if "luggage-sizes" in DIAGRAMS else ""
-    title = "Suitcase and trolley bag sizes: small, medium and large in cm and inches"
-    seo = "Suitcase sizes and trolley size chart: small, medium, large in cm & inches"
-    desc = ("Suitcase sizes in cm and inches: small (cabin) about 55 cm, medium 65–69 cm, large 75–79 cm. Each trolley size with "
-            "litres, kg, airline limits and which one you need.")
+    title = "Trolley bag sizes in cm: suitcase size chart"
+    seo = "Trolley bag sizes in cm: suitcase size chart"
+    desc = ("Compare small, medium and large suitcase sizes in cm and inches, with trolley dimensions, litres, weights and airline cabin limits.")
     inner = f"""<nav class="crumbs"><a href="../index.html">Home</a><span>/</span><a href="index.html">Baggage rules</a><span>/</span>Size chart</nav>
       <h1>{e(title)}</h1>
       <p class="muted small">Updated {fmt_date(updated)}</p>"""
@@ -3788,9 +3808,33 @@ def write(path, html):
     return path
 
 
+def write_search_index(paths):
+    """Build a small client-side index from the visible main content of indexable pages."""
+    rows = []
+    for path in paths:
+        if path == "404.html" or path in NOINDEXED:
+            continue
+        text = (DOCS / path).read_text(encoding="utf-8")
+        robots = re.search(r'<meta name="robots" content="([^"]+)"', text)
+        if robots and "noindex" in robots.group(1).lower():
+            continue
+        title = re.search(r"<title>(.*?)</title>", text, re.S)
+        description = re.search(r'<meta name="description" content="([^"]*)"', text)
+        main = re.search(r"<main>(.*?)</main>", text, re.S)
+        if not title or not main:
+            continue
+        content = re.sub(r"<(script|style|svg)\b[^>]*>.*?</\1\s*>", " ", main.group(1), flags=re.I | re.S)
+        content = re.sub(r"<[^>]+>", " ", content)
+        content = " ".join(unescape(content).split())[:3000]
+        rows.append({"path": path, "title": unescape(title.group(1)),
+                     "description": unescape(description.group(1)) if description else "", "text": content})
+    (DOCS / "search-index.json").write_text(json.dumps(rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def build():
-    global GLOBAL
+    global GLOBAL, AMAZON_IMAGES_ENABLED
     cfg = load_config()
+    AMAZON_IMAGES_ENABLED = bool(cfg.get("amazon_images_api"))
     deals = load_deals()
     GLOBAL = check_amazon_global(cfg)
     for d in deals:
@@ -3838,6 +3882,7 @@ def build():
                 continue
             shutil.rmtree(child) if child.is_dir() else child.unlink()
     DOCS.mkdir(exist_ok=True)
+    (DOCS / "amazon-asins.json").write_text(json.dumps([d["asin"] for d in deals]), encoding="utf-8")
     printed = printables.build()
     if printed:
         print("Printed %d checklist PDF(s): %s" % (len(printed), ", ".join(printed)))
@@ -4247,9 +4292,10 @@ def build():
 <p>Its listed size is {" x ".join(num(x) for x in dims)} cm, {num(sum(dims))} cm in total. Here's how that compares with each airline's cabin limit.</p>
 <table class="specs">{fit_rows}</table>
 <p class="small"><a href="../baggage/checker.html?bag={d['asin']}">Open it in the cabin bag checker</a> to add its packed weight. Always check your airline before you fly.</p></section>"""
-        drawing_fig = (f'<figure class="pick-art"><div class="art tint-{d["category"]}">{pick_img(d, "../", eager=not d.get("cover"), drawing=True)}</div>'
+        drawing_image = product_image_link(cfg, d, "../", pick_img(d, "../", eager=not d.get("cover"), drawing=True))
+        drawing_fig = (f'<figure class="pick-art"><div class="art tint-{d["category"]}">{drawing_image}</div>'
                        '<figcaption>Our drawing, made from the listed size, colour and details. It is not a photo of the product: Amazon.in shows the real photos.</figcaption></figure>')
-        media_html = (f'<div class="pick-media">{cover_figure(d)}{drawing_fig}</div>' if d.get("cover") else
+        media_html = (f'<div class="pick-media">{cover_figure(d, cfg)}{drawing_fig}</div>' if d.get("cover") else
                       drawing_fig.replace('<figure class="pick-art">', '<figure class="pick-media pick-art">', 1).replace("</div><figcaption>", "</div>\n    <figcaption>", 1))
         body = f"""<div class="wrap">
 <nav class="crumbs"><a href="../index.html">Home</a><span>/</span><a href="../category/{d['category']}.html">{e(cat['name'])}</a></nav>
@@ -4469,9 +4515,9 @@ def build():
     if cfg["contact_email"]:
         contact_lines.append(f'<li>Email: <a href="mailto:{e(cfg["contact_email"])}">{e(cfg["contact_email"])}</a></li>')
     contact_html = "<ul>%s</ul>" % "".join(contact_lines) if contact_lines else "<p>Contact details are coming soon.</p>"
-    photo_credits = ("<h2>Photos, drawings and diagrams</h2>\n<p>Each pick has a simple drawing that we make ourselves from its listed "
-                     "size, colour and details, drawn to scale where the listing gives a size. It is not a photo of the product, so check "
-                     "the real photos on Amazon.in before you buy. Our diagrams are drawn by us too.</p>")
+    photo_credits = ("<h2>Photos, drawings and diagrams</h2>\n<p>Each pick has our own drawing, made from its listed size, colour and details. "
+                     "When Amazon.in provides an image through its Creators API, we show that current product photo and link it to the listing; "
+                     "otherwise the drawing stays in place. Our diagrams are drawn by us too.</p>")
     if PHOTOS:
         photo_credits += ("\n<p>The photos on our home, category and guide pages are free stock photos that set the scene. "
                           "They are not photos of the products we pick.</p>\n<ul>%s</ul>"
@@ -4585,8 +4631,32 @@ def build():
         pages.append(write(path, page(cfg, title, info_desc.get(path, title + " - " + cfg["site_name"]), body, 0, path,
                                       robots="noindex" if path == "404.html" else "max-image-preview:large")))
 
+    # Create the search page before link checks, because the shared navigation points to it.
+    search_body = """<section class="wrap section search-page">
+  <h1>Search CarryPick</h1>
+  <p class="lead">Find a product, airline baggage rule, packing list, travel guide or free tool.</p>
+  <form class="site-search-form" action="search.html" method="get" role="search">
+    <label for="site-search-query">What are you looking for?</label>
+    <div class="search-input-row"><input id="site-search-query" name="q" type="search" autocomplete="off" placeholder="Try “cabin bag”, “Goa” or “power bank”"><button class="btn btn-search" type="submit">Search</button></div>
+  </form>
+  <nav class="search-suggestions" aria-label="Popular searches">
+    <span>Popular searches</span>
+    <a href="search.html?q=trolley+bag+sizes">Trolley bag sizes</a>
+    <a href="search.html?q=cabin+bag+checker">Cabin bag checker</a>
+    <a href="search.html?q=power+bank">Power bank rules</a>
+  </nav>
+  <p class="search-status" id="site-search-status" aria-live="polite">Search guides, baggage rules, product picks and tools.</p>
+  <ol class="site-search-results" id="site-search-results"></ol>
+</section>
+<script src="assets/search.js" defer></script>"""
+    pages.append(write("search.html", page(cfg, "Search CarryPick", "Search CarryPick travel guides, airline baggage rules, product picks and free travel tools.",
+                                            search_body, 0, "search.html", robots="noindex, follow")))
+
     if HINDI_PAGES:
         hindi_pages.check_links(sys.modules[__name__], [p for p in pages if p.startswith("hi/")])
+
+    # The on-site search index includes only searchable destinations, never the noindex search page.
+    write_search_index(pages)
 
     # Sitemap and robots (only once we know the live address)
     if cfg["base_url"]:

@@ -2,10 +2,16 @@
   "site_name": "CarryPick",
   "tagline": "Hand-picked bags, luggage, watches and travel essentials, plus simple travel guides and tools for travellers in India and around the world",
   "home_title": "CarryPick: cabin bag sizes, baggage rules and travel guides",
-  "home_description": "Hand-picked bags, luggage, watches, travel clothes, shoes and sun care (shop links go to Amazon India), plus airline baggage rules, a cabin bag checker, packing lists and trip tools for travellers in India and around the world.",
+  "home_description": "Check cabin bag rules for Indian airlines, compare luggage sizes, build a packing list and find practical travel guides and free tools for your next trip.",
   "base_url": "https://carrypick.github.io",
   "amazon_tag": "carrypick-21",
-  "amazon_global": {"enabled": false, "store": "https://www.amazon.com", "tag": null, "note": "Owner's Amazon.com Associates tag; read from the dashboard, never guessed. The build refuses enabled true without a tag ending -20. See guides/05-global-signups.md"},
+  "amazon_images_api": "https://carrypick-amazon-images.barkhagverma.workers.dev/v1/images",
+  "amazon_global": {
+    "enabled": false,
+    "store": "https://www.amazon.com",
+    "tag": null,
+    "note": "Owner's Amazon.com Associates tag; read from the dashboard, never guessed. The build refuses enabled true without a tag ending -20. See guides/05-global-signups.md"
+  },
   "global_partners": [],
   "global_partners_note": "Travel partners for visitors outside India, used only when amazon_global is on. Each entry: {\"kind\": \"hotels\" or \"tours\", \"name\", \"url\" (https), \"places\": optional list}. Empty until those accounts exist.",
   "channel_tags": {
@@ -18,7 +24,51 @@
   "pinterest_url": "https://www.pinterest.com/carrypickindia/",
   "pinterest_site_verification": "b318d5c82aba4243760fecc664cdbddb",
   "cuelinks_site_verification": "VERIFY-CL-6X2CVLZF",
-  "booking_domestic_only": {"partners": ["MakeMyTrip"], "why": "EarnKaro pays MakeMyTrip only for domestic hotel bookings (read 15 Nov 2026)", "international_places": ["Singapore", "Nepal", "Bhutan", "भूटान", "Thailand", "Dubai", "Bali", "Vietnam", "Maldives", "Sri Lanka", "Malaysia", "Japan", "Hong Kong", "Europe", "Switzerland", "Mauritius", "Georgia", "Kazakhstan", "Azerbaijan", "Turkey", "Australia", "UK", "United Kingdom", "London", "USA", "United States", "Egypt", "South Korea", "Philippines", "Cambodia", "Oman", "Uzbekistan", "New Zealand", "Canada", "Kenya", "Russia", "Seychelles"]},
+  "booking_domestic_only": {
+    "partners": [
+      "MakeMyTrip"
+    ],
+    "why": "EarnKaro pays MakeMyTrip only for domestic hotel bookings (read 15 Nov 2026)",
+    "international_places": [
+      "Singapore",
+      "Nepal",
+      "Bhutan",
+      "\u092d\u0942\u091f\u093e\u0928",
+      "Thailand",
+      "Dubai",
+      "Bali",
+      "Vietnam",
+      "Maldives",
+      "Sri Lanka",
+      "Malaysia",
+      "Japan",
+      "Hong Kong",
+      "Europe",
+      "Switzerland",
+      "Mauritius",
+      "Georgia",
+      "Kazakhstan",
+      "Azerbaijan",
+      "Turkey",
+      "Australia",
+      "UK",
+      "United Kingdom",
+      "London",
+      "USA",
+      "United States",
+      "Egypt",
+      "South Korea",
+      "Philippines",
+      "Cambodia",
+      "Oman",
+      "Uzbekistan",
+      "New Zealand",
+      "Canada",
+      "Kenya",
+      "Russia",
+      "Seychelles"
+    ]
+  },
   "booking_partners": {
     "MakeMyTrip": "https://bitli.in/dgyRLzY",
     "Agoda": "https://bitli.in/vPiu9nT",
@@ -34,39 +84,60 @@
     },
     "Air India": {
       "url": "https://clnk.in/Eldc",
-      "not_serves": ["Georgia", "Kazakhstan", "Turkey", "Azerbaijan", "Egypt", "Oman", "Uzbekistan", "Kenya", "New Zealand", "Cambodia", "Russia", "Seychelles", "Pantnagar", "Hubballi"], "not_serves_checked": "2026-11-21: no Air India flights to Tbilisi, Almaty, Istanbul or Baku on the airports' Wikipedia lists; 2026-11-22: none to Cairo; 2026-11-23: none to Muscat (only Air India Express) or Tashkent, Nairobi or Auckland; none to Phnom Penh or Siem Reap; 2026-11-24: none to Moscow (only Aeroflot on the Delhi airport list) or Mahé (Seychelles airport list); none to Pantnagar (only IndiGo on the airport list); 2026-11-24: none to Hubballi (IndiGo and Fly91 only, Wikipedia's Hubli Airport list)", "scope": [
+      "not_serves": [
+        "Georgia",
+        "Kazakhstan",
+        "Turkey",
+        "Azerbaijan",
+        "Egypt",
+        "Oman",
+        "Uzbekistan",
+        "Kenya",
+        "New Zealand",
+        "Cambodia",
+        "Russia",
+        "Seychelles",
+        "Pantnagar",
+        "Hubballi"
+      ],
+      "not_serves_checked": "2026-11-21: no Air India flights to Tbilisi, Almaty, Istanbul or Baku on the airports' Wikipedia lists; 2026-11-22: none to Cairo; 2026-11-23: none to Muscat (only Air India Express) or Tashkent, Nairobi or Auckland; none to Phnom Penh or Siem Reap; 2026-11-24: none to Moscow (only Aeroflot on the Delhi airport list) or Mah\u00e9 (Seychelles airport list); none to Pantnagar (only IndiGo on the airport list); 2026-11-24: none to Hubballi (IndiGo and Fly91 only, Wikipedia's Hubli Airport list)",
+      "scope": [
         "domestic",
         "international"
       ]
     },
     "Akasa Air": {
       "url": "https://clnk.in/Eldb",
-      "india_only": true, "india_only_why": "Cuelinks pays for Akasa on India traffic only; hidden for visitors outside India when amazon_global is on",
+      "india_only": true,
+      "india_only_why": "Cuelinks pays for Akasa on India traffic only; hidden for visitors outside India when amazon_global is on",
       "scope": [
         "domestic"
       ],
       "serves": [
         "Chandigarh",
-        "चंडीगढ़",
+        "\u091a\u0902\u0921\u0940\u0917\u0922\u093c",
         "Bagdogra",
-        "बागडोगरा",
+        "\u092c\u093e\u0917\u0921\u094b\u0917\u0930\u093e",
         "Port Blair",
         "Goa",
-        "गोवा",
+        "\u0917\u094b\u0935\u093e",
         "Jaipur",
         "Kerala",
         "Udaipur",
-        "उदयपुर",
+        "\u0909\u0926\u092f\u092a\u0941\u0930",
         "Varanasi",
-        "वाराणसी",
+        "\u0935\u093e\u0930\u093e\u0923\u0938\u0940",
         "Srinagar",
-        "श्रीनगर"
+        "\u0936\u094d\u0930\u0940\u0928\u0917\u0930"
       ],
       "serves_checked": "2026-11-18: akasaair.com home page and Wikipedia's Akasa Air destinations list; not Dehradun or Coimbatore"
     },
     "Etihad Airways": {
       "url": "https://bitli.in/9HVJfMb",
-      "not_serves": ["New Zealand"], "not_serves_checked": "2026-11-23: no Etihad flights to Auckland on the airport's Wikipedia list",
+      "not_serves": [
+        "New Zealand"
+      ],
+      "not_serves_checked": "2026-11-23: no Etihad flights to Auckland on the airport's Wikipedia list",
       "scope": [
         "international"
       ]
@@ -85,47 +156,193 @@
       "Ooty": "https://clnk.in/Elc8",
       "Udaipur": "https://clnk.in/Elc9",
       "Jaipur": "https://clnk.in/Elda",
-      "Bhutan": "https://clnk.in/Eqid", "Singapore": "https://clnk.in/Eql8", "Thailand": "https://clnk.in/EqvO", "Dubai": "https://clnk.in/EqvP", "Bali": "https://clnk.in/EqvR", "Vietnam": "https://clnk.in/EqvS", "Maldives": "https://clnk.in/EqvU", "Sri Lanka": "https://clnk.in/EqvV", "Malaysia": "https://clnk.in/EqvW", "Japan": "https://clnk.in/EqyJ", "Hong Kong": "https://clnk.in/EqyK", "Europe": "https://clnk.in/EqyL", "Mauritius": "https://clnk.in/EqyM", "Georgia": "https://clnk.in/EqyO", "Kazakhstan": "https://clnk.in/EqyP", "Turkey": "https://clnk.in/EqHM", "Azerbaijan": "https://clnk.in/EqHO", "Australia": "https://clnk.in/EqNQ", "UK": "https://clnk.in/EqNS", "Kutch": "https://clnk.in/ErrR", "Jaisalmer": "https://clnk.in/ErrT", "Gulmarg": "https://clnk.in/ErrV", "Coorg": "https://clnk.in/ErrY", "Meghalaya": "https://clnk.in/ErrZ", "Munnar": "https://clnk.in/Err1", "USA": "https://clnk.in/Err3", "Egypt": "https://clnk.in/Err4", "South Korea": "https://clnk.in/ErzT", "Philippines": "https://clnk.in/EstO", "Cambodia": "https://clnk.in/EstP", "Oman": "https://clnk.in/EstQ", "Uzbekistan": "https://clnk.in/EstR", "New Zealand": "https://clnk.in/EstS", "Canada": "https://clnk.in/EstU", "Kenya": "https://clnk.in/EstV", "Russia": "https://clnk.in/Etxb", "Seychelles": "https://clnk.in/Etxc", "Auli": "https://clnk.in/EtHm", "Nainital": "https://clnk.in/EtHx", "Mussoorie": "https://clnk.in/EtHA", "Corbett": "https://clnk.in/EtHC", "Pondicherry": "https://clnk.in/EuoT", "Hampi": "https://clnk.in/EuoU", "Ranthambore": "https://clnk.in/Eupf", "Ladakh": "https://clnk.in/EwQB", "Spiti": "https://clnk.in/EwQC", "Sikkim": "https://clnk.in/EwQD", "Kedarnath": "https://clnk.in/EwQE"
+      "Bhutan": "https://clnk.in/Eqid",
+      "Singapore": "https://clnk.in/Eql8",
+      "Thailand": "https://clnk.in/EqvO",
+      "Dubai": "https://clnk.in/EqvP",
+      "Bali": "https://clnk.in/EqvR",
+      "Vietnam": "https://clnk.in/EqvS",
+      "Maldives": "https://clnk.in/EqvU",
+      "Sri Lanka": "https://clnk.in/EqvV",
+      "Malaysia": "https://clnk.in/EqvW",
+      "Japan": "https://clnk.in/EqyJ",
+      "Hong Kong": "https://clnk.in/EqyK",
+      "Europe": "https://clnk.in/EqyL",
+      "Mauritius": "https://clnk.in/EqyM",
+      "Georgia": "https://clnk.in/EqyO",
+      "Kazakhstan": "https://clnk.in/EqyP",
+      "Turkey": "https://clnk.in/EqHM",
+      "Azerbaijan": "https://clnk.in/EqHO",
+      "Australia": "https://clnk.in/EqNQ",
+      "UK": "https://clnk.in/EqNS",
+      "Kutch": "https://clnk.in/ErrR",
+      "Jaisalmer": "https://clnk.in/ErrT",
+      "Gulmarg": "https://clnk.in/ErrV",
+      "Coorg": "https://clnk.in/ErrY",
+      "Meghalaya": "https://clnk.in/ErrZ",
+      "Munnar": "https://clnk.in/Err1",
+      "USA": "https://clnk.in/Err3",
+      "Egypt": "https://clnk.in/Err4",
+      "South Korea": "https://clnk.in/ErzT",
+      "Philippines": "https://clnk.in/EstO",
+      "Cambodia": "https://clnk.in/EstP",
+      "Oman": "https://clnk.in/EstQ",
+      "Uzbekistan": "https://clnk.in/EstR",
+      "New Zealand": "https://clnk.in/EstS",
+      "Canada": "https://clnk.in/EstU",
+      "Kenya": "https://clnk.in/EstV",
+      "Russia": "https://clnk.in/Etxb",
+      "Seychelles": "https://clnk.in/Etxc",
+      "Auli": "https://clnk.in/EtHm",
+      "Nainital": "https://clnk.in/EtHx",
+      "Mussoorie": "https://clnk.in/EtHA",
+      "Corbett": "https://clnk.in/EtHC",
+      "Pondicherry": "https://clnk.in/EuoT",
+      "Hampi": "https://clnk.in/EuoU",
+      "Ranthambore": "https://clnk.in/Eupf",
+      "Ladakh": "https://clnk.in/EwQB",
+      "Spiti": "https://clnk.in/EwQC",
+      "Sikkim": "https://clnk.in/EwQD",
+      "Kedarnath": "https://clnk.in/EwQE"
     }
   },
   "esim_partners": {
     "_note": "[[esim:Place]] boxes on trip guides. Cuelinks Airalo WW campaign, read 21 Nov 2026: 10.69% new users, 7.12% existing, 30-day cookie, all countries, text links and deep links allowed, web, mobile web and app tracked, 60 d validation, missing transactions not accepted. Deep links to airalo.com/<country>-esim, made 21 Nov 2026.",
     "Airalo": {
-      "Thailand": "https://clnk.in/EqFa", "Vietnam": "https://clnk.in/EqEo", "UAE": "https://clnk.in/EqEs", "Sri Lanka": "https://clnk.in/EqEt", "Indonesia": "https://clnk.in/EqEu", "Maldives": "https://clnk.in/EqEx", "Malaysia": "https://clnk.in/EqEA", "Singapore": "https://clnk.in/EqEB", "Nepal": "https://clnk.in/EqEC", "Japan": "https://clnk.in/EqED", "Hong Kong": "https://clnk.in/EqEF", "Europe": "https://clnk.in/EqEG", "Mauritius": "https://clnk.in/EqEH", "Georgia": "https://clnk.in/EqEI", "Kazakhstan": "https://clnk.in/EqEJ", "Bhutan": "https://clnk.in/EqE9", "Turkey": "https://clnk.in/EqHR", "Azerbaijan": "https://clnk.in/EqHS", "Australia": "https://clnk.in/EqOb", "UK": "https://clnk.in/EqOc", "USA": "https://clnk.in/ErsD", "Egypt": "https://clnk.in/ErsE", "South Korea": "https://clnk.in/Erz3", "New Zealand": "https://clnk.in/Esuq", "Canada": "https://clnk.in/Esur", "Kenya": "https://clnk.in/Esus", "Philippines": "https://clnk.in/EsxH", "Cambodia": "https://clnk.in/EsxI", "Oman": "https://clnk.in/EsxJ", "Uzbekistan": "https://clnk.in/EsxK", "Seychelles": "https://clnk.in/Etxd"
+      "Thailand": "https://clnk.in/EqFa",
+      "Vietnam": "https://clnk.in/EqEo",
+      "UAE": "https://clnk.in/EqEs",
+      "Sri Lanka": "https://clnk.in/EqEt",
+      "Indonesia": "https://clnk.in/EqEu",
+      "Maldives": "https://clnk.in/EqEx",
+      "Malaysia": "https://clnk.in/EqEA",
+      "Singapore": "https://clnk.in/EqEB",
+      "Nepal": "https://clnk.in/EqEC",
+      "Japan": "https://clnk.in/EqED",
+      "Hong Kong": "https://clnk.in/EqEF",
+      "Europe": "https://clnk.in/EqEG",
+      "Mauritius": "https://clnk.in/EqEH",
+      "Georgia": "https://clnk.in/EqEI",
+      "Kazakhstan": "https://clnk.in/EqEJ",
+      "Bhutan": "https://clnk.in/EqE9",
+      "Turkey": "https://clnk.in/EqHR",
+      "Azerbaijan": "https://clnk.in/EqHS",
+      "Australia": "https://clnk.in/EqOb",
+      "UK": "https://clnk.in/EqOc",
+      "USA": "https://clnk.in/ErsD",
+      "Egypt": "https://clnk.in/ErsE",
+      "South Korea": "https://clnk.in/Erz3",
+      "New Zealand": "https://clnk.in/Esuq",
+      "Canada": "https://clnk.in/Esur",
+      "Kenya": "https://clnk.in/Esus",
+      "Philippines": "https://clnk.in/EsxH",
+      "Cambodia": "https://clnk.in/EsxI",
+      "Oman": "https://clnk.in/EsxJ",
+      "Uzbekistan": "https://clnk.in/EsxK",
+      "Seychelles": "https://clnk.in/Etxd"
     }
   },
   "activity_partners": {
     "_note": "[[activities:Place]] boxes on trip guides, next to the Thrillophilia tours box. Cuelinks Klook campaign, read 21 Nov 2026: 3.56% on consumed bookings (gift cards 1.42%), 7-day cookie, all countries, text links and deep links allowed, web, mobile web and app tracked, 60 d validation, missing transactions not accepted. Deep links to klook.com/destination/ pages, made 21 Nov 2026.",
     "Klook": {
-      "Thailand": "https://clnk.in/EqD7", "Vietnam": "https://clnk.in/EqD9", "Bali": "https://clnk.in/EqEa", "Singapore": "https://clnk.in/EqEb", "Malaysia": "https://clnk.in/EqEc", "Hong Kong": "https://clnk.in/EqEd", "Japan": "https://clnk.in/EqEe", "Dubai": "https://clnk.in/EqEf", "Turkey": "https://clnk.in/EqIa", "Azerbaijan": "https://clnk.in/EqIb", "Australia": "https://clnk.in/EqOf", "UK": "https://clnk.in/EqOg", "USA": "https://clnk.in/ErsF", "Egypt": "https://clnk.in/ErsG", "South Korea": "https://clnk.in/ErzV", "New Zealand": "https://clnk.in/Esuu", "Canada": "https://clnk.in/Esuv", "Kenya": "https://clnk.in/Esuw", "Philippines": "https://clnk.in/EsxL", "Cambodia": "https://clnk.in/EsxM"
+      "Thailand": "https://clnk.in/EqD7",
+      "Vietnam": "https://clnk.in/EqD9",
+      "Bali": "https://clnk.in/EqEa",
+      "Singapore": "https://clnk.in/EqEb",
+      "Malaysia": "https://clnk.in/EqEc",
+      "Hong Kong": "https://clnk.in/EqEd",
+      "Japan": "https://clnk.in/EqEe",
+      "Dubai": "https://clnk.in/EqEf",
+      "Turkey": "https://clnk.in/EqIa",
+      "Azerbaijan": "https://clnk.in/EqIb",
+      "Australia": "https://clnk.in/EqOf",
+      "UK": "https://clnk.in/EqOg",
+      "USA": "https://clnk.in/ErsF",
+      "Egypt": "https://clnk.in/ErsG",
+      "South Korea": "https://clnk.in/ErzV",
+      "New Zealand": "https://clnk.in/Esuu",
+      "Canada": "https://clnk.in/Esuv",
+      "Kenya": "https://clnk.in/Esuw",
+      "Philippines": "https://clnk.in/EsxL",
+      "Cambodia": "https://clnk.in/EsxM"
     }
   },
   "telegram_channel": "@carrypick",
   "whatsapp_channel": "https://whatsapp.com/channel/0029VbDekeR6LwHmUXBPlY0Y",
   "contact_email": "",
   "groups": [
-    {"name": "Bags & Luggage", "categories": ["luggage", "backpacks", "handbags"]},
-    {"name": "Travel Essentials", "categories": ["travel-gear", "travel-tech", "books", "baby-kids"]},
-    {"name": "Clothing & Shoes", "categories": ["clothing", "shoes"]},
-    {"name": "Accessories", "categories": ["watches", "sunglasses", "wallets-belts"]},
-    {"name": "Beauty & Grooming", "categories": ["perfumes", "grooming", "skincare"]}
+    {
+      "name": "Bags & Luggage",
+      "categories": [
+        "luggage",
+        "backpacks",
+        "handbags"
+      ]
+    },
+    {
+      "name": "Travel Essentials",
+      "categories": [
+        "travel-gear",
+        "travel-tech",
+        "books",
+        "baby-kids"
+      ]
+    },
+    {
+      "name": "Clothing & Shoes",
+      "categories": [
+        "clothing",
+        "shoes"
+      ]
+    },
+    {
+      "name": "Accessories",
+      "categories": [
+        "watches",
+        "sunglasses",
+        "wallets-belts"
+      ]
+    },
+    {
+      "name": "Beauty & Grooming",
+      "categories": [
+        "perfumes",
+        "grooming",
+        "skincare"
+      ]
+    }
   ],
   "categories": {
     "backpacks": {
       "name": "Backpacks",
       "subcategories": [
-        {"slug": "laptop-backpacks", "name": "Laptop backpacks", "title": "Laptop backpacks for office and college", "intro": "Backpacks with a laptop space for office, college and work trips. We note the laptop size each listing gives."},
-        {"slug": "travel-backpacks", "name": "Travel & trekking", "title": "Travel, weekender and trekking backpacks", "intro": "Bigger backpacks, 40 litres and up, for weekend trips, overnight journeys and treks."},
-        {"slug": "school-college-bags", "name": "School & everyday bags", "title": "School bags and everyday backpacks", "intro": "School bags for kids and teens, and everyday backpacks without a listed laptop sleeve."}
+        {
+          "slug": "laptop-backpacks",
+          "name": "Laptop backpacks",
+          "title": "Laptop backpacks for office and college",
+          "intro": "Backpacks with a laptop space for office, college and work trips. We note the laptop size each listing gives."
+        },
+        {
+          "slug": "travel-backpacks",
+          "name": "Travel & trekking",
+          "title": "Travel, weekender and trekking backpacks",
+          "intro": "Bigger backpacks, 40 litres and up, for weekend trips, overnight journeys and treks."
+        },
+        {
+          "slug": "school-college-bags",
+          "name": "School & everyday bags",
+          "title": "School bags and everyday backpacks",
+          "intro": "School bags for kids and teens, and everyday backpacks without a listed laptop sleeve."
+        }
       ],
-      "emoji": "🎒",
+      "emoji": "\ud83c\udf92",
       "hashtag": "#Backpacks",
       "icon": "backpack",
       "photo": "backpack-street",
       "seo_title": "Best laptop backpacks and college bags in India",
       "guide": "laptop-backpack-guide",
       "intro": "Backpacks for college, office and weekend trips. We check laptop size, litres, padding and rain protection.",
-      "tip": "Match the laptop sleeve to your laptop size, and choose 25–30 litres for everyday college use.",
+      "tip": "Match the laptop sleeve to your laptop size, and choose 25\u201330 litres for everyday college use.",
       "how_to_choose": [
         "## Start with the laptop",
         "Check your laptop's screen size in its specs. Most laptops in India are 14 or 15.6 inches. Pick a bag whose laptop sleeve is the **same size or bigger**: a 15.6 inch sleeve fits most 14 and 15.6 inch laptops, but a 17 inch gaming laptop needs a sleeve made for 17 inches. Our [15.6 inch backpack size guide](../guides/15-6-inch-laptop-backpack-size.html) lists the inside sizes.",
@@ -141,13 +358,38 @@
     "luggage": {
       "name": "Luggage & Trolley Bags",
       "subcategories": [
-        {"slug": "cabin-trolleys", "name": "Cabin & small trolleys", "title": "Cabin trolley bags and small suitcases", "intro": "Trolleys up to about 60 cm tall. Most are 55 to 56 cm cabin size, but check your airline's cabin limit before you fly."},
-        {"slug": "medium-trolleys", "name": "Medium check-in trolleys", "title": "Medium check-in trolley bags (64 to 72 cm)", "intro": "Check-in trolleys from 64 to 72 cm, a common size for trips of about a week."},
-        {"slug": "large-trolleys", "name": "Large check-in trolleys", "title": "Large check-in trolley bags (75 to 81 cm)", "intro": "Big check-in trolleys from 75 to 81 cm for long trips and family travel. Weigh them packed, as they fill past airline limits fast."},
-        {"slug": "luggage-sets", "name": "Luggage sets", "title": "Trolley bag sets of 2 and 3", "intro": "Sets of two or three trolleys in different sizes, handy for families and couples."},
-        {"slug": "duffles", "name": "Duffle bags", "title": "Travel duffle bags and duffle trolleys", "intro": "Soft duffle bags for weekend trips and train journeys, including one with wheels."}
+        {
+          "slug": "cabin-trolleys",
+          "name": "Cabin & small trolleys",
+          "title": "Cabin trolley bags and small suitcases",
+          "intro": "Trolleys up to about 60 cm tall. Most are 55 to 56 cm cabin size, but check your airline's cabin limit before you fly."
+        },
+        {
+          "slug": "medium-trolleys",
+          "name": "Medium check-in trolleys",
+          "title": "Medium check-in trolley bags (64 to 72 cm)",
+          "intro": "Check-in trolleys from 64 to 72 cm, a common size for trips of about a week."
+        },
+        {
+          "slug": "large-trolleys",
+          "name": "Large check-in trolleys",
+          "title": "Large check-in trolley bags (75 to 81 cm)",
+          "intro": "Big check-in trolleys from 75 to 81 cm for long trips and family travel. Weigh them packed, as they fill past airline limits fast."
+        },
+        {
+          "slug": "luggage-sets",
+          "name": "Luggage sets",
+          "title": "Trolley bag sets of 2 and 3",
+          "intro": "Sets of two or three trolleys in different sizes, handy for families and couples."
+        },
+        {
+          "slug": "duffles",
+          "name": "Duffle bags",
+          "title": "Travel duffle bags and duffle trolleys",
+          "intro": "Soft duffle bags for weekend trips and train journeys, including one with wheels."
+        }
       ],
-      "emoji": "🧳",
+      "emoji": "\ud83e\uddf3",
       "hashtag": "#Luggage",
       "icon": "suitcase",
       "photo": "trolley-walk",
@@ -170,16 +412,52 @@
     "travel-gear": {
       "name": "Travel Gear",
       "subcategories": [
-        {"slug": "packing-organisers", "name": "Packing cubes & organisers", "title": "Packing cubes and travel organisers", "intro": "Packing cubes, compression cubes and a cable organiser that keep a suitcase or backpack tidy."},
-        {"slug": "neck-pillows", "name": "Neck pillows", "intro": "Memory foam neck pillows for flights, trains and night buses."},
-        {"slug": "passport-toiletry", "name": "Passport, toiletry & pouches", "title": "Passport holders, toiletry bags and waterproof pouches", "intro": "Passport holders for one person or a family, toiletry bags (including hanging ones) and waterproof phone pouches."},
-        {"slug": "bottles", "name": "Water bottles", "intro": "Steel water bottles for train journeys, school and day trips."},
-        {"slug": "luggage-scales", "name": "Luggage scales", "intro": "A digital luggage scale to weigh your bag at home before the airport does."},
-        {"slug": "luggage-locks", "name": "TSA locks", "title": "TSA luggage locks: combination, key and cable", "intro": "Luggage locks that US airport security can open with its own key instead of cutting them. We note the lock type, shackle and what each listing says about its TSA approval."},
-        {"slug": "binoculars", "name": "Binoculars", "intro": "Binoculars for game drives, bird watching and mountain views."},
-        {"slug": "travel-safety", "name": "Door alarms & safety", "title": "Door stop alarms for hotel rooms", "intro": "A door stop alarm for hotel rooms and homestays. We note the door type and gap each listing says it needs."}
+        {
+          "slug": "packing-organisers",
+          "name": "Packing cubes & organisers",
+          "title": "Packing cubes and travel organisers",
+          "intro": "Packing cubes, compression cubes and a cable organiser that keep a suitcase or backpack tidy."
+        },
+        {
+          "slug": "neck-pillows",
+          "name": "Neck pillows",
+          "intro": "Memory foam neck pillows for flights, trains and night buses."
+        },
+        {
+          "slug": "passport-toiletry",
+          "name": "Passport, toiletry & pouches",
+          "title": "Passport holders, toiletry bags and waterproof pouches",
+          "intro": "Passport holders for one person or a family, toiletry bags (including hanging ones) and waterproof phone pouches."
+        },
+        {
+          "slug": "bottles",
+          "name": "Water bottles",
+          "intro": "Steel water bottles for train journeys, school and day trips."
+        },
+        {
+          "slug": "luggage-scales",
+          "name": "Luggage scales",
+          "intro": "A digital luggage scale to weigh your bag at home before the airport does."
+        },
+        {
+          "slug": "luggage-locks",
+          "name": "TSA locks",
+          "title": "TSA luggage locks: combination, key and cable",
+          "intro": "Luggage locks that US airport security can open with its own key instead of cutting them. We note the lock type, shackle and what each listing says about its TSA approval."
+        },
+        {
+          "slug": "binoculars",
+          "name": "Binoculars",
+          "intro": "Binoculars for game drives, bird watching and mountain views."
+        },
+        {
+          "slug": "travel-safety",
+          "name": "Door alarms & safety",
+          "title": "Door stop alarms for hotel rooms",
+          "intro": "A door stop alarm for hotel rooms and homestays. We note the door type and gap each listing says it needs."
+        }
       ],
-      "emoji": "✈️",
+      "emoji": "\u2708\ufe0f",
       "hashtag": "#TravelGear",
       "icon": "plane",
       "photo": "packed-suitcase",
@@ -189,7 +467,7 @@
       "tip": "Weigh your bag at home before you fly to avoid extra-baggage charges at the airport.",
       "how_to_choose": [
         "## The few things worth buying first",
-        "- **A luggage scale.** On flights within India the airport rate for extra baggage is about ₹775 to ₹850 per kg, by the airlines' own fee pages. A scale costs less than one of those kilos. Pack to about 0.5 kg under your limit, as a hand-held scale and the airport scale won't agree to the gram. See [how to use a luggage scale](../guides/luggage-scale.html).",
+        "- **A luggage scale.** On flights within India the airport rate for extra baggage is about \u20b9775 to \u20b9850 per kg, by the airlines' own fee pages. A scale costs less than one of those kilos. Pack to about 0.5 kg under your limit, as a hand-held scale and the airport scale won't agree to the gram. See [how to use a luggage scale](../guides/luggage-scale.html).",
         "- **A TSA lock,** only if you fly to, from or through the USA. US airport security has master keys for Travel Sentry and Safe Skies locks and may cut other locks. Many trolleys already have one built in. See [what a TSA lock is](../guides/tsa-lock.html).",
         "- **A neck pillow** for long flights and night trains. Memory foam is comfier; an inflatable one packs flat. Check the packed size, not the open size. See [neck pillows for flights](../guides/neck-pillow-for-flights.html).",
         "- **Packing cubes and a toiletry bag.** They don't add space, but they keep a packed bag tidy when you open it at security or at a hotel.",
@@ -200,11 +478,26 @@
     "travel-tech": {
       "name": "Travel Tech",
       "subcategories": [
-        {"slug": "power-banks", "name": "Power banks", "title": "Power banks for flights (10,000 and 20,000 mAh)", "intro": "10,000 and 20,000 mAh power banks, both under the 100 Wh airline limit. They go in your cabin bag only."},
-        {"slug": "travel-adapters", "name": "Travel adapters", "title": "Universal travel adapters", "intro": "Universal adapters for plugs abroad, with USB ports for phones and laptops."},
-        {"slug": "chargers", "name": "Chargers & cables", "title": "USB-C chargers and cables for phones and laptops", "intro": "USB-C chargers that fast-charge an iPhone, a Pixel or a Samsung phone (Samsung's 45 W and 25 W PPS adapters), two that also run a laptop, a 5 A cable for full speed and a cheap 3 A spare."}
+        {
+          "slug": "power-banks",
+          "name": "Power banks",
+          "title": "Power banks for flights (10,000 and 20,000 mAh)",
+          "intro": "10,000 and 20,000 mAh power banks, both under the 100 Wh airline limit. They go in your cabin bag only."
+        },
+        {
+          "slug": "travel-adapters",
+          "name": "Travel adapters",
+          "title": "Universal travel adapters",
+          "intro": "Universal adapters for plugs abroad, with USB ports for phones and laptops."
+        },
+        {
+          "slug": "chargers",
+          "name": "Chargers & cables",
+          "title": "USB-C chargers and cables for phones and laptops",
+          "intro": "USB-C chargers that fast-charge an iPhone, a Pixel or a Samsung phone (Samsung's 45 W and 25 W PPS adapters), two that also run a laptop, a 5 A cable for full speed and a cheap 3 A spare."
+        }
       ],
-      "emoji": "🔌",
+      "emoji": "\ud83d\udd0c",
       "hashtag": "#TravelTech",
       "icon": "plug",
       "photo": "plane-window",
@@ -224,13 +517,38 @@
     "books": {
       "name": "Books & Audiobooks",
       "subcategories": [
-        {"slug": "guidebooks-phrasebooks", "name": "Guidebooks & phrasebooks", "title": "Travel guidebooks and phrasebooks", "intro": "Printed travel guidebooks for India, Europe and Japan, and a pocket Hindi phrasebook. We read the edition, publication date, pages and size on each Amazon.in listing."},
-        {"slug": "journals", "name": "Travel journals", "title": "Travel journals and diaries", "intro": "Printed travel journals to plan a trip and write in on the road: a hardcover for any trip, a guided Lonely Planet journal and a DK journal made for Japan."},
-        {"slug": "kids", "name": "Kids' travel books", "title": "Travel books for kids", "intro": "An activity book, a travel journal and a world fact book for children who travel. The reading age is from each Amazon.in listing."},
-        {"slug": "travel-stories", "name": "Travel stories", "title": "Travel story books that make good gifts", "intro": "Well-known books about journeys, in paperback: good to read on a long trip, or to give to someone who loves to travel."},
-        {"slug": "kids-story-books", "name": "Story books for kids", "title": "Story books for kids: board books, moral stories and Panchatantra", "intro": "Board books for babies and toddlers, and moral story and Panchatantra collections for young readers: good birthday and return gifts. The reading age is from each Amazon.in listing."}
+        {
+          "slug": "guidebooks-phrasebooks",
+          "name": "Guidebooks & phrasebooks",
+          "title": "Travel guidebooks and phrasebooks",
+          "intro": "Printed travel guidebooks for India, Europe and Japan, and a pocket Hindi phrasebook. We read the edition, publication date, pages and size on each Amazon.in listing."
+        },
+        {
+          "slug": "journals",
+          "name": "Travel journals",
+          "title": "Travel journals and diaries",
+          "intro": "Printed travel journals to plan a trip and write in on the road: a hardcover for any trip, a guided Lonely Planet journal and a DK journal made for Japan."
+        },
+        {
+          "slug": "kids",
+          "name": "Kids' travel books",
+          "title": "Travel books for kids",
+          "intro": "An activity book, a travel journal and a world fact book for children who travel. The reading age is from each Amazon.in listing."
+        },
+        {
+          "slug": "travel-stories",
+          "name": "Travel stories",
+          "title": "Travel story books that make good gifts",
+          "intro": "Well-known books about journeys, in paperback: good to read on a long trip, or to give to someone who loves to travel."
+        },
+        {
+          "slug": "kids-story-books",
+          "name": "Story books for kids",
+          "title": "Story books for kids: board books, moral stories and Panchatantra",
+          "intro": "Board books for babies and toddlers, and moral story and Panchatantra collections for young readers: good birthday and return gifts. The reading age is from each Amazon.in listing."
+        }
       ],
-      "emoji": "📚",
+      "emoji": "\ud83d\udcda",
       "hashtag": "#TravelBooks",
       "icon": "book",
       "photo": "plane-window",
@@ -242,11 +560,26 @@
     "baby-kids": {
       "name": "Baby & Kids Travel",
       "subcategories": [
-        {"slug": "baby-gear", "name": "Baby travel gear", "title": "Baby travel gear: stroller, carrier, diaper bag and changing mat", "intro": "A cabin-friendly stroller, a baby carrier, a diaper bag, a fold-up changing mat and a milk powder container for flights, trains and road trips with a baby. We read the folded size, weight, age or weight range and colour on each Amazon.in listing."},
-        {"slug": "kids-travel", "name": "Kids' travel", "title": "Kids' travel gear: trolley, headphones and travel pillow", "intro": "A kids' cabin trolley, volume-limited headphones and a kids' travel pillow for long flights and road trips. The age range and sizes are from each Amazon.in listing."},
-        {"slug": "kids-gifts", "name": "Kids' gifts & return gifts", "title": "Kids' gifts: art kits, puzzles, a board game and baby toys", "intro": "Art kits, sketch pens, jigsaw puzzles, a board game and a baby toy set for birthdays and return gifts. The age range, pieces and contents are from each Amazon.in listing."}
+        {
+          "slug": "baby-gear",
+          "name": "Baby travel gear",
+          "title": "Baby travel gear: stroller, carrier, diaper bag and changing mat",
+          "intro": "A cabin-friendly stroller, a baby carrier, a diaper bag, a fold-up changing mat and a milk powder container for flights, trains and road trips with a baby. We read the folded size, weight, age or weight range and colour on each Amazon.in listing."
+        },
+        {
+          "slug": "kids-travel",
+          "name": "Kids' travel",
+          "title": "Kids' travel gear: trolley, headphones and travel pillow",
+          "intro": "A kids' cabin trolley, volume-limited headphones and a kids' travel pillow for long flights and road trips. The age range and sizes are from each Amazon.in listing."
+        },
+        {
+          "slug": "kids-gifts",
+          "name": "Kids' gifts & return gifts",
+          "title": "Kids' gifts: art kits, puzzles, a board game and baby toys",
+          "intro": "Art kits, sketch pens, jigsaw puzzles, a board game and a baby toy set for birthdays and return gifts. The age range, pieces and contents are from each Amazon.in listing."
+        }
       ],
-      "emoji": "🍼",
+      "emoji": "\ud83c\udf7c",
       "hashtag": "#TravelWithKids",
       "icon": "stroller",
       "photo": "airport-terminal",
@@ -258,13 +591,36 @@
     "watches": {
       "name": "Watches",
       "subcategories": [
-        {"slug": "mens-watches", "name": "Men's watches", "title": "Analog watches for men", "intro": "Analog watches for men from Titan, Timex, Casio and Invicta, for office, daily wear and gifts."},
-        {"slug": "womens-watches", "name": "Women's watches", "title": "Analog watches for women", "intro": "Analog watches for women for daily wear, college and gifts."},
-        {"slug": "couple-watches", "name": "Couple watches", "title": "Couple watch sets (pair watches)", "intro": "His and hers watch sets for weddings and anniversaries."},
-        {"slug": "kids-watches", "name": "Kids' watches", "intro": "Simple analog watches for a child's first watch."},
-        {"slug": "unisex-watches", "name": "Unisex watches", "intro": "Minimal analog watches anyone can wear."}
+        {
+          "slug": "mens-watches",
+          "name": "Men's watches",
+          "title": "Analog watches for men",
+          "intro": "Analog watches for men from Titan, Timex, Casio and Invicta, for office, daily wear and gifts."
+        },
+        {
+          "slug": "womens-watches",
+          "name": "Women's watches",
+          "title": "Analog watches for women",
+          "intro": "Analog watches for women for daily wear, college and gifts."
+        },
+        {
+          "slug": "couple-watches",
+          "name": "Couple watches",
+          "title": "Couple watch sets (pair watches)",
+          "intro": "His and hers watch sets for weddings and anniversaries."
+        },
+        {
+          "slug": "kids-watches",
+          "name": "Kids' watches",
+          "intro": "Simple analog watches for a child's first watch."
+        },
+        {
+          "slug": "unisex-watches",
+          "name": "Unisex watches",
+          "intro": "Minimal analog watches anyone can wear."
+        }
       ],
-      "emoji": "⌚",
+      "emoji": "\u231a",
       "hashtag": "#Watches",
       "icon": "watch",
       "photo": "watch-wrist",
@@ -276,10 +632,19 @@
     "sunglasses": {
       "name": "Sunglasses",
       "subcategories": [
-        {"slug": "polarized", "name": "Polarized sunglasses", "title": "Polarized sunglasses for driving, beaches and snow", "intro": "Sunglasses with polarized lenses, which cut glare from water, snow and roads."},
-        {"slug": "uv-protected", "name": "UV-protected sunglasses", "intro": "Fastrack sunglasses with UV-protected lenses for city trips and road trips."}
+        {
+          "slug": "polarized",
+          "name": "Polarized sunglasses",
+          "title": "Polarized sunglasses for driving, beaches and snow",
+          "intro": "Sunglasses with polarized lenses, which cut glare from water, snow and roads."
+        },
+        {
+          "slug": "uv-protected",
+          "name": "UV-protected sunglasses",
+          "intro": "Fastrack sunglasses with UV-protected lenses for city trips and road trips."
+        }
       ],
-      "emoji": "🕶️",
+      "emoji": "\ud83d\udd76\ufe0f",
       "hashtag": "#Sunglasses",
       "icon": "glasses",
       "photo": "maldives-jetty",
@@ -291,14 +656,40 @@
     "clothing": {
       "name": "Clothing & Winter Wear",
       "subcategories": [
-        {"slug": "thermals", "name": "Thermals", "title": "Thermal wear sets for men, women and kids", "intro": "Thermal top and lower sets for men, women and kids, the first layer for hill trips and snow."},
-        {"slug": "jackets", "name": "Jackets", "title": "Winter jackets for travel", "intro": "Quilted, puffer and down jackets with hoods for men, women and kids."},
-        {"slug": "sweatshirts-tracksuits", "name": "Sweatshirts & tracksuits", "intro": "Hoodies and track suits for cool evenings and travel days."},
-        {"slug": "winter-accessories", "name": "Caps, gloves & neck warmers", "intro": "Caps, gloves and neck warmers for cold places: a three-piece set, a fleece-lined beanie and waterproof gloves."},
-        {"slug": "rain-gear", "name": "Rain gear", "intro": "A hooded rain poncho for monsoon trips."},
-        {"slug": "sun-hats", "name": "Sun & safari hats", "intro": "A wide-brim sun hat with a chin strap for safaris, treks and beaches."}
+        {
+          "slug": "thermals",
+          "name": "Thermals",
+          "title": "Thermal wear sets for men, women and kids",
+          "intro": "Thermal top and lower sets for men, women and kids, the first layer for hill trips and snow."
+        },
+        {
+          "slug": "jackets",
+          "name": "Jackets",
+          "title": "Winter jackets for travel",
+          "intro": "Quilted, puffer and down jackets with hoods for men, women and kids."
+        },
+        {
+          "slug": "sweatshirts-tracksuits",
+          "name": "Sweatshirts & tracksuits",
+          "intro": "Hoodies and track suits for cool evenings and travel days."
+        },
+        {
+          "slug": "winter-accessories",
+          "name": "Caps, gloves & neck warmers",
+          "intro": "Caps, gloves and neck warmers for cold places: a three-piece set, a fleece-lined beanie and waterproof gloves."
+        },
+        {
+          "slug": "rain-gear",
+          "name": "Rain gear",
+          "intro": "A hooded rain poncho for monsoon trips."
+        },
+        {
+          "slug": "sun-hats",
+          "name": "Sun & safari hats",
+          "intro": "A wide-brim sun hat with a chin strap for safaris, treks and beaches."
+        }
       ],
-      "emoji": "🧥",
+      "emoji": "\ud83e\udde5",
       "hashtag": "#TravelClothes",
       "icon": "jacket",
       "photo": "snow-jacket",
@@ -308,7 +699,7 @@
       "tip": "Dress in layers: thermals, then a sweater, then a jacket. Take a layer off before you start to sweat.",
       "how_to_choose": [
         "## Layers beat one thick jacket",
-        "Nights in Manali can fall below −5 °C while a sunny afternoon feels mild, so you need clothes you can add and take off. Wear three layers: a thermal next to the skin, then a sweater or fleece, then a jacket that stops the wind. Add a cap, a neck warmer and gloves, because ears and fingers get cold first.",
+        "Nights in Manali can fall below \u22125 \u00b0C while a sunny afternoon feels mild, so you need clothes you can add and take off. Wear three layers: a thermal next to the skin, then a sweater or fleece, then a jacket that stops the wind. Add a cap, a neck warmer and gloves, because ears and fingers get cold first.",
         "## Pick the fabric for what you'll do",
         "- **Sightseeing and sleeping:** cotton thermals are soft and fine.",
         "- **Treks and long walks:** cotton holds sweat and stays wet. Outdoor guides suggest wool or synthetic base layers instead.",
@@ -322,11 +713,29 @@
     "shoes": {
       "name": "Shoes & Sandals",
       "subcategories": [
-        {"slug": "walking-shoes", "name": "Walking shoes", "intro": "Walking shoes for sightseeing and long airport walks."},
-        {"slug": "hiking-snow", "name": "Hiking shoes & snow boots", "title": "Hiking shoes and winter boots", "intro": "Waterproof hiking shoes and lace-up winter boots for hill trips, rain and snow."},
-        {"slug": "sandals-flip-flops", "name": "Sandals & flip-flops", "intro": "Sandals and flip-flops for warm places, beaches and hotels."}, {"slug": "formal-shoes", "name": "Formal shoes", "intro": "Leather formal shoes for office days, meetings and work trips."}
+        {
+          "slug": "walking-shoes",
+          "name": "Walking shoes",
+          "intro": "Walking shoes for sightseeing and long airport walks."
+        },
+        {
+          "slug": "hiking-snow",
+          "name": "Hiking shoes & snow boots",
+          "title": "Hiking shoes and winter boots",
+          "intro": "Waterproof hiking shoes and lace-up winter boots for hill trips, rain and snow."
+        },
+        {
+          "slug": "sandals-flip-flops",
+          "name": "Sandals & flip-flops",
+          "intro": "Sandals and flip-flops for warm places, beaches and hotels."
+        },
+        {
+          "slug": "formal-shoes",
+          "name": "Formal shoes",
+          "intro": "Leather formal shoes for office days, meetings and work trips."
+        }
       ],
-      "emoji": "🥾",
+      "emoji": "\ud83e\udd7e",
       "hashtag": "#TravelShoes",
       "icon": "shoe",
       "photo": "boots-mountain",
@@ -338,10 +747,20 @@
     "handbags": {
       "name": "Handbags & Slings",
       "subcategories": [
-        {"slug": "totes", "name": "Totes & satchels", "title": "Tote bags and satchels for women", "intro": "Roomy totes and satchels for office, flights and daily use."},
-        {"slug": "slings-crossbody", "name": "Slings & crossbody", "title": "Sling and crossbody bags for travel", "intro": "Small slings and crossbody bags that keep your phone, cards and passport close while you sightsee."}
+        {
+          "slug": "totes",
+          "name": "Totes & satchels",
+          "title": "Tote bags and satchels for women",
+          "intro": "Roomy totes and satchels for office, flights and daily use."
+        },
+        {
+          "slug": "slings-crossbody",
+          "name": "Slings & crossbody",
+          "title": "Sling and crossbody bags for travel",
+          "intro": "Small slings and crossbody bags that keep your phone, cards and passport close while you sightsee."
+        }
       ],
-      "emoji": "👜",
+      "emoji": "\ud83d\udc5c",
       "hashtag": "#Handbags",
       "icon": "handbag",
       "photo": "handbag-grey",
@@ -363,10 +782,19 @@
     "wallets-belts": {
       "name": "Wallets & Belts",
       "subcategories": [
-        {"slug": "wallets", "name": "Wallets", "title": "Leather wallets for men and women", "intro": "Wallets for men and women, some with RFID blocking, plus a wallet gift set."},
-        {"slug": "belts", "name": "Belts", "intro": "Leather and reversible belts for men."}
+        {
+          "slug": "wallets",
+          "name": "Wallets",
+          "title": "Leather wallets for men and women",
+          "intro": "Wallets for men and women, some with RFID blocking, plus a wallet gift set."
+        },
+        {
+          "slug": "belts",
+          "name": "Belts",
+          "intro": "Leather and reversible belts for men."
+        }
       ],
-      "emoji": "👛",
+      "emoji": "\ud83d\udc5b",
       "hashtag": "#Wallets",
       "icon": "wallet",
       "photo": "gift-box",
@@ -378,11 +806,24 @@
     "perfumes": {
       "name": "Perfumes",
       "subcategories": [
-        {"slug": "gift-sets", "name": "Perfume gift sets", "title": "Perfume gift sets (4 x 20 ml)", "intro": "Gift sets of four 20 ml eau de parfum bottles, for men, women and couples. Each bottle is under 100 ml, so it fits a cabin bag liquids pouch."},
-        {"slug": "attar", "name": "Attar", "intro": "Attar roll-ons in a gift set."},
-        {"slug": "pocket-perfumes", "name": "Pocket perfumes", "intro": "Small pocket perfumes for travel and office bags."}
+        {
+          "slug": "gift-sets",
+          "name": "Perfume gift sets",
+          "title": "Perfume gift sets (4 x 20 ml)",
+          "intro": "Gift sets of four 20 ml eau de parfum bottles, for men, women and couples. Each bottle is under 100 ml, so it fits a cabin bag liquids pouch."
+        },
+        {
+          "slug": "attar",
+          "name": "Attar",
+          "intro": "Attar roll-ons in a gift set."
+        },
+        {
+          "slug": "pocket-perfumes",
+          "name": "Pocket perfumes",
+          "intro": "Small pocket perfumes for travel and office bags."
+        }
       ],
-      "emoji": "🌸",
+      "emoji": "\ud83c\udf38",
       "hashtag": "#Perfume",
       "icon": "perfume",
       "photo": "perfume-bottle",
@@ -394,10 +835,19 @@
     "grooming": {
       "name": "Grooming",
       "subcategories": [
-        {"slug": "grooming-kits", "name": "All-in-one grooming kits", "title": "All-in-one trimmer and grooming kits for men", "intro": "Multi-attachment trimmer kits for beard, hair, body and nose."},
-        {"slug": "trimmers", "name": "Trimmers & shavers", "intro": "Beard trimmers and a trim-and-shave tool for travel."}
+        {
+          "slug": "grooming-kits",
+          "name": "All-in-one grooming kits",
+          "title": "All-in-one trimmer and grooming kits for men",
+          "intro": "Multi-attachment trimmer kits for beard, hair, body and nose."
+        },
+        {
+          "slug": "trimmers",
+          "name": "Trimmers & shavers",
+          "intro": "Beard trimmers and a trim-and-shave tool for travel."
+        }
       ],
-      "emoji": "🪒",
+      "emoji": "\ud83e\ude92",
       "hashtag": "#Grooming",
       "icon": "trimmer",
       "photo": "trimmer-blade",
@@ -409,11 +859,24 @@
     "skincare": {
       "name": "Sun Care & Skincare",
       "subcategories": [
-        {"slug": "sunscreen", "name": "Sunscreen", "title": "Sunscreen for travel (SPF 50)", "intro": "SPF 50 sunscreens for face and body, all 100 ml or less, so they fit the cabin bag liquids rule."},
-        {"slug": "lip-care", "name": "Lip care", "intro": "Lip balm with SPF for sun, wind and cold."},
-        {"slug": "face-body-care", "name": "Face & body care", "intro": "Travel-size moisturiser and face wash for flights and dry, cold places."}
+        {
+          "slug": "sunscreen",
+          "name": "Sunscreen",
+          "title": "Sunscreen for travel (SPF 50)",
+          "intro": "SPF 50 sunscreens for face and body, all 100 ml or less, so they fit the cabin bag liquids rule."
+        },
+        {
+          "slug": "lip-care",
+          "name": "Lip care",
+          "intro": "Lip balm with SPF for sun, wind and cold."
+        },
+        {
+          "slug": "face-body-care",
+          "name": "Face & body care",
+          "intro": "Travel-size moisturiser and face wash for flights and dry, cold places."
+        }
       ],
-      "emoji": "🧴",
+      "emoji": "\ud83e\uddf4",
       "hashtag": "#SunCare",
       "icon": "sun",
       "photo": "goa-palolem",

@@ -1,0 +1,7 @@
+name = "carrypick-amazon-images"
+main = "amazon-images-worker.js"
+compatibility_date = "2026-12-10"
+
+[[kv_namespaces]]
+binding = "IMAGE_CACHE"
+id = "6573e284dbd04325b527733910fe791e"
