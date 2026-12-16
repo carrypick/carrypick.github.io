@@ -413,6 +413,23 @@ img { max-width: 100%; }
 .deal-inline { position: static; display: inline-block; margin-bottom: 6px; box-shadow: none; }
 .deal-note { display: block; margin: 0 0 14px; padding: 10px 12px; border-radius: 10px; background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--ink); font-size: 0.9rem; font-weight: 600; }
 .deal-intro { margin: -8px 0 16px; }
+.amazon-product-details { margin: 10px 0; color: var(--ink); }
+.amazon-live-price-row { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
+.amazon-live-price { font-size: 1.35rem; line-height: 1.2; }
+.amazon-live-mrp { color: var(--muted); font-size: 0.92rem; }
+.amazon-live-deal, .amazon-live-saving { display: inline-block; border-radius: 999px; padding: 3px 9px; font-size: 0.76rem; font-weight: 800; }
+.amazon-live-deal { margin: 0 0 6px; background: color-mix(in srgb, var(--accent) 18%, var(--surface)); color: var(--ink); }
+.amazon-live-saving { background: #e8f5ec; color: #137333; }
+.amazon-live-fact { margin: 4px 0; color: var(--muted); font-size: 0.88rem; }
+.amazon-live-label { color: var(--ink); font-weight: 700; }
+.amazon-live-title { margin: 8px 0; color: var(--muted); font-size: 0.86rem; }
+.amazon-live-features { margin: 8px 0; padding-left: 20px; color: var(--muted); font-size: 0.9rem; }
+.amazon-live-features li { margin: 3px 0; }
+.amazon-live-specs { display: grid; grid-template-columns: minmax(100px, auto) 1fr; gap: 4px 12px; margin: 10px 0; font-size: 0.86rem; }
+.amazon-live-specs dt { color: var(--muted); font-weight: 700; }
+.amazon-live-specs dd { margin: 0; }
+.amazon-live-updated { margin: 7px 0 0; color: var(--muted); font-size: 0.74rem; }
+.cta-box .amazon-live-updated { margin-bottom: 10px; }
 
 /* Stock photos (scene-setting only, never product images) and our diagrams */
 .photo { margin: 0; }

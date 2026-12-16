@@ -1,6 +1,16 @@
 name = "carrypick-amazon-images"
 main = "amazon-images-worker.js"
-compatibility_date = "2026-12-10"
+compatibility_date = "2026-12-12"
+preview_urls = false
+
+[vars]
+AMAZON_PARTNER_TAG = "carrypick-21"
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
 
 [[kv_namespaces]]
 binding = "IMAGE_CACHE"
