@@ -453,9 +453,10 @@ def page(cfg, title, description, body, depth, path, schema=None, og_type="websi
   </div>
 </header>
 <p class="disclosure-bar"><span class="wrap">We may earn a commission when you buy through links on this site. <span class="notranslate">{DISCLOSURE}</span></span></p>
-<script>window.CARRYPICK_TAGS = {json.dumps(cfg.get("channel_tags", {}))}; window.CARRYPICK_AMAZON_IMAGE_API = {json.dumps(cfg.get("amazon_images_api", ""))};</script>
+<script>window.CARRYPICK_TAGS = {json.dumps(cfg.get("channel_tags", {}))}; window.CARRYPICK_AMAZON_IMAGE_API = {json.dumps(cfg.get("amazon_images_api", ""))}; window.CARRYPICK_AMAZON_PRODUCT_API = {json.dumps(cfg.get("amazon_product_api", ""))};</script>
 <script src="{p}assets/site.js" defer></script>
 <script src="{p}assets/amazon-images.js" defer></script>
+<script src="{p}assets/amazon-product-details.js" defer></script>
 <main>
 {body}
 </main>
@@ -756,6 +757,7 @@ def card(cfg, deal, p, deal_only=False):
     {brand}
     <h3><a href="{href}">{e(deal['title'])}</a></h3>
     <ul class="mini-features">{feats}</ul>
+    <div class="amazon-product-details amazon-product-compact" data-amazon-product-details="compact" data-asin="{e(deal['asin'])}" data-amazon-url="{e(amazon_link(deal['asin'], cfg['amazon_tag']))}"></div>
   </div>
   <div class="card-foot">{buy_button(cfg, deal)}</div>
 </article>"""
@@ -4241,7 +4243,7 @@ def build():
 {seasonal_html}
 <section class="wrap section" id="shop">
   {section_head("Travel gear we picked")}
-  <p class="home-intro">We also pick bags, luggage, watches and travel gear on Amazon.in. Each pick lists the size, weight, material and warranty from its Amazon.in listing, and notes who it suits and who should skip it. We don't show prices because they change often; the button shows today's price on Amazon.</p>
+  <p class="home-intro">We also pick bags, luggage, watches and travel gear on Amazon.in. Each pick lists key product details and can show Amazon's current price, savings, availability and deal information, refreshed hourly. Ratings and reviews link to the live Amazon listing.</p>
   {cat_tiles}
 </section>
 {deals_html}
@@ -4307,6 +4309,7 @@ def build():
     {best}
     <div class="cta-box">
       {deal_badge(d, "deal-note")}
+      <div class="amazon-product-details amazon-product-full" data-amazon-product-details="full" data-asin="{e(d['asin'])}" data-amazon-url="{e(amazon_link(d['asin'], cfg['amazon_tag']))}"></div>
       {buy_button(cfg, d, "Check today's price on Amazon", big=True)}
       <p>Prices and stock change often. Amazon.in shows the latest price and real photos.</p>
     </div>
@@ -4557,7 +4560,8 @@ def build():
 <li>We read each product's full Amazon.in listing: size, capacity, material, weight and warranty. The facts on our pick pages come from that listing.</li>
 <li>We do not test products in a lab or by hand, and we don't claim to. Each pick explains who it suits and when to skip it, based on the listed details and how people travel.</li>
 <li>Brands cannot pay to be listed or ranked. There are no sponsored posts or paid placements.</li>
-<li>We don't show prices or star ratings, because they change many times a day. The button on each pick takes you to {"Amazon.in (or Amazon.com if you shop from outside India)" if GLOBAL else "Amazon.in"}, where you see the current price.</li>
+<li>Where available, we show price, savings, availability and offer details from Amazon's Creators API. These details refresh hourly and can vary by account, delivery address and time. We link to Amazon for current customer ratings and reviews.</li>
+<li>Amazon product information is provided as is and may change or be removed. Always check price and availability on Amazon at purchase time.</li>
 </ul>
 <h2>How the site is paid for</h2>
 <p><strong>{DISCLOSURE}</strong> If you buy through an Amazon button, Amazon may pay us a small commission at no extra cost to you. Our trip guides also have some hotel, flight, tour and eSIM partner links. Commissions never decide what we pick or what a rule page says. Read the full <a href="disclosure.html">affiliate disclosure</a>.</p>
@@ -4583,7 +4587,8 @@ def build():
 <ul>
 <li>No paid placements, sponsored posts or paid rankings.</li>
 <li>No invented reviews, star ratings or "we tested it" claims. We don't test products by hand.</li>
-<li>No prices on the site, because they change too often to be accurate.</li>
+<li>Live Amazon offer details may appear when the Creators API provides them. We show the API refresh time and never present them as a guaranteed checkout price.</li>
+<li>We link to Amazon for customer ratings and reviews; the API does not provide rating data for our product lookups.</li>
 <li>Partner links for hotels, flights and tours appear only on trip guides, never next to our Amazon product picks.</li>
 </ul>
 <h2>Corrections</h2>

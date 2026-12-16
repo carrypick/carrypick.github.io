@@ -3,6 +3,7 @@ const TOKEN_URL = "https://api.amazon.co.uk/auth/o2/token"; // Creators API v3.2
 const MARKETPLACE = "www.amazon.in";
 const SITE_ORIGIN = "https://carrypick.github.io";
 const IMAGE_URL_TTL = 23 * 60 * 60;
+const PRODUCT_DATA_TTL = 60 * 60;
 
 let accessToken = "";
 let tokenExpiresAt = 0;
@@ -12,7 +13,10 @@ let nextApiRequestAt = 0;
 
 export default {
   async fetch(request, env) {
-    if (new URL(request.url).pathname !== "/v1/images") return new Response("Not found", { status: 404 });
+    const pathname = new URL(request.url).pathname;
+    const isImageRequest = pathname === "/v1/images";
+    const isProductRequest = pathname === "/v1/products";
+    if (!isImageRequest && !isProductRequest) return new Response("Not found", { status: 404 });
     const origin = request.headers.get("Origin") || "";
     const cors = origin === SITE_ORIGIN ? {
       "Access-Control-Allow-Origin": SITE_ORIGIN,
@@ -30,8 +34,9 @@ export default {
 
     const requested = new URL(request.url).searchParams.get("asins");
     const asins = Array.from(new Set((requested || "").split(",").map(function (x) { return x.trim().toUpperCase(); }).filter(Boolean)));
-    if (!asins.length || asins.length > 60 || asins.some(function (asin) { return !/^[A-Z0-9]{10}$/.test(asin); })) {
-      return json({ error: "Provide 1 to 60 valid ASINs" }, 400, cors);
+    const maxAsins = isImageRequest ? 60 : 10;
+    if (!asins.length || asins.length > maxAsins || asins.some(function (asin) { return !/^[A-Z0-9]{10}$/.test(asin); })) {
+      return json({ error: "Provide 1 to " + maxAsins + " valid ASINs" }, 400, cors);
     }
 
     try {
@@ -41,7 +46,8 @@ export default {
       const results = {};
       const missing = [];
       for (const asin of asins) {
-        const cached = await env.IMAGE_CACHE.get("image:" + asin, "json");
+        const cacheKey = (isImageRequest ? "image:" : "product:") + asin;
+        const cached = await env.IMAGE_CACHE.get(cacheKey, "json");
         if (cached && cached.expiresAt > Math.floor(Date.now() / 1000)) results[asin] = cached;
         else missing.push(asin);
       }
@@ -51,6 +57,20 @@ export default {
         if (i) await wait(1050);
         await waitForApiSlot();
         const token = await getAccessToken(env);
+        const resources = isImageRequest ? ["images.primary.large"] : [
+          "itemInfo.title",
+          "itemInfo.byLineInfo",
+          "itemInfo.features",
+          "itemInfo.productInfo",
+          "itemInfo.technicalInfo",
+          "offersV2.listings.availability",
+          "offersV2.listings.condition",
+          "offersV2.listings.dealDetails",
+          "offersV2.listings.isBuyBoxWinner",
+          "offersV2.listings.merchantInfo",
+          "offersV2.listings.price",
+          "offersV2.listings.type"
+        ];
         const response = await fetch(API_URL, {
           method: "POST",
           headers: {
@@ -63,26 +83,42 @@ export default {
             itemIdType: "ASIN",
             marketplace: MARKETPLACE,
             partnerTag: env.AMAZON_PARTNER_TAG,
-            resources: ["images.primary.large"]
+            ...(isProductRequest ? { condition: "New" } : {}),
+            resources: resources
           })
         });
         if (!response.ok) return json({ error: "Amazon image lookup failed", status: response.status }, 502, cors);
         const payload = await response.json();
         const items = (payload.itemsResult && payload.itemsResult.items) || [];
         for (const item of items) {
-          const image = item.images && item.images.primary && item.images.primary.large;
-          if (!image || !image.url || !image.url.startsWith("https://m.media-amazon.com/")) continue;
-          const entry = {
-            url: image.url,
-            width: Number(image.width) || 500,
-            height: Number(image.height) || 500,
-            expiresAt: Math.floor(Date.now() / 1000) + IMAGE_URL_TTL
-          };
-          await env.IMAGE_CACHE.put("image:" + item.asin, JSON.stringify(entry), { expirationTtl: IMAGE_URL_TTL });
+          const now = Math.floor(Date.now() / 1000);
+          let entry;
+          let ttl;
+          if (isImageRequest) {
+            const image = item.images && item.images.primary && item.images.primary.large;
+            if (!image || !image.url || !image.url.startsWith("https://m.media-amazon.com/")) continue;
+            ttl = IMAGE_URL_TTL;
+            entry = {
+              url: image.url,
+              width: Number(image.width) || 500,
+              height: Number(image.height) || 500,
+              expiresAt: now + ttl
+            };
+          } else {
+            ttl = PRODUCT_DATA_TTL;
+            entry = {
+              itemInfo: item.itemInfo || null,
+              offersV2: item.offersV2 || null,
+              fetchedAt: now,
+              expiresAt: now + ttl
+            };
+          }
+          await env.IMAGE_CACHE.put((isImageRequest ? "image:" : "product:") + item.asin,
+            JSON.stringify(entry), { expirationTtl: ttl });
           results[item.asin] = entry;
         }
       }
-      return json({ images: results }, 200, cors);
+      return json(isImageRequest ? { images: results } : { products: results }, 200, cors);
     } catch (_) {
       return json({ error: "Image service temporarily unavailable" }, 503, cors);
     }

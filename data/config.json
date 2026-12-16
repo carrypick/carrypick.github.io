@@ -6,6 +6,7 @@
   "base_url": "https://carrypick.github.io",
   "amazon_tag": "carrypick-21",
   "amazon_images_api": "https://carrypick-amazon-images.barkhagverma.workers.dev/v1/images",
+  "amazon_product_api": "https://carrypick-amazon-images.barkhagverma.workers.dev/v1/products",
   "amazon_global": {
     "enabled": false,
     "store": "https://www.amazon.com",
