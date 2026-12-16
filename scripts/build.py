@@ -456,7 +456,7 @@ def page(cfg, title, description, body, depth, path, schema=None, og_type="websi
 <script>window.CARRYPICK_TAGS = {json.dumps(cfg.get("channel_tags", {}))}; window.CARRYPICK_AMAZON_IMAGE_API = {json.dumps(cfg.get("amazon_images_api", ""))}; window.CARRYPICK_AMAZON_PRODUCT_API = {json.dumps(cfg.get("amazon_product_api", ""))};</script>
 <script src="{p}assets/site.js" defer></script>
 <script src="{p}assets/amazon-images.js" defer></script>
-<script src="{p}assets/amazon-product-details.js" defer></script>
+<script src="{p}assets/amazon-product-details.js?v=20261216-2" defer></script>
 <main>
 {body}
 </main>
