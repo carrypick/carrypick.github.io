@@ -133,17 +133,17 @@
     Object.keys(productInfo).forEach(function (key) {
       var field = productInfo[key];
       if (!field || typeof field !== "object" || !field.displayValue) return;
-      rows.push([field.label || key, field.displayValue]);
+      rows.push([humanize(field.label || key), field.displayValue]);
     });
     var dimensions = productInfo.itemDimensions;
     if (dimensions && typeof dimensions === "object") {
       var parts = [];
       ["length", "width", "height"].forEach(function (key) {
         var dimension = dimensions[key];
-        if (dimension && dimension.displayValue) parts.push(dimension.displayValue + " " + (dimension.unit || ""));
+        if (dimension && dimension.displayValue) parts.push(formatNumber(dimension.displayValue) + " " + (dimension.unit || ""));
       });
       if (parts.length) rows.push(["Dimensions", parts.join(" × ")]);
-      if (dimensions.weight && dimensions.weight.displayValue) rows.push(["Weight", dimensions.weight.displayValue + " " + (dimensions.weight.unit || "")]);
+      if (dimensions.weight && dimensions.weight.displayValue) rows.push(["Weight", formatNumber(dimensions.weight.displayValue) + " " + (dimensions.weight.unit || "")]);
     }
     return rows;
   }
@@ -153,5 +153,14 @@
     el.className = className;
     el.textContent = text;
     return el;
+  }
+
+  function formatNumber(value) {
+    var number = Number(value);
+    return Number.isFinite(number) ? String(Math.round(number * 10) / 10) : String(value);
+  }
+
+  function humanize(value) {
+    return String(value).replace(/([a-z])([A-Z])/g, "$1 $2").replace(/[_-]+/g, " ");
   }
 })();
