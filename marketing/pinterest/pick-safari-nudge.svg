@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500" role="img" aria-labelledby="title desc">
+<title id="title">Safari Nudge 24L laptop backpack</title>
+<desc id="desc">A simple backpack illustration and listed details: 24 litres, 370 grams, a padded laptop sleeve for up to 16 inches, three compartments and four pockets.</desc>
+<style>*{box-sizing:border-box}text{font-family:Arial,Helvetica,sans-serif}.page{fill:#f5f2eb}.ink{fill:#182432}.muted{fill:#5d6b79}.teal{fill:#0c5963}.orange{fill:#e85b19}.card{fill:#fff}.line{stroke:#d6d8d5;stroke-width:2}.bag{fill:#28343a;stroke:#15232a;stroke-width:7}.panel{fill:#3a474d;stroke:#67747a;stroke-width:4}.seam{stroke:#899397;stroke-width:4;fill:none}.zip{stroke:#d2d7d5;stroke-width:4;stroke-linecap:round}.label{font-size:20px;font-weight:700}.small{font-size:18px}</style>
+<rect class="page" width="1000" height="1500"/>
+<rect x="64" y="58" width="410" height="60" rx="30" fill="#0c5963"/>
+<text x="94" y="97" fill="#fff" font-size="22" font-weight="700" letter-spacing="1">CARRYPICK • DAILY TRAVEL</text>
+<text class="ink" x="64" y="196" font-size="54" font-weight="700">A light backpack for</text>
+<text class="ink" x="64" y="258" font-size="54" font-weight="700">work or college days</text>
+<text class="muted" x="64" y="311" font-size="30">Safari Nudge • 24 L • fits up to a 16-inch laptop</text>
+<rect class="card" x="64" y="360" width="872" height="560" rx="38"/>
+<rect x="176" y="374" width="648" height="532" rx="4" fill="#e9f0f1"/>
+<text class="teal label" x="210" y="420">PADDED LAPTOP SLEEVE</text>
+<text class="muted small" x="210" y="450">For laptops up to 16 inches (listed)</text>
+<text class="ink" x="790" y="420" text-anchor="end" font-size="27" font-weight="700">24 L · 370 g</text>
+<text class="muted small" x="790" y="450" text-anchor="end">Safari · black · 3 compartments</text>
+<!-- Simplified original backpack illustration; details are shown in text, not copied from product imagery -->
+<path d="M415 540 Q393 573 390 636 L375 774 Q370 824 420 835 L580 835 Q630 824 625 774 L610 636 Q607 573 585 540 Q560 510 535 510 H465 Q440 510 415 540Z" class="bag"/>
+<path d="M435 540 Q450 505 500 505 Q550 505 565 540" class="seam"/>
+<path d="M420 572 Q500 600 580 572" class="seam"/>
+<path d="M416 611 Q500 644 584 611 L597 747 Q500 776 403 747Z" class="panel"/>
+<path d="M445 636 Q500 650 555 636 L563 721 Q500 742 437 721Z" fill="#34434a" stroke="#7e8a8e" stroke-width="3"/>
+<path d="M460 610 V743 M540 610 V743" class="zip"/>
+<circle cx="460" cy="742" r="7" fill="#d2d7d5"/><circle cx="540" cy="742" r="7" fill="#d2d7d5"/>
+<path d="M419 556 Q371 576 365 661 L354 776 Q350 806 380 811" fill="none" stroke="#18272d" stroke-width="18" stroke-linecap="round"/>
+<path d="M581 556 Q629 576 635 661 L646 776 Q650 806 620 811" fill="none" stroke="#18272d" stroke-width="18" stroke-linecap="round"/>
+<rect x="466" y="489" width="68" height="24" rx="11" fill="#3a474d"/>
+<text class="teal" x="500" y="872" text-anchor="middle" font-size="20" font-weight="700">Simple illustration — check the listing for exact appearance</text>
+<rect class="card" x="64" y="960" width="872" height="236" rx="36"/>
+<line class="line" x1="354" y1="987" x2="354" y2="1120"/><line class="line" x1="644" y1="987" x2="644" y2="1120"/>
+<text class="teal" x="209" y="1056" text-anchor="middle" font-size="48" font-weight="700">24 L</text>
+<text class="muted" x="209" y="1094" text-anchor="middle" font-size="21">capacity</text>
+<text class="teal" x="499" y="1056" text-anchor="middle" font-size="48" font-weight="700">370 g</text>
+<text class="muted" x="499" y="1094" text-anchor="middle" font-size="21">listed weight</text>
+<text class="teal" x="790" y="1056" text-anchor="middle" font-size="38" font-weight="700">up to 16 in</text>
+<text class="muted" x="790" y="1094" text-anchor="middle" font-size="21">listed laptop fit</text>
+<text class="orange" x="500" y="1158" text-anchor="middle" font-size="23" font-weight="700">24 L is a daily carry size — plan a separate trip bag</text>
+<rect x="64" y="1230" width="872" height="150" rx="34" fill="#e7f1ee"/>
+<text class="ink" x="100" y="1289" font-size="29" font-weight="700">3 compartments · 4 pockets (listed)</text>
+<text class="teal" x="100" y="1338" font-size="24" font-weight="700">Padded back and shoulder straps · polyester</text>
+<text class="muted small" x="64" y="1436">Amazon.in prices and availability can change · listed warranty not specified</text>
+</svg>

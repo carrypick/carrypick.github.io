@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500" role="img" aria-labelledby="title desc">
+<title id="title">Belkin 65W dual USB-C charger for travel</title>
+<desc id="desc">A simple charger illustration with listed Belkin specifications: 65 watts from one USB-C port, or 45 watts plus 20 watts when both ports are in use. USB-C only.</desc>
+<style>*{box-sizing:border-box}text{font-family:Arial,Helvetica,sans-serif}.page{fill:#f5f2eb}.ink{fill:#182432}.muted{fill:#5d6b79}.teal{fill:#0c5963}.orange{fill:#e85b19}.card{fill:#fff}.line{stroke:#d6d8d5;stroke-width:2}.charger{fill:#fafafa;stroke:#253c42;stroke-width:7}.port{fill:#263941}.plug{fill:#cbd1d1;stroke:#5d6b79;stroke-width:4}.label{font-size:20px;font-weight:700}.small{font-size:18px}.body{font-size:21px}</style>
+<rect class="page" width="1000" height="1500"/>
+<rect x="64" y="58" width="410" height="60" rx="30" fill="#0c5963"/>
+<text x="94" y="97" fill="#fff" font-size="22" font-weight="700" letter-spacing="1">CARRYPICK • TRAVEL TECH</text>
+<text class="ink" x="64" y="196" font-size="52" font-weight="700">One charger for a</text>
+<text class="ink" x="64" y="257" font-size="52" font-weight="700">laptop and a phone</text>
+<text class="muted" x="64" y="311" font-size="30">Belkin dual USB-C GaN • 65 W</text>
+<rect class="card" x="64" y="360" width="872" height="560" rx="38"/>
+<rect x="176" y="374" width="648" height="532" rx="4" fill="#e9f0f1"/>
+<text class="teal label" x="210" y="420">TWO USB-C PORTS</text>
+<text class="muted small" x="210" y="450">PD 3.0 · PPS · BIS certification (listed)</text>
+<text class="ink" x="790" y="420" text-anchor="end" font-size="27" font-weight="700">WCH013</text>
+<text class="muted small" x="790" y="450" text-anchor="end">Belkin · white</text>
+<!-- Original, generic illustration; prong shape is intentionally omitted -->
+<path class="charger" d="M375 525 Q375 495 405 495 H595 Q625 495 625 525 V765 Q625 795 595 795 H405 Q375 795 375 765 Z"/>
+<rect class="port" x="447" y="632" width="106" height="38" rx="16"/>
+<rect x="462" y="645" width="76" height="12" rx="6" fill="#abb9b9"/>
+<rect class="port" x="447" y="693" width="106" height="38" rx="16"/>
+<rect x="462" y="706" width="76" height="12" rx="6" fill="#abb9b9"/>
+<text class="teal" x="500" y="845" text-anchor="middle" font-size="20" font-weight="700">Simple illustration — check the listing for the exact design</text>
+<rect class="card" x="64" y="960" width="872" height="236" rx="36"/>
+<line class="line" x1="354" y1="987" x2="354" y2="1120"/><line class="line" x1="644" y1="987" x2="644" y2="1120"/>
+<text class="teal" x="209" y="1056" text-anchor="middle" font-size="48" font-weight="700">65 W</text>
+<text class="muted" x="209" y="1094" text-anchor="middle" font-size="21">one port</text>
+<text class="teal" x="499" y="1056" text-anchor="middle" font-size="43" font-weight="700">45 W + 20 W</text>
+<text class="muted" x="499" y="1094" text-anchor="middle" font-size="21">both ports in use</text>
+<text class="teal" x="790" y="1056" text-anchor="middle" font-size="48" font-weight="700">2 × USB-C</text>
+<text class="muted" x="790" y="1094" text-anchor="middle" font-size="21">listed ports</text>
+<text class="orange" x="500" y="1158" text-anchor="middle" font-size="23" font-weight="700">USB-C only — it has no USB-A port</text>
+<rect x="64" y="1230" width="872" height="150" rx="34" fill="#e7f1ee"/>
+<text class="ink" x="100" y="1289" font-size="29" font-weight="700">Charge a laptop and phone together</text>
+<text class="teal" x="100" y="1338" font-size="24" font-weight="700">2-year warranty · check your device’s charging needs</text>
+<text class="muted small" x="64" y="1436">Amazon.in prices and availability can change · specifications from the listing</text>
+</svg>

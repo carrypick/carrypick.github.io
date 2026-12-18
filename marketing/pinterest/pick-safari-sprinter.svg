@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500" role="img" aria-labelledby="title desc">
+<title id="title">Safari Sprinter rolling duffle: size and weight</title>
+<desc id="desc">A product illustration and listed specs for the Safari Sprinter: 43 litres, 1.5 kilograms and 55 by 29 by 30 centimetres. Its listed 30 centimetre depth is five centimetres over IndiGo's 25 centimetre cabin limit.</desc>
+<style>
+*{box-sizing:border-box} text{font-family:Arial,Helvetica,sans-serif}.page{fill:#f5f2eb}.ink{fill:#182432}.muted{fill:#5d6b79}.teal{fill:#0c5963}.orange{fill:#e85b19}.card{fill:#fff}.line{stroke:#d6d8d5;stroke-width:2}.bag{fill:#4f6268;stroke:#253c42;stroke-width:6}.seam{stroke:#7c8a8b;stroke-width:4;fill:none}.accent{fill:#d6d8d3;stroke:#33464b;stroke-width:4}.wheel{fill:#283940}.dash{stroke:#0c5963;stroke-width:4;stroke-dasharray:12 9;fill:none}.limit{stroke:#e85b19;stroke-width:5;fill:none}.label{font-size:20px;font-weight:700}.small{font-size:18px}.body{font-size:21px}
+</style>
+<rect class="page" width="1000" height="1500"/>
+<rect x="64" y="58" width="410" height="60" rx="30" fill="#0c5963"/>
+<text x="94" y="97" fill="#fff" font-size="22" font-weight="700" letter-spacing="1">CARRYPICK • TRAVEL GEAR</text>
+<text class="ink" x="64" y="196" font-size="55" font-weight="700">A light rolling duffle</text>
+<text class="ink" x="64" y="259" font-size="55" font-weight="700">for weekend trips</text>
+<text class="muted" x="64" y="313" font-size="31">Safari Sprinter • soft-sided • 43 L</text>
+<rect class="card" x="64" y="360" width="872" height="560" rx="38"/>
+<rect x="176" y="374" width="648" height="532" rx="4" fill="#e9f0f1"/>
+<rect x="198" y="397" width="38" height="25" rx="3" class="dash"/>
+<text class="teal label" x="251" y="418">INDIGO CABIN LIMIT</text>
+<text class="muted small" x="251" y="447">55 × 35 × 25 cm</text>
+<text class="ink" x="796" y="420" text-anchor="end" font-size="27" font-weight="700">43 L · 1.5 kg</text>
+<text class="muted small" x="796" y="447" text-anchor="end">114 cm in total · listed colour: grey</text>
+<!-- Original simplified drawing of the soft-sided rolling duffle -->
+<path class="dash" d="M340 590 Q340 580 358 580 H654 Q676 580 676 590 V730 Q676 752 654 752 H358 Q340 752 340 730 Z"/>
+<path class="bag" d="M355 568 Q355 550 375 550 H635 Q655 550 655 568 V722 Q655 742 635 742 H375 Q355 742 355 722 Z"/>
+<path class="seam" d="M389 566 V724 M610 566 V724 M402 585 Q505 600 608 585 M399 698 Q505 683 611 698"/>
+<rect class="accent" x="448" y="536" width="110" height="17" rx="8"/>
+<path class="seam" d="M456 534 V516 Q456 504 468 504 H538 Q550 504 550 516 V534"/>
+<rect class="accent" x="636" y="600" width="28" height="66" rx="12"/>
+<path d="M656 657 Q688 675 689 710 V739" class="seam"/>
+<circle class="wheel" cx="392" cy="753" r="14"/><circle class="wheel" cx="618" cy="753" r="14"/>
+<line x1="710" y1="550" x2="710" y2="742" class="limit"/>
+<path class="limit" d="M700 550h20 M700 742h20"/>
+<text class="orange" x="730" y="645" font-size="24" font-weight="700">30 cm</text>
+<text class="muted small" x="730" y="672">deep</text>
+<line x1="340" y1="785" x2="676" y2="785" stroke="#a8b6b7" stroke-width="2"/>
+<line x1="340" y1="778" x2="340" y2="792" stroke="#a8b6b7" stroke-width="2"/><line x1="676" y1="778" x2="676" y2="792" stroke="#a8b6b7" stroke-width="2"/>
+<text class="teal" x="508" y="830" text-anchor="middle" font-size="20" font-weight="700">Illustration only — not a product photo</text>
+<text class="muted small" x="500" y="866" text-anchor="middle">Simple shape drawing; listed dimensions are shown as labels</text>
+<rect class="card" x="64" y="960" width="872" height="236" rx="36"/>
+<line class="line" x1="354" y1="987" x2="354" y2="1120"/><line class="line" x1="644" y1="987" x2="644" y2="1120"/>
+<text class="teal" x="209" y="1056" text-anchor="middle" font-size="48" font-weight="700">43 L</text>
+<text class="muted" x="209" y="1094" text-anchor="middle" font-size="21">capacity</text>
+<text class="teal" x="499" y="1056" text-anchor="middle" font-size="48" font-weight="700">1.5 kg</text>
+<text class="muted" x="499" y="1094" text-anchor="middle" font-size="21">listed weight</text>
+<text class="teal" x="790" y="1050" text-anchor="middle" font-size="32" font-weight="700">55 × 29 × 30</text>
+<text class="muted" x="790" y="1094" text-anchor="middle" font-size="21">listed size (cm)</text>
+<text class="orange" x="500" y="1158" text-anchor="middle" font-size="23" font-weight="700">30 cm deep — compare with your airline’s cabin limit</text>
+<rect x="64" y="1230" width="872" height="150" rx="34" fill="#e7f1ee"/>
+<text class="ink" x="100" y="1289" font-size="29" font-weight="700">Best for train, bus and road trips</text>
+<text class="teal" x="100" y="1338" font-size="24" font-weight="700">2 in-line wheels · water-resistant polyester · 5-year warranty</text>
+<text class="muted small" x="64" y="1436">Amazon.in prices and availability can change · check your carrier’s current rules</text>
+</svg>
