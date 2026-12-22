@@ -1,5 +1,82 @@
 [
   {
+    "asin": "B0DN5N4514",
+    "added_at": "2026-12-22T22:38:23+05:30",
+    "title": "Mokobara Aisle Trunk Set of 2 Trolley Bags",
+    "category": "luggage",
+    "subcategory": "luggage-sets",
+    "highlights": [
+      "Two cases in one set: 55.5 cm and 65 cm",
+      "Two luggage sizes for different trip lengths",
+      "A premium set from Mokobara"
+    ],
+    "note": "A coordinated two-case set for travellers replacing or upgrading more than one bag.",
+    "brand": "Mokobara",
+    "colour": "Black",
+    "best_for": [
+      "Couples",
+      "Family travel",
+      "Premium luggage"
+    ],
+    "specs": {
+      "Set includes": "2 trolleys",
+      "Sizes": "55.5 cm and 65 cm"
+    },
+    "skip_if": "you only need one suitcase or have no storage space for a second case."
+  },
+  {
+    "asin": "B0H3K51N52",
+    "added_at": "2026-12-22T22:38:23+05:30",
+    "title": "Samsonite Octolite Neo Expandable 81 cm XL Check-in Spinner",
+    "category": "luggage",
+    "subcategory": "large-trolleys",
+    "highlights": [
+      "81 cm extra-large check-in size",
+      "Expandable polypropylene hard shell",
+      "8 spinner wheels",
+      "10-year global warranty"
+    ],
+    "note": "A large Samsonite case for longer trips, with expansion room and a long global warranty.",
+    "brand": "Samsonite",
+    "colour": "Black",
+    "best_for": [
+      "Long trips",
+      "Premium luggage"
+    ],
+    "specs": {
+      "Size": "81 cm XL check-in",
+      "Shell": "Polypropylene",
+      "Wheels": "8 spinner wheels",
+      "Warranty": "10 years global"
+    },
+    "skip_if": "you need a cabin bag or your airline has a strict checked-bag size limit: confirm the full case dimensions and rules before buying."
+  },
+  {
+    "asin": "B0C2XQPTRZ",
+    "added_at": "2026-12-22T22:38:23+05:30",
+    "title": "Samsonite Myton 69 cm Polycarbonate Check-in Trolley",
+    "category": "luggage",
+    "subcategory": "medium-trolleys",
+    "highlights": [
+      "69 cm medium check-in size",
+      "Polycarbonate hard-sided shell",
+      "Spinner wheels"
+    ],
+    "note": "A Samsonite medium case for travellers who want a more premium check-in option.",
+    "brand": "Samsonite",
+    "colour": "Matte Black",
+    "best_for": [
+      "Medium trips",
+      "Premium luggage"
+    ],
+    "specs": {
+      "Size": "69 cm",
+      "Shell": "Polycarbonate hard-sided",
+      "Wheels": "Spinner wheels"
+    },
+    "skip_if": "you need a cabin bag or want a low-cost case: this premium medium suitcase may cost more, and its current price changes on Amazon."
+  },
+  {
     "asin": "B0DG2PMF76",
     "added_at": "2026-12-02T09:09:48+05:30",
     "title": "Aristocrat Airpro Plus 55 cm Cabin Trolley, Hard Polypropylene, 30 L",

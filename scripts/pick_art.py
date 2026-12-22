@@ -454,9 +454,20 @@ def draw_luggage(d, limit):
             info = [("Large bag %s cm" % ndims(big) if dims else "Large bag %s cm high" % n(heights[-1]), "t", 15, 700), ("Set of 3", "m", 13, 400)]
             alt = "Drawing of a set of three hard trolleys, %s cm high, drawn to scale" % ", ".join(n(h) for h in heights)
         else:
-            bags = [(55, dims[1] * 55 / dims[0], "Cabin", "size not listed"), (dims[0], dims[1], "Medium", "%s cm" % n(dims[0]))]
-            info = [("Medium %s cm" % ndims(dims), "t", 15, 700), ("Set of 2", "m", 13, 400)]
-            alt = "Drawing of a set of two hard trolleys, cabin and medium; the medium is drawn to its listed size of %s cm" % ndims(dims)
+            if dims:
+                heights = [55, dims[0]]
+                widths = [dims[1] * 55 / dims[0], dims[1]]
+                size_note = "the medium is drawn to its listed size of %s cm" % ndims(dims)
+            else:
+                heights = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)\s*cm", sp.get("Sizes", "") or title, re.I)]
+                if len(heights) < 2:
+                    return generic(d, "a two-piece trolley set (full dimensions not listed)")
+                heights = heights[:2]
+                widths = [h * .66 for h in heights]
+                size_note = "shown by height only; full dimensions are not listed"
+            bags = [(h, w, size_word(h).capitalize(), "%s cm high" % n(h)) for h, w in zip(heights, widths)]
+            info = [("Two cases: %s cm and %s cm" % (n(heights[0]), n(heights[1])), "t", 15, 700), ("Set of 2", "m", 13, 400)]
+            alt = "Drawing of a set of two hard trolleys, %s and %s; %s" % (size_word(heights[0]), size_word(heights[1]), size_note)
         gap = 26
         total = sum(w * s for h, w, _, _ in bags) + gap * (len(bags) - 1)
         x = (W - total) / 2
