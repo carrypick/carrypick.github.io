@@ -1,5 +1,61 @@
 [
   {
+    "asin": "B0CY6LQSZ5",
+    "added_at": "2026-12-23T10:01:00+05:30",
+    "title": "Safari 3-Piece Hard-Sided Trolley Set, 56 cm, 67 cm and 77 cm",
+    "category": "luggage",
+    "subcategory": "luggage-sets",
+    "highlights": [
+      "Three suitcase sizes for cabin, medium and check-in packing",
+      "Hard-sided cases with 360-degree wheels",
+      "Fixed combination locks and telescopic handles",
+      "Compression straps and zipped interior divider"
+    ],
+    "note": "One matching set covers short breaks, longer holidays and family packing.",
+    "brand": "Safari",
+    "colour": "M Grey",
+    "best_for": [
+      "Family travel",
+      "Multiple trip lengths"
+    ],
+    "specs": {
+      "Set includes": "56 cm, 67 cm and 77 cm cases (listing title)",
+      "Shell": "Hard-sided (listing description)",
+      "Wheels": "360-degree wheels",
+      "Lock": "Fixed combination lock"
+    },
+    "skip_if": "you only need one suitcase or have limited storage space."
+  },
+  {
+    "asin": "B0CNXNBH9Q",
+    "added_at": "2026-12-23T10:00:00+05:30",
+    "title": "Mokobara The Access Spinner Trunk, Large Check-in Suitcase",
+    "category": "luggage",
+    "subcategory": "large-trolleys",
+    "highlights": [
+      "105 L capacity, expandable to 115 L",
+      "Hard polycarbonate shell with a built-in TSA number lock",
+      "8 Japanese Hinomoto wheels and compression straps",
+      "5.3 kg; listed with a 6-year warranty"
+    ],
+    "note": "A roomy trunk-style case with a flat opening and premium rolling hardware for longer trips.",
+    "brand": "Mokobara",
+    "colour": "Seaweed Green",
+    "best_for": [
+      "Long trips",
+      "Family travel"
+    ],
+    "specs": {
+      "Capacity": "105 L, expands to 115 L",
+      "Weight": "5.3 kg",
+      "Shell": "Hard polycarbonate",
+      "Wheels": "8 Japanese Hinomoto wheels",
+      "Lock": "TSA number lock",
+      "Warranty": "6 years (listing)"
+    },
+    "skip_if": "you want a lightweight large suitcase: this trunk is listed at 5.3 kg."
+  },
+  {
     "asin": "B0DN5N4514",
     "added_at": "2026-12-22T22:38:23+05:30",
     "title": "Mokobara Aisle Trunk Two-Trolley Luggage Set",
