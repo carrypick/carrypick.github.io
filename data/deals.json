@@ -1,32 +1,84 @@
 [
   {
-    "asin": "B0CNW6F2TP",
-    "added_at": "2026-12-23T11:00:00+05:30",
-    "title": "Mokobara The Set of 3 Polycarbonate Suitcases, Cabin and Check-in",
+    "asin": "B0DFCPNKJK",
+    "added_at": "2026-12-23T12:00:00+05:30",
+    "title": "Mokobara Transit Set of 3 Trolley Bags, Cabin, Medium and Large",
     "category": "luggage",
     "subcategory": "luggage-sets",
     "highlights": [
-      "Three cases: 57.8 cm cabin, 68.5 cm medium and 79 cm large",
-      "Makrolon polycarbonate shells with Japanese Hinomoto wheels",
-      "TSA locks; cabin case has a USB port (power bank not included)",
-      "Compression system, nesting storage and 6-year warranty (listing)"
+      "Cabin 40 L, medium check-in 65 L and large check-in 100 L",
+      "German Makrolon polycarbonate hard shells",
+      "8 Japanese Hinomoto wheels and TSA-approved locks",
+      "YKK zippers on all three cases"
     ],
-    "note": "A full three-size set for family travel or frequent trips with different packing needs.",
+    "note": "A three-case set with premium wheels and materials for long or family trips.",
     "brand": "Mokobara",
-    "colour": "Happy Green",
+    "colour": "Black & Yellow",
     "best_for": [
       "Family travel",
       "Long trips"
     ],
     "specs": {
-      "Set includes": "Cabin 41 L, medium 71 L, large 110 L",
+      "Set includes": "Cabin 40 L, medium 65 L, large 100 L (listing)",
       "Shell": "German Makrolon polycarbonate (listing)",
-      "Wheels": "Japanese Hinomoto",
-      "Lock": "TSA number lock",
-      "USB": "Cabin case only; power bank not included",
+      "Wheels": "8 Japanese Hinomoto wheels per case (listing)",
+      "Lock": "TSA-approved (listing)"
+    },
+    "skip_if": "you only need one or two cases or have limited storage space."
+  },
+  {
+    "asin": "B0D5YKFRWX",
+    "added_at": "2026-12-23T12:01:00+05:30",
+    "title": "Mokobara Transit Set of 3 Trolley Bags, Blue",
+    "category": "luggage",
+    "subcategory": "luggage-sets",
+    "highlights": [
+      "Three sizes for cabin and check-in travel",
+      "German Makrolon polycarbonate hard shells",
+      "Japanese Hinomoto wheels",
+      "TSA-approved locks and YKK zippers (listing)"
+    ],
+    "note": "A coordinated three-case option when one cabin and two check-in sizes are useful.",
+    "brand": "Mokobara",
+    "colour": "Blue",
+    "best_for": [
+      "Family travel",
+      "Long trips"
+    ],
+    "specs": {
+      "Type": "Set of 3 (listing)",
+      "Shell": "German Makrolon polycarbonate (listing)",
+      "Wheels": "Japanese Hinomoto (listing)",
+      "Lock": "TSA-approved (listing)"
+    },
+    "skip_if": "you only need one case or have limited storage space."
+  },
+  {
+    "asin": "B09Q16CNDX",
+    "added_at": "2026-12-23T12:02:00+05:30",
+    "title": "Mokobara Iconic Set of 3 Trolley Bags, Yellow",
+    "category": "luggage",
+    "subcategory": "luggage-sets",
+    "highlights": [
+      "Cabin 41 L, medium 71 L and large 110 L cases",
+      "Makrolon polycarbonate hard shells",
+      "Compression system and nesting storage",
+      "TSA locks and 6-year warranty (listing)"
+    ],
+    "note": "An established premium three-piece set with three useful suitcase sizes.",
+    "brand": "Mokobara",
+    "colour": "Yellow",
+    "best_for": [
+      "Family travel",
+      "Frequent travellers"
+    ],
+    "specs": {
+      "Set includes": "Cabin 41 L, medium 71 L, large 110 L (listing)",
+      "Shell": "Makrolon polycarbonate (listing)",
+      "Lock": "Keyless TSA (listing)",
       "Warranty": "6 years (listing)"
     },
-    "skip_if": "you only need a cabin bag: this full set needs considerable storage space."
+    "skip_if": "you only need one suitcase or prefer luggage that stores separately."
   },
   {
     "asin": "B0DN5WRKNC",
