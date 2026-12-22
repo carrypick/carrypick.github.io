@@ -2,15 +2,16 @@
   {
     "asin": "B0DN5N4514",
     "added_at": "2026-12-22T22:38:23+05:30",
-    "title": "Mokobara Aisle Trunk Set of 2 Trolley Bags",
+    "title": "Mokobara Aisle Trunk Two-Trolley Luggage Set",
     "category": "luggage",
     "subcategory": "luggage-sets",
     "highlights": [
-      "Two cases in one set: 55.5 cm and 65 cm",
-      "Two luggage sizes for different trip lengths",
-      "A premium set from Mokobara"
+      "Cabin case: 55.5 x 34 x 25 cm, 40 L",
+      "Check-in case: 65 x 41 x 30 cm, 70 L",
+      "German Makrolon polycarbonate shells, 8 silent-run wheels and TSA locks",
+      "YKK zippers and 3-year warranty"
     ],
-    "note": "A coordinated two-case set for travellers replacing or upgrading more than one bag.",
+    "note": "A premium coordinated pair: cabin and check-in sizes from Mokobara, listed for trips of 18–21 days.",
     "brand": "Mokobara",
     "colour": "Black",
     "best_for": [
@@ -19,10 +20,17 @@
       "Premium luggage"
     ],
     "specs": {
-      "Set includes": "2 trolleys",
-      "Sizes": "55.5 cm and 65 cm"
+      "Sizes": "55.5 cm and 65 cm",
+      "Cabin case": "55.5 x 34 x 25 cm, 40 L",
+      "Check-in case": "65 x 41 x 30 cm, 70 L",
+      "Shell": "German Makrolon polycarbonate",
+      "Wheels": "8 silent-run wheels per case",
+      "Lock": "TSA-approved keyless lock",
+      "Zippers": "YKK",
+      "Warranty": "3 years"
     },
-    "skip_if": "you only need one suitcase or have no storage space for a second case."
+    "skip_if": "you only need one suitcase or have no storage space for a second case.",
+    "deal_seen_at": "2026-12-22T22:41:00+05:30"
   },
   {
     "asin": "B0H3K51N52",
@@ -31,7 +39,7 @@
     "category": "luggage",
     "subcategory": "large-trolleys",
     "highlights": [
-      "81 cm extra-large check-in size",
+      "126 L extra-large case, listed at 81 x 54 x 33 cm",
       "Expandable polypropylene hard shell",
       "8 spinner wheels",
       "10-year global warranty"
@@ -44,9 +52,12 @@
       "Premium luggage"
     ],
     "specs": {
-      "Size": "81 cm XL check-in",
-      "Shell": "Polypropylene",
+      "Size": "81 x 54 x 33 cm",
+      "Capacity": "126 L",
+      "Weight": "4.5 kg",
+      "Shell": "Polypropylene hard shell",
       "Wheels": "8 spinner wheels",
+      "Expandable": "Yes",
       "Warranty": "10 years global"
     },
     "skip_if": "you need a cabin bag or your airline has a strict checked-bag size limit: confirm the full case dimensions and rules before buying."
@@ -58,9 +69,10 @@
     "category": "luggage",
     "subcategory": "medium-trolleys",
     "highlights": [
-      "69 cm medium check-in size",
-      "Polycarbonate hard-sided shell",
-      "Spinner wheels"
+      "68 L capacity in a 69 cm medium case",
+      "Hard polycarbonate shell, 8 wheels and TSA lock",
+      "Two compartments with expandable packing space",
+      "10-year manufacturer warranty"
     ],
     "note": "A Samsonite medium case for travellers who want a more premium check-in option.",
     "brand": "Samsonite",
@@ -70,9 +82,14 @@
       "Premium luggage"
     ],
     "specs": {
-      "Size": "69 cm",
-      "Shell": "Polycarbonate hard-sided",
-      "Wheels": "Spinner wheels"
+      "Size": "69 x 49 x 27 cm (H x L x W)",
+      "Capacity": "68 L",
+      "Weight": "3.8 kg",
+      "Shell": "Hard polycarbonate",
+      "Wheels": "8 spinner wheels",
+      "Lock": "TSA lock",
+      "Compartments": "2",
+      "Warranty": "10 years (manufacturer)"
     },
     "skip_if": "you need a cabin bag or want a low-cost case: this premium medium suitcase may cost more, and its current price changes on Amazon."
   },
