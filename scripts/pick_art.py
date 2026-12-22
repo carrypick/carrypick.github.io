@@ -447,7 +447,17 @@ def draw_luggage(d, limit):
     s = SCALE["trolley"]
     if "set of" in tl:
         if "set of 3" in tl:
-            heights = [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", re.search(r"\(([^)]*)\)", title).group(1))]
+            # Set titles come in several forms: some put all sizes in parentheses, others list
+            # each height inline, and some omit the individual sizes entirely.
+            size_group = re.search(r"\(([^)]*)\)", title)
+            heights = ([float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", size_group.group(1))]
+                       if size_group else [])
+            if len(heights) < 3:
+                heights = [float(x) for x in re.findall(
+                    r"(\d+(?:\.\d+)?)\s*cm", (sp.get("Set includes", "") + " " + title), re.I)]
+            if len(heights) < 3:
+                return generic(d, "a three-piece trolley set (individual sizes not listed)")
+            heights = heights[:3]
             big = dims or [heights[-1], heights[-1] * .72, 30]
             bags = [(h, big[1] * h / big[0], size_word(h).capitalize(), "%s cm" % n(h)) for h in heights]
             # Without a listed size the widths are only a guess for the drawing, so the label never shows them.

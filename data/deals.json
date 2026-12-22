@@ -1,59 +1,58 @@
 [
   {
-    "asin": "B0CY6LQSZ5",
-    "added_at": "2026-12-23T10:01:00+05:30",
-    "title": "Safari 3-Piece Hard-Sided Trolley Set, 56 cm, 67 cm and 77 cm",
+    "asin": "B0CNW6F2TP",
+    "added_at": "2026-12-23T11:00:00+05:30",
+    "title": "Mokobara The Set of 3 Polycarbonate Suitcases, Cabin and Check-in",
     "category": "luggage",
     "subcategory": "luggage-sets",
     "highlights": [
-      "Three suitcase sizes for cabin, medium and check-in packing",
-      "Hard-sided cases with 360-degree wheels",
-      "Fixed combination locks and telescopic handles",
-      "Compression straps and zipped interior divider"
+      "Three cases: 57.8 cm cabin, 68.5 cm medium and 79 cm large",
+      "Makrolon polycarbonate shells with Japanese Hinomoto wheels",
+      "TSA locks; cabin case has a USB port (power bank not included)",
+      "Compression system, nesting storage and 6-year warranty (listing)"
     ],
-    "note": "One matching set covers short breaks, longer holidays and family packing.",
-    "brand": "Safari",
-    "colour": "M Grey",
+    "note": "A full three-size set for family travel or frequent trips with different packing needs.",
+    "brand": "Mokobara",
+    "colour": "Happy Green",
     "best_for": [
       "Family travel",
-      "Multiple trip lengths"
+      "Long trips"
     ],
     "specs": {
-      "Set includes": "56 cm, 67 cm and 77 cm cases (listing title)",
-      "Shell": "Hard-sided (listing description)",
-      "Wheels": "360-degree wheels",
-      "Lock": "Fixed combination lock"
-    },
-    "skip_if": "you only need one suitcase or have limited storage space."
-  },
-  {
-    "asin": "B0CNXNBH9Q",
-    "added_at": "2026-12-23T10:00:00+05:30",
-    "title": "Mokobara The Access Spinner Trunk, Large Check-in Suitcase",
-    "category": "luggage",
-    "subcategory": "large-trolleys",
-    "highlights": [
-      "105 L capacity, expandable to 115 L",
-      "Hard polycarbonate shell with a built-in TSA number lock",
-      "8 Japanese Hinomoto wheels and compression straps",
-      "5.3 kg; listed with a 6-year warranty"
-    ],
-    "note": "A roomy trunk-style case with a flat opening and premium rolling hardware for longer trips.",
-    "brand": "Mokobara",
-    "colour": "Seaweed Green",
-    "best_for": [
-      "Long trips",
-      "Family travel"
-    ],
-    "specs": {
-      "Capacity": "105 L, expands to 115 L",
-      "Weight": "5.3 kg",
-      "Shell": "Hard polycarbonate",
-      "Wheels": "8 Japanese Hinomoto wheels",
+      "Set includes": "Cabin 41 L, medium 71 L, large 110 L",
+      "Shell": "German Makrolon polycarbonate (listing)",
+      "Wheels": "Japanese Hinomoto",
       "Lock": "TSA number lock",
+      "USB": "Cabin case only; power bank not included",
       "Warranty": "6 years (listing)"
     },
-    "skip_if": "you want a lightweight large suitcase: this trunk is listed at 5.3 kg."
+    "skip_if": "you only need a cabin bag: this full set needs considerable storage space."
+  },
+  {
+    "asin": "B0DN5WRKNC",
+    "added_at": "2026-12-23T11:01:00+05:30",
+    "title": "Mokobara Aisle Trunk 3-Piece Suitcase Set",
+    "category": "luggage",
+    "subcategory": "luggage-sets",
+    "highlights": [
+      "Cabin, medium and large cases: 40 L, 70 L and 105 L",
+      "German Makrolon polycarbonate hard shells",
+      "Spill-proof toiletry pocket and mesh compartments in each case",
+      "Listed as a 3-piece set"
+    ],
+    "note": "A coordinated three-case collection with roomy check-in sizes and dedicated wet-item storage.",
+    "brand": "Mokobara",
+    "colour": "Black",
+    "best_for": [
+      "Family travel",
+      "Long trips"
+    ],
+    "specs": {
+      "Set includes": "Cabin 40 L, medium 70 L, large 105 L (listing)",
+      "Shell": "German Makrolon polycarbonate (listing)",
+      "Type": "Set of 3"
+    },
+    "skip_if": "you need only one case or have limited storage space."
   },
   {
     "asin": "B0DN5N4514",
