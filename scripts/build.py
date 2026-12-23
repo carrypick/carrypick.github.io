@@ -4729,6 +4729,9 @@ def build():
         (DOCS / "sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</sitemapindex>\n'
             % "".join(index_rows), encoding="utf-8")
+        # Keep a second index URL available for webmaster tools that retain a
+        # stale fetch failure against the original sitemap address.
+        shutil.copyfile(DOCS / "sitemap.xml", DOCS / "sitemap-index.xml")
         # Atom feed of the guides: readers can follow it, and Google accepts it as a second sitemap.
         entries = sorted([x for x in [("guides/%s.html" % a["slug"], a) for a in articles] + [("trips/%s.html" % t["slug"], t) for t in trips]
                           if x[0] not in NOINDEXED], key=lambda x: x[1]["updated"], reverse=True)
@@ -4740,7 +4743,7 @@ def build():
                        % (e(x["title"]), e(base + path), e(base + path), x["updated"], e(x["description"])) for path, x in entries)),
             encoding="utf-8",
         )
-        (DOCS / "robots.txt").write_text("User-agent: *\nAllow: /\nDisallow: /printables/\nSitemap: %ssitemap.xml\nSitemap: %sfeed.xml\n" % (base, base), encoding="utf-8")
+        (DOCS / "robots.txt").write_text("User-agent: *\nAllow: /\nDisallow: /printables/\nSitemap: %ssitemap.xml\nSitemap: %ssitemap-index.xml\nSitemap: %sfeed.xml\n" % (base, base, base), encoding="utf-8")
         if cfg.get("indexnow_key"):
             # Public key file that proves to IndexNow (Bing and others) that we own this site; see scripts/indexnow.py.
             (DOCS / (cfg["indexnow_key"] + ".txt")).write_text(cfg["indexnow_key"], encoding="utf-8")
@@ -4748,6 +4751,8 @@ def build():
     # Self-check: every URL in the child sitemaps is indexable and canonical to itself.
     if cfg["base_url"]:
         for child in DOCS.glob("sitemap-*.xml"):
+            if child.name == "sitemap-index.xml":
+                continue  # alternate sitemap index, not a child URL sitemap
             for loc in re.findall(r"<loc>([^<]+)</loc>", re.sub(r"<image:image>.*?</image:image>", "", child.read_text(encoding="utf-8"))):
                 rel = loc[len(base):] or "index.html"
                 text = (DOCS / rel).read_text(encoding="utf-8")
