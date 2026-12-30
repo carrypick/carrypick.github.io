@@ -13,7 +13,16 @@
   var CUR = { INR: ["₹", "en-IN", 0], USD: ["$", "en-US", 0], EUR: ["€", "en-IE", 0], GBP: ["£", "en-GB", 0], AED: ["AED ", "en-AE", 0],
     SGD: ["S$", "en-SG", 0], THB: ["฿", "en-US", 0], JPY: ["¥", "ja-JP", 0], AUD: ["A$", "en-AU", 0] };
   var cur = "INR"; // only the symbol and number format change: no conversion, no rates
-  var money = function (n) { var c = CUR[cur]; return c[0] + Math.round(n).toLocaleString(c[1]); };
+  var validCurrency = function (c) { return typeof c === "string" && Object.prototype.hasOwnProperty.call(CUR, c); };
+  var precision = function () { return cur === "JPY" ? 0 : 2; };
+  var scale = function () { return Math.pow(10, precision()); };
+  var minor = function (n) { return Math.round((n + Number.EPSILON) * scale()); };
+  var money = function (n) { var c = CUR[cur]; return c[0] + n.toLocaleString(c[1], { maximumFractionDigits: precision() }); };
+  var validAmount = function (n) { return typeof n === "number" && isFinite(n) && n > 0 && n <= 100000000000; };
+  var validIndex = function (i) { return Number.isInteger(i) && i >= 0 && i < friends.length; };
+  var everyone = function () { return friends.map(function (_, i) { return i; }); };
+  var referenced = function (i) { return exps.some(function (x) { return x.by === i || x.for.indexOf(i) !== -1; }); };
+  var notice = function (msg) { var status = $("sp-status"); if (status) status.textContent = msg; };
   var num = function (id) { var v = parseFloat($("tb-" + id).value); return isFinite(v) && v > 0 ? v : 0; };
   var esc = function (s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; };
 
@@ -25,15 +34,21 @@
   function load(s) {
     if (!s || typeof s !== "object") return;
     var f = s.f || {};
-    if (typeof s.c === "string" && CUR[s.c]) { cur = s.c; $("tb-cur").value = cur; }
+    if (validCurrency(s.c)) { cur = s.c; $("tb-cur").value = cur; }
     F.forEach(function (k) { $("tb-" + k).value = f[k] != null ? String(f[k]).slice(0, 12) : ""; });
     friends = Array.isArray(s.p) ? s.p.filter(function (x) { return typeof x === "string"; }).slice(0, 30).map(function (x) { return x.slice(0, 30); }) : [];
-    exps = Array.isArray(s.e) ? s.e.filter(function (x) {
-      return x && typeof x.by === "number" && x.by < friends.length && isFinite(x.amt);
-    }).slice(0, 200).map(function (x) {
-      var forList = Array.isArray(x.for) ? x.for.filter(function (i) { return typeof i === "number" && i < friends.length; }) : [];
-      return { by: x.by, what: String(x.what || "").slice(0, 40), amt: +x.amt, for: forList };
-    }) : [];
+    exps = [];
+    if (Array.isArray(s.e)) s.e.slice(0, 200).forEach(function (x) {
+      if (!x || !validIndex(x.by) || !validAmount(x.amt)) return;
+      // An older plan used [] to mean everyone in the saved roster. Freeze that
+      // roster on first load; a roster from before that save cannot be recovered.
+      var legacy = !Array.isArray(x.for) || !x.for.length;
+      var forList = legacy ? everyone() : x.for.filter(function (i, pos, all) {
+        return validIndex(i) && all.indexOf(i) === pos;
+      });
+      if (!forList.length || (!legacy && forList.length !== x.for.length)) return;
+      exps.push({ by: x.by, what: String(x.what || "").slice(0, 40), amt: x.amt, for: forList, legacy: legacy || x.legacy === true });
+    });
   }
   function link() {
     return location.href.split("#")[0] + "#plan=" + encodeURIComponent(JSON.stringify(state()));
@@ -82,18 +97,24 @@
     fl.innerHTML = ""; payer.innerHTML = ""; forBox.innerHTML = "";
     friends.forEach(function (n, i) {
       var li = document.createElement("li");
-      li.innerHTML = esc(n) + ' <button type="button" aria-label="Remove ' + esc(n) + '" data-rm="' + i + '">×</button>';
-      fl.appendChild(li);
+      li.textContent = n + " ";
+      var rm = document.createElement("button");
+      rm.type = "button"; rm.textContent = "×"; rm.setAttribute("data-rm", i);
+      rm.setAttribute("aria-label", "Remove " + n);
+      if (referenced(i)) { rm.disabled = true; rm.title = "Remove this friend's payments first"; }
+      li.appendChild(rm); fl.appendChild(li);
       var o = document.createElement("option"); o.value = i; o.textContent = n; payer.appendChild(o);
       var l = document.createElement("label"); l.className = "pm-pill";
       l.innerHTML = '<input type="checkbox" value="' + i + '" checked> ' + esc(n);
       forBox.appendChild(l);
     });
     $("sp-for-box").hidden = friends.length < 2;
+    var legacyNotice = $("sp-legacy");
+    if (legacyNotice) legacyNotice.hidden = !exps.some(function (x) { return x.legacy; });
     var el = $("sp-exp"); el.innerHTML = "";
     exps.forEach(function (x, i) {
       var li = document.createElement("li");
-      var who = x.for.length && x.for.length < friends.length ? " (for " + x.for.map(function (j) { return friends[j]; }).join(", ") + ")" : "";
+      var who = " (split between " + x.for.map(function (j) { return friends[j]; }).join(", ") + ")";
       li.innerHTML = "<span>" + esc(friends[x.by]) + " paid <strong>" + money(x.amt) + "</strong>" + (x.what ? " for " + esc(x.what) : "") + esc(who) +
         '</span> <button type="button" aria-label="Remove payment" data-rx="' + i + '">×</button>';
       el.appendChild(li);
@@ -108,22 +129,24 @@
     }
     var bal = friends.map(function () { return 0; }), spent = 0;
     exps.forEach(function (x) {
-      var who = x.for.length ? x.for : friends.map(function (_, i) { return i; });
-      bal[x.by] += x.amt; spent += x.amt;
-      who.forEach(function (j) { bal[j] -= x.amt / who.length; });
+      // Split integer minor units and distribute any remainder deterministically
+      // in the saved participant order. The balances add to exactly zero.
+      var units = minor(x.amt), share = Math.floor(units / x.for.length), remainder = units % x.for.length;
+      bal[x.by] += units; spent += units;
+      x.for.forEach(function (j, k) { bal[j] -= share + (k < remainder ? 1 : 0); });
     });
     var cred = [], debt = [];
-    bal.forEach(function (b, i) { if (b > 0.5) cred.push([i, b]); else if (b < -0.5) debt.push([i, -b]); });
+    bal.forEach(function (b, i) { if (b > 0) cred.push([i, b]); else if (b < 0) debt.push([i, -b]); });
     cred.sort(function (a, b) { return b[1] - a[1]; }); debt.sort(function (a, b) { return b[1] - a[1]; });
     var moves = [], c = 0, d = 0;
     while (c < cred.length && d < debt.length) {
       var amt = Math.min(cred[c][1], debt[d][1]);
-      moves.push(esc(friends[debt[d][0]]) + " pays " + esc(friends[cred[c][0]]) + " <strong>" + money(amt) + "</strong>");
+      moves.push(esc(friends[debt[d][0]]) + " pays " + esc(friends[cred[c][0]]) + " <strong>" + money(amt / scale()) + "</strong>");
       cred[c][1] -= amt; debt[d][1] -= amt;
-      if (cred[c][1] < 0.5) c++;
-      if (debt[d][1] < 0.5) d++;
+      if (!cred[c][1]) c++;
+      if (!debt[d][1]) d++;
     }
-    var html = "<p><strong>Spent together: " + money(spent) + "</strong></p>";
+    var html = "<p><strong>Spent together: " + money(spent / scale()) + "</strong></p>";
     html += moves.length ? "<h3>Settle up</h3><ul class=\"tc-settle\"><li>" + moves.join("</li><li>") + "</li></ul>" : "<p>Everyone is square. Nobody owes anything.</p>";
     out.innerHTML = html;
   }
@@ -133,19 +156,20 @@
   function addFriend() {
     var n = $("sp-name").value.trim().slice(0, 30);
     if (!n || friends.length >= 30) return;
-    friends.push(n); $("sp-name").value = ""; $("sp-name").focus();
+    notice(""); friends.push(n); $("sp-name").value = ""; $("sp-name").focus();
     renderSplit(); save();
   }
   $("sp-add-f").addEventListener("click", addFriend);
   $("sp-name").addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); addFriend(); } });
   $("sp-add-e").addEventListener("click", function () {
     var amt = parseFloat($("sp-amt").value), by = parseInt($("sp-payer").value, 10);
-    if (!(amt > 0) || isNaN(by)) { $("sp-amt").focus(); return; }
+    if (!validAmount(amt) || !minor(amt) || !validIndex(by)) { notice("Enter a valid payment amount and choose who paid."); $("sp-amt").focus(); return; }
+    if (exps.length >= 200) { notice("This plan already has 200 payments."); return; }
     var forList = [];
     Array.prototype.forEach.call($("sp-for").querySelectorAll("input"), function (c) { if (c.checked) forList.push(+c.value); });
-    if (!forList.length) return;
-    if (forList.length === friends.length) forList = [];
-    exps.push({ by: by, what: $("sp-what").value.trim().slice(0, 40), amt: amt, for: forList });
+    if (!forList.length) { notice("Choose at least one person to split this payment between."); return; }
+    notice("");
+    exps.push({ by: by, what: $("sp-what").value.trim().slice(0, 40), amt: amt, for: forList, legacy: false });
     $("sp-amt").value = ""; $("sp-what").value = "";
     renderSplit(); save();
   });
@@ -153,15 +177,18 @@
     var t = ev.target;
     if (t.hasAttribute("data-rm")) {
       var i = +t.getAttribute("data-rm");
-      friends.splice(i, 1);
-      exps = exps.filter(function (x) { return x.by !== i; }).map(function (x) {
+      if (!validIndex(i) || referenced(i)) { notice("Remove this friend's payments before removing the friend."); return; }
+      notice(""); friends.splice(i, 1);
+      exps = exps.map(function (x) {
         x.by = x.by > i ? x.by - 1 : x.by;
-        x.for = x.for.filter(function (j) { return j !== i; }).map(function (j) { return j > i ? j - 1 : j; });
+        x.for = x.for.map(function (j) { return j > i ? j - 1 : j; });
         return x;
       });
       renderSplit(); save();
     } else if (t.hasAttribute("data-rx")) {
-      exps.splice(+t.getAttribute("data-rx"), 1); renderSplit(); save();
+      var ix = +t.getAttribute("data-rx");
+      if (!Number.isInteger(ix) || ix < 0 || ix >= exps.length) return;
+      notice(""); exps.splice(ix, 1); renderSplit(); save();
     }
   });
   $("tb-copy").addEventListener("click", function () {
@@ -170,7 +197,7 @@
     if (navigator.clipboard) navigator.clipboard.writeText(url).then(function () { btn.textContent = "Link copied"; }, function () {});
   });
   $("tb-reset").addEventListener("click", function () {
-    load({ f: {}, p: [], e: [], c: cur });
+    notice(""); load({ f: {}, p: [], e: [], c: cur });
     try { localStorage.removeItem(KEY); history.replaceState(null, "", location.pathname); } catch (err) {}
     calc(); renderSplit(); save();
   });
@@ -179,10 +206,10 @@
   var start = null, m = location.hash.match(/^#plan=(.+)$/);
   if (m) { try { start = JSON.parse(decodeURIComponent(m[1])); } catch (err) {} }
   if (!start) { try { start = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (err) {} }
-  if (!start) { try { var sc = localStorage.getItem(KEY + "-cur"); if (sc && CUR[sc]) start = { c: sc }; } catch (err) {} }
+  if (!start) { try { var sc = localStorage.getItem(KEY + "-cur"); if (validCurrency(sc)) start = { c: sc }; } catch (err) {} }
   load(start);
   $("tb-print").hidden = true;
-  $("tb-cur").addEventListener("change", function () { cur = CUR[this.value] ? this.value : "INR"; calc(); renderSplit(); save(); });
+  $("tb-cur").addEventListener("change", function () { cur = validCurrency(this.value) ? this.value : "INR"; calc(); renderSplit(); save(); });
   form.hidden = false; sp.hidden = false;
   calc(); renderSplit(); save();
 })();
